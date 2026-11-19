@@ -1,0 +1,61 @@
+{
+  "format": "P02 local mm",
+  "axis_xz": [
+    46.5,
+    185.0
+  ],
+  "centres_y": [
+    63.0,
+    127.0
+  ],
+  "mounting_pitch_mm": 12,
+  "pin_bore_mm": 3.35,
+  "knuckle_od_mm": 6.4,
+  "printed_pin_diameter_mm": 3,
+  "clip_thickness_mm": 1.2,
+  "clearance_between_knuckles_mm": 0.4,
+  "parts": {
+    "H01_wall_leaf": {
+      "print_extent_mm": [
+        15.2,
+        20.0,
+        6.7
+      ],
+      "volume_mm3": 863.939
+    },
+    "H02_lid_leaf": {
+      "print_extent_mm": [
+        13.9,
+        20.0,
+        7.899
+      ],
+      "volume_mm3": 579.86
+    },
+    "H03_printed_pin": {
+      "print_extent_mm": [
+        4.36,
+        20.35,
+        3.33
+      ],
+      "volume_mm3": 139.053
+    },
+    "H04_retaining_clip": {
+      "print_extent_mm": [
+        4.091,
+        4.4,
+        1.2
+      ],
+      "volume_mm3": 10.415
+    }
+  },
+  "sweep": {
+    "angle_deg": [
+      0,
+      70,
+      2
+    ],
+    "pairs": 3564,
+    "max_overlap_mm3": 0
+  },
+  "physical_validation": false
+}

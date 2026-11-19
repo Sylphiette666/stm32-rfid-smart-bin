@@ -1,0 +1,65 @@
+{
+  "project": "P2S_LID_HINGES_ALLPRINT_PLA_FINE_008_2SETS.3mf",
+  "slicer": "Bambu Studio 02.09.01.70",
+  "printer": "Bambu Lab P2S",
+  "material": "Generic PLA @BBL P2S",
+  "temperatures_c": {
+    "nozzle": 220,
+    "textured_pei": 55
+  },
+  "nozzle_mm": 0.4,
+  "layer_height_mm": 0.08,
+  "first_layer_mm": 0.16,
+  "plates": 1,
+  "sets": 2,
+  "objects": 8,
+  "print_sequence": "by layer",
+  "max_vertex_delta_vs_petg_mesh_mm": {
+    "H01_wall_leaf_A": 5e-06,
+    "H02_lid_leaf_A": 9e-06,
+    "H03_printed_pin_A": 1.3e-05,
+    "H04_retaining_clip_A": 1e-05,
+    "H01_wall_leaf_B": 9e-06,
+    "H02_lid_leaf_B": 1.1e-05,
+    "H03_printed_pin_B": 1.4e-05,
+    "H04_retaining_clip_B": 1.4e-05
+  },
+  "minimum_object_clearance_mm": 15.8,
+  "part_extrusion_extents_mm": [
+    [
+      83.476,
+      179.61
+    ],
+    [
+      92.476,
+      160.524
+    ],
+    [
+      0.16,
+      7.92
+    ]
+  ],
+  "layers_per_part": {
+    "H01_wall_leaf_A": 83,
+    "H01_wall_leaf_B": 82,
+    "H02_lid_leaf_A": 97,
+    "H02_lid_leaf_B": 97,
+    "H03_printed_pin_A": 39,
+    "H03_printed_pin_B": 41,
+    "H04_retaining_clip_A": 14,
+    "H04_retaining_clip_B": 14
+  },
+  "parts_with_support_interface": [
+    "H01_wall_leaf_A",
+    "H01_wall_leaf_B",
+    "H02_lid_leaf_A",
+    "H02_lid_leaf_B"
+  ],
+  "estimated_seconds": 9037,
+  "estimated_grams": 4.49,
+  "slice_plate_warning": "",
+  "project_sha256": "298cffaebd322b2b8b950d96a2077f6850103bd84b4a04c264fa71564047ac66",
+  "physical_print_verified": false,
+  "printer_job_sent": false,
+  "cli_note": "CLI preview logged T65535 from stock P2S shutdown; the project includes no G-code."
+}

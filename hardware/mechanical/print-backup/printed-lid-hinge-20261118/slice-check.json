@@ -1,0 +1,66 @@
+{
+  "slicer": "Bambu Studio 02.09.01.70",
+  "printer": "Bambu Lab P2S",
+  "material": "Generic PETG",
+  "estimated_seconds": 1905,
+  "estimated_grams": 2.24,
+  "slice_plate_warning": "",
+  "objects": [
+    {
+      "bbox": {
+        "depth": 20.0,
+        "height": 6.6999406814575195,
+        "width": 15.199701309204102,
+        "x": 133.3501434326172,
+        "y": 126.18000030517578,
+        "z": -7.287597192373596e-10
+      },
+      "id": 5,
+      "name": "H01_wall_leaf.stl",
+      "triangle_count": 3730
+    },
+    {
+      "bbox": {
+        "depth": 20.0,
+        "height": 7.899476051330566,
+        "width": 13.899982452392578,
+        "x": 107.45015716552734,
+        "y": 126.18000030517578,
+        "z": 4.334716585674414e-09
+      },
+      "id": 9,
+      "name": "H02_lid_leaf.stl",
+      "triangle_count": 2528
+    },
+    {
+      "bbox": {
+        "depth": 4.359997272491455,
+        "height": 3.3295695781707764,
+        "width": 20.34999656677246,
+        "x": 128.19984436035156,
+        "y": 109.81999206542969,
+        "z": 9.146117196934256e-10
+      },
+      "id": 13,
+      "name": "H03_printed_pin.stl",
+      "triangle_count": 2052
+    },
+    {
+      "bbox": {
+        "depth": 4.091280937194824,
+        "height": 1.2000000476837158,
+        "width": 4.399997234344482,
+        "x": 111.79981231689453,
+        "y": 110.08871459960938,
+        "z": 1.5814216602905162e-10
+      },
+      "id": 17,
+      "name": "H04_retaining_clip.stl",
+      "triangle_count": 972
+    }
+  ],
+  "geometry_roundtrip": true,
+  "project_sha256": "53e5bc0bc04d71789dc2f088649f1853a59121f9c65a0d1eefb3c3e23460a577",
+  "physical_print_verified": false,
+  "cli_note": "CLI preview parser logged stock P2S end sequence T65535. Delivered project includes no G-code."
+}

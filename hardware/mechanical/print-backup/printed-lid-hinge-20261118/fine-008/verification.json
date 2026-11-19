@@ -1,0 +1,95 @@
+{
+  "settings": {
+    "layer_height": "0.08",
+    "initial_layer_print_height": "0.16",
+    "outer_wall_speed": [
+      "18"
+    ],
+    "top_surface_speed": [
+      "18"
+    ],
+    "min_layer_height": [
+      "0.08"
+    ],
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "resolution": "0.005",
+    "wall_loops": "5",
+    "top_shell_layers": "12",
+    "bottom_shell_layers": "12",
+    "support_interface_spacing": "0.35"
+  },
+  "slicer": "Bambu Studio 02.09.01.70",
+  "printer": "Bambu Lab P2S",
+  "material": "Generic PETG @BBL P2S",
+  "estimated_seconds": 4751,
+  "estimated_grams": 2.23,
+  "meshes": {
+    "H01_wall_leaf": {
+      "triangles_012": 3730,
+      "triangles_008": 8370,
+      "extent_mm": [
+        15.2,
+        20.0,
+        6.7
+      ],
+      "max_extent_delta_mm": 0.000278
+    },
+    "H02_lid_leaf": {
+      "triangles_012": 2528,
+      "triangles_008": 5708,
+      "extent_mm": [
+        13.9,
+        20.0,
+        7.9
+      ],
+      "max_extent_delta_mm": 0.000524
+    },
+    "H03_printed_pin": {
+      "triangles_012": 2052,
+      "triangles_008": 4664,
+      "extent_mm": [
+        4.36,
+        20.35,
+        3.33
+      ],
+      "max_extent_delta_mm": 0.00043
+    },
+    "H04_retaining_clip": {
+      "triangles_012": 972,
+      "triangles_008": 2196,
+      "extent_mm": [
+        4.0917,
+        4.4,
+        1.2
+      ],
+      "max_extent_delta_mm": 0.000435
+    }
+  },
+  "outer_wall_layers": {
+    "H01_wall_leaf": 83,
+    "H02_lid_leaf": 97,
+    "H03_printed_pin": 41,
+    "H04_retaining_clip": 14
+  },
+  "object_extrusion_extents_mm": [
+    [
+      103.74,
+      151.938
+    ],
+    [
+      105.573,
+      150.704
+    ],
+    [
+      0.16,
+      7.92
+    ]
+  ],
+  "slice_plate_warning": "",
+  "project_geometry_roundtrip": true,
+  "project_sha256": "0c73167a5737e1fcc60fec7d945592829ce77b8276adb741220a54bec2ccce2a",
+  "physical_print_verified": false,
+  "cli_note": "The CLI preview parser logged the unchanged stock P2S shutdown T65535; the checked project contains no G-code."
+}
