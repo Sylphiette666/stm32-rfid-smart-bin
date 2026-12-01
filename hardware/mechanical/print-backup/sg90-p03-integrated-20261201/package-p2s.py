@@ -24,6 +24,8 @@ PLATE_PATH = "Metadata/model_settings.config"
 CLI = Path("/Applications/BambuStudio.app/Contents/MacOS/BambuStudio")
 ROOT = Path(__file__).resolve().parent
 PROJECT = ROOT / "P2S_P03_SG90_INTEGRATED_PLA_012.3mf"
+PETG_PROJECT = ROOT / "P2S_P03_SG90_INTEGRATED_PETG_012.3mf"
+PETG_PRESET = "Generic PETG @BBL P2S"
 
 
 def core(tag):
@@ -61,11 +63,13 @@ def xml_pref(element, key, value):
     element.find(f"metadata[@key='{key}']").set("value", value)
 
 
-def make_seed(template, stl, points, faces, low, high, support, seed):
+def make_seed(template, stl, points, faces, low, high, support, seed, material):
     """Replace the printing part while retaining the validated native preset."""
     with ZipFile(template) as source:
         prefs = json.loads(source.read(PREFS_PATH))
         prefs["enable_support"] = "1" if support else "0"
+        if material == "PETG":
+            prefs["print_settings_id"] = "SmartBin SG90 PETG quality 0.12"
         if support:
             prefs["support_on_build_plate_only"] = "1" if support == "tree-bed" else "0"
         model = ET.fromstring(source.read(MODEL_PATH))
@@ -124,8 +128,20 @@ def make_seed(template, stl, points, faces, low, high, support, seed):
                 archive.writestr(name, replaced[name] if name in replaced else source.read(name))
 
 
-def run(cli, work, model, output, slice_model=False):
+def load_filament_profile(directory, name):
+    profile = json.loads((directory / f"{name}.json").read_text(encoding="utf-8"))
+    parent = profile.pop("inherits", None)
+    result = load_filament_profile(directory, parent) if parent else {}
+    for included in profile.pop("include", []):
+        result.update(load_filament_profile(directory, included))
+    result.update(profile)
+    return result
+
+
+def run(cli, work, model, output, slice_model=False, filament=None):
     args = [str(cli), "--datadir", str(work / "data"), "--arrange", "0", "--orient", "0"]
+    if filament is not None:
+        args += ["--load-filaments", str(filament)]
     if slice_model:
         args += ["--slice", "0"]
     args += ["--export-3mf", output, "--outputdir", str(work), "--debug", "2", str(model)]
@@ -172,7 +188,7 @@ def refresh_thumbnails(cli, work, native):
     updated.replace(native)
 
 
-def package(stl, output, template, cli, support):
+def package(stl, output, template, cli, support, material):
     points, faces, low, high = read_mesh(stl)
     extents = tuple(b-a for a, b in zip(low, high))
     if any(not math.isfinite(n) or n <= 0 for n in extents):
@@ -184,8 +200,14 @@ def package(stl, output, template, cli, support):
         work = Path(temporary)
         seed = work / "seed.3mf"
         native = work / output.name
-        make_seed(template, stl, points, faces, low, high, support, seed)
-        _, export_log = run(cli, work, seed, native.name)
+        make_seed(template, stl, points, faces, low, high, support, seed, material)
+        filament = None
+        if material == "PETG":
+            directory = cli.parent.parent / "Resources/profiles/BBL/filament"
+            preset = load_filament_profile(directory, PETG_PRESET)
+            filament = work / f"{PETG_PRESET}.json"
+            filament.write_text(json.dumps(preset, ensure_ascii=False), encoding="utf-8")
+        _, export_log = run(cli, work, seed, native.name, filament=filament)
         refresh_thumbnails(cli, work, native)
         with ZipFile(native) as project:
             if project.testzip() or any(name.endswith(".gcode") for name in project.namelist()):
@@ -194,13 +216,19 @@ def package(stl, output, template, cli, support):
         expected = {
             "printer_model": "Bambu Lab P2S",
             "nozzle_diameter": ["0.4"],
-            "filament_type": ["PLA"],
+            "filament_type": [material],
             "layer_height": "0.12",
             "wall_loops": "5",
             "enable_support": "1" if support else "0",
         }
         if any(prefs[key] != value for key, value in expected.items()):
             raise ValueError(f"Native project preset mismatch: {[prefs[key] for key in expected]}")
+        if material == "PETG" and any(
+            prefs[key][0] != preset[key][0]
+            for key in ("nozzle_temperature", "textured_plate_temp", "filament_flow_ratio",
+                        "filament_density", "filament_max_volumetric_speed")
+        ):
+            raise ValueError("Native PETG profile does not match the resolved stock filament preset")
 
         result, slice_log = run(cli, work, native, "qa-only.3mf", slice_model=True)
         plate, = result["sliced_plates"]
@@ -241,6 +269,10 @@ def package(stl, output, template, cli, support):
             "layer_height_mm": float(prefs["layer_height"]),
             "wall_loops": int(prefs["wall_loops"]),
             "infill": prefs["sparse_infill_density"],
+            "bed": prefs["curr_bed_type"],
+            "nozzle_temperature_c": int(prefs["nozzle_temperature"][0]),
+            "textured_plate_temperature_c": int(prefs["textured_plate_temp"][0]),
+            "max_volumetric_speed_mm3_s": float(prefs["filament_max_volumetric_speed"][0]),
             "brim_width_mm": float(prefs["brim_width"]),
             "support_mode": support,
             "support_feature_seconds": support_seconds,
@@ -266,7 +298,8 @@ def package(stl, output, template, cli, support):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stl", type=Path, help="binary STL oriented for printing")
-    parser.add_argument("--output", type=Path, default=PROJECT)
+    parser.add_argument("--material", choices=("PLA", "PETG"), default="PLA")
+    parser.add_argument("--output", type=Path)
     parser.add_argument("--template", type=Path, default=PROJECT,
                         help="native P2S 3MF containing the verified preset")
     parser.add_argument("--cli", type=Path, default=CLI)
@@ -276,7 +309,10 @@ def main():
         help="enable tree support from the plate or from both plate and model",
     )
     args = parser.parse_args()
-    package(args.stl.resolve(), args.output.resolve(), args.template.resolve(), args.cli, args.support)
+    default_output = PETG_PROJECT if args.material == "PETG" else PROJECT
+    output = args.output or default_output
+    package(args.stl.resolve(), output.resolve(), args.template.resolve(), args.cli, args.support,
+            args.material)
 
 
 if __name__ == "__main__":

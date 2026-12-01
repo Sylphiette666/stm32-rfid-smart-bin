@@ -1,0 +1,82 @@
+{
+  "model": "comparative linear static isotropic solid, N and mm",
+  "elastic_modulus_mpa": 1700.0,
+  "poisson_ratio": 0.37,
+  "base": "rigidly fixed underside nodes within 4.5 mm of both M3 centres",
+  "normal_force_xyz_n": [
+    3.3943,
+    0.0,
+    -0.6712
+  ],
+  "side_force_xyz_n": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "side_deflection_reduction_percent": 73.4,
+  "mesh_results": [
+    {
+      "mesh_max_size_mm": 2.2,
+      "previous_integrated": {
+        "tetrahedra": 33452,
+        "normal_ball_displacement_xyz_mm": [
+          0.8012,
+          -0.5078,
+          0.1157
+        ],
+        "side_ball_displacement_xyz_mm": [
+          -0.1318,
+          1.4577,
+          0.0901
+        ]
+      },
+      "petg_final": {
+        "tetrahedra": 46999,
+        "normal_ball_displacement_xyz_mm": [
+          0.3956,
+          -0.2144,
+          0.0653
+        ],
+        "side_ball_displacement_xyz_mm": [
+          -0.0627,
+          0.3954,
+          0.0025
+        ]
+      }
+    },
+    {
+      "mesh_max_size_mm": 1.4,
+      "previous_integrated": {
+        "tetrahedra": 99797,
+        "normal_ball_displacement_xyz_mm": [
+          0.8617,
+          -0.58,
+          0.1212
+        ],
+        "side_ball_displacement_xyz_mm": [
+          -0.1512,
+          1.6155,
+          0.0993
+        ]
+      },
+      "petg_final": {
+        "tetrahedra": 143130,
+        "normal_ball_displacement_xyz_mm": [
+          0.4239,
+          -0.2323,
+          0.0697
+        ],
+        "side_ball_displacement_xyz_mm": [
+          -0.068,
+          0.4296,
+          0.0024
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "No bolt slip, plastic layer interfaces or individual infill paths",
+    "Reference stiffness, not an ultimate-strength or fatigue assessment",
+    "No physical print or load test performed"
+  ]
+}
