@@ -44,6 +44,12 @@ def join(start, end, radius):
 
 
 def cad_parts(directory, report):
+    mount = cq.importers.importStep(str(directory / "P03_SG90_INTEGRATED.step")).val()
+    yield mount.intersect(box((-12, 155, 164), (40, 199, 215))), "#478279"
+    yield from linkage_parts(directory.parent, report)
+
+
+def linkage_parts(parts_root, report):
     shaft_x, shaft_z = report["servo_axis_xz_mm"]
     ear = report["servo_ear_plane_y_mm"]
     pose = next(p for p in report["sampled_poses"] if p["lid_deg"] == 0)
@@ -52,7 +58,7 @@ def cad_parts(directory, report):
     inward = np.array([0, -1, 0])
     upward = (0, 0, 1)
     axis = (0, 1, 0)
-    lid_folder = directory.parent / "lid-fine-20261103" / "step"
+    lid_folder = parts_root / "lid-fine-20261103" / "step"
 
     def load(file):
         return cq.importers.importStep(str(file)).val()
@@ -60,8 +66,6 @@ def cad_parts(directory, report):
     def at_y(point, y):
         return np.array([point[0], y, point[2]])
 
-    mount = load(directory / "P03_SG90_INTEGRATED.step")
-    yield mount.intersect(box((-12, 155, 164), (40, 199, 215))), "#478279"
     lid = load(lid_folder / "L01_LIGHT_LID_ASSEMBLY.step")
     yield lid.intersect(box((45, 133, 182), (111, 180, 190))), "#9cafbf"
     yield load(lid_folder / "L03_LINK_ARM_ASSEMBLY.step"), "#dc8d43"
