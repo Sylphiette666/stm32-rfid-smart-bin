@@ -1,0 +1,257 @@
+{
+  "project": "C1_100_长柄微动横杠_P2S_R3D_PETG.3mf",
+  "printer": "Bambu Lab P2S",
+  "layer_height_mm": 0.12,
+  "nozzle_mm": [
+    "0.4"
+  ],
+  "brim_mm": 5,
+  "filament": [
+    "R3D PETG @BBL P2S 0.4 nozzle"
+  ],
+  "estimated_seconds": 21701,
+  "estimated_grams": 39.18,
+  "first_layer_bboxes": [
+    {
+      "area": 2689.0185546875,
+      "bbox": [
+        28.829290000000004,
+        74.17933000000001,
+        227.17069,
+        118.42069000000001
+      ],
+      "id": 52,
+      "layer_height": 0.20000000298023224,
+      "name": "13B_Front_Bumper_LongLever"
+    },
+    {
+      "area": 666.6874389648438,
+      "bbox": [
+        28.829300000000003,
+        123.07936000000001,
+        87.8207,
+        181.82070000000002
+      ],
+      "id": 53,
+      "layer_height": 0.20000000298023224,
+      "name": "14B_Left_PETG_Flexure"
+    },
+    {
+      "area": 666.6873779296875,
+      "bbox": [
+        92.47930000000001,
+        123.0793,
+        151.47070000000002,
+        181.82070000000002
+      ],
+      "id": 54,
+      "layer_height": 0.20000000298023224,
+      "name": "15B_Right_PETG_Flexure"
+    }
+  ],
+  "warnings": "",
+  "paths": {
+    "layers": 116,
+    "extrusion_commands": 518607,
+    "min_mm": [
+      29.058,
+      74.408,
+      0.2
+    ],
+    "max_mm": [
+      226.942,
+      181.592,
+      14.0
+    ],
+    "object_features": {
+      "13B_Front_Bumper_LongLever": {
+        "Brim": 1649,
+        "Inner wall": 46171,
+        "Outer wall": 20362,
+        "Bottom surface": 787,
+        "Internal solid infill": 13265,
+        "Sparse infill": 192533,
+        "Floating vertical shell": 1492,
+        "Bridge": 1582,
+        "Top surface": 672,
+        "Gap infill": 37,
+        "Overhang wall": 2
+      },
+      "14B_Left_PETG_Flexure": {
+        "Brim": 1584,
+        "Inner wall": 43470,
+        "Outer wall": 15823,
+        "Bottom surface": 263,
+        "Internal solid infill": 5842,
+        "Sparse infill": 49690,
+        "Floating vertical shell": 2927,
+        "Top surface": 268,
+        "Gap infill": 55,
+        "Overhang wall": 178,
+        "Bridge": 67
+      },
+      "15B_Right_PETG_Flexure": {
+        "Brim": 1589,
+        "Inner wall": 43348,
+        "Outer wall": 15981,
+        "Bottom surface": 247,
+        "Internal solid infill": 5693,
+        "Sparse infill": 49595,
+        "Floating vertical shell": 2848,
+        "Top surface": 267,
+        "Gap infill": 84,
+        "Overhang wall": 167,
+        "Bridge": 69
+      }
+    },
+    "max_linear_bridge_mm": {
+      "13B_Front_Bumper_LongLever": 22.199,
+      "14B_Left_PETG_Flexure": 5.222,
+      "15B_Right_PETG_Flexure": 5.673
+    },
+    "verified_webs": {
+      "14B_Left_PETG_Flexure": [
+        {
+          "axis": [
+            [
+              68.7,
+              137.85,
+              0.0
+            ],
+            [
+              68.7,
+              167.35,
+              0.0
+            ]
+          ],
+          "length_mm": 29.5,
+          "height_mm": 5.6,
+          "checked_layers": 46,
+          "min_wall_passes_at_25_50_75_pct": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "axis": [
+            [
+              78.6,
+              137.85,
+              0.0
+            ],
+            [
+              78.6,
+              167.35,
+              0.0
+            ]
+          ],
+          "length_mm": 29.5,
+          "height_mm": 5.6,
+          "checked_layers": 46,
+          "min_wall_passes_at_25_50_75_pct": [
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "15B_Right_PETG_Flexure": [
+        {
+          "axis": [
+            [
+              132.3500015258789,
+              137.54999999999998,
+              0.0
+            ],
+            [
+              132.3500015258789,
+              167.04999999999995,
+              0.0
+            ]
+          ],
+          "length_mm": 29.49999999999997,
+          "height_mm": 5.6,
+          "checked_layers": 46,
+          "min_wall_passes_at_25_50_75_pct": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "axis": [
+            [
+              142.2500015258789,
+              137.54999999999998,
+              0.0
+            ],
+            [
+              142.2500015258789,
+              167.04999999999995,
+              0.0
+            ]
+          ],
+          "length_mm": 29.49999999999997,
+          "height_mm": 5.6,
+          "checked_layers": 46,
+          "min_wall_passes_at_25_50_75_pct": [
+            2,
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    "gcode_md5": "2afb6759147f84f284281c1a4336ed2c"
+  },
+  "pieces": [
+    {
+      "bbox": {
+        "depth": 34.900001525878906,
+        "height": 13.899999618530273,
+        "width": 189.0,
+        "x": 33.5,
+        "y": 78.8499984741211,
+        "z": -9.265137101976961e-09
+      },
+      "id": 5,
+      "name": "13B_Front_Bumper_LongLever",
+      "triangle_count": 3500,
+      "print_z_rotation": 90,
+      "mesh_sha256": "cb5e03f7379b2e23019c69358845f74d2d2bdaaa104eb699170a518132cf991a"
+    },
+    {
+      "bbox": {
+        "depth": 49.400001525878906,
+        "height": 14.0,
+        "width": 49.650001525878906,
+        "x": 33.5,
+        "y": 127.75,
+        "z": 0.0
+      },
+      "id": 9,
+      "name": "14B_Left_PETG_Flexure",
+      "triangle_count": 3790,
+      "print_z_rotation": 0,
+      "mesh_sha256": "b28f5596869f5b836087e48858dc89236dfd4f906ff9ae96ea30fc2a7cc2af67"
+    },
+    {
+      "bbox": {
+        "depth": 49.400001525878906,
+        "height": 14.0,
+        "width": 49.650001525878906,
+        "x": 97.1500015258789,
+        "y": 127.75,
+        "z": 0.0
+      },
+      "id": 13,
+      "name": "15B_Right_PETG_Flexure",
+      "triangle_count": 3790,
+      "print_z_rotation": 0,
+      "mesh_sha256": "61f8cb45ec7b4c57f12c780ffa94877dc25a1cf09653aa829a488aa35eebf3e3"
+    }
+  ],
+  "sha256": "e09d2beed48a6c4ec9b02c4750e62cb10eee2576ab251bb1c85db8c092b62fe1",
+  "physically_printed": false
+}
