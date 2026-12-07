@@ -1,0 +1,42 @@
+{
+  "local": {
+    "原稿SHA256": "f14997ba181f00861e561bcd98d4e3a4c96998a8a0e363f604992b3547d8c503",
+    "校验后手册SHA256": "eadf44739fc2a2eff1f5617405b7bcee5fca3302c24925b57d4ecede5e903280",
+    "原有步骤编号和文字": 330,
+    "原有图片未变": 129,
+    "原有渲染页逐像素一致": 289,
+    "原有页面唯一变化": [
+      5
+    ],
+    "横杠安装章节首尾页": [
+      291,
+      292
+    ],
+    "目录显示页与PDF内部跳转": 291,
+    "目录锚点": "_TocSmartBinC1BumperInstall",
+    "嵌入安装图SHA256": {
+      "bumper.png": "09f0007f1f4ce2d80653c0daa6c4a8e6b12270ba17af0cbbf4a2f958e900a622",
+      "fixed_mount.png": "947dc0498fdce43390407c539afca9f8bfdd880f24778c5671c72e9738a9e796"
+    }
+  },
+  "remote": {
+    "原稿SHA256": "19f589b5df03c42e287332181ce9843a03db584cdcda2f7f8abcf9bfba142fe1",
+    "校验后手册SHA256": "dd1745d155e157f93735fc91f406db75e78bef1602ad15df207ebbb40e295620",
+    "原有步骤编号和文字": 330,
+    "原有图片未变": 121,
+    "原有渲染页逐像素一致": 281,
+    "原有页面唯一变化": [
+      5
+    ],
+    "横杠安装章节首尾页": [
+      283,
+      284
+    ],
+    "目录显示页与PDF内部跳转": 283,
+    "目录锚点": "_TocSmartBinC1BumperInstall",
+    "嵌入安装图SHA256": {
+      "bumper.png": "09f0007f1f4ce2d80653c0daa6c4a8e6b12270ba17af0cbbf4a2f958e900a622",
+      "fixed_mount.png": "947dc0498fdce43390407c539afca9f8bfdd880f24778c5671c72e9738a9e796"
+    }
+  }
+}
