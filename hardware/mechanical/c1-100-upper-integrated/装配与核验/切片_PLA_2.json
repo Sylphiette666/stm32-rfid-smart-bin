@@ -1,0 +1,375 @@
+{
+  "材质": "PLA",
+  "文件": "PLA版/02_操作台前盖与模块夹具_C1_100_P2S_PLA_树形支撑.3mf",
+  "打印机": "Bambu Lab P2S (0.4 mm 喷嘴 / 纹理 PEI)",
+  "耗材": "Generic PLA @BBL P2S",
+  "层高_mm": 0.16,
+  "支撑类型": "tree(auto) / tree_slim",
+  "对象数": 21,
+  "切片估算时间_s": 16360.0,
+  "切片估算时间": "4小时32分",
+  "支撑耗时_min": 6.0,
+  "总耗材_g": 80.65,
+  "警告": "",
+  "刀路检查": {
+    "层数": 100,
+    "模型与支撑挤出段数": 438582,
+    "支撑挤出段数": 8836,
+    "支撑段占比_pct": 2.01,
+    "刀路极值_mm": {
+      "X": [
+        7.386,
+        249.614
+      ],
+      "Y": [
+        9.386,
+        216.614
+      ],
+      "Z": [
+        0.2,
+        16.04
+      ]
+    },
+    "在256x256x256床面内": true
+  },
+  "切片详情": {
+    "feature_type_times": {
+      "Bottom surface": 823.9891967773438,
+      "Bridge": 888.7765502929688,
+      "Brim": 454.7489929199219,
+      "Custom": 403.2687683105469,
+      "Flush": 26.0,
+      "Gap infill": 7.54896354675293,
+      "Inner wall": 3578.142333984375,
+      "Internal solid infill": 3640.766357421875,
+      "Outer wall": 2398.09130859375,
+      "Overhang wall": 100.34174346923828,
+      "Sparse infill": 1142.1085205078125,
+      "Support": 294.21551513671875,
+      "Support interface": 17.56468963623047,
+      "Support transition": 47.506500244140625,
+      "Top surface": 796.0357666015625,
+      "Travel": 1747.9075927734375,
+      "Undefined": 1740.74365234375
+    },
+    "filament_change_times": 0,
+    "filaments": [
+      {
+        "filament_id": "GFL99",
+        "id": 1,
+        "main_used_g": 80.64775085449219,
+        "total_used_g": 80.64775085449219
+      }
+    ],
+    "id": 1,
+    "layer_filament_change": 0,
+    "main_predication": 15911.8818359375,
+    "obj_cached_cnt": 0,
+    "objects": [
+      {
+        "bbox": {
+          "depth": 112.5,
+          "height": 11.0,
+          "width": 146.0,
+          "x": 10.0,
+          "y": 12.0,
+          "z": 0.0
+        },
+        "id": 5,
+        "name": "U02_Front_Control_Cover",
+        "triangle_count": 19064
+      },
+      {
+        "bbox": {
+          "depth": 36.0,
+          "height": 6.5,
+          "width": 26.0,
+          "x": 170.0,
+          "y": 12.0,
+          "z": 0.0
+        },
+        "id": 9,
+        "name": "U09_Lid_Switch_Bracket",
+        "triangle_count": 2100
+      },
+      {
+        "bbox": {
+          "depth": 24.0,
+          "height": 10.600000381469727,
+          "width": 36.0,
+          "x": 208.0,
+          "y": 12.0,
+          "z": 9.265137101976961e-09
+        },
+        "id": 13,
+        "name": "U12_DHT11_Vent_Cover",
+        "triangle_count": 1196
+      },
+      {
+        "bbox": {
+          "depth": 13.0,
+          "height": 16.0,
+          "width": 36.0,
+          "x": 208.0,
+          "y": 48.0,
+          "z": 0.0
+        },
+        "id": 17,
+        "name": "U04_Encoder_Pin_Shroud",
+        "triangle_count": 2564
+      },
+      {
+        "bbox": {
+          "depth": 14.399999618530273,
+          "height": 2.0,
+          "width": 36.400001525878906,
+          "x": 208.0,
+          "y": 72.0,
+          "z": 0.0
+        },
+        "id": 21,
+        "name": "U14_KCD1_Insert_Plate",
+        "triangle_count": 1048
+      },
+      {
+        "bbox": {
+          "depth": 32.0,
+          "height": 6.0,
+          "width": 11.0,
+          "x": 170.0,
+          "y": 60.0,
+          "z": 0.0
+        },
+        "id": 25,
+        "name": "U08_LED_Retention_Cap",
+        "triangle_count": 2068
+      },
+      {
+        "bbox": {
+          "depth": 7.0,
+          "height": 2.799999952316284,
+          "width": 34.0,
+          "x": 170.0,
+          "y": 102.0,
+          "z": 2.3841858265427618e-08
+        },
+        "id": 29,
+        "name": "U07_Approach_IR_Clamp",
+        "triangle_count": 1060
+      },
+      {
+        "bbox": {
+          "depth": 10.0,
+          "height": 2.0,
+          "width": 33.0,
+          "x": 214.0,
+          "y": 102.0,
+          "z": 0.0
+        },
+        "id": 33,
+        "name": "U11_F3_Back_Cap",
+        "triangle_count": 1028
+      },
+      {
+        "bbox": {
+          "depth": 27.0,
+          "height": 2.5999999046325684,
+          "width": 46.0,
+          "x": 12.0,
+          "y": 140.0,
+          "z": 4.7683716530855236e-08
+        },
+        "id": 37,
+        "name": "U13_Light_Sensor_Frame",
+        "triangle_count": 1048
+      },
+      {
+        "bbox": {
+          "depth": 28.0,
+          "height": 4.599999904632568,
+          "width": 20.700000762939453,
+          "x": 70.0,
+          "y": 140.0,
+          "z": 4.7683716530855236e-08
+        },
+        "id": 41,
+        "name": "U05_Button_Cradle",
+        "triangle_count": 1104
+      },
+      {
+        "bbox": {
+          "depth": 28.0,
+          "height": 4.599999904632568,
+          "width": 20.700000762939453,
+          "x": 103.0,
+          "y": 140.0,
+          "z": 4.7683716530855236e-08
+        },
+        "id": 45,
+        "name": "U05_Button_Cradle",
+        "triangle_count": 1104
+      },
+      {
+        "bbox": {
+          "depth": 8.800000190734863,
+          "height": 4.699999809265137,
+          "width": 32.0,
+          "x": 136.0,
+          "y": 140.0,
+          "z": -4.632568550988481e-09
+        },
+        "id": 49,
+        "name": "U06_RFID_Clamp_Bar",
+        "triangle_count": 1052
+      },
+      {
+        "bbox": {
+          "depth": 8.800000190734863,
+          "height": 4.699999809265137,
+          "width": 32.0,
+          "x": 136.0,
+          "y": 160.0,
+          "z": -4.632568550988481e-09
+        },
+        "id": 53,
+        "name": "U06_RFID_Clamp_Bar",
+        "triangle_count": 1052
+      },
+      {
+        "bbox": {
+          "depth": 10.0,
+          "height": 2.0,
+          "width": 33.0,
+          "x": 180.0,
+          "y": 140.0,
+          "z": 0.0
+        },
+        "id": 57,
+        "name": "U11_F3_Back_Cap",
+        "triangle_count": 1028
+      },
+      {
+        "bbox": {
+          "depth": 7.199999809265137,
+          "height": 3.200000047683716,
+          "width": 22.0,
+          "x": 180.0,
+          "y": 162.0,
+          "z": -2.3841858265427618e-08
+        },
+        "id": 61,
+        "name": "U10_Ultrasonic_Clamp",
+        "triangle_count": 1052
+      },
+      {
+        "bbox": {
+          "depth": 7.199999809265137,
+          "height": 3.200000047683716,
+          "width": 22.0,
+          "x": 214.0,
+          "y": 162.0,
+          "z": -2.3841858265427618e-08
+        },
+        "id": 65,
+        "name": "U10_Ultrasonic_Clamp",
+        "triangle_count": 1052
+      },
+      {
+        "bbox": {
+          "depth": 6.797886371612549,
+          "height": 1.0,
+          "width": 6.800000190734863,
+          "x": 20.0,
+          "y": 186.0,
+          "z": 0.0
+        },
+        "id": 69,
+        "name": "U15_Adjust_Shim_1mm",
+        "triangle_count": 1008
+      },
+      {
+        "bbox": {
+          "depth": 6.797886371612549,
+          "height": 1.0,
+          "width": 6.800000190734863,
+          "x": 40.0,
+          "y": 186.0,
+          "z": 0.0
+        },
+        "id": 73,
+        "name": "U15_Adjust_Shim_1mm",
+        "triangle_count": 1008
+      },
+      {
+        "bbox": {
+          "depth": 6.797886371612549,
+          "height": 1.0,
+          "width": 6.800000190734863,
+          "x": 60.0,
+          "y": 186.0,
+          "z": 0.0
+        },
+        "id": 77,
+        "name": "U15_Adjust_Shim_1mm",
+        "triangle_count": 1008
+      },
+      {
+        "bbox": {
+          "depth": 6.797886371612549,
+          "height": 1.0,
+          "width": 6.800000190734863,
+          "x": 80.0,
+          "y": 186.0,
+          "z": 0.0
+        },
+        "id": 81,
+        "name": "U15_Adjust_Shim_1mm",
+        "triangle_count": 1008
+      },
+      {
+        "bbox": {
+          "depth": 28.0,
+          "height": 2.200000047683716,
+          "width": 10.300000190734863,
+          "x": 104.0,
+          "y": 186.0,
+          "z": -2.3841858265427618e-08
+        },
+        "id": 85,
+        "name": "U03_OLED_Back_Clip",
+        "triangle_count": 1028
+      }
+    ],
+    "times": {
+      "conflict_check_time": 84,
+      "detect_overhangs_time": 60,
+      "export_gcode_time": 2381,
+      "flush_plan_time": 0,
+      "generate_support_material_time": 317,
+      "infill_generate_time": 973,
+      "infill_time": 1655,
+      "ironing_time": 0,
+      "make_perimeters_time": 2343,
+      "multifilament_segment_2d_time": 0,
+      "other_slice_time": 30,
+      "prepare_infill_time": 682,
+      "region_split_time": 2,
+      "skirt_brim_time": 63,
+      "slice_layers_time": 558,
+      "sliced_time": 7086,
+      "sliced_time_with_cache": 2444,
+      "support_detect_time": 735,
+      "support_interface_time": 170,
+      "support_normal_generate_time": 0,
+      "support_toolpath_time": 51,
+      "support_tree_generate_time": 301,
+      "toolpath_time": 56,
+      "wall_time": 1783,
+      "wipe_tower_time": 6
+    },
+    "total_predication": 16359.986328125,
+    "triangle_count": 43680,
+    "warning_message": ""
+  },
+  "已实打": false
+}

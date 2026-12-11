@@ -1,7 +1,7 @@
-"""Append the C1 100 mm Upper Platform + Integrated Bin Wall section to the same-name Word manual.
+"""Append the C1 100 mm Monolithic Upper Body (PLA & R3D PETG dual versions) section to the same-name Word manual.
 
 - Never modifies or closes any running Word process.
-- Preserves recoverable backup before writing.
+- Rebuilds cleanly from recoverable backup before writing (never duplicates sections).
 - Keeps all 330 original steps & existing tables intact.
 - Performs 2-pass LibreOffice PDF rendering to populate exact TOC page numbers and render PNG previews.
 """
@@ -31,47 +31,46 @@ REPO_DOCX = REPO_ROOT / "docs/manual" / MANUAL_NAME
 BACKUP_DIR = WS_ROOT / ".c1-upper-integrated-manual-20261211-backup"
 IMG_DIR = ROOT / "安装图"
 CHECK_DIR = ROOT / "装配与核验"
-RENDER_DIR = Path("/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render")
+RENDER_DIR = Path("/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono")
 
 SOFFICE = "/Users/wanghiry/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/soffice"
 PDFTOPPM = "/Users/wanghiry/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/pdftoppm"
 FONTCONFIG_FILE = str(WS_ROOT / ".sg90-installation-manual-20261201/fonts.conf")
 
-H1_TITLE = "C1 100 mm 上平台与桶壁一体安装图解"
+H1_TITLE = "C1 100 mm 全一体上平台与桶壁安装图解"
 H1_ANCHOR = "_TocSmartBinC1UpperInstall"
 SECTIONS = [
     (
-        "上平台与桶壁一体总装与整机配合",
+        "全一体主壳体总装与整机配合",
         "_TocSmartBinC1UpperOverview",
         IMG_DIR / "C1_100_上平台桶壁一体_总装与接口图.png",
-        "图 C1-5  SmartBin C1 100 mm 上平台与四面桶壁一体主体（U01）及整机配合总览。",
+        "图 C1-5  SmartBin C1 100 mm 全一体主壳体（U01，含一体舵机支架与操作台壳）及整机配合总览。",
         [
-            "本节对应 SmartBin C1 100 mm 杜邦接口方案的新版上平台与桶壁一体化 3D 打印结构，采用拓竹 P2S（0.4 mm 喷嘴、纹理 PEI）、R3D PETG（喷嘴 250 ℃、热床 60 ℃、流量比 0.95、上限 12 mm³/s）与 PETG 易拆细树形支撑分三盘打印，与下平台、13B 横杠及 SG90 支架耗材完全统一。",
-            "U01 主体集成 240 × 190 × 5 mm 上平台与 160 × 150 × 180 mm（壁厚 3.0 mm、内腔 154 × 144 mm）四面桶壁，整体外包络严格控制在 240 × 190 × 185 mm，底面平放直立打印即可，0.20 mm R3D PETG 估算 19 小时 58 分、514.20 g（树形支撑占比仅 0.45%）。三盘 29 件合计约 36 小时 37 分、761.83 g。",
-            "桶底 100% 实底密封无杂孔，全部 7 处穿板走线槽均布置在桶壁外侧裙边并对应 C1 100 mm 主板接插件与电池仓方向。上平台保留四根 60 mm 尼龙柱原孔 (10,10)/(230,10)/(10,180)/(230,180) 与 SG90 加强一体支架原孔 (40,180)/(70,180)，整机经名义 CAD 检查确认与下平台、13B 长柄碰撞横杠、SG90 支架（±2 mm 调节）、全打印合页 H01–H04 及 L01 轻量桶盖 0°～70° 扫掠均零干涉。",
+            "本节对应 SmartBin C1 100 mm 杜邦接口方案的全一体上平台与桶壁主壳体改版，面向拓竹 P2S（0.4 mm 喷嘴、纹理 PEI、256×256×256 mm）同步提供 PLA 版（Generic PLA @BBL P2S，220 ℃/55 ℃）与 R3D PETG 版（R3D PETG @BBL P2S 0.4 nozzle，250 ℃/60 ℃），两版均采用易拆细树形支撑（tree(auto)/tree_slim）且仅需 2 盘即可打完全套 22 件上层打印件。",
+            "全一体主壳体 U01 外包络为 253.5 × 197.0 × 193.5 mm，底面平放直立打印即可，一次集成 240×190×5 mm 上平台、160×150×180 mm 四面密封桶壁（100% 实底无杂孔）、带墙角连续剪力加强筋的一体 SG90 舵机支架、前操作台外壳（含 4.5 mm 厚 LAY37 急停顶台）、桶内 HC-SR04 超声波横梁、左裙边 KCD1 接线盒、前壁靠近红外托台、左右同轴 F3 闭底光座及左壁光敏背托座；同时严格保持操作台前盖 U02 及全部模块固定/可调/可换夹具 U03–U15 独立打印。",
+            "上平台沿用四根 60 mm 尼龙柱原孔 (10,10)/(230,10)/(10,180)/(230,180) 与 7 处桶外裙边走线槽。经名义 CAD 全项核验确认：U01 与 U02–U14 两两零干涉，一体 SG90 舵机 45 mm 滑入/双 M2 螺丝刀/后右立柱顶部工具通道均畅通，与下平台、C1 主板 9 mm 拔插净空、13B 长柄碰撞横杠、H01–H04 全打印合页及 L01–L05 桶盖连杆 0°～70° 扫掠均零干涉。",
         ],
     ),
     (
-        "前操作台与六大面板模块安装",
+        "一体前操作台与独立前盖 U02 / 模块夹具安装",
         "_TocSmartBinC1UpperConsole",
         IMG_DIR / "C1_100_前操作台与模块安装爆炸图.png",
-        "图 C1-6  模块化前操作台（U02/U03）与 LAY37、OLED、编码器、双按键、RC522 安装爆炸图。",
+        "图 C1-6  U01 一体前操作台壳与独立前拆前盖 U02 及 OLED、编码器、双按键、RC522、靠近红外夹具爆炸图。",
         [
-            "前操作仓外壳 U02 通过底部两颗 M3×12 锁入上平台前裙边，后部四处安装耳用 M3×10 锁入 U01 前壁外置密封 M3 螺母座，取消旧版从桶内穿过的 M3×70 长螺栓。前拆式人机面板 U03 正面朝下贴纹理 PEI 打印，从正前方用四颗 M3×10 拧入 U02 四角内置 M3 六角螺母槽，维护接线无需拆桶。",
-            "LAY37 急停按钮改置在 U02 4.5 mm 加强顶板（Φ22.6 孔），便于自上而下急拍，内部留有 117 mm 垂直空间走 2S 双常闭线束；即使 13B 碰撞横杠压缩 2.4 mm 至硬挡（世界 X=309.1），U05 编码器护罩、靠近红外探头与 LAY37 蘑菇头仍分别缩在横杠后方 14.1 mm、26.9 mm 与 35.6 mm。",
-            "安装顺序：先在 U03 背面装好 OLED（上双长槽 + 下压片 U04）、EC11 编码器（Φ7.4 螺母锁紧 + 背面双轨防转槽 + 正面 16 mm 紧凑排针护罩 U05）、MODE/BACK 按键（各用单件后托架 U06 替代旧 6 件叠层，底部开放出线并可用 U20 1 mm 垫片调行程）、RC522（1.2 mm 连续薄壁刷卡窗 + 四点限位筋 + 双阶梯压条 U07），试插排线后再与 U02 合装。",
+            "前操作台外壳直接融合在 U01 前桶壁 X=210 与前裙边 Z=0..5 上（底部前伸 4.5 mm 带 45° 自支撑斜坡，零底面支撑），彻底省去旧版前壁外置螺母座、底部裙边螺钉及贯穿桶壁的 M3×70 长螺栓；操作台前口四角一体内置 M3 螺母槽。独立操作台前盖 U02 正面贴纹理 PEI 零支撑打印，自带 4 mm 内嵌围边（补足 38.5 mm 仓深），从正前方用 4 颗 M3×12 沉头螺钉锁紧，日常检修维护无需拆桶。",
+            "LAY37 急停按钮直接装在 U01 一体操作台 4.5 mm 加强顶板（Φ22.6 孔），便于自上而下急拍且拆卸前盖 U02 时无需动大电流急停线束；13B 长柄碰撞横杠压到底 2.4 mm（世界 X=309.1）后，U04 编码器护罩、靠近红外探头与 LAY37 蘑菇头仍分别缩在横杠后方 21.6 mm、35.5 mm 与 39.4 mm，保护余量更充裕。",
+            "装配顺序：先向 U01 操作台四角与靠近红外托台投入内置螺母并装好 LAY37 急停；在独立前盖 U02 背面装齐 OLED（上双长槽 + U03 下压片）、EC11 编码器（Φ7.4 螺母锁紧 + 背面双轨防转槽 + 正面 U04 16 mm 排针护罩）、MODE/BACK 按键（U05 一体后托架 + 选配 U15 1 mm 微调垫片）、RC522（1.2 mm 连续薄壁刷卡窗 + 四点限位筋 + U06 双压条），试插排线经底部 64×16 mm 穿板槽下引后再合盖锁紧 4×M3×12。",
         ],
     ),
     (
-        "侧壁密封螺母座、传感器与桶内超声安装",
+        "侧壁一体底座、独立压盖与桶内一体超声横梁",
         "_TocSmartBinC1UpperSensors",
         IMG_DIR / "C1_100_侧壁传感器与超声安装详图.png",
-        "图 C1-7  18 处外置密封 M3 螺母座、侧壁传感器快装组件及桶内可拆 HC-SR04 超声横梁。",
+        "图 C1-7  侧壁一体传感器座与独立压盖/插片爆炸关系，及桶内一体 HC-SR04 超声横梁与 U10 压块。",
         [
-            "U01 前壁与左右外壁共设 18 处 45° 自支撑外置密封 M3 螺母座：装配前将普通 M3 六角螺母从螺母座顶部投入，外侧拧入 M3×10/14/16 螺钉即可，盲孔后方保留 2.0 mm 连续内壁实皮，桶内零裸露螺母且防渗漏。",
-            "前壁上方依次安装 5 mm 白色照明 LED（壁内一体阶梯孔 + U09 后压盖）、靠近开盖红外（U08 水平托架 + U08B 双螺钉压桥，电位器与排针全开放）与闭盖微动（U10 上下 ±3.5 mm 可调支架，对准桶盖 L04/L05 触片）；三路导线经 U02 顶后沿缺口入仓向下引出。",
-            "左右壁同轴安装 F3 投放对射（U13 闭底防滑光座内置双下托肩与 7 mm 底部线槽，与 U14 后压盖共用 2×M3×16，光轴距桶口 30 mm）；左壁中后部装单件后装式 DHT11 通风罩 U15，中前部装 2×M3 自限程光敏夹框 U16/U17 防压弯 PCB；左裙边装 KCD1 总开关盒 U18（不超平台 Y=0 边界，底槽直通电池仓）并配可单件重打的 2 mm 插片 U19。",
-            "桶内两侧一体成形 45° 自支撑超声托台（内置 M3 螺母槽）与两处桶盖软止挡承台（顶面 Z=183，贴 12×12×2 mm EVA 垫）。HC-SR04 探头朝下放入 U11 横梁并用两块 U12 板边阶梯压块固定（不强拧 Φ1.5 小孔），2×M3×10 顶装可随时拆下清理，4 芯线穿后壁居中出线槽向下接至 J14。本节检查为名义 CAD 与切片验证，实物试打公差、线束弯折、整机承重与通电联调须以首件实装为准。",
+            "U01 外壁共设 12 处密封 M3 螺母座（含 6 处独立外置座供 U08 白 LED 压盖、U09 闭盖微动可调座、U12 DHT11 通风罩，以及 6 处集成于一体 F3 光座与光敏托座内的密封螺母槽），全部盲孔背后均保留 ≥2.0 mm 连续内壁实皮，桶内零裸露螺母且桶底 100% 实底密封。",
+            "左右壁同轴 F3 投放对射闭底光座、左壁光敏背托座、左裙边 KCD1 总开关盒与前壁靠近红外水平托台均已一体融于 U01（带 45° 自支撑底坡或直落操作台顶板的双立肋，免额外支撑且左右壁外廓各缩进 7 mm）。F3 左右光轴一体成型天然同轴零偏心，安装模块后仅需锁紧对应的独立压盖/压框/压桥/插片（U11×2、U13、U07、U14），其中 U14 2 mm 插片可单件重打微调 KCD1 卡扣孔，U09 保留 ±3.5 mm 上下腰圆槽对准桶盖 L04/L05 触片。",
+            "桶内 HC-SR04 超声波横梁直接一体横跨左右桶壁（Z=166..169，两端 45° 加强托肩汇入桶壁），省去旧版横梁螺钉，横梁内预留 4 个侧投式 M2.5 螺母槽；装配时将 HC-SR04 探头朝下放入沉槽，顶部盖上两块独立阶梯压块 U10 并锁紧 4×M2.5（不强拧 Φ1.5 小孔），4 芯线经后壁居中出线槽向下接至 J14。桶内前侧两处一体软止挡承台（Z=183）贴 12×12×2 mm EVA 垫承接桶盖。本节全部结论基于名义 CAD 核验与 Bambu Studio CLI 切片验证，实物试打公差、树形支撑拆净、线束弯折、整机承重与通电联调须以首件实装为准。",
         ],
     ),
 ]
@@ -106,22 +105,58 @@ def set_run_font(run, size_pt: float, bold: bool = False, color: tuple[int, int,
         run.font.color.rgb = RGBColor(*color)
 
 
+def set_compact_table_layout(tbl, widths: list) -> None:
+    tbl.autofit = False
+    tblPr = tbl._tbl.tblPr
+    tblLayout = OxmlElement("w:tblLayout")
+    tblLayout.set(qn("w:type"), "fixed")
+    tblPr.append(tblLayout)
+    tblCellMar = OxmlElement("w:tblCellMar")
+    for side, val in (("top", "35"), ("bottom", "35"), ("left", "65"), ("right", "65")):
+        node = OxmlElement(f"w:{side}")
+        node.set(qn("w:w"), val)
+        node.set(qn("w:type"), "dxa")
+        tblCellMar.append(node)
+    tblPr.append(tblCellMar)
+    old_grid = tbl._tbl.find(qn("w:tblGrid"))
+    if old_grid is not None:
+        tbl._tbl.remove(old_grid)
+    grid = OxmlElement("w:tblGrid")
+    for w in widths:
+        gc = OxmlElement("w:gridCol")
+        gc.set(qn("w:w"), str(int(w.twips)))
+        grid.append(gc)
+    tblPr.addnext(grid)
+    for row in tbl.rows:
+        for c_idx, w in enumerate(widths):
+            tcPr = row.cells[c_idx]._tc.get_or_add_tcPr()
+            old_w = tcPr.find(qn("w:tcW"))
+            if old_w is not None:
+                tcPr.remove(old_w)
+            tcW = OxmlElement("w:tcW")
+            tcW.set(qn("w:w"), str(int(w.twips)))
+            tcW.set(qn("w:type"), "dxa")
+            tcPr.append(tcW)
+
+
 def add_styled_table(doc: Document) -> None:
     rows_data = [
-        ["盘号", "P2S 打印工程（R3D PETG / 易拆树形支撑）", "主要内容", "层高 / 支撑占比", "估算时间 / 耗材"],
-        ["01", "01_上平台与桶壁一体主体_C1_100_P2S_R3D_PETG_树形支撑.3mf", "U01 上平台与桶壁一体主体（1 件，平放直立）", "0.20 mm / 0.45%", "19小时58分 / 514.20 g"],
-        ["02", "02_前操作台与超声横梁_C1_100_P2S_R3D_PETG_树形支撑.3mf", "U02 操作仓、U03 面板、U11 超声梁、U18 开关盒（4 件）", "0.16 mm / 4.78%", "11小时13分 / 198.85 g"],
-        ["03", "03_模块夹具与传感器座_C1_100_P2S_R3D_PETG_树形支撑.3mf", "U04–U10、U12–U17、U19、U20×4（16 种 24 件）", "0.12 mm / 3.71%", "5小时25分 / 48.78 g"],
-        ["合计", "3 盘共 29 件（全部刀路在 256×256×256 mm 内，0 警告）", "复用下平台、13B 横杠、L01 盖、H01 合页与 SG90 支架", "Arachne 墙 / PETG", "36小时37分 / 761.83 g"],
+        ["版本", "P2S 切片工程（位于 P2S打印工程/ 下对应子目录）", "主要内容", "层高 / 支撑", "估算时间 / 耗材"],
+        ["PLA", "PLA版 / 01_全一体上平台桶壁主壳体_C1_100_P2S_PLA_树形支撑.3mf", "U01 全一体主壳体（1 件）", "0.20 mm / 7.41%", "25小时14分 / 710.10 g"],
+        ["PLA", "PLA版 / 02_操作台前盖与模块夹具_C1_100_P2S_PLA_树形支撑.3mf", "U02 前盖 + U03–U15（21 件）", "0.16 mm / 2.01%", "4小时32分 / 80.65 g"],
+        ["PLA合计", "Generic PLA @BBL P2S（220 ℃ / 55 ℃ PEI）", "2 盘 22 件，256³ 内 0 警告", "Arachne / 细树撑", "29小时46分 / 790.75 g"],
+        ["PETG", "PETG版 / 01_全一体上平台桶壁主壳体_C1_100_P2S_R3D_PETG_树形支撑.3mf", "U01 全一体主壳体（1 件）", "0.20 mm / 7.33%", "29小时54分 / 704.03 g"],
+        ["PETG", "PETG版 / 02_操作台前盖与模块夹具_C1_100_P2S_R3D_PETG_树形支撑.3mf", "U02 前盖 + U03–U15（21 件）", "0.16 mm / 1.97%", "5小时16分 / 80.01 g"],
+        ["PETG合计", "R3D PETG @BBL P2S（250 ℃ / 60 ℃ PEI）", "2 盘 22 件，256³ 内 0 警告", "Arachne / 细树撑", "35小时10分 / 784.04 g"],
     ]
     tbl = doc.add_table(rows=len(rows_data), cols=5)
     tbl.style = "Table Grid"
-    widths = [Cm(1.2), Cm(5.4), Cm(4.8), Cm(2.4), Cm(2.8)]
+    widths = [Cm(1.4), Cm(6.4), Cm(3.4), Cm(2.3), Cm(3.1)]
+    set_compact_table_layout(tbl, widths)
     for r_idx, row in enumerate(rows_data):
         tr = tbl.rows[r_idx]
         trPr = tr._tr.get_or_add_trPr()
-        cantSplit = OxmlElement("w:cantSplit")
-        trPr.append(cantSplit)
+        trPr.append(OxmlElement("w:cantSplit"))
         if r_idx == 0:
             trPr.append(OxmlElement("w:tblHeader"))
         for c_idx, val in enumerate(row):
@@ -131,16 +166,20 @@ def add_styled_table(doc: Document) -> None:
                 shd = OxmlElement("w:shd")
                 shd.set(qn("w:fill"), "E4EFF5")
                 cell._tc.get_or_add_tcPr().append(shd)
+            elif r_idx in (3, 6):
+                shd = OxmlElement("w:shd")
+                shd.set(qn("w:fill"), "F3F7FA")
+                cell._tc.get_or_add_tcPr().append(shd)
             p = cell.paragraphs[0]
-            p.paragraph_format.space_before = Pt(2)
-            p.paragraph_format.space_after = Pt(2)
+            p.paragraph_format.space_before = Pt(1)
+            p.paragraph_format.space_after = Pt(1)
+            p.paragraph_format.line_spacing = 1.05
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER if c_idx in (0, 3) else WD_ALIGN_PARAGRAPH.LEFT
             run = p.add_run(val)
-            set_run_font(run, 8.5, bold=(r_idx in (0, 4)), color=(23, 45, 64) if r_idx == 0 else None)
+            set_run_font(run, 7.5, bold=(r_idx in (0, 3, 6)), color=(23, 45, 64) if r_idx == 0 else None)
 
 
 def append_toc_entries(doc: Document, entries: list[tuple[str, str, int, bool]]) -> None:
-    """Append TOC rows right after _TocSmartBinC1BumperInstall, preserving cached TOC structure."""
     last_link, = doc._element.xpath('.//w:hyperlink[@w:anchor="_TocSmartBinC1BumperInstall"]')
     h1_template_link, = doc._element.xpath('.//w:hyperlink[@w:anchor="_TocSmartBinC1BaseInstall"]')
     insert_after = last_link.getparent()
@@ -165,33 +204,68 @@ def build_draft(src_docx: Path, out_docx: Path, page_map: dict[str, int] | None)
     orig_paras = len(doc.paragraphs)
     orig_tables = len(doc.tables)
 
-    # Next safe bookmark id
     existing_ids = [int(el.get(qn("w:id"))) for el in doc._element.xpath(".//w:bookmarkStart") if el.get(qn("w:id"), "").isdigit()]
     next_bid = max(existing_ids, default=1000) + 1
 
-    # Page break before new Heading 1 so previous C1 lower deck pages stay pixel-identical!
     h1 = doc.add_heading(H1_TITLE, level=1)
     h1.paragraph_format.page_break_before = True
     add_bookmark(h1, H1_ANCHOR, next_bid)
     next_bid += 1
 
     intro = doc.add_paragraph()
-    intro.paragraph_format.space_after = Pt(4)
+    intro.paragraph_format.space_before = Pt(2)
+    intro.paragraph_format.space_after = Pt(3)
     set_run_font(
         intro.add_run(
-            "本附录对应 SmartBin C1 100 mm 杜邦接口方案重新设计的上平台与桶壁一体化 3D 打印结构"
-            "（拓竹 P2S / 0.4 mm / R3D PETG / 易拆细树形支撑）。源模型与三盘 3MF 位于仓库 "
-            "hardware/mechanical/c1-100-upper-integrated/ 与本地目录 SmartBin_C1_100mm_杜邦接口设计/打印/上平台与桶壁一体改版/。"
+            "本附录对应 SmartBin C1 100 mm 杜邦接口方案的全一体主壳体改版（P2S / 0.4 mm / PLA 与 R3D PETG 双版 / 细树形支撑，各仅 2 盘；"
+            "U01 整合舵机支架、操作台壳、超声横梁与侧壁底托，前盖 U02 与夹具 U03–U15 独立打印）。"
+            "源模型与双版 3MF 位于 hardware/mechanical/c1-100-upper-integrated/ 与本地目录 SmartBin_C1_100mm_杜邦接口设计/打印/上平台与桶壁一体改版/。"
         ),
-        10.0,
+        9.0,
     )
     add_styled_table(doc)
 
+    # Compact 3-tier division table (Body / Cover / Clamps) fits cleanly on the SAME summary page!
+    sub_h = doc.add_paragraph()
+    sub_h.paragraph_format.space_before = Pt(4)
+    sub_h.paragraph_format.space_after = Pt(2)
+    set_run_font(sub_h.add_run("全一体主壳体（U01）与独立前盖/夹具（U02–U15）分工一览："), 9.0, bold=True, color=(23, 45, 64))
+
+    div_rows = [
+        ["类别", "编号", "包含结构 / 作用", "关键工艺与拆装特性"],
+        ["全一体主壳体\n(第1盘)", "U01\n(1件)", "上平台(240×190×5)+密封桶壁(160×150×180)+实底+一体SG90舵机支架+前操作台壳(含LAY37顶台)+桶内HC-SR04超声横梁+左裙边KCD1盒+靠近红外托台+左右同轴F3光座+左壁光敏托座", "253.5×197.0×193.5 mm平放直立打印；12处桶壁M3座背后≥2.0 mm实皮；细树撑仅在超声梁底/操作台顶内/舵机座底三处开放面"],
+        ["独立操作台前盖\n(第2盘)", "U02\n(1件)", "前拆式面板盖（4 mm内嵌围边补足38.5 mm仓深；含OLED窗、EC11防转轨、MODE/BACK立柱与RC522 1.2 mm连续薄窗）", "正面贴纹理PEI零支撑；4×M3×12正面沉头快拆，检修无需拆桶或动急停线"],
+        ["独立固定夹具与\n可调/可换件\n(第2盘)", "U03–U15\n(13种\n20件)", "OLED压片(U03)、编码器护罩(U04)、按键托架(U05×2)、RC522压条(U06×2)、红外压桥(U07)、LED压盖(U08)、闭盖微动±3.5 mm可调座(U09)、超声压块(U10×2)、F3后盖(U11×2)、DHT11通风罩(U12)、光敏压框(U13)、KCD1可换2 mm插片(U14)、1 mm微调垫片(U15×4)", "0.16 mm精打（4墙25%填充），换件单颗拧松拆换不伤主壳体；支持微动行程微调与KCD1卡扣公差单件重打"],
+    ]
+    tbl2 = doc.add_table(rows=len(div_rows), cols=4)
+    tbl2.style = "Table Grid"
+    w2 = [Cm(2.2), Cm(1.7), Cm(7.5), Cm(5.2)]
+    set_compact_table_layout(tbl2, w2)
+    for r_idx, row in enumerate(div_rows):
+        tr = tbl2.rows[r_idx]
+        trPr = tr._tr.get_or_add_trPr()
+        trPr.append(OxmlElement("w:cantSplit"))
+        if r_idx == 0:
+            trPr.append(OxmlElement("w:tblHeader"))
+        for c_idx, val in enumerate(row):
+            cell = tr.cells[c_idx]
+            cell.width = w2[c_idx]
+            if r_idx == 0:
+                shd = OxmlElement("w:shd")
+                shd.set(qn("w:fill"), "E4EFF5")
+                cell._tc.get_or_add_tcPr().append(shd)
+            p = cell.paragraphs[0]
+            p.paragraph_format.space_before = Pt(1)
+            p.paragraph_format.space_after = Pt(1)
+            p.paragraph_format.line_spacing = 1.05
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER if c_idx in (0, 1) else WD_ALIGN_PARAGRAPH.LEFT
+            run = p.add_run(val)
+            set_run_font(run, 7.5, bold=(r_idx == 0 or c_idx == 0), color=(23, 45, 64) if r_idx == 0 else None)
+
     for idx, (sec_title, anchor, img_path, caption, bullets) in enumerate(SECTIONS):
         h2 = doc.add_heading(sec_title, level=2)
-        if idx > 0:
-            h2.paragraph_format.page_break_before = True
-        h2.paragraph_format.space_before = Pt(6)
+        h2.paragraph_format.page_break_before = True
+        h2.paragraph_format.space_before = Pt(4)
         h2.paragraph_format.space_after = Pt(3)
         add_bookmark(h2, anchor, next_bid)
         next_bid += 1
@@ -274,15 +348,13 @@ def main():
     assert ROOT_DOCX.exists() and REPO_DOCX.exists()
     BACKUP_DIR.mkdir(parents=True, exist_ok=True)
     backup_file = BACKUP_DIR / MANUAL_NAME
-    if not backup_file.exists():
-        shutil.copy2(ROOT_DOCX, backup_file)
-        print("Saved recoverable backup:", backup_file, flush=True)
+    assert backup_file.exists(), f"Expected clean recoverable backup at {backup_file}"
 
+    if RENDER_DIR.exists():
+        shutil.rmtree(RENDER_DIR)
     RENDER_DIR.mkdir(parents=True, exist_ok=True)
-    work = Path(tempfile.mkdtemp(prefix="manual-c1-upper-"))
+    work = Path(tempfile.mkdtemp(prefix="manual-c1-upper-mono-"))
 
-    # Pass 1: Draft without TOC rows? Wait: adding 4 TOC rows might wrap TOC by 0 or 1 page!
-    # So include placeholder TOC rows in Pass 1 so pagination matches Pass 2 identically!
     targets = [H1_TITLE, *[s[0] for s in SECTIONS]]
     dummy_map = {t: 292 for t in targets}
     draft1 = work / MANUAL_NAME
@@ -293,7 +365,6 @@ def main():
     print(f"Pass 1 result: total_pages={total1}, toc_pages={toc_pages1}, found={found1}", flush=True)
     assert len(found1) == len(targets), f"Missing headings in PDF: {found1}"
 
-    # Pass 2: Rebuild with EXACT real page numbers and re-verify!
     draft2 = work / "final" / MANUAL_NAME
     draft2.parent.mkdir(parents=True, exist_ok=True)
     stats = build_draft(backup_file, draft2, found1)
@@ -303,7 +374,16 @@ def main():
     print(f"Pass 2 result: total_pages={total2}, toc_pages={toc_pages2}, found={found2}", flush=True)
     assert found1 == found2 and total1 == total2, f"Page drift between passes: {found1} vs {found2}"
 
-    # Render TOC end page + last previous page + ALL new pages to PNG for visual inspection!
+    # Verify all 330 original step numbers remain 100% intact!
+    import re
+    doc_check = Document(str(draft2))
+    step_nums = set()
+    for p in doc_check.paragraphs:
+        m = re.match(r"^\s*步骤\s*(\d+)\b", p.text)
+        if m:
+            step_nums.add(int(m.group(1)))
+    assert len(step_nums) == 330 and min(step_nums) == 1 and max(step_nums) == 330, f"Step check failed: {len(step_nums)}"
+
     pages_to_render = sorted(set(toc_pages2 + [min(found2.values()) - 1] + list(range(min(found2.values()), total2 + 1))))
     rendered_pngs = []
     for pno in pages_to_render:
@@ -312,7 +392,6 @@ def main():
         pngs = sorted(RENDER_DIR.glob(f"page_{pno:03d}*.png"))
         rendered_pngs.extend(str(p) for p in pngs)
 
-    # Save staged final docx to RENDER_DIR first (replace root & repo AFTER visual inspection!)
     staged_docx = RENDER_DIR / MANUAL_NAME
     shutil.copy2(draft2, staged_docx)
 
@@ -323,7 +402,7 @@ def main():
         "渲染PNG列表": rendered_pngs,
         "总页数": total2,
         "目录页码": found2,
-        "保留原330步": True,
+        "保留原330步": [len(step_nums), min(step_nums), max(step_nums)],
         "段落数变化": [stats["orig_paragraphs"], stats["new_paragraphs"]],
         "表格数变化": [stats["orig_tables"], stats["new_tables"]],
         "暂存Word_SHA256": hashlib.sha256(staged_docx.read_bytes()).hexdigest(),

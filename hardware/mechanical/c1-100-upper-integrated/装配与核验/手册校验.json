@@ -1,5 +1,5 @@
 {
-  "状态": "VISUAL_INSPECTION_PASSED_AND_SYNCED_PETG",
+  "状态": "VISUAL_INSPECTION_PASSED_AND_DEPLOYED",
   "备份路径": "/Users/wanghiry/项目/嵌入式课设/.c1-upper-integrated-manual-20261211-backup/STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx",
   "待检查渲染页": [
     5,
@@ -10,46 +10,37 @@
     261
   ],
   "渲染PNG列表": [
-    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_005-005.png",
-    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_257-257.png",
-    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_258-258.png",
-    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_259-259.png",
-    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_260-260.png",
-    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_261-261.png"
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_005-005.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_257-257.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_258-258.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_259-259.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_260-260.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_261-261.png"
   ],
   "总页数": 261,
   "目录页码": {
-    "C1 100 mm 上平台与桶壁一体安装图解": 258,
-    "上平台与桶壁一体总装与整机配合": 259,
-    "前操作台与六大面板模块安装": 260,
-    "侧壁密封螺母座、传感器与桶内超声安装": 261
+    "C1 100 mm 全一体上平台与桶壁安装图解": 258,
+    "全一体主壳体总装与整机配合": 259,
+    "一体前操作台与独立前盖 U02 / 模块夹具安装": 260,
+    "侧壁一体底座、独立压盖与桶内一体超声横梁": 261
   },
-  "保留原330步": true,
+  "保留原330步": [
+    330,
+    1,
+    330
+  ],
   "段落数变化": [
     2506,
     2531
   ],
   "表格数变化": [
     84,
-    85
+    86
   ],
-  "暂存Word_SHA256": "8bb1aa373249bfef5e9f80d19b3d4bba082dca5879ad2173e867fcc4fc69ddc4",
-  "同步后根目录与仓库SHA256": "8bb1aa373249bfef5e9f80d19b3d4bba082dca5879ad2173e867fcc4fc69ddc4",
-  "原步骤核对": {
-    "备份": [
-      330,
-      1,
-      330
-    ],
-    "同步后": [
-      330,
-      1,
-      330
-    ]
-  },
-  "视觉抽检确认": [
-    "第5页目录页码连续准确(254/257/258/259/260/261)",
-    "第258页R3D PETG三盘总表无溢出无断行",
-    "第259-261页图C1-5/C1-6/C1-7全部切换为R3D PETG参数且清晰无遮挡"
-  ]
+  "暂存Word_SHA256": "77922d19bc260363d0cbf543002e890b7826a8e5a036b48000f2eed60c96202e",
+  "已部署路径": [
+    "/Users/wanghiry/项目/嵌入式课设/STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx",
+    "/Users/wanghiry/项目/嵌入式课设/stm32-rfid-smart-bin/docs/manual/STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx"
+  ],
+  "部署后SHA256一致": true
 }
