@@ -1,0 +1,114 @@
+{
+  "文件": "01_上平台与桶壁一体主体_C1_100_P2S_PLA_树形支撑.3mf",
+  "打印机": "Bambu Lab P2S (0.4 mm 喷嘴 / 纹理 PEI)",
+  "耗材": "Generic PLA @BBL P2S",
+  "层高_mm": 0.2,
+  "支撑类型": "tree(auto) / tree_slim",
+  "对象数": 1,
+  "切片估算时间_s": 56767.7,
+  "切片估算时间": "15小时46分",
+  "支撑耗时_min": 17.4,
+  "总耗材_g": 521.92,
+  "警告": "",
+  "刀路检查": {
+    "层数": 925,
+    "模型与支撑挤出段数": 1096245,
+    "支撑挤出段数": 8460,
+    "支撑段占比_pct": 0.77,
+    "刀路极值_mm": {
+      "X": [
+        3.538,
+        252.461
+      ],
+      "Y": [
+        6.842,
+        236.258
+      ],
+      "Z": [
+        0.2,
+        185.0
+      ]
+    },
+    "在256x256x256床面内": true
+  },
+  "切片详情": {
+    "feature_type_times": {
+      "Bottom surface": 1529.859619140625,
+      "Bridge": 2489.7705078125,
+      "Brim": 232.49908447265625,
+      "Custom": 397.6268005371094,
+      "Flush": 26.0,
+      "Gap infill": 6.6724982261657715,
+      "Inner wall": 17406.142578125,
+      "Internal solid infill": 6189.06640625,
+      "Outer wall": 13059.2314453125,
+      "Overhang wall": 36.599063873291016,
+      "Sparse infill": 9390.61328125,
+      "Support": 1027.11474609375,
+      "Support interface": 3.870356559753418,
+      "Support transition": 10.325078964233398,
+      "Top surface": 1379.3397216796875,
+      "Travel": 3590.033935546875,
+      "Undefined": 3588.46484375
+    },
+    "filament_change_times": 0,
+    "filaments": [
+      {
+        "filament_id": "GFL99",
+        "id": 1,
+        "main_used_g": 521.9205322265625,
+        "total_used_g": 521.9205322265625
+      }
+    ],
+    "id": 1,
+    "layer_filament_change": 0,
+    "main_predication": 56319.62109375,
+    "obj_cached_cnt": 0,
+    "objects": [
+      {
+        "bbox": {
+          "depth": 190.0,
+          "height": 185.0,
+          "width": 240.0,
+          "x": 8.0,
+          "y": 33.0,
+          "z": 0.0
+        },
+        "id": 5,
+        "name": "U01_Upper_Platform_Bin_Body",
+        "triangle_count": 44438
+      }
+    ],
+    "times": {
+      "conflict_check_time": 0,
+      "detect_overhangs_time": 58,
+      "export_gcode_time": 1903,
+      "flush_plan_time": 0,
+      "generate_support_material_time": 1998,
+      "infill_generate_time": 732,
+      "infill_time": 1346,
+      "ironing_time": 0,
+      "make_perimeters_time": 1750,
+      "multifilament_segment_2d_time": 0,
+      "other_slice_time": 1,
+      "prepare_infill_time": 614,
+      "region_split_time": 1,
+      "skirt_brim_time": 27,
+      "slice_layers_time": 313,
+      "sliced_time": 7133,
+      "sliced_time_with_cache": 1930,
+      "support_detect_time": 253,
+      "support_interface_time": 38,
+      "support_normal_generate_time": 0,
+      "support_toolpath_time": 28,
+      "support_tree_generate_time": 1678,
+      "toolpath_time": 44,
+      "wall_time": 1436,
+      "wipe_tower_time": 5
+    },
+    "total_predication": 56767.6796875,
+    "triangle_count": 44438,
+    "warning_message": ""
+  },
+  "已实打": false
+}

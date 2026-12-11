@@ -1,0 +1,56 @@
+{
+  "状态": "VISUAL_INSPECTION_PASSED_AND_SYNCED",
+  "备份路径": "/Users/wanghiry/项目/嵌入式课设/.c1-upper-integrated-manual-20261211-backup/STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx",
+  "待检查渲染页": [
+    5,
+    257,
+    258,
+    259,
+    260,
+    261
+  ],
+  "渲染PNG列表": [
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_005-005.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_257-257.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_258-258.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_259-259.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_260-260.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render/page_261-261.png"
+  ],
+  "总页数": 261,
+  "目录页码": {
+    "C1 100 mm 上平台与桶壁一体安装图解": 258,
+    "上平台与桶壁一体总装与整机配合": 259,
+    "前操作台与六大面板模块安装": 260,
+    "侧壁密封螺母座、传感器与桶内超声安装": 261
+  },
+  "保留原330步": true,
+  "段落数变化": [
+    2506,
+    2531
+  ],
+  "表格数变化": [
+    84,
+    85
+  ],
+  "暂存Word_SHA256": "b8152793ed03985071229afa84373f6f283385736b60fc563dbf5e6a422bae33",
+  "同步后根目录与仓库SHA256": "b8152793ed03985071229afa84373f6f283385736b60fc563dbf5e6a422bae33",
+  "原步骤核对": {
+    "备份": [
+      330,
+      1,
+      330
+    ],
+    "同步后": [
+      330,
+      1,
+      330
+    ]
+  },
+  "视觉抽检确认": [
+    "第5页目录页码连续准确(254/257/258/259/260/261)",
+    "第257页既有内容无串页",
+    "第258页总表无溢出无断行",
+    "第259-261页图C1-5/C1-6/C1-7清晰无遮挡无缺字"
+  ]
+}
