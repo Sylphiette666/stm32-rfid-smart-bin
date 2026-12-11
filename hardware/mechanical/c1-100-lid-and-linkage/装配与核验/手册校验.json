@@ -1,0 +1,53 @@
+{
+  "状态": "VISUAL_INSPECTION_PASSED_AND_DEPLOYED",
+  "备份路径": "/Users/wanghiry/项目/嵌入式课设/.c1-upper-integrated-manual-20261211-backup/STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx",
+  "待检查渲染页": [
+    5,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263
+  ],
+  "渲染PNG列表": [
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_005-005.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_257-257.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_258-258.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_259-259.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_260-260.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_261-261.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_262-262.png",
+    "/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono/page_263-263.png"
+  ],
+  "总页数": 263,
+  "目录页码": {
+    "C1 100 mm 全一体上平台与桶壁安装图解": 258,
+    "全一体主壳体总装与整机配合": 259,
+    "一体前操作台与独立前盖 U02 / 模块夹具安装": 260,
+    "侧壁一体底座、独立压盖与桶内一体超声横梁": 261,
+    "C1 100 mm 一体桶盖与舵机连杆安装图解": 262,
+    "全一体桶盖 D01 与连接件开闭姿态配合": 262,
+    "SG90 舵机共面连接、双耳合页与闭盖触片装配": 263
+  },
+  "保留原330步": [
+    330,
+    1,
+    330
+  ],
+  "段落数变化": [
+    2506,
+    2546
+  ],
+  "表格数变化": [
+    84,
+    87
+  ],
+  "暂存Word_SHA256": "341b8dfb2ec4425f89eff6bd84d1d9236eeea023e936a46bc484a1c387e60fd2",
+  "已部署路径": [
+    "/Users/wanghiry/项目/嵌入式课设/STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx",
+    "/Users/wanghiry/项目/嵌入式课设/stm32-rfid-smart-bin/docs/manual/STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx"
+  ],
+  "部署后SHA256一致": true
+}

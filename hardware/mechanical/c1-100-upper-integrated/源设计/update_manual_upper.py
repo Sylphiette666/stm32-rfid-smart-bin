@@ -30,7 +30,9 @@ ROOT_DOCX = WS_ROOT / MANUAL_NAME
 REPO_DOCX = REPO_ROOT / "docs/manual" / MANUAL_NAME
 BACKUP_DIR = WS_ROOT / ".c1-upper-integrated-manual-20261211-backup"
 IMG_DIR = ROOT / "安装图"
+LID_IMG_DIR = REPO_ROOT / "hardware/mechanical/c1-100-lid-and-linkage/安装图"
 CHECK_DIR = ROOT / "装配与核验"
+LID_CHECK_DIR = REPO_ROOT / "hardware/mechanical/c1-100-lid-and-linkage/装配与核验"
 RENDER_DIR = Path("/Users/wanghiry/.gemini/antigravity/brain/ab0fbf5d-9424-4ba1-ac33-90a0aabc5b5e/scratch/manual_render_mono")
 
 SOFFICE = "/Users/wanghiry/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/soffice"
@@ -39,6 +41,31 @@ FONTCONFIG_FILE = str(WS_ROOT / ".sg90-installation-manual-20261201/fonts.conf")
 
 H1_TITLE = "C1 100 mm 全一体上平台与桶壁安装图解"
 H1_ANCHOR = "_TocSmartBinC1UpperInstall"
+H1_LID_TITLE = "C1 100 mm 一体桶盖与舵机连杆安装图解"
+H1_LID_ANCHOR = "_TocSmartBinC1LidLinkageInstall"
+LID_SECTIONS = [
+    (
+        "全一体桶盖 D01 与连接件开闭姿态配合",
+        "_TocSmartBinC1LidPose",
+        LID_IMG_DIR / "C1_100_一体桶盖与合页连杆_开闭姿态总图.png",
+        "图 C1-8  配套 U01 全一体主壳体的新桶盖 D01 与连接件闭盖 0° / 开盖 70° 运动姿态总览。",
+        [
+            "全一体桶盖 D01 一次整合 0.68 mm 不透光底皮、2.2 mm 围框与斜向抗扭加强筋、居中前提盖手边、双后合页中心轴节（轴心 X=46.5, Z=188.5）及 28° 高力矩 SG90 驱动耳（外平面 Y=176.4），1 件替代旧版 7 件与 14 颗螺钉；D01+D05 活动实体质量仅 32.7 g（PLA）/ 33.5 g（PETG），低于 SG90 40 g 预算。开盖瞬间后缘即刻抬离 U01 桶口，0°～75° 全行程零刮壁。",
+            "全套 7 种 10 件（D01、D02×2、D03×2、D04×2、D05、D06、D07）均可在拓竹 P2S 0.12 mm 精打单盘出齐（PLA 版 2 小时 56 分 / 37.44 g；R3D PETG 版 3 小时 29 分 / 37.17 g，支撑仅 2.3%），源模型与双版 3MF 位于仓库 hardware/mechanical/c1-100-lid-and-linkage/ 与本地目录 SmartBin_C1_100mm_杜邦接口设计/打印/桶盖与连接件改版/。",
+        ],
+    ),
+    (
+        "SG90 舵机共面连接、双耳合页与闭盖触片装配",
+        "_TocSmartBinC1LidServoDetail",
+        LID_IMG_DIR / "C1_100_舵机支架与桶盖连接及合页爆炸详图.png",
+        "图 C1-9  SG90 舵机在 U01 一体支架上与 D01 桶盖的共面连接详图，及双耳合页 D02–D04 与触片 D05 爆炸图。",
+        [
+            "SG90 舵机（白轴朝外 +Y）推入 U01 一体舵机鞍座并用 2×M2 锁耳后，其白色舵盘外平面（Y=176.4 mm）与 D01 一体驱动耳外平面（Y=176.4 mm）精准共面，驱动半径均为 20.0 mm、连杆中心距 50.0 mm；闭盖 0° 舵臂角 62.0°、最小传动角 33.5°（起盖力矩较旧版 +22%），开盖 70° 舵臂角 122.9°，经 0°～75° 全行程核验确认与 U01 鞍座、SG90 壳体及内侧 M2 螺母均零干涉（最大干涉 0.00004 mm³）。",
+            "两种联杆方式 100% 兼容：① 方式 A（推荐复用五金）：在白舵盘 r=20 mm 外孔与 D01 驱动耳 Φ2.2 孔装 M2 球销，直接扣上市售 50 mm M2 双球头连杆，两球心共面于 Y=179.0 mm；② 方式 B（使用同盘打印件）：若原装白舵盘短于 20 mm，套上 D07 20 mm 加长夹（兼备 18 mm 孔），配 D06 50 mm 工字连杆（带盖端垫高肩防磨）与 2 套 M2×10 螺钉+防松螺母（微留活动间隙勿拧死）。挂杆前务必先脱杆通电找准闭盖 62° 零位，再断电手扳验证 0°～70° 顺畅无阻滞。",
+            "后壁双耳合页座 D02×2 用 4×M2.5×10 锁入 U01 平直后壁原孔（Y=57/69 与 121/133, Z=178），夹持 D01 中心轴节（单侧间隙 0.35 mm）；Φ3.35 同轴孔推荐穿 2 根 M3×25 金属螺钉+防松螺母，亦可用同盘 D03 卧打销轴与 D04 1.8 mm 加厚卡簧。前端 D05 单件触片自带 ±2 mm 前后槽，配合 U09 的 ±3.5 mm 竖槽双向微调，使闭盖轻压 2 mm EVA 软止挡时微动清脆触发。本节结论基于名义 CAD 与切片校验，首件实装公差、零位脉宽与寿命须实测确认。",
+        ],
+    ),
+]
 SECTIONS = [
     (
         "全一体主壳体总装与整机配合",
@@ -290,9 +317,79 @@ def build_draft(src_docx: Path, out_docx: Path, page_map: dict[str, int] | None)
             bp.paragraph_format.line_spacing = 1.18
             set_run_font(bp.add_run(txt), 9.5)
 
+    # --- Append Redesigned Lid & SG90 Linkage Chapter (2 crisp pages: 262-263!) ---
+    h1_lid = doc.add_heading(H1_LID_TITLE, level=1)
+    h1_lid.paragraph_format.page_break_before = True
+    h1_lid.paragraph_format.space_before = Pt(2)
+    h1_lid.paragraph_format.space_after = Pt(3)
+    add_bookmark(h1_lid, H1_LID_ANCHOR, next_bid)
+    next_bid += 1
+
+    # Compact 3-row dual-material 1-plate print table right under H1!
+    lid_tbl_rows = [
+        ["版本", "P2S 单盘切片工程（7 种 10 件一次打齐，0.12 mm 精打 / 细树撑）", "层高 / 支撑", "估算时间 / 耗材"],
+        ["PLA 版", "PLA版 / 01_一体桶盖与合页连杆全套_C1_100_P2S_PLA_树形支撑.3mf", "0.12 mm / 2.34%", "2小时56分 / 37.44 g"],
+        ["PETG 版", "PETG版 / 01_一体桶盖与合页连杆全套_C1_100_P2S_R3D_PETG_树形支撑.3mf", "0.12 mm / 2.35%", "3小时29分 / 37.17 g"],
+    ]
+    ltbl = doc.add_table(rows=len(lid_tbl_rows), cols=4)
+    ltbl.style = "Table Grid"
+    lw = [Cm(1.6), Cm(8.6), Cm(2.8), Cm(3.6)]
+    set_compact_table_layout(ltbl, lw)
+    for r_idx, row in enumerate(lid_tbl_rows):
+        tr = ltbl.rows[r_idx]
+        trPr = tr._tr.get_or_add_trPr()
+        trPr.append(OxmlElement("w:cantSplit"))
+        if r_idx == 0:
+            trPr.append(OxmlElement("w:tblHeader"))
+        for c_idx, val in enumerate(row):
+            cell = tr.cells[c_idx]
+            if r_idx == 0:
+                shd = OxmlElement("w:shd")
+                shd.set(qn("w:fill"), "E4EFF5")
+                cell._tc.get_or_add_tcPr().append(shd)
+            p = cell.paragraphs[0]
+            p.paragraph_format.space_before = Pt(1)
+            p.paragraph_format.space_after = Pt(1)
+            p.paragraph_format.line_spacing = 1.05
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER if c_idx in (0, 2) else WD_ALIGN_PARAGRAPH.LEFT
+            run = p.add_run(val)
+            set_run_font(run, 7.5, bold=(r_idx == 0 or c_idx == 0), color=(23, 45, 64) if r_idx == 0 else None)
+
+    for idx, (sec_title, anchor, img_path, caption, bullets) in enumerate(LID_SECTIONS):
+        h2 = doc.add_heading(sec_title, level=2)
+        if idx > 0:
+            h2.paragraph_format.page_break_before = True
+        h2.paragraph_format.space_before = Pt(4)
+        h2.paragraph_format.space_after = Pt(2)
+        add_bookmark(h2, anchor, next_bid)
+        next_bid += 1
+
+        img_p = doc.add_paragraph()
+        img_p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        img_p.paragraph_format.space_before = Pt(1)
+        img_p.paragraph_format.space_after = Pt(2)
+        img_p.paragraph_format.keep_with_next = True
+        img_p.add_run().add_picture(str(img_path), width=Cm(14.8 if idx == 0 else 15.8))
+
+        cap_p = doc.add_paragraph()
+        cap_p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        cap_p.paragraph_format.space_before = Pt(0)
+        cap_p.paragraph_format.space_after = Pt(4)
+        set_run_font(cap_p.add_run(caption), 8.8, bold=True, color=(55, 76, 92))
+
+        for txt in bullets:
+            bp = doc.add_paragraph()
+            bp.paragraph_format.space_before = Pt(1)
+            bp.paragraph_format.space_after = Pt(2.5)
+            bp.paragraph_format.line_spacing = 1.15
+            set_run_font(bp.add_run(txt), 9.2)
+
     if page_map is not None:
         toc_entries = [(H1_TITLE, H1_ANCHOR, page_map[H1_TITLE], True)]
         for sec_title, anchor, *_ in SECTIONS:
+            toc_entries.append((sec_title, anchor, page_map[sec_title], False))
+        toc_entries.append((H1_LID_TITLE, H1_LID_ANCHOR, page_map[H1_LID_TITLE], True))
+        for sec_title, anchor, *_ in LID_SECTIONS:
             toc_entries.append((sec_title, anchor, page_map[sec_title], False))
         append_toc_entries(doc, toc_entries)
 
@@ -355,7 +452,7 @@ def main():
     RENDER_DIR.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp(prefix="manual-c1-upper-mono-"))
 
-    targets = [H1_TITLE, *[s[0] for s in SECTIONS]]
+    targets = [H1_TITLE, *[s[0] for s in SECTIONS], H1_LID_TITLE, *[s[0] for s in LID_SECTIONS]]
     dummy_map = {t: 292 for t in targets}
     draft1 = work / MANUAL_NAME
     build_draft(backup_file, draft1, dummy_map)
@@ -408,6 +505,7 @@ def main():
         "暂存Word_SHA256": hashlib.sha256(staged_docx.read_bytes()).hexdigest(),
     }
     (CHECK_DIR / "手册校验.json").write_text(json.dumps(qa, ensure_ascii=False, indent=2) + "\n")
+    (LID_CHECK_DIR / "手册校验.json").write_text(json.dumps(qa, ensure_ascii=False, indent=2) + "\n")
     print("Staged manual & rendered pages:", json.dumps(qa, ensure_ascii=False, indent=2), flush=True)
 
 
