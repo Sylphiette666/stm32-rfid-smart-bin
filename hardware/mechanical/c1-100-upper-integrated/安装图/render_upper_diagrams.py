@@ -295,7 +295,7 @@ def main():
     d1 = ImageDraw.Draw(img1)
     draw_header(
         d1, W,
-        "SmartBin C1 100 mm · 桶壁与上平台一体化改版（P2S / PLA / 树形支撑）",
+        "SmartBin C1 100 mm · 桶壁与上平台一体化改版（P2S / R3D PETG / 树形支撑）",
         "上平台与桶壁一体总装及整机配合总图",
         "主体 240×190×185 mm 平放直立打印",
     )
@@ -521,7 +521,7 @@ def main():
 
     draw_footer(
         d3, W, H,
-        "打印参数：拓竹 P2S / 0.4 mm / Generic PLA / 易拆细树形支撑。3 盘合计约 29 小时 21 分、771.1 g（U01 主盘 15 小时 46 分、支撑 0.77%）。",
+        "打印参数：拓竹 P2S / 0.4 mm / R3D PETG / 易拆细树形支撑。3 盘合计约 36 小时 37 分、761.8 g（U01 主盘 19 小时 58 分、支撑 0.45%）。",
         "SmartBin C1 100 mm · 图3 / 3",
     )
     img3.save(OUT / "C1_100_侧壁传感器与超声安装详图.png")

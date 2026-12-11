@@ -327,7 +327,7 @@ def register(
         "三角面数": int(len(reread.faces)),
         "打印包络_mm": ext,
         "装配体积_mm3": round(float(solid.Volume()), 2),
-        "PLA名义实体质量_g": round(float(solid.Volume()) * 0.00124, 2),
+        "PETG名义实体质量_g": round(float(solid.Volume()) * 0.00127, 2),
     }
     print(f"  [OK] {name:30s} plate={plate} qty={qty} print_ext={ext} vol={solid.Volume():.0f}mm3", flush=True)
     return solid

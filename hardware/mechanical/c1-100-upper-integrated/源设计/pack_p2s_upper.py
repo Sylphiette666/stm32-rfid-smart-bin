@@ -1,8 +1,8 @@
-"""Package SmartBin C1 100 mm integrated upper platform & mounts into 3 Bambu P2S PLA 3MF plates.
+"""Package SmartBin C1 100 mm integrated upper platform & mounts into 3 Bambu P2S R3D PETG 3MF plates.
 
 Printer: Bambu Lab P2S, 0.4 mm nozzle, Textured PEI plate (256 x 256 x 256 mm)
-Material: Generic PLA @BBL P2S
-Support: Easy-remove auto slim tree support (tree(auto) + tree_slim)
+Material: R3D PETG @BBL P2S 0.4 nozzle (250 C nozzle, 60 C bed, flow 0.95, max vol speed 12 mm3/s)
+Support: Easy-remove auto slim tree support tuned for PETG (tree(auto) + tree_slim)
 """
 from __future__ import annotations
 
@@ -30,11 +30,11 @@ CHECK_DIR = ROOT / "装配与核验"
 OUT_3MF = ROOT / "P2S打印工程"
 BOM = json.loads((CHECK_DIR / "零件与打印方向.json").read_text(encoding="utf-8"))
 
-# Use the verified P2S Generic PLA easy-support template from the workspace
+# Use the verified P2S R3D PETG easy-support template from the workspace
 TEMPLATE = (
     REPO_ROOT
     / "hardware/mechanical/print-backup/easy-support-20261104/projects"
-    / "P2S_UPPER_INTEGRATED_PLA_EASYSUPPORT_0.28.3mf"
+    / "P2S_UPPER_INTEGRATED_R3D_PETG_EASYSUPPORT_0.28.3mf"
 )
 CLI = "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio"
 
@@ -50,7 +50,7 @@ to_xml = lambda root: ET.tostring(root, encoding="utf-8", xml_declaration=True)
 
 
 def id_for(name: str) -> str:
-    return str(uuid.uuid5(uuid.NAMESPACE_URL, "local.smartbin/c1-upper-pla/" + name))
+    return str(uuid.uuid5(uuid.NAMESPACE_URL, "local.smartbin/c1-upper-petg/" + name))
 
 
 def trans(x: float, y: float, z: float) -> str:
@@ -121,13 +121,13 @@ LAYOUTS_ROT: dict[int, list[tuple[str, float, float, int]]] = {
 }
 
 PLATE_NAMES = {
-    1: "01_上平台与桶壁一体主体_C1_100_P2S_PLA_树形支撑",
-    2: "02_前操作台与超声横梁_C1_100_P2S_PLA_树形支撑",
-    3: "03_模块夹具与传感器座_C1_100_P2S_PLA_树形支撑",
+    1: "01_上平台与桶壁一体主体_C1_100_P2S_R3D_PETG_树形支撑",
+    2: "02_前操作台与超声横梁_C1_100_P2S_R3D_PETG_树形支撑",
+    3: "03_模块夹具与传感器座_C1_100_P2S_R3D_PETG_树形支撑",
 }
 
 PLATE_PROFILES = {
-    # Plate 1: 0.20 mm structural PLA, 3 walls (Arachne = zero gap-infill noise!), 15% Gyroid, slim tree support
+    # Plate 1: 0.20 mm structural R3D PETG, 3 walls (Arachne), 15% Gyroid, PETG easy-remove tree support
     1: {
         "layer_height": "0.20",
         "initial_layer_print_height": "0.20",
@@ -135,14 +135,16 @@ PLATE_PROFILES = {
         "top_shell_layers": "5",
         "bottom_shell_layers": "5",
         "sparse_infill_density": "15%",
-        "brim_width": "5",
-        "support_top_z_distance": "0.28",
-        "support_bottom_z_distance": "0.28",
-        "outer_wall_speed": 100,
-        "inner_wall_speed": 180,
-        "top_surface_speed": 80,
+        "brim_width": "6",
+        "support_top_z_distance": "0.34",
+        "support_bottom_z_distance": "0.34",
+        "support_interface_spacing": "1.0",
+        "support_object_xy_distance": "0.50",
+        "outer_wall_speed": 65,
+        "inner_wall_speed": 120,
+        "top_surface_speed": 55,
     },
-    # Plate 2: 0.16 mm crisp PLA, 4 walls, 20% Gyroid, slim tree support, 3 mm brim
+    # Plate 2: 0.16 mm precision R3D PETG, 4 walls, 20% Gyroid, PETG easy-remove tree support
     2: {
         "layer_height": "0.16",
         "initial_layer_print_height": "0.20",
@@ -150,14 +152,16 @@ PLATE_PROFILES = {
         "top_shell_layers": "6",
         "bottom_shell_layers": "6",
         "sparse_infill_density": "20%",
-        "brim_width": "3",
-        "support_top_z_distance": "0.24",
-        "support_bottom_z_distance": "0.24",
-        "outer_wall_speed": 70,
-        "inner_wall_speed": 140,
-        "top_surface_speed": 60,
+        "brim_width": "4",
+        "support_top_z_distance": "0.28",
+        "support_bottom_z_distance": "0.28",
+        "support_interface_spacing": "1.0",
+        "support_object_xy_distance": "0.50",
+        "outer_wall_speed": 55,
+        "inner_wall_speed": 100,
+        "top_surface_speed": 45,
     },
-    # Plate 3: 0.12 mm high-precision PLA for small mounts/clamps, 4 walls, 30% Gyroid, slim tree support, 3 mm brim
+    # Plate 3: 0.12 mm high-precision R3D PETG for small mounts/clamps, 4 walls, 30% Gyroid
     3: {
         "layer_height": "0.12",
         "initial_layer_print_height": "0.20",
@@ -166,19 +170,21 @@ PLATE_PROFILES = {
         "bottom_shell_layers": "8",
         "sparse_infill_density": "30%",
         "brim_width": "3",
-        "support_top_z_distance": "0.20",
-        "support_bottom_z_distance": "0.20",
-        "outer_wall_speed": 55,
-        "inner_wall_speed": 110,
-        "top_surface_speed": 50,
+        "support_top_z_distance": "0.24",
+        "support_bottom_z_distance": "0.24",
+        "support_interface_spacing": "0.9",
+        "support_object_xy_distance": "0.45",
+        "outer_wall_speed": 45,
+        "inner_wall_speed": 85,
+        "top_surface_speed": 35,
     },
 }
 
 
-def configure_pla_tree(prefs: dict, plate: int) -> None:
+def configure_petg_tree(prefs: dict, plate: int) -> None:
     p = PLATE_PROFILES[plate]
     prefs.update({
-        "print_settings_id": f"SmartBin C1 Upper {p['layer_height']}mm PLA TreeSupport P2S Plate {plate}",
+        "print_settings_id": f"SmartBin C1 Upper {p['layer_height']}mm R3D PETG TreeSupport P2S Plate {plate}",
         "layer_height": p["layer_height"],
         "initial_layer_print_height": p["initial_layer_print_height"],
         "wall_generator": "arachne",
@@ -189,8 +195,8 @@ def configure_pla_tree(prefs: dict, plate: int) -> None:
         "sparse_infill_pattern": "gyroid",
         "brim_type": "outer_only",
         "brim_width": p["brim_width"],
-        "brim_object_gap": "0.12",
-        # User explicitly requested tree support (easy-remove PLA settings!)
+        "brim_object_gap": "0.10",
+        # R3D PETG + easy-remove slim tree support (slightly larger Z/XY clearance for PETG self-adhesion)
         "enable_support": "1",
         "support_type": "tree(auto)",
         "support_style": "tree_slim",
@@ -200,24 +206,24 @@ def configure_pla_tree(prefs: dict, plate: int) -> None:
         "support_bottom_z_distance": p["support_bottom_z_distance"],
         "support_interface_top_layers": "1",
         "support_interface_bottom_layers": "1",
-        "support_interface_spacing": "0.8",
-        "support_object_xy_distance": "0.45",
+        "support_interface_spacing": p["support_interface_spacing"],
+        "support_object_xy_distance": p["support_object_xy_distance"],
         "print_sequence": "by layer",
     })
     speeds = {
-        "initial_layer_speed": 35,
-        "initial_layer_infill_speed": 65,
+        "initial_layer_speed": 25,
+        "initial_layer_infill_speed": 35,
         "outer_wall_speed": p["outer_wall_speed"],
         "inner_wall_speed": p["inner_wall_speed"],
         "top_surface_speed": p["top_surface_speed"],
-        "gap_infill_speed": 120,
-        "sparse_infill_speed": 200,
-        "internal_solid_infill_speed": 160,
-        "bridge_speed": 40,
-        "support_speed": 120,
-        "support_interface_speed": 60,
-        "outer_wall_acceleration": 2500 if plate == 1 else 1800,
-        "top_surface_acceleration": 2000 if plate == 1 else 1500,
+        "gap_infill_speed": 65,
+        "sparse_infill_speed": 120,
+        "internal_solid_infill_speed": 100,
+        "bridge_speed": 30,
+        "support_speed": 85,
+        "support_interface_speed": 45,
+        "outer_wall_acceleration": 1200 if plate == 1 else 1000,
+        "top_surface_acceleration": 1000,
     }
     for key, val in speeds.items():
         if key in prefs:
@@ -267,7 +273,7 @@ def make_seed(plate: int, work: Path) -> Path:
         for nm in ("Title", "ProfileTitle"):
             el = model.find(f"{q('metadata')}[@name='{nm}']")
             if el is not None:
-                el.text = f"SmartBin C1 100mm Upper PLA Plate {plate}"
+                el.text = f"SmartBin C1 100mm Upper R3D PETG Plate {plate}"
         resources = model.find(q("resources"))
         resources.clear()
         build = model.find(q("build"))
@@ -280,12 +286,12 @@ def make_seed(plate: int, work: Path) -> Path:
         for obj_el in list(settings.findall("object")):
             settings.remove(obj_el)
         plate_node = settings.find("plate")
-        plate_node.find("metadata[@key='plater_name']").set("value", f"C1_Upper_PLA_Plate_{plate}")
+        plate_node.find("metadata[@key='plater_name']").set("value", f"C1_Upper_PETG_Plate_{plate}")
         for n in list(plate_node.findall("model_instance")):
             plate_node.remove(n)
 
         prefs = json.loads(old.read("Metadata/project_settings.config"))
-        configure_pla_tree(prefs, plate)
+        configure_petg_tree(prefs, plate)
         new.writestr("Metadata/project_settings.config", json.dumps(prefs, ensure_ascii=False))
 
         for i, (name, x, y, rot_z) in enumerate(LAYOUTS_ROT[plate], 1):
@@ -449,7 +455,8 @@ def slice_plate(plate: int) -> dict:
         pref = json.loads(z.read("Metadata/project_settings.config"))
         assert pref["printer_model"] == "Bambu Lab P2S"
         assert pref["nozzle_diameter"] == ["0.4"]
-        assert pref["filament_type"] == ["PLA"]
+        assert pref["filament_type"] == ["PETG"]
+        assert pref["filament_settings_id"] == ["R3D PETG @BBL P2S 0.4 nozzle"]
         assert pref["enable_support"] == "1"
         assert pref["support_type"] == "tree(auto)"
         assert float(pref["layer_height"]) == float(PLATE_PROFILES[plate]["layer_height"])
@@ -481,7 +488,7 @@ def slice_plate(plate: int) -> dict:
     }
     (CHECK_DIR / f"切片_{plate}.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n")
     print(
-        f"  [SLICED] Plate {plate}: {summary['切片估算时间']} | {summary['总耗材_g']} g PLA | "
+        f"  [SLICED] Plate {plate}: {summary['切片估算时间']} | {summary['总耗材_g']} g PETG | "
         f"layers={gcode_stats['层数']} | support={gcode_stats['支撑段占比_pct']}% | "
         f"bounds={gcode_stats['刀路极值_mm']} | warn={summary['警告']!r}",
         flush=True,
@@ -494,12 +501,13 @@ def main():
     parser.add_argument("plates", nargs="*", type=int, choices=(1, 2, 3))
     args = parser.parse_args()
     targets = args.plates or [1, 2, 3]
-    print(f"Slicing plates {targets} on Bambu Studio CLI (P2S / PLA / Tree Support)...", flush=True)
+    print(f"Slicing plates {targets} on Bambu Studio CLI (P2S / R3D PETG / Tree Support)...", flush=True)
     with ThreadPoolExecutor(max_workers=3) as pool:
         results = list(pool.map(slice_plate, targets))
     total_s = sum(r["切片估算时间_s"] for r in results)
     total_g = sum(r["总耗材_g"] for r in results)
     overall = {
+        "耗材": "R3D PETG @BBL P2S 0.4 nozzle (喷嘴250℃ / 纹理PEI床60℃ / 流量0.95 / 上限12mm³/s)",
         "各盘汇总": [
             {
                 "盘号": i,
@@ -518,7 +526,7 @@ def main():
         "实物已打印": False,
     }
     (CHECK_DIR / "逐盘刀路校验.json").write_text(json.dumps(overall, ensure_ascii=False, indent=2) + "\n")
-    print("\nTOTAL:", json.dumps(overall["三盘合计时间"], ensure_ascii=False), f"{overall['三盘合计耗材_g']} g PLA", flush=True)
+    print("\nTOTAL:", json.dumps(overall["三盘合计时间"], ensure_ascii=False), f"{overall['三盘合计耗材_g']} g PETG", flush=True)
 
 
 if __name__ == "__main__":
