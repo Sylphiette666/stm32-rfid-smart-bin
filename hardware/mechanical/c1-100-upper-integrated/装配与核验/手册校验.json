@@ -1,5 +1,5 @@
 {
-  "状态": "VISUAL_INSPECTION_PASSED_AND_DEPLOYED",
+  "状态": "DEPLOYED_AFTER_VISUAL_INSPECTION",
   "备份路径": "/Users/wanghiry/项目/嵌入式课设/.c1-upper-integrated-manual-20261211-backup/STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx",
   "待检查渲染页": [
     5,
@@ -28,8 +28,8 @@
     "一体前操作台与独立前盖 U02 / 模块夹具安装": 260,
     "侧壁一体底座、独立压盖与桶内一体超声横梁": 261,
     "C1 100 mm 一体桶盖与舵机连杆安装图解": 262,
-    "全一体桶盖 D01 与连接件开闭姿态配合": 262,
-    "SG90 舵机共面连接、双耳合页与闭盖触片装配": 263
+    "全一体桶盖 D01 与高扭矩连杆开闭姿态配合": 262,
+    "SG90 高扭矩防晃连接、固件标定与双耳合页装配": 263
   },
   "保留原330步": [
     330,
@@ -44,10 +44,6 @@
     84,
     87
   ],
-  "暂存Word_SHA256": "341b8dfb2ec4425f89eff6bd84d1d9236eeea023e936a46bc484a1c387e60fd2",
-  "已部署路径": [
-    "/Users/wanghiry/项目/嵌入式课设/STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx",
-    "/Users/wanghiry/项目/嵌入式课设/stm32-rfid-smart-bin/docs/manual/STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx"
-  ],
-  "部署后SHA256一致": true
+  "暂存Word_SHA256": "fcc754d48d69e3060cd396ed4ba44e40b19182066204e2839fed7c0548064bc0",
+  "已部署SHA256": "fcc754d48d69e3060cd396ed4ba44e40b19182066204e2839fed7c0548064bc0"
 }
