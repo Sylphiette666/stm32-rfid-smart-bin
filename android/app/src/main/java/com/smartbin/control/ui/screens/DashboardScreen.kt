@@ -49,7 +49,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.smartbin.control.protocol.LightMode
 import com.smartbin.control.protocol.OperatingMode
-import com.smartbin.control.ui.components.CarModelViewMode
 import com.smartbin.control.ui.components.InteractiveCarModelCard
 import com.smartbin.control.ui.components.ModuleQuickControlSheet
 import com.smartbin.control.ui.components.SectionCard
@@ -89,7 +88,6 @@ fun DashboardScreen(
     val cfg = uiState.config
     val enabled = uiState.isConnected
 
-    var modelViewMode by remember { mutableStateOf(CarModelViewMode.FULL) }
     var activeModuleSheet by remember { mutableStateOf<SmartBinModuleId?>(null) }
 
     var volumeDraft by remember { mutableFloatStateOf(cfg.volume.toFloat()) }
@@ -102,12 +100,10 @@ fun DashboardScreen(
         contentPadding = PaddingValues(12.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        // 1. HERO: Interactive 3D SmartBin C1 Car Model with Live Module Callouts!
+        // 1. HERO: True Interactive 360-deg Rotatable 3D SmartBin C1 Car Model with Smart Callouts!
         item {
             InteractiveCarModelCard(
                 uiState = uiState,
-                viewMode = modelViewMode,
-                onViewModeChange = { modelViewMode = it },
                 selectedModule = activeModuleSheet,
                 onSelectModule = { activeModuleSheet = it },
                 onRefresh = onRefresh

@@ -1,11 +1,15 @@
 package com.smartbin.control.ui.components
 
-import androidx.compose.animation.Crossfade
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectTransformGestures
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -16,20 +20,20 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Build
-import androidx.compose.material.icons.filled.DirectionsCar
 import androidx.compose.material.icons.filled.Layers
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.LockOpen
 import androidx.compose.material.icons.filled.Refresh
+import androidx.compose.material.icons.filled.ViewInAr
 import androidx.compose.material.icons.filled.Visibility
 import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material3.Button
@@ -56,25 +60,31 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.drawscope.Fill
 import androidx.compose.ui.graphics.drawscope.Stroke
-import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.smartbin.control.R
 import com.smartbin.control.protocol.FullState
 import com.smartbin.control.protocol.HoldReason
 import com.smartbin.control.protocol.LidState
 import com.smartbin.control.protocol.LightMode
 import com.smartbin.control.protocol.OperatingMode
+import com.smartbin.control.ui.model3d.CalloutLayoutInput
+import com.smartbin.control.ui.model3d.Camera3D
+import com.smartbin.control.ui.model3d.GutterSide
+import com.smartbin.control.ui.model3d.SmartBin3DEngine
+import com.smartbin.control.ui.model3d.Vec3
 import com.smartbin.control.ui.theme.BorderSubtle
 import com.smartbin.control.ui.theme.CardBg
 import com.smartbin.control.ui.theme.DangerRed
@@ -93,60 +103,157 @@ import com.smartbin.control.viewmodel.SmartBinUiState
 import kotlin.math.abs
 import kotlin.math.roundToInt
 
-enum class CarModelViewMode(val label: String) {
-    FULL("整车外观"),
-    CHASSIS("底盘主控")
+enum class CameraPreset(
+    val label: String,
+    val yawDeg: Float,
+    val pitchDeg: Float,
+    val zoom: Float,
+    val hideUpperShell: Boolean,
+    val xrayShell: Boolean,
+    val centerZ: Float
+) {
+    OVERVIEW("整车3D", -42f, 24f, 0.90f, false, false, 120f),
+    CONSOLE("操作台", -12f, 16f, 1.00f, false, false, 136f),
+    SERVO_REAR("后部舵机", 132f, 26f, 0.96f, false, false, 152f),
+    CHASSIS("底盘主控", 44f, 48f, 0.88f, true, false, 16f),
+    UNDERSIDE("底面循迹", -32f, -20f, 0.94f, false, false, 60f)
 }
 
-enum class SmartBinModuleId(val fullTitle: String, val pinSpec: String) {
-    LID_SERVO("桶盖与 SG90 舵机", "J5 · PA0/TIM2 · 5V_BUS"),
-    ULTRASONIC("HC-SR04 满桶超声波", "J14 · PB15 TRIG / PB1 ECHO"),
-    F3_BEAM("投递口 F3 红外对射", "J17/J18 · PA12 (通光1/遮挡0)"),
-    DHT11("DHT11 温湿度传感器", "J15 · PB11 单总线"),
-    LIGHT_LED("光敏与白灯照明", "J16 PB0 ADC / J20 GPA5 LED"),
-    DRIVE_BATTERY("双驱车轮与 2S 电池", "J1 VBAT / J3左轮 / J4右轮"),
-    NEAR_IR("顶部靠近感应红外", "J21 · MCP23017 GPB3"),
-    ESTOP("急停蘑菇头开关", "J6 双路NC · 硬件断STBY + PB13"),
-    OLED_PANEL("OLED 屏与面板按键", "J8 I2C OLED / J10旋钮 / J11-12键"),
-    RFID_RC522("RC522 射频读卡区", "J9 · SPI1 PA4-7 + GPA4"),
-    SPEAKER_AUDIO("DFPlayer 语音喇叭", "USART3 PB10 / J13 喇叭 / GPA6 BUSY"),
-    BUMPER_TRACK("碰撞横杠与三路循迹", "J24 PB12 双微动 / J22 GPB0-2"),
-    STM32_MPU("C1 主板 · STM32/MPU6050", "STM32F103C8T6 + I2C MPU6050"),
-    HC05_BT("HC-05 经典蓝牙模块", "USART2 PA2/PA3 · 9600 bps SPP"),
-    TB6612_DRV("TB6612 电机驱动板", "M04 · PA8/PA11 PWM + PB5 STBY"),
-    MCP_NOR("MCP23017 与 NOR 账本", "I2C 0x20 扩展 + SPI1 BY25Q64"),
-    OBSTACLE_IR("前下方避障传感器", "J23 · PB8 遇障停车"),
-    BUCK_TRACKER("5V 主降压与三路循迹", "J2 5V_BUS / J22 L·C·R 探头")
+enum class SmartBinModuleId(
+    val fullTitle: String,
+    val pinSpec: String,
+    val worldPos: Vec3,
+    val focusYawDeg: Float,
+    val focusPitchDeg: Float,
+    val prefersChassisView: Boolean = false
+) {
+    LID_SERVO("桶盖与 SG90 舵机", "J5 · PA0/TIM2 · 5V_BUS", Vec3(40f, 192f, 254f), 128f, 26f),
+    ULTRASONIC("HC-SR04 满桶超声波", "J14 · PB15 TRIG / PB1 ECHO", Vec3(105f, 110f, 232f), -48f, 44f),
+    F3_BEAM("投递口 F3 红外对射", "J17/J18 · PA12 (通光1/遮挡0)", Vec3(170f, 24f, 213f), -68f, 20f),
+    DHT11("DHT11 温湿度传感器", "J15 · PB11 单总线", Vec3(110f, 22f, 160f), -82f, 18f),
+    LIGHT_LED("光敏与白灯照明", "J16 PB0 ADC / J20 GPA5 LED", Vec3(167f, 20f, 159f), -65f, 20f),
+    DRIVE_BATTERY("双驱车轮与 2S 电池", "J1 VBAT / J3左轮 / J4右轮", Vec3(172f, 32f, 26f), -52f, 22f),
+    NEAR_IR("顶部靠近感应红外", "J21 · MCP23017 GPB3", Vec3(255f, 110f, 224f), -16f, 26f),
+    ESTOP("急停蘑菇头开关", "J6 双路NC · 硬件断STBY + PB13", Vec3(250f, 67f, 205f), -26f, 26f),
+    OLED_PANEL("OLED 屏与面板按键", "J8 I2C OLED / J10旋钮 / J11-12键", Vec3(275f, 150f, 158f), 14f, 16f),
+    RFID_RC522("RC522 射频读卡区", "J9 · SPI1 PA4-7 + GPA4", Vec3(275f, 82f, 110f), -18f, 14f),
+    SPEAKER_AUDIO("DFPlayer 语音喇叭", "USART3 PB10 / J13 喇叭 / GPA6 BUSY", Vec3(259f, 120f, 28f), -10f, 22f),
+    BUMPER_TRACK("碰撞横杠与三路循迹", "J24 PB12 双微动 / J22 GPB0-2", Vec3(301f, 110f, 14f), -24f, 14f),
+    STM32_MPU("C1 主板 · STM32/MPU6050", "STM32F103C8T6 + I2C MPU6050", Vec3(88f, 102f, 38f), 42f, 50f, true),
+    HC05_BT("HC-05 经典蓝牙模块", "USART2 PA2/PA3 · 9600 bps SPP", Vec3(72f, 144f, 40f), 58f, 46f, true),
+    TB6612_DRV("TB6612 电机驱动板", "M04 · PA8/PA11 PWM + PB5 STBY", Vec3(122f, 138f, 38f), 46f, 48f, true),
+    MCP_NOR("MCP23017 与 NOR 账本", "I2C 0x20 扩展 + SPI1 BY25Q64", Vec3(124f, 96f, 37f), 32f, 52f, true),
+    OBSTACLE_IR("前下方避障传感器", "J23 · PB8 遇障停车", Vec3(278f, 193f, 15f), 35f, 32f, true),
+    BUCK_TRACKER("5V 主降压与三路循迹", "J2 5V_BUS / J22 L·C·R 探头", Vec3(198f, 160f, -6f), 40f, 42f, true)
 }
 
-private enum class CalloutSide { LEFT, RIGHT }
-
-private data class ModuleCalloutSpec(
+private data class ModuleLiveBadge(
     val id: SmartBinModuleId,
     val shortTitle: String,
     val liveText: String,
     val accent: Color,
     val isAlert: Boolean,
-    val anchorU: Float,
-    val anchorV: Float,
-    val side: CalloutSide,
-    val labelYFraction: Float
+    val preferredSide: GutterSide
 )
 
 @Composable
 fun InteractiveCarModelCard(
     uiState: SmartBinUiState,
-    viewMode: CarModelViewMode,
-    onViewModeChange: (CarModelViewMode) -> Unit,
     selectedModule: SmartBinModuleId?,
     onSelectModule: (SmartBinModuleId) -> Unit,
     onRefresh: () -> Unit
 ) {
+    // Camera interactive state (manual touch updates target directly; preset/focus animates smoothly)
+    var activePreset by remember { mutableStateOf<CameraPreset?>(CameraPreset.OVERVIEW) }
+    var targetYaw by remember { mutableFloatStateOf(CameraPreset.OVERVIEW.yawDeg) }
+    var targetPitch by remember { mutableFloatStateOf(CameraPreset.OVERVIEW.pitchDeg) }
+    var targetZoom by remember { mutableFloatStateOf(CameraPreset.OVERVIEW.zoom) }
+    var targetCenterZ by remember { mutableFloatStateOf(CameraPreset.OVERVIEW.centerZ) }
+    var hideUpperShell by remember { mutableStateOf(false) }
+    var xrayShell by remember { mutableStateOf(false) }
     var showAnnotations by remember { mutableStateOf(true) }
-    val lidIsOpen = uiState.status.lidState != LidState.IDLE
+    var isDragging by remember { mutableStateOf(false) }
 
-    val callouts = remember(uiState, viewMode) {
-        buildCallouts(uiState, viewMode)
+    val animYaw by animateFloatAsState(
+        targetValue = targetYaw,
+        animationSpec = if (isDragging) tween(0) else spring(stiffness = Spring.StiffnessMediumLow),
+        label = "yaw"
+    )
+    val animPitch by animateFloatAsState(
+        targetValue = targetPitch,
+        animationSpec = if (isDragging) tween(0) else spring(stiffness = Spring.StiffnessMediumLow),
+        label = "pitch"
+    )
+    val animZoom by animateFloatAsState(
+        targetValue = targetZoom,
+        animationSpec = if (isDragging) tween(0) else spring(stiffness = Spring.StiffnessMediumLow),
+        label = "zoom"
+    )
+    val animCenterZ by animateFloatAsState(
+        targetValue = targetCenterZ,
+        animationSpec = spring(stiffness = Spring.StiffnessMediumLow),
+        label = "centerZ"
+    )
+
+    // Smooth real-time 3D animated lid!
+    val lidIsOpen = uiState.status.lidState != LidState.IDLE
+    val lidAngleDeg by animateFloatAsState(
+        targetValue = if (lidIsOpen) 56f else 0f,
+        animationSpec = tween(durationMillis = 550),
+        label = "lidOpenDeg"
+    )
+    val shellAlpha by animateFloatAsState(
+        targetValue = if (xrayShell) 0.26f else 1.0f,
+        animationSpec = tween(durationMillis = 280),
+        label = "shellAlpha"
+    )
+
+    val lightLit = uiState.config.lightOnNow || uiState.raw.lightOutputOn
+    val sceneFaces = remember(lidAngleDeg.roundToInt(), lightLit, hideUpperShell) {
+        SmartBin3DEngine.buildSceneFaces(lidAngleDeg, lightLit, hideUpperShell)
+    }
+
+    val badges = remember(uiState, hideUpperShell) {
+        buildLiveBadges(uiState, chassisOnly = hideUpperShell)
+    }
+
+    fun nearestTargetAngle(current: Float, desired: Float): Float {
+        var diff = (desired - current) % 360f
+        if (diff > 180f) diff -= 360f
+        if (diff < -180f) diff += 360f
+        return current + diff
+    }
+
+    fun applyPreset(preset: CameraPreset) {
+        isDragging = false
+        activePreset = preset
+        targetYaw = nearestTargetAngle(targetYaw, preset.yawDeg)
+        targetPitch = preset.pitchDeg
+        targetZoom = preset.zoom
+        targetCenterZ = preset.centerZ
+        hideUpperShell = preset.hideUpperShell
+        xrayShell = preset.xrayShell
+    }
+
+    fun focusOnModule(mod: SmartBinModuleId) {
+        isDragging = false
+        activePreset = null
+        targetYaw = nearestTargetAngle(targetYaw, mod.focusYawDeg)
+        targetPitch = mod.focusPitchDeg
+        targetZoom = 0.98f
+        if (mod.prefersChassisView) {
+            hideUpperShell = true
+            xrayShell = false
+            targetCenterZ = 22f
+        } else if (mod == SmartBinModuleId.ULTRASONIC) {
+            hideUpperShell = false
+            xrayShell = true
+            targetCenterZ = 148f
+        } else {
+            hideUpperShell = false
+            targetCenterZ = 120f
+        }
+        onSelectModule(mod)
     }
 
     Surface(
@@ -157,31 +264,31 @@ fun InteractiveCarModelCard(
         shadowElevation = 2.dp
     ) {
         Column(modifier = Modifier.fillMaxWidth()) {
-            // Compact Card Header with View Switcher & Annotation Toggle
+            // Card Header
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(start = 12.dp, end = 6.dp, top = 10.dp, bottom = 6.dp),
+                    .padding(start = 12.dp, end = 6.dp, top = 10.dp, bottom = 4.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
+                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.weight(1f)) {
                     Icon(
-                        imageVector = if (viewMode == CarModelViewMode.FULL) Icons.Default.DirectionsCar else Icons.Default.Layers,
+                        imageVector = Icons.Default.ViewInAr,
                         contentDescription = null,
                         tint = TealPrimary,
-                        modifier = Modifier.size(18.dp)
+                        modifier = Modifier.size(19.dp)
                     )
                     Spacer(Modifier.width(6.dp))
                     Column {
                         Text(
-                            text = "SmartBin C1 整车模型",
+                            text = "SmartBin C1 3D 交互模型",
                             style = MaterialTheme.typography.titleSmall,
                             fontWeight = FontWeight.Bold,
                             color = TextPrimary
                         )
                         Text(
-                            text = "点击任意模块标注查看详情与控制",
+                            text = "单指 360° 旋转 · 双指缩放 · 点模块直控",
                             fontSize = 10.5.sp,
                             color = TextSecondary
                         )
@@ -189,29 +296,38 @@ fun InteractiveCarModelCard(
                 }
 
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    // View mode segmented toggle pill
+                    // X-Ray Shell toggle pill
                     Surface(
-                        shape = RoundedCornerShape(10.dp),
-                        color = Color(0xFFF1F5F9),
-                        border = BorderStroke(1.dp, BorderSubtle)
-                    ) {
-                        Row(modifier = Modifier.padding(2.dp)) {
-                            CarModelViewMode.entries.forEach { mode ->
-                                val active = viewMode == mode
-                                Surface(
-                                    onClick = { onViewModeChange(mode) },
-                                    shape = RoundedCornerShape(8.dp),
-                                    color = if (active) TealPrimary else Color.Transparent
-                                ) {
-                                    Text(
-                                        text = mode.label,
-                                        color = if (active) Color.White else TextSecondary,
-                                        fontSize = 11.sp,
-                                        fontWeight = FontWeight.SemiBold,
-                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
-                                    )
-                                }
+                        onClick = {
+                            if (hideUpperShell) {
+                                hideUpperShell = false
+                                xrayShell = true
+                                targetCenterZ = 115f
+                            } else {
+                                xrayShell = !xrayShell
                             }
+                        },
+                        shape = RoundedCornerShape(9.dp),
+                        color = if (xrayShell && !hideUpperShell) InfoBlueContainer else Color(0xFFF1F5F9),
+                        border = BorderStroke(1.dp, if (xrayShell && !hideUpperShell) InfoBlue else BorderSubtle)
+                    ) {
+                        Row(
+                            modifier = Modifier.padding(horizontal = 7.dp, vertical = 4.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Icon(
+                                Icons.Default.Layers,
+                                contentDescription = "透视外壳",
+                                tint = if (xrayShell && !hideUpperShell) InfoBlue else TextSecondary,
+                                modifier = Modifier.size(13.dp)
+                            )
+                            Spacer(Modifier.width(3.dp))
+                            Text(
+                                text = "透视",
+                                fontSize = 11.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = if (xrayShell && !hideUpperShell) InfoBlue else TextSecondary
+                            )
                         }
                     }
 
@@ -221,7 +337,7 @@ fun InteractiveCarModelCard(
                     ) {
                         Icon(
                             imageVector = if (showAnnotations) Icons.Default.Visibility else Icons.Default.VisibilityOff,
-                            contentDescription = "显示/隐藏模块标注",
+                            contentDescription = "显示/隐藏标注",
                             tint = if (showAnnotations) TealPrimary else TextSecondary,
                             modifier = Modifier.size(17.dp)
                         )
@@ -234,7 +350,7 @@ fun InteractiveCarModelCard(
                     ) {
                         Icon(
                             imageVector = Icons.Default.Refresh,
-                            contentDescription = "刷新状态",
+                            contentDescription = "刷新",
                             tint = if (uiState.isConnected) TealPrimary else TextSecondary.copy(alpha = 0.4f),
                             modifier = Modifier.size(17.dp)
                         )
@@ -242,56 +358,229 @@ fun InteractiveCarModelCard(
                 }
             }
 
-            // Interactive 3D Model Stage with Exact Projected Leader Lines & Module Callout Badges
+            // Camera Preset Chips Row
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState())
+                    .padding(horizontal = 10.dp, vertical = 4.dp),
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                CameraPreset.entries.forEach { preset ->
+                    val selected = activePreset == preset
+                    Surface(
+                        onClick = { applyPreset(preset) },
+                        shape = RoundedCornerShape(999.dp),
+                        color = if (selected) TealPrimary else Color(0xFFF1F5F9),
+                        border = BorderStroke(1.dp, if (selected) TealPrimary else BorderSubtle)
+                    ) {
+                        Text(
+                            text = preset.label,
+                            fontSize = 11.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = if (selected) Color.White else TextSecondary,
+                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                        )
+                    }
+                }
+            }
+
+            // 60 FPS Interactive Rotatable 3D Viewport + Anti-Overlap Dynamic Module Callouts
             BoxWithConstraints(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .aspectRatio(0.86f)
-                    .background(Color(0xFFF8FAFC))
+                    .aspectRatio(0.84f)
+                    .background(
+                        Brush.verticalGradient(
+                            colors = listOf(Color(0xFFF8FAFC), Color(0xFFEFF6FA))
+                        )
+                    )
+                    .pointerInput(Unit) {
+                        detectTransformGestures { _, pan, zoomChange, _ ->
+                            isDragging = true
+                            activePreset = null
+                            targetYaw = (targetYaw - pan.x * 0.42f)
+                            targetPitch = (targetPitch + pan.y * 0.34f).coerceIn(-30f, 82f)
+                            if (abs(zoomChange - 1f) > 0.002f) {
+                                targetZoom = (targetZoom * zoomChange).coerceIn(0.70f, 1.50f)
+                            }
+                        }
+                    }
             ) {
                 val density = LocalDensity.current
                 val stageW = constraints.maxWidth.toFloat()
                 val stageH = constraints.maxHeight.toFloat()
 
-                // Square 1:1 3D model fits cleanly in center so left/right strips hold callout badges
-                val modelSizePx = minOf(stageW, stageH)
-                val imgLeftPx = (stageW - modelSizePx) / 2f
-                val imgTopPx = (stageH - modelSizePx) / 2f
+                val cam = Camera3D(
+                    yawDeg = animYaw,
+                    pitchDeg = animPitch,
+                    zoom = animZoom,
+                    center = Vec3(154f, 110f, animCenterZ)
+                )
 
-                val modelResId = when (viewMode) {
-                    CarModelViewMode.FULL -> if (lidIsOpen) R.drawable.smartbin_c1_full_open else R.drawable.smartbin_c1_full_closed
-                    CarModelViewMode.CHASSIS -> R.drawable.smartbin_c1_chassis
-                }
+                val chipWidthDp = 86.dp
+                val chipHeightDp = 34.dp
+                val edgeMarginDp = 4.dp
+                val chipW = with(density) { chipWidthDp.toPx() }
+                val chipH = with(density) { chipHeightDp.toPx() }
+                val edgeMargin = with(density) { edgeMarginDp.toPx() }
 
-                Crossfade(
-                    targetState = modelResId,
-                    label = "smartbin_3d_model_crossfade",
-                    modifier = Modifier.fillMaxSize()
-                ) { resId ->
-                    Image(
-                        painter = painterResource(id = resId),
-                        contentDescription = "SmartBin C1 3D 模型图",
-                        contentScale = ContentScale.Fit,
-                        modifier = Modifier.fillMaxSize()
+                val baseSpan = if (hideUpperShell) 555f else 600f
+                val projectedFaces = remember(sceneFaces, cam, stageW, stageH, shellAlpha, baseSpan) {
+                    SmartBin3DEngine.renderProjectedFaces(
+                        faces = sceneFaces,
+                        cam = cam,
+                        viewportW = stageW,
+                        viewportH = stageH,
+                        upperShellAlpha = shellAlpha,
+                        baseSpanMm = baseSpan
                     )
                 }
 
-                // Live Lid / View subtle status chip in top-center
+                val topSafePx = with(density) { 36.dp.toPx() }
+                val botSafePx = stageH - with(density) { 28.dp.toPx() }
+
+                val layoutSlots = remember(badges, cam, stageW, stageH, hideUpperShell) {
+                    val inputs = badges.map { b ->
+                        val p = SmartBin3DEngine.projectPoint(b.id.worldPos, cam, stageW, stageH, baseSpan)
+                        CalloutLayoutInput(
+                            key = b.id.name,
+                            anchorX = p.sx,
+                            anchorY = p.sy,
+                            depth = p.depth,
+                            preferredSide = b.preferredSide
+                        )
+                    }
+                    SmartBin3DEngine.layoutCallouts(
+                        inputs = inputs,
+                        centerX = stageW * 0.5f,
+                        topBound = topSafePx + chipH * 0.5f,
+                        bottomBound = botSafePx - chipH * 0.5f,
+                        minSpacing = chipH + with(density) { 5.dp.toPx() }
+                    )
+                }
+
+                val badgeByKey = remember(badges) { badges.associateBy { it.id.name } }
+                val dashEffect = remember { PathEffect.dashPathEffect(floatArrayOf(8f, 6f), 0f) }
+
+                // 1. Real-Time 3D Mesh + Dynamic Leader Lines Canvas
+                Canvas(modifier = Modifier.fillMaxSize()) {
+                    // Soft subtle contact floor shadow below the 3D cart
+                    val shadowPt = SmartBin3DEngine.projectPoint(Vec3(154f, 110f, -52f), cam, size.width, size.height, baseSpan)
+                    val shadowRx = size.width * 0.25f * animZoom
+                    val shadowRy = shadowRx * 0.36f
+                    drawOval(
+                        brush = Brush.radialGradient(
+                            colors = listOf(Color(0x220F172A), Color.Transparent),
+                            center = Offset(shadowPt.sx, shadowPt.sy),
+                            radius = shadowRx.coerceAtLeast(10f)
+                        ),
+                        topLeft = Offset(shadowPt.sx - shadowRx, shadowPt.sy - shadowRy),
+                        size = androidx.compose.ui.geometry.Size(shadowRx * 2f, shadowRy * 2f)
+                    )
+
+                    // Draw painter-sorted shaded 3D faces with exterior-only crisp thin CAD edge strokes
+                    val polyPath = Path()
+                    val edgeStroke = Stroke(width = 1.05f, join = StrokeJoin.Round)
+                    for (i in projectedFaces.indices) {
+                        val pf = projectedFaces[i]
+                        polyPath.reset()
+                        polyPath.moveTo(pf.x0, pf.y0)
+                        polyPath.lineTo(pf.x1, pf.y1)
+                        polyPath.lineTo(pf.x2, pf.y2)
+                        if (pf.isQuad) polyPath.lineTo(pf.x3, pf.y3)
+                        polyPath.close()
+                        drawPath(path = polyPath, color = Color(pf.shadedArgb), style = Fill)
+                        val ec = Color(pf.edgeArgb)
+                        if (!pf.isQuad || pf.edgeMask == 0x0F) {
+                            drawPath(path = polyPath, color = ec, style = edgeStroke)
+                        } else if (pf.edgeMask != 0) {
+                            if ((pf.edgeMask and 1) != 0) drawLine(ec, Offset(pf.x0, pf.y0), Offset(pf.x1, pf.y1), strokeWidth = 1.05f)
+                            if ((pf.edgeMask and 2) != 0) drawLine(ec, Offset(pf.x1, pf.y1), Offset(pf.x2, pf.y2), strokeWidth = 1.05f)
+                            if ((pf.edgeMask and 4) != 0) drawLine(ec, Offset(pf.x2, pf.y2), Offset(pf.x3, pf.y3), strokeWidth = 1.05f)
+                            if ((pf.edgeMask and 8) != 0) drawLine(ec, Offset(pf.x3, pf.y3), Offset(pf.x0, pf.y0), strokeWidth = 1.05f)
+                        }
+                    }
+
+                    // Draw non-crossing dynamic elbow leader lines + 3D target pins
+                    if (showAnnotations) {
+                        val elbowPad = 10f
+                        for (slot in layoutSlots) {
+                            val badge = badgeByKey[slot.key] ?: continue
+                            val isSelected = selectedModule == badge.id
+                            val edgeX = if (slot.side == GutterSide.LEFT) {
+                                edgeMargin + chipW
+                            } else {
+                                size.width - edgeMargin - chipW
+                            }
+                            val elbowX = if (slot.side == GutterSide.LEFT) {
+                                edgeX + elbowPad
+                            } else {
+                                edgeX - elbowPad
+                            }
+
+                            val linePath = Path().apply {
+                                moveTo(edgeX, slot.centerY)
+                                lineTo(elbowX, slot.centerY)
+                                lineTo(slot.anchorX, slot.anchorY)
+                            }
+                            val strokeW = if (isSelected || badge.isAlert) 3.0f else 1.8f
+                            val lineAlpha = when {
+                                isSelected || badge.isAlert -> 1.0f
+                                slot.isFrontFacing -> 0.88f
+                                else -> 0.42f
+                            }
+                            val effect = if (slot.isFrontFacing || isSelected || badge.isAlert) null else dashEffect
+
+                            // White halo keeps leader lines crisp over dark wheels & blue console
+                            if (slot.isFrontFacing || isSelected || badge.isAlert) {
+                                drawPath(
+                                    path = linePath,
+                                    color = Color.White.copy(alpha = 0.85f),
+                                    style = Stroke(width = strokeW + 2.6f, cap = StrokeCap.Round, join = StrokeJoin.Round)
+                                )
+                            }
+                            drawPath(
+                                path = linePath,
+                                color = badge.accent.copy(alpha = lineAlpha),
+                                style = Stroke(
+                                    width = strokeW,
+                                    cap = StrokeCap.Round,
+                                    join = StrokeJoin.Round,
+                                    pathEffect = effect
+                                )
+                            )
+
+                            val pinR = if (isSelected || badge.isAlert) 6.0f else if (slot.isFrontFacing) 4.6f else 3.6f
+                            if (slot.isFrontFacing || isSelected || badge.isAlert) {
+                                drawCircle(color = Color.White, radius = pinR + 2.2f, center = Offset(slot.anchorX, slot.anchorY))
+                                drawCircle(color = badge.accent, radius = pinR, center = Offset(slot.anchorX, slot.anchorY))
+                            } else {
+                                drawCircle(
+                                    color = badge.accent.copy(alpha = 0.6f),
+                                    radius = pinR,
+                                    center = Offset(slot.anchorX, slot.anchorY),
+                                    style = Stroke(width = 2.0f)
+                                )
+                            }
+                        }
+                    }
+                }
+
+                // 2. Top-Center Live Status Pills
                 Row(
                     modifier = Modifier
                         .align(Alignment.TopCenter)
                         .padding(top = 6.dp),
-                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    horizontalArrangement = Arrangement.spacedBy(5.dp)
                 ) {
-                    if (viewMode == CarModelViewMode.FULL) {
-                        StatusPill(
-                            text = "桶盖：${uiState.status.lidState.label}",
-                            containerColor = if (lidIsOpen) InfoBlueContainer else SuccessGreenContainer,
-                            contentColor = if (lidIsOpen) InfoBlue else SuccessGreen
-                        )
-                    }
                     StatusPill(
-                        text = if (uiState.status.armed) "已解锁" else "安全锁定",
+                        text = "桶盖：${uiState.status.lidState.label}",
+                        containerColor = if (lidIsOpen) InfoBlueContainer else SuccessGreenContainer,
+                        contentColor = if (lidIsOpen) InfoBlue else SuccessGreen
+                    )
+                    StatusPill(
+                        text = if (uiState.status.armed) "已解锁" else "锁定",
                         containerColor = if (uiState.status.armed) WarningAmberContainer else Color(0xFFE2E8F0),
                         contentColor = if (uiState.status.armed) WarningAmber else TextSecondary
                     )
@@ -304,125 +593,100 @@ fun InteractiveCarModelCard(
                     }
                 }
 
+                // 3. Dynamic Non-Overlapping Interactive Module Callout Chips (Fixed Gutters, Sorted by Projected Y)
                 if (showAnnotations) {
-                    val chipWidthDp = 88.dp
-                    val chipHeightDp = 35.dp
-                    val edgeMarginDp = 4.dp
-                    val chipW = with(density) { chipWidthDp.toPx() }
-                    val chipH = with(density) { chipHeightDp.toPx() }
-                    val edgeMargin = with(density) { edgeMarginDp.toPx() }
-
-                    // Draw crisp white-haloed leader lines and target anchor rings over the 3D model
-                    Canvas(modifier = Modifier.fillMaxSize()) {
-                        val elbowPad = 10f
-                        callouts.forEach { item ->
-                            val isSelected = selectedModule == item.id
-                            val ax = imgLeftPx + item.anchorU * modelSizePx
-                            val ay = imgTopPx + item.anchorV * modelSizePx
-                            val cy = (item.labelYFraction * stageH).coerceIn(chipH / 2f + 34f, stageH - chipH / 2f - 6f)
-
-                            val edgeX = if (item.side == CalloutSide.LEFT) {
-                                edgeMargin + chipW
-                            } else {
-                                stageW - edgeMargin - chipW
-                            }
-                            val elbowX = if (item.side == CalloutSide.LEFT) {
-                                edgeX + elbowPad
-                            } else {
-                                edgeX - elbowPad
-                            }
-
-                            val path = Path().apply {
-                                moveTo(edgeX, cy)
-                                lineTo(elbowX, cy)
-                                lineTo(ax, ay)
-                            }
-                            val strokeW = if (isSelected || item.isAlert) 3.4f else 2.0f
-                            // White halo for clarity across dark and light 3D surfaces
-                            drawPath(
-                                path = path,
-                                color = Color.White.copy(alpha = 0.88f),
-                                style = Stroke(width = strokeW + 3.0f, cap = StrokeCap.Round, join = StrokeJoin.Round)
-                            )
-                            drawPath(
-                                path = path,
-                                color = item.accent.copy(alpha = if (isSelected || item.isAlert) 1f else 0.86f),
-                                style = Stroke(width = strokeW, cap = StrokeCap.Round, join = StrokeJoin.Round)
-                            )
-                            // Target pin dot on exact 3D module location
-                            val pinR = if (isSelected || item.isAlert) 6.5f else 5.0f
-                            drawCircle(color = Color.White, radius = pinR + 2.5f, center = Offset(ax, ay))
-                            drawCircle(color = item.accent, radius = pinR, center = Offset(ax, ay))
-                        }
-                    }
-
-                    // Interactive Module Callout Chips
-                    callouts.forEach { item ->
-                        val isSelected = selectedModule == item.id
-                        val cy = (item.labelYFraction * stageH).coerceIn(chipH / 2f + 34f, stageH - chipH / 2f - 6f)
-                        val xPx = if (item.side == CalloutSide.LEFT) edgeMargin else (stageW - edgeMargin - chipW)
-                        val yPx = cy - chipH / 2f
+                    layoutSlots.forEach { slot ->
+                        val badge = badgeByKey[slot.key] ?: return@forEach
+                        val isSelected = selectedModule == badge.id
+                        val xPx = if (slot.side == GutterSide.LEFT) edgeMargin else (stageW - edgeMargin - chipW)
+                        val yPx = slot.centerY - chipH * 0.5f
 
                         Surface(
-                            shape = RoundedCornerShape(10.dp),
+                            shape = RoundedCornerShape(9.dp),
                             color = when {
-                                item.isAlert -> DangerRedContainer.copy(alpha = 0.96f)
-                                isSelected -> TealContainer.copy(alpha = 0.97f)
-                                else -> Color.White.copy(alpha = 0.94f)
+                                badge.isAlert -> DangerRedContainer.copy(alpha = 0.96f)
+                                isSelected -> TealContainer.copy(alpha = 0.98f)
+                                slot.isFrontFacing -> Color.White.copy(alpha = 0.94f)
+                                else -> Color.White.copy(alpha = 0.80f)
                             },
                             border = BorderStroke(
-                                width = if (isSelected || item.isAlert) 1.6.dp else 1.dp,
-                                color = if (isSelected || item.isAlert) item.accent else item.accent.copy(alpha = 0.45f)
+                                width = if (isSelected || badge.isAlert) 1.6.dp else 1.dp,
+                                color = when {
+                                    isSelected || badge.isAlert -> badge.accent
+                                    slot.isFrontFacing -> badge.accent.copy(alpha = 0.52f)
+                                    else -> BorderSubtle
+                                }
                             ),
-                            shadowElevation = if (isSelected) 4.dp else 1.5.dp,
+                            shadowElevation = if (isSelected) 4.dp else if (slot.isFrontFacing) 1.5.dp else 0.dp,
                             modifier = Modifier
                                 .offset { IntOffset(xPx.roundToInt(), yPx.roundToInt()) }
                                 .size(width = chipWidthDp, height = chipHeightDp)
-                                .clip(RoundedCornerShape(10.dp))
-                                .clickable { onSelectModule(item.id) }
+                                .clip(RoundedCornerShape(9.dp))
+                                .clickable { focusOnModule(badge.id) }
                         ) {
                             Column(
                                 modifier = Modifier
                                     .fillMaxSize()
-                                    .padding(horizontal = 6.dp, vertical = 3.dp),
+                                    .padding(horizontal = 5.dp, vertical = 2.dp),
                                 verticalArrangement = Arrangement.Center
                             ) {
                                 Row(verticalAlignment = Alignment.CenterVertically) {
                                     Box(
                                         modifier = Modifier
-                                            .size(6.dp)
+                                            .size(5.5.dp)
                                             .clip(CircleShape)
-                                            .background(item.accent)
+                                            .background(
+                                                if (slot.isFrontFacing || isSelected || badge.isAlert) badge.accent
+                                                else badge.accent.copy(alpha = 0.45f)
+                                            )
                                     )
-                                    Spacer(Modifier.width(4.dp))
+                                    Spacer(Modifier.width(3.5.dp))
                                     Text(
-                                        text = item.shortTitle,
-                                        fontSize = 10.sp,
+                                        text = badge.shortTitle,
+                                        fontSize = 9.5.sp,
                                         fontWeight = FontWeight.Bold,
-                                        color = TextPrimary,
+                                        color = if (slot.isFrontFacing || isSelected || badge.isAlert) TextPrimary else TextSecondary,
                                         maxLines = 1,
                                         overflow = TextOverflow.Ellipsis
                                     )
                                 }
                                 Text(
-                                    text = item.liveText,
-                                    fontSize = 9.sp,
-                                    fontWeight = if (item.isAlert) FontWeight.Bold else FontWeight.Medium,
-                                    color = if (item.isAlert) DangerRed else item.accent,
+                                    text = badge.liveText,
+                                    fontSize = 8.8.sp,
+                                    fontWeight = if (badge.isAlert) FontWeight.Bold else FontWeight.Medium,
+                                    color = if (badge.isAlert) DangerRed else badge.accent,
                                     maxLines = 1,
                                     overflow = TextOverflow.Ellipsis,
-                                    modifier = Modifier.padding(start = 10.dp)
+                                    modifier = Modifier.padding(start = 9.dp)
                                 )
                             }
                         }
                     }
+                }
+
+                // 4. Bottom-Center Live 3D Angle Compass Badge
+                val normYaw = (((animYaw.roundToInt() % 360) + 540) % 360) - 180
+                Surface(
+                    shape = RoundedCornerShape(999.dp),
+                    color = Color(0xCC0F172A),
+                    modifier = Modifier
+                        .align(Alignment.BottomCenter)
+                        .padding(bottom = 5.dp)
+                ) {
+                    Text(
+                        text = "方位 ${normYaw}° · 俯仰 ${animPitch.roundToInt()}° · ${(animZoom * 100).roundToInt()}%",
+                        color = Color.White,
+                        fontSize = 10.sp,
+                        fontWeight = FontWeight.Medium,
+                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 3.dp)
+                    )
                 }
             }
         }
     }
 }
 
-private fun buildCallouts(uiState: SmartBinUiState, viewMode: CarModelViewMode): List<ModuleCalloutSpec> {
+private fun buildLiveBadges(uiState: SmartBinUiState, chassisOnly: Boolean): List<ModuleLiveBadge> {
     val st = uiState.status
     val cfg = uiState.config
     val raw = uiState.raw
@@ -439,226 +703,126 @@ private fun buildCallouts(uiState: SmartBinUiState, viewMode: CarModelViewMode):
     val lightOn = cfg.lightOnNow || raw.lightOutputOn
     val linePattern = "${if (raw.lineLeft) 1 else 0}${if (raw.lineCenter) 1 else 0}${if (raw.lineRight) 1 else 0}"
 
-    if (viewMode == CarModelViewMode.FULL) {
+    if (!chassisOnly) {
         return listOf(
-            // LEFT COLUMN (6 modules sorted top -> bottom by anchorV)
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.LID_SERVO,
-                shortTitle = "桶盖·SG90",
-                liveText = if (!connected) "待连接" else st.lidState.label,
-                accent = if (lidAlert) DangerRed else Color(0xFFD97706),
-                isAlert = lidAlert,
-                anchorU = 0.4524f, anchorV = 0.2561f,
-                side = CalloutSide.LEFT, labelYFraction = 0.145f
+            ModuleLiveBadge(
+                SmartBinModuleId.LID_SERVO, "桶盖·SG90",
+                if (!connected) "待连接" else st.lidState.label,
+                if (lidAlert) DangerRed else Color(0xFFD97706), lidAlert, GutterSide.LEFT
             ),
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.ULTRASONIC,
-                shortTitle = "满桶超声波",
-                liveText = if (!connected) "HC-SR04" else if (st.rangeMm > 0) "${st.rangeMm}mm ${st.fullState.label}" else st.fullState.label,
-                accent = if (fullAlert) DangerRed else InfoBlue,
-                isAlert = fullAlert,
-                anchorU = 0.4514f, anchorV = 0.3466f,
-                side = CalloutSide.LEFT, labelYFraction = 0.29f
+            ModuleLiveBadge(
+                SmartBinModuleId.ULTRASONIC, "满桶超声",
+                if (!connected) "HC-SR04" else if (st.rangeMm > 0) "${st.rangeMm}mm ${st.fullState.label}" else st.fullState.label,
+                if (fullAlert) DangerRed else InfoBlue, fullAlert, GutterSide.LEFT
             ),
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.F3_BEAM,
-                shortTitle = "F3 投递对射",
-                liveText = if (!connected) "红外检测" else if (beamAlert) "光束遮挡!" else "通光正常",
-                accent = if (beamAlert) DangerRed else TealPrimary,
-                isAlert = beamAlert,
-                anchorU = 0.4290f, anchorV = 0.4343f,
-                side = CalloutSide.LEFT, labelYFraction = 0.435f
+            ModuleLiveBadge(
+                SmartBinModuleId.F3_BEAM, "F3 对射",
+                if (!connected) "投放检测" else if (beamAlert) "遮挡!" else "通光",
+                if (beamAlert) DangerRed else TealPrimary, beamAlert, GutterSide.LEFT
             ),
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.DHT11,
-                shortTitle = "DHT11 温湿",
-                liveText = if (raw.dhtValid) "%.1f°C %.0f%%".format(raw.tempC, raw.humidityPct) else "待采样",
-                accent = Color(0xFF0284C7),
-                isAlert = false,
-                anchorU = 0.3622f, anchorV = 0.4855f,
-                side = CalloutSide.LEFT, labelYFraction = 0.58f
+            ModuleLiveBadge(
+                SmartBinModuleId.DHT11, "DHT11",
+                if (raw.dhtValid) "%.1f°C %.0f%%".format(raw.tempC, raw.humidityPct) else "温湿度",
+                Color(0xFF0284C7), false, GutterSide.LEFT
             ),
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.LIGHT_LED,
-                shortTitle = "光敏·照明",
-                liveText = if (!connected) "自动光控" else "${if (lightOn) "灯亮" else "灯灭"} · ${raw.lightRaw}",
-                accent = if (lightOn) WarningAmber else Color(0xFF4F46E5),
-                isAlert = false,
-                anchorU = 0.4195f, anchorV = 0.5110f,
-                side = CalloutSide.LEFT, labelYFraction = 0.725f
+            ModuleLiveBadge(
+                SmartBinModuleId.LIGHT_LED, "光敏·照明",
+                if (!connected) "自动光控" else "${if (lightOn) "亮" else "灭"}·${raw.lightRaw}",
+                if (lightOn) WarningAmber else Color(0xFF4F46E5), false, GutterSide.LEFT
             ),
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.DRIVE_BATTERY,
-                shortTitle = "双驱·2S电池",
-                liveText = if (st.vbatMv > 0) "%.2fV · %s".format(st.batteryVolts, if (st.armed) "解锁" else "锁定") else "双轮驱动",
-                accent = if (batAlert) DangerRed else SuccessGreen,
-                isAlert = batAlert,
-                anchorU = 0.3114f, anchorV = 0.7451f,
-                side = CalloutSide.LEFT, labelYFraction = 0.875f
+            ModuleLiveBadge(
+                SmartBinModuleId.DRIVE_BATTERY, "双驱·电池",
+                if (st.vbatMv > 0) "%.2fV".format(st.batteryVolts) else "2S驱动",
+                if (batAlert) DangerRed else SuccessGreen, batAlert, GutterSide.LEFT
             ),
-
-            // RIGHT COLUMN (6 modules sorted top -> bottom by anchorV)
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.NEAR_IR,
-                shortTitle = "靠近红外",
-                liveText = if (!connected) "挥手感应" else if (raw.nearDetected) "检测到手!" else "无遮挡",
-                accent = if (raw.nearDetected) InfoBlue else Color(0xFFD97706),
-                isAlert = false,
-                anchorU = 0.6132f, anchorV = 0.4169f,
-                side = CalloutSide.RIGHT, labelYFraction = 0.145f
+            ModuleLiveBadge(
+                SmartBinModuleId.NEAR_IR, "靠近红外",
+                if (!connected) "挥手开盖" else if (raw.nearDetected) "检测到手!" else "无遮挡",
+                if (raw.nearDetected) InfoBlue else Color(0xFFD97706), false, GutterSide.RIGHT
             ),
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.ESTOP,
-                shortTitle = "急停开关",
-                liveText = if (!connected) "PB13/NC" else if (estopAlert) "急停触发!" else "已释放",
-                accent = if (estopAlert) DangerRed else SuccessGreen,
-                isAlert = estopAlert,
-                anchorU = 0.5626f, anchorV = 0.4574f,
-                side = CalloutSide.RIGHT, labelYFraction = 0.29f
+            ModuleLiveBadge(
+                SmartBinModuleId.ESTOP, "急停开关",
+                if (!connected) "PB13" else if (estopAlert) "急停触发!" else "正常",
+                if (estopAlert) DangerRed else SuccessGreen, estopAlert, GutterSide.RIGHT
             ),
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.OLED_PANEL,
-                shortTitle = "OLED·面板",
-                liveText = if (!connected) "6模式切换" else st.mode.label,
-                accent = if (connected && !st.oledOnline) DangerRed else TealPrimary,
-                isAlert = connected && !st.oledOnline,
-                anchorU = 0.6789f, anchorV = 0.4971f,
-                side = CalloutSide.RIGHT, labelYFraction = 0.435f
+            ModuleLiveBadge(
+                SmartBinModuleId.OLED_PANEL, "OLED面板",
+                if (!connected) "6种模式" else st.mode.label,
+                if (connected && !st.oledOnline) DangerRed else TealPrimary, connected && !st.oledOnline, GutterSide.RIGHT
             ),
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.RFID_RC522,
-                shortTitle = "RC522 刷卡",
-                liveText = when {
-                    !connected -> "RFID 计分"
-                    !st.rfidOnline -> "读卡离线!"
-                    uiState.lastCardEvent?.userId != null -> "卡#${uiState.lastCardEvent.userId} ${uiState.lastCardEvent.points}分"
-                    else -> "在线 · ${uiState.users.size}人"
+            ModuleLiveBadge(
+                SmartBinModuleId.RFID_RC522, "RC522刷卡",
+                when {
+                    !connected -> "RFID"
+                    !st.rfidOnline -> "离线!"
+                    uiState.lastCardEvent?.userId != null -> "卡#${uiState.lastCardEvent.userId}"
+                    else -> "${uiState.users.size}用户"
                 },
-                accent = if (connected && !st.rfidOnline) DangerRed else Color(0xFF0F766E),
-                isAlert = connected && !st.rfidOnline,
-                anchorU = 0.6053f, anchorV = 0.5952f,
-                side = CalloutSide.RIGHT, labelYFraction = 0.58f
+                if (connected && !st.rfidOnline) DangerRed else Color(0xFF0F766E), connected && !st.rfidOnline, GutterSide.RIGHT
             ),
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.SPEAKER_AUDIO,
-                shortTitle = "语音喇叭",
-                liveText = if (!connected) "DFPlayer" else if (cfg.mute) "已静音" else "音量 ${cfg.volume}%",
-                accent = if (raw.audioFailed) DangerRed else Color(0xFF7C3AED),
-                isAlert = raw.audioFailed,
-                anchorU = 0.6291f, anchorV = 0.6885f,
-                side = CalloutSide.RIGHT, labelYFraction = 0.725f
+            ModuleLiveBadge(
+                SmartBinModuleId.SPEAKER_AUDIO, "语音喇叭",
+                if (!connected) "DFPlayer" else if (cfg.mute) "静音" else "音量${cfg.volume}%",
+                if (raw.audioFailed) DangerRed else Color(0xFF7C3AED), raw.audioFailed, GutterSide.RIGHT
             ),
-            ModuleCalloutSpec(
-                id = SmartBinModuleId.BUMPER_TRACK,
-                shortTitle = "碰撞·循迹",
-                liveText = when {
-                    !connected -> "保护+循迹"
-                    collAlert -> "碰撞触发!"
-                    obsAlert -> "前方有障!"
-                    else -> "循迹 $linePattern"
+            ModuleLiveBadge(
+                SmartBinModuleId.BUMPER_TRACK, "碰撞·循迹",
+                when {
+                    !connected -> "保护/循迹"
+                    collAlert -> "碰撞!"
+                    obsAlert -> "有障碍!"
+                    else -> "循迹$linePattern"
                 },
-                accent = if (collAlert || obsAlert) DangerRed else Color(0xFFDC2626),
-                isAlert = collAlert || obsAlert,
-                anchorU = 0.6661f, anchorV = 0.7294f,
-                side = CalloutSide.RIGHT, labelYFraction = 0.875f
+                if (collAlert || obsAlert) DangerRed else Color(0xFFDC2626), collAlert || obsAlert, GutterSide.RIGHT
             )
         )
     }
 
-    // CHASSIS CUTAWAY VIEW (10 modules: 5 Left + 5 Right, sorted top -> bottom)
     return listOf(
-        // LEFT COLUMN
-        ModuleCalloutSpec(
-            id = SmartBinModuleId.DRIVE_BATTERY,
-            shortTitle = "2S 锂电池",
-            liveText = if (st.vbatMv > 0) "%.2fV (%d%%)".format(st.batteryVolts, st.batteryPercent) else "J1 供电",
-            accent = if (batAlert) DangerRed else InfoBlue,
-            isAlert = batAlert,
-            anchorU = 0.3826f, anchorV = 0.4291f,
-            side = CalloutSide.LEFT, labelYFraction = 0.16f
+        ModuleLiveBadge(
+            SmartBinModuleId.DRIVE_BATTERY, "2S锂电池",
+            if (st.vbatMv > 0) "%.2fV".format(st.batteryVolts) else "J1供电",
+            if (batAlert) DangerRed else InfoBlue, batAlert, GutterSide.LEFT
         ),
-        ModuleCalloutSpec(
-            id = SmartBinModuleId.MCP_NOR,
-            shortTitle = "MCP·NOR",
-            liveText = if (!connected) "扩展+存储" else "SEQ #${st.seq}",
-            accent = if (connected && !st.mcpOnline) DangerRed else TealPrimary,
-            isAlert = connected && !st.mcpOnline,
-            anchorU = 0.5120f, anchorV = 0.4280f,
-            side = CalloutSide.LEFT, labelYFraction = 0.335f
+        ModuleLiveBadge(
+            SmartBinModuleId.MCP_NOR, "MCP·NOR",
+            if (!connected) "扩展/存储" else "SEQ#${st.seq}",
+            if (connected && !st.mcpOnline) DangerRed else TealPrimary, connected && !st.mcpOnline, GutterSide.LEFT
         ),
-        ModuleCalloutSpec(
-            id = SmartBinModuleId.SPEAKER_AUDIO,
-            shortTitle = "语音喇叭",
-            liveText = if (!connected) "DFPlayer" else if (cfg.mute) "已静音" else "音量 ${cfg.volume}%",
-            accent = if (raw.audioFailed) DangerRed else Color(0xFF7C3AED),
-            isAlert = raw.audioFailed,
-            anchorU = 0.3862f, anchorV = 0.5801f,
-            side = CalloutSide.LEFT, labelYFraction = 0.51f
+        ModuleLiveBadge(
+            SmartBinModuleId.SPEAKER_AUDIO, "语音喇叭",
+            if (!connected) "DFPlayer" else if (cfg.mute) "静音" else "${cfg.volume}%",
+            if (raw.audioFailed) DangerRed else Color(0xFF7C3AED), raw.audioFailed, GutterSide.LEFT
         ),
-        ModuleCalloutSpec(
-            id = SmartBinModuleId.BUMPER_TRACK,
-            shortTitle = "碰撞横杠",
-            liveText = if (!connected) "J24 双微动" else if (collAlert) "碰撞触发!" else "正常",
-            accent = if (collAlert) DangerRed else Color(0xFFDC2626),
-            isAlert = collAlert,
-            anchorU = 0.3214f, anchorV = 0.6251f,
-            side = CalloutSide.LEFT, labelYFraction = 0.685f
+        ModuleLiveBadge(
+            SmartBinModuleId.BUMPER_TRACK, "碰撞横杠",
+            if (!connected) "J24微动" else if (collAlert) "触发!" else "正常",
+            if (collAlert) DangerRed else Color(0xFFDC2626), collAlert, GutterSide.LEFT
         ),
-        ModuleCalloutSpec(
-            id = SmartBinModuleId.OBSTACLE_IR,
-            shortTitle = "前方避障",
-            liveText = if (!connected) "J23 PB8" else if (obsAlert) "有障碍!" else "畅通",
-            accent = if (obsAlert) DangerRed else Color(0xFFBD7955),
-            isAlert = obsAlert,
-            anchorU = 0.4496f, anchorV = 0.6771f,
-            side = CalloutSide.LEFT, labelYFraction = 0.86f
+        ModuleLiveBadge(
+            SmartBinModuleId.OBSTACLE_IR, "前方避障",
+            if (!connected) "J23 PB8" else if (obsAlert) "有障!" else "畅通",
+            if (obsAlert) DangerRed else Color(0xFFBD7955), obsAlert, GutterSide.LEFT
         ),
-
-        // RIGHT COLUMN
-        ModuleCalloutSpec(
-            id = SmartBinModuleId.STM32_MPU,
-            shortTitle = "STM32·MPU",
-            liveText = if (!connected) "F103+姿态" else "%.1f°/%.1f°".format(raw.rollDeg, raw.pitchDeg),
-            accent = if (tiltAlert || (connected && !st.mpuOnline)) DangerRed else Color(0xFF1E40AF),
-            isAlert = tiltAlert,
-            anchorU = 0.5682f, anchorV = 0.3950f,
-            side = CalloutSide.RIGHT, labelYFraction = 0.16f
+        ModuleLiveBadge(
+            SmartBinModuleId.STM32_MPU, "STM32·MPU",
+            if (!connected) "主控+姿态" else "%.1f°/%.1f°".format(raw.rollDeg, raw.pitchDeg),
+            if (tiltAlert) DangerRed else Color(0xFF1E40AF), tiltAlert, GutterSide.RIGHT
         ),
-        ModuleCalloutSpec(
-            id = SmartBinModuleId.HC05_BT,
-            shortTitle = "HC-05 蓝牙",
-            liveText = uiState.connectionState.label,
-            accent = if (connected) SuccessGreen else TextSecondary,
-            isAlert = false,
-            anchorU = 0.6387f, anchorV = 0.4255f,
-            side = CalloutSide.RIGHT, labelYFraction = 0.335f
+        ModuleLiveBadge(
+            SmartBinModuleId.HC05_BT, "HC-05蓝牙",
+            uiState.connectionState.label,
+            if (connected) SuccessGreen else TextSecondary, false, GutterSide.RIGHT
         ),
-        ModuleCalloutSpec(
-            id = SmartBinModuleId.TB6612_DRV,
-            shortTitle = "TB6612驱",
-            liveText = if (!connected) "M04 桥驱" else if (st.armed) "已解锁" else "STBY锁定",
-            accent = if (st.armed) WarningAmber else Color(0xFFBE123C),
-            isAlert = false,
-            anchorU = 0.5713f, anchorV = 0.4653f,
-            side = CalloutSide.RIGHT, labelYFraction = 0.51f
+        ModuleLiveBadge(
+            SmartBinModuleId.TB6612_DRV, "TB6612驱",
+            if (!connected) "M04驱动" else if (st.armed) "解锁" else "锁定",
+            if (st.armed) WarningAmber else Color(0xFFBE123C), false, GutterSide.RIGHT
         ),
-        ModuleCalloutSpec(
-            id = SmartBinModuleId.DRIVE_BATTERY,
-            shortTitle = "左右轮电机",
-            liveText = if (!connected) "J3/J4 电机" else "限速 ${cfg.pwmMax}%",
-            accent = Color(0xFF4F46E5),
-            isAlert = false,
-            anchorU = 0.7123f, anchorV = 0.5896f,
-            side = CalloutSide.RIGHT, labelYFraction = 0.685f
-        ),
-        ModuleCalloutSpec(
-            id = SmartBinModuleId.BUCK_TRACKER,
-            shortTitle = "降压·循迹",
-            liveText = if (!connected) "J2 + J22" else "探头 $linePattern",
-            accent = Color(0xFF059669),
-            isAlert = false,
-            anchorU = 0.5295f, anchorV = 0.6035f,
-            side = CalloutSide.RIGHT, labelYFraction = 0.86f
+        ModuleLiveBadge(
+            SmartBinModuleId.BUCK_TRACKER, "降压·循迹",
+            if (!connected) "5V+循迹" else "探头$linePattern",
+            Color(0xFF059669), false, GutterSide.RIGHT
         )
     )
 }
@@ -698,23 +862,17 @@ fun ModuleQuickControlSheet(
                 .padding(bottom = 28.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Column(modifier = Modifier.weight(1f)) {
-                    Text(
-                        text = module.fullTitle,
-                        style = MaterialTheme.typography.titleLarge,
-                        color = TextPrimary
-                    )
-                    Text(
-                        text = "硬件接口：${module.pinSpec}",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = TextSecondary
-                    )
-                }
+            Column {
+                Text(
+                    text = module.fullTitle,
+                    style = MaterialTheme.typography.titleLarge,
+                    color = TextPrimary
+                )
+                Text(
+                    text = "硬件接口：${module.pinSpec}",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = TextSecondary
+                )
             }
 
             when (module) {
@@ -751,7 +909,7 @@ fun ModuleQuickControlSheet(
                 SmartBinModuleId.ULTRASONIC -> {
                     InfoLine("当前桶内测距", if (st.rangeMm > 0) "${st.rangeMm} mm" else "--")
                     InfoLine("满桶判定状态", st.fullState.label, isDanger = st.fullState == FullState.YES)
-                    InfoLine("阈值设置", "判满 ≤ ${cfg.fullMm} mm · 解除 ≥ ${cfg.clearMm} mm（维护模式解除）")
+                    InfoLine("阈值设置", "判满 ≤ ${cfg.fullMm} mm · 解除 ≥ ${cfg.clearMm} mm")
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
                         OutlinedButton(
                             onClick = { onSwitchMode(OperatingMode.MAINTENANCE) },
@@ -766,7 +924,7 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.F3_BEAM -> {
-                    InfoLine("投递口对射状态 (PA12)", if (raw.beamBlocked) "光束被遮挡 (0)" else "通光畅通 (1)", isDanger = raw.beamBlocked)
+                    InfoLine("投递口对射 (PA12)", if (raw.beamBlocked) "光束被遮挡 (0)" else "通光畅通 (1)", isDanger = raw.beamBlocked)
                     InfoLine("功能说明", "投放模式下 30~2000 ms 有效遮挡计 +1 分；关盖中遮挡触发安全暂停。")
                     if (st.lidState == LidState.HELD) {
                         Button(
@@ -792,7 +950,7 @@ fun ModuleQuickControlSheet(
                     val on = cfg.lightOnNow || raw.lightOutputOn
                     InfoLine("白灯状态 (GPA5)", if (on) "点亮 ON" else "熄灭 OFF")
                     InfoLine("照明模式", cfg.lightMode.label)
-                    InfoLine("光敏 ADC 原始值", "${raw.lightRaw}（开灯阈值 ${cfg.lightOn} / 关灯 ${cfg.lightOff}）")
+                    InfoLine("光敏 ADC 原始值", "${raw.lightRaw}（开灯 ${cfg.lightOn} / 关灯 ${cfg.lightOff}）")
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
                         LightMode.entries.forEach { lm ->
                             val active = cfg.lightMode == lm
@@ -863,11 +1021,9 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.RFID_RC522 -> {
-                    InfoLine("RC522 状态", if (st.rfidOnline) "在线 (芯片版本 0x${raw.rfidVersion})" else "离线", isDanger = !st.rfidOnline)
+                    InfoLine("RC522 状态", if (st.rfidOnline) "在线 (0x${raw.rfidVersion})" else "离线", isDanger = !st.rfidOnline)
                     InfoLine("已同步用户数", "${uiState.users.size} / 64")
-                    uiState.lastCardEvent?.let { c ->
-                        InfoLine("最近刷卡 UID", c.uid)
-                    }
+                    uiState.lastCardEvent?.let { c -> InfoLine("最近刷卡 UID", c.uid) }
                     Button(
                         onClick = { onDismiss(); onNavigateToTab(2) },
                         colors = ButtonDefaults.buttonColors(containerColor = TealPrimary),
