@@ -19,12 +19,17 @@ bool nor_init(void) {
     if (!spi_transfer(true, cmd, r, 4))
         return false;
     dev.jedec = ((uint32_t)r[1] << 16) | ((uint32_t)r[2] << 8) |
-                r[3]; /* Explicit allowlist: Winbond W25Q16/32/64/128, 3.3 V JV/FV family. */
-    if (r[1] != 0xef || r[2] != 0x40 || r[3] < 0x15 || r[3] > 0x18)
+                r[3];
+    /* Explicit 3.3 V allowlist: Winbond W25Q16/32/64/128 JV/FV and
+       Boya BY25Q64ES (Rev. 1.5, table 8), observed JEDEC ID 68 40 17. */
+    bool winbond = r[1] == 0xef && r[2] == 0x40 && r[3] >= 0x15 && r[3] <= 0x18;
+    if (!winbond && dev.jedec != 0x684017u)
+        return false;
+    uint8_t s;
+    if (!status(&s) || (s & 1))
         return false;
     nor_capacity = 1u << r[3];
-    uint8_t s;
-    return status(&s) && !(s & 1);
+    return true;
 }
 bool nor_read(uint32_t a, void *p, uint16_t n) {
     if (n > 256 || !nor_capacity || a > nor_capacity || n > nor_capacity - a)

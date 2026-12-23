@@ -98,13 +98,14 @@ void settings_defaults(Settings *s) {
     s->light_on = LIGHT_DARK_HIGH ? 2700 : 2000;
     s->light_off = LIGHT_DARK_HIGH ? 2000 : 2700;
     s->adc_scale = 1000;
+    s->volume = 100;
 }
 bool settings_valid(const Settings *s) {
     return s->close_us >= 900 && s->close_us <= 2100 && s->open_us >= 900 && s->open_us <= 2100 &&
            s->full_mm >= 20 && s->full_mm < s->clear_mm && s->clear_mm <= 1000 && s->pwm_max >= 1 &&
            s->pwm_max <= 40 && s->adc_scale >= 800 && s->adc_scale <= 1200 && s->light_on <= 4095 &&
            s->light_off <= 4095 && s->light_on != s->light_off && s->calibrated <= 1 &&
-           s->mute <= 1 && s->roll_zero >= -1800 && s->roll_zero <= 1800 && s->pitch_zero >= -900 &&
+           s->mute <= 1 && s->volume <= 100 && s->roll_zero >= -1800 && s->roll_zero <= 1800 && s->pitch_zero >= -900 &&
            s->pitch_zero <= 900;
 }
 static void config_put(uint8_t *p, const Settings *s) {
@@ -120,6 +121,9 @@ static void config_put(uint8_t *p, const Settings *s) {
     put16(p + 18, (uint16_t)s->pitch_zero);
     p[20] = s->calibrated;
     p[21] = s->mute;
+    /* Previously unused bytes: tagged extension keeps existing ledgers readable. */
+    p[22] = s->volume;
+    p[23] = 0xa6;
 }
 static void config_get(Settings *s, const uint8_t *p) {
     s->close_us = get16(p);
@@ -134,6 +138,7 @@ static void config_get(Settings *s, const uint8_t *p) {
     s->pitch_zero = (int16_t)get16(p + 18);
     s->calibrated = p[20];
     s->mute = p[21];
+    s->volume = p[23] == 0xa6 ? p[22] : 100;
 }
 static void user_put(uint8_t *p, const User *u) {
     memset(p, 0, 32);
@@ -209,6 +214,16 @@ static void snapshot_prepare(void) {
     phase = P_SNAP_ERASE;
     store_state = STORE_BUSY;
 }
+static bool keeps_admin(const User *u, uint8_t role, uint8_t status) {
+    if (u->role != ROLE_ADMIN || u->status != USER_ACTIVE ||
+        (role == ROLE_ADMIN && status == USER_ACTIVE))
+        return true;
+    unsigned n = 0;
+    for (unsigned i = 0; i < USERS_MAX; i++)
+        if (users[i].id && users[i].role == ROLE_ADMIN && users[i].status == USER_ACTIVE && ++n > 1)
+            return true;
+    return false;
+}
 static bool apply(const uint8_t *r) {
     uint32_t seq = get32(r + 4);
     if (seq != last_seq + 1 || get32(r + 8) != seq)
@@ -262,6 +277,11 @@ static bool apply(const uint8_t *r) {
             return false;
         u->role = ROLE_ADMIN;
         u->status = USER_ACTIVE;
+    } else if (type == TX_ROLE) {
+        if (!u || r[51] > ROLE_ADMIN || get32(r + 20) != u->points ||
+            get32(r + 24) != u->count || !keeps_admin(u, r[51], u->status))
+            return false;
+        u->role = r[51];
     } else
         return false;
     last_seq = seq;
@@ -323,16 +343,11 @@ bool storage_begin(const Transaction *t) {
             t->role > 1 || t->status != USER_ACTIVE)
             return false;
     } else if (t->type == TX_STATUS) {
-        if (!u || t->status < 1 || t->status > 3)
+        if (!u || t->status < 1 || t->status > 3 || !keeps_admin(u, u->role, t->status))
             return false;
-        if (u->role == ROLE_ADMIN && u->status == USER_ACTIVE && t->status != USER_ACTIVE) {
-            unsigned n = 0;
-            for (unsigned i = 0; i < USERS_MAX; i++)
-                if (users[i].id && users[i].role == ROLE_ADMIN && users[i].status == USER_ACTIVE)
-                    n++;
-            if (n <= 1)
-                return false;
-        }
+    } else if (t->type == TX_ROLE) {
+        if (!u || t->role > ROLE_ADMIN || t->delta || !keeps_admin(u, t->role, u->status))
+            return false;
     } else if (t->type == TX_DEPOSIT || t->type == TX_REDEEM) {
         if (!u || u->status != USER_ACTIVE)
             return false;

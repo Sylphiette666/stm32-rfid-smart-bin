@@ -1,4 +1,5 @@
 #include "devices.h"
+#include "app.h"
 #include "platform.h"
 #include <string.h>
 #include <stdio.h>
@@ -106,7 +107,8 @@ static bool report_block(const char *label, const uint8_t *p) {
     for (unsigned i = 0; i < 16; i++)
         n += snprintf(s + n, sizeof(s) - (unsigned)n, "%02X", p[i]);
     snprintf(s + n, sizeof(s) - (unsigned)n, "\r\n");
-    return serial_send(0, s);
+    serial_notify(s);
+    return true;
 }
 void rfid_init(void) {
     state = R_IDLE;
@@ -123,8 +125,12 @@ static bool configure(void) {
     if (!rd(1, &c) || (c & 0x10) || !rd(0x37, &v) || v == 0 || v == 255)
         return false;
     dev.rfid_version = v;
-    return wr(0x2a, 0x8d) && wr(0x2b, 0x3e) && wr(0x2c, 0) && wr(0x2d, 30) && wr(0x15, 0x40) &&
-           wr(0x11, 0x3d) && wr(0x26, 0x70) && wr(0x14, 3);
+    if (!wr(0x2a, 0x8d) || !wr(0x2b, 0x3e) || !wr(0x2c, 0) || !wr(0x2d, 30) || !wr(0x15, 0x40) ||
+        !wr(0x11, 0x3d) || !wr(0x26, 0x70))
+        return false;
+    /* Preserve InvTx2RFOn (reset value 0x80) for the differential antenna.
+       MFRC522 Rev. 3.9, section 9.3.2.5, tables 61-62. */
+    return rd(0x14, &c) && wr(0x14, (uint8_t)(c | 0x03));
 }
 bool rfid_event(Uid *uid) {
     if (!event_ready)
@@ -140,7 +146,7 @@ bool rfid_card_test(bool write, const uint8_t data[16]) {
     test_write = write;
     if (write)
         memcpy(test_data, data, 16);
-    serial_send(0, "CARD_TEST: present dedicated Classic 1K card, block 4 only\r\n");
+    serial_notify("CARD_TEST: present dedicated Classic 1K card, block 4 only\r\n");
     return true;
 }
 void rfid_step(void) {
@@ -179,7 +185,7 @@ void rfid_step(void) {
         return;
     if (done < 0) {
         if (state >= R_AUTH) {
-            serial_send(0, "ERR CARD_TEST FAILED/UNKNOWN\r\n");
+            serial_notify("ERR CARD_TEST FAILED/UNKNOWN\r\n");
             request_test = false;
         }
         finish();
@@ -257,7 +263,7 @@ void rfid_step(void) {
         }
         if (request_test) {
             if ((rx[0] & 0x7f) != 8) {
-                serial_send(0, "ERR CLASSIC_1K_REQUIRED\r\n");
+                serial_notify("ERR CLASSIC_1K_REQUIRED\r\n");
                 request_test = false;
                 halt_card();
                 break;
@@ -285,7 +291,7 @@ void rfid_step(void) {
     case R_READ:
         if (rx_len != 18 || rx_bits || !valid_crc(rx, 18)) {
             request_test = false;
-            serial_send(0, "ERR CARD_READ\r\n");
+            serial_notify("ERR CARD_READ\r\n");
             halt_card();
             break;
         }
@@ -311,7 +317,7 @@ void rfid_step(void) {
     case R_WRITE_CMD:
         if (rx_len != 1 || rx_bits != 4 || (rx[0] & 15) != 10) {
             request_test = false;
-            serial_send(0, "ERR CARD_ACK\r\n");
+            serial_notify("ERR CARD_ACK\r\n");
             halt_card();
             break;
         }
@@ -325,7 +331,7 @@ void rfid_step(void) {
     case R_WRITE_DATA:
         if (rx_len != 1 || rx_bits != 4 || (rx[0] & 15) != 10) {
             request_test = false;
-            serial_send(0, "ERR CARD_WRITE_UNKNOWN\r\n");
+            serial_notify("ERR CARD_WRITE_UNKNOWN\r\n");
             halt_card();
             break;
         }
@@ -338,9 +344,9 @@ void rfid_step(void) {
             finish();
         break;
     case R_VERIFY:
-        serial_send(0, rx_len == 18 && !rx_bits && valid_crc(rx, 18) && !memcmp(rx, test_data, 16)
-                           ? "OK CARD_WRITE_VERIFY\r\n"
-                           : "ERR CARD_VERIFY\r\n");
+        serial_notify(rx_len == 18 && !rx_bits && valid_crc(rx, 18) && !memcmp(rx, test_data, 16)
+                          ? "OK CARD_WRITE_VERIFY\r\n"
+                          : "ERR CARD_VERIFY\r\n");
         if (rx_len >= 16)
             report_block("CARD_READBACK", rx);
         request_test = false;

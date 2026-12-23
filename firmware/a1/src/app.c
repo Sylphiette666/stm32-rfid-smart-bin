@@ -8,22 +8,30 @@
 App app;
 static volatile uint32_t heartbeat, beam_change, beam_duration, beam_event;
 static volatile bool beam_blocked;
-static uint32_t beam_seen, loop_at, control_at, command_at, stopped_at, lid_at, lid_clear_at,
-    tilt_at, low_at, obstacle_at, closed_at, line_lost_at, marker_at, marker_clear_at;
+static uint32_t beam_seen, idle_beam_seen, loop_at, control_at, command_at, stopped_at, lid_at,
+    lid_clear_at, tilt_at, low_at, obstacle_at, closed_at, line_lost_at, marker_at,
+    marker_clear_at, near_at;
 static bool tilt_pending, low_pending, obstacle_pending, closed_prev, marker_locked, line_lost,
-    marker_pending, marker_clear, boot_submitted, boot_complete;
+    marker_pending, marker_clear, boot_submitted, boot_complete, near_pending, near_notified,
+    idle_beam_was_blocked;
 static uint8_t motor_dir = 255;
 static uint32_t direction_at;
 static uint16_t ramp_l, ramp_r, servo_start, servo_target, session_user;
 static bool convenience_session, beam_ready, transaction_sent;
 static uint32_t session_at;
-static uint32_t announced_faults, fault_sound_at, warning_at;
+static uint32_t warning_at;
 static bool warning_pending, warning_sent, full_announced;
 static int abs_i(int v) { return v < 0 ? -v : v; }
 static bool level(uint16_t pins, unsigned bit, bool high) {
     return (((pins >> bit) & 1) != 0) == high;
 }
-static bool lid_closed(void) { return level(gpio_b(), 14, LID_CLOSED_HIGH); }
+static bool lid_closed(void) {
+#if LID_USE_SWITCH
+    return level(gpio_b(), 14, LID_CLOSED_HIGH);
+#else
+    return app.lid == LID_IDLE;
+#endif
+}
 void safety_tick_irq(void) {
     uint32_t now = millis();
     if (app.moving && elapsed(now, heartbeat, 10)) {
@@ -45,9 +53,9 @@ void safety_tick_irq(void) {
     }
 }
 void app_message(const char *s) {
-    serial_send(0, s);
-    serial_send(0, "\r\n");
-    display_text(6, s);
+    serial_notify(s);
+    serial_notify("\r\n");
+    app_notice(s);
 }
 void app_stop(uint32_t fault) {
     motor_off();
@@ -99,9 +107,11 @@ bool app_clear(void) {
     return true;
 }
 bool app_arm(void) {
-    if (!clock_ok || !dev.mcp || !dev.adc_valid || dev.vbat_mv < 7000 ||
-        (gpio_b() & (BIT(12) | BIT(13))) || irq_faults || app.faults || app.moving || app.left ||
-        app.right)
+    /* E-stop and STOP latch lock out wheel motion (can_move/motor_output),
+       while allowing lid operation to be armed when no hardware fault is active. */
+    uint32_t non_stop = (app.faults | irq_faults) & ~(F_ESTOP | F_STOP);
+    if (!clock_ok || !dev.mcp || !dev.adc_valid || dev.vbat_mv < 7000 || (gpio_b() & BIT(12)) ||
+        non_stop || app.moving || app.left || app.right)
         return false;
     app.armed = true;
     return true;
@@ -170,20 +180,16 @@ static void safety_step(uint32_t now) {
     }
     if (app.faults) {
         app_stop(0);
-        if (app.lid != LID_IDLE && app.lid != LID_HELD) {
+        if ((app.faults & ~(F_ESTOP | F_STOP)) && app.lid != LID_IDLE && app.lid != LID_HELD) {
             servo_output(0);
             app.lid = LID_HELD;
+            app.manual_open = false;
+            app.hold_reason = HOLD_FAULT;
             app_message("LID HELD: inspect, use CLOSE");
         }
     }
-    if (app.faults && (app.faults != announced_faults || elapsed(now, fault_sound_at, 5000))) {
-        announced_faults = app.faults;
-        fault_sound_at = now;
-        beep(3);
-        audio_queue(5, true);
-    }
-    if (!app.faults)
-        announced_faults = 0;
+    /* Idle faults remain visible and enforce every existing interlock.
+       Speech is emitted by user operations, not a repeating background alarm. */
     bool warning = dev.adc_valid && dev.vbat_mv <= 7000;
     if (warning && !warning_pending)
         warning_at = now;
@@ -193,11 +199,9 @@ static void safety_step(uint32_t now) {
     if (warning && !warning_sent && elapsed(now, warning_at, 3000)) {
         warning_sent = true;
         app_message("LOW BATTERY");
-        audio_queue(6, false);
     }
     if (dev.full && !full_announced) {
         app_message("BIN FULL");
-        audio_queue(4, false);
     }
     full_announced = dev.full;
 }
@@ -300,10 +304,11 @@ static void lid_begin(uint16_t target, uint8_t state) {
     lid_at = millis();
     app.lid = state;
 }
-bool app_open(uint16_t id, bool convenience) {
+static bool can_open_lid(uint16_t id, bool convenience) {
     bool maintenance = app.mode == MODE_MAINTENANCE && app_admin();
+    uint32_t lid_faults = (app.faults | irq_faults) & ~(F_ESTOP | F_STOP);
     if (!app.armed || !settings.calibrated || !boot_complete || app.moving || app.left ||
-        app.right || !elapsed(millis(), stopped_at, 500) || app.faults || irq_faults || !dev.mcp ||
+        app.right || !elapsed(millis(), stopped_at, 500) || lid_faults || !dev.mcp ||
         !dev.adc_valid || dev.vbat_mv < 7000 ||
         (!maintenance && (dev.full || dev.full_unknown || !dev.range_valid ||
                           elapsed(millis(), dev.range_at, 2000))) ||
@@ -315,32 +320,110 @@ bool app_open(uint16_t id, bool convenience) {
             !dev.rfid)
             return false;
     }
+    return true;
+}
+void app_cancel_deposit_arm(void) {
+    app.deposit_armed = false;
+    app.deposit_armed_user = 0;
+}
+bool app_arm_deposit(uint16_t id) {
+    if (app.mode != MODE_DEPOSIT || !can_open_lid(id, false))
+        return false;
+    app.deposit_armed = true;
+    app.deposit_armed_user = id;
+    app.deposit_armed_at = millis();
+    near_notified = false;
+    return true;
+}
+bool app_open(uint16_t id, bool convenience) {
+    if (!can_open_lid(id, convenience))
+        return false;
+    app.deposit_armed = false;
+    app.deposit_armed_user = 0;
     session_user = id;
     convenience_session = convenience;
     transaction_sent = false;
     beam_ready = false;
     beam_seen = beam_event;
+    app.session_user = id;
+    app.convenience = convenience;
+    app.manual_open = false;
+    app.deposit_ok = false;
+    app.deposit_timeout = false;
+    app.hold_reason = HOLD_NONE;
+    app.lid_closed_event = false;
+    app.beam_pulse_valid = false;
     lid_clear_at = millis();
     lid_begin(settings.open_us, LID_OPENING);
     audio_queue(2, false);
     return true;
 }
+bool app_manual_open(void) {
+    uint32_t lid_faults = (app.faults | irq_faults) & ~(F_ESTOP | F_STOP);
+    if (!app.armed || !settings.calibrated || !boot_complete || app.moving || app.left ||
+        app.right || !elapsed(millis(), stopped_at, 500) || lid_faults || !dev.mcp ||
+        !dev.adc_valid || dev.vbat_mv < 7000 || store_state != STORE_READY ||
+        app.lid != LID_IDLE || !lid_closed())
+        return false;
+    app.deposit_armed = false;
+    app.deposit_armed_user = 0;
+    session_user = 0;
+    convenience_session = true;
+    transaction_sent = false;
+    beam_ready = false;
+    beam_seen = beam_event;
+    app.session_user = 0;
+    app.convenience = true;
+    app.manual_open = true;
+    app.deposit_ok = false;
+    app.deposit_timeout = false;
+    app.hold_reason = HOLD_NONE;
+    app.lid_closed_event = false;
+    app.beam_pulse_valid = false;
+    lid_clear_at = millis();
+    lid_begin(settings.open_us, LID_OPENING);
+    beep(1);
+    return true;
+}
 static void lid_step(uint32_t now) {
     switch (app.lid) {
     case LID_IDLE: {
-        static uint32_t near_at;
-        static bool near_pending;
+        if (app.deposit_armed &&
+            (app.mode != MODE_DEPOSIT || !can_open_lid(app.deposit_armed_user, false) ||
+             (int32_t)(now - app.deposit_armed_at) >= 15000)) {
+            app_cancel_deposit_arm();
+        }
         bool near = level(dev.mcp_b, 3, NEAR_ACTIVE_HIGH);
-        if (near && !near_pending)
+        if (near && !near_pending) {
             near_at = now;
+            near_notified = false;
+        }
         near_pending = near;
-        if (app.mode == MODE_CONVENIENCE && near && elapsed(now, near_at, 300))
-            app_open(0, true);
+        if (near && elapsed(now, near_at, 300)) {
+            if (app.mode == MODE_DEPOSIT && app.deposit_armed) {
+                if (!app_open(app.deposit_armed_user, false) && !near_notified) {
+                    near_notified = true;
+                    app.near_event = true;
+                    app.near_rejected = true;
+                }
+            } else if (app.mode == MODE_CONVENIENCE) {
+                if (!app_open(0, true) && !near_notified) {
+                    near_notified = true;
+                    app.near_event = true;
+                    app.near_rejected = true;
+                }
+            } else if (!near_notified) {
+                near_notified = true;
+                app.near_event = true;
+                app.near_rejected = false;
+            }
+        }
         break;
     }
     case LID_OPENING:
     case LID_CLOSING: {
-        uint32_t dt = now - lid_at;
+        int32_t raw_dt = (int32_t)(now - lid_at);
+        uint32_t dt = raw_dt < 0 ? 0u : (uint32_t)raw_dt;
         if (dt > 1200)
             dt = 1200;
         app.servo = (uint16_t)((int32_t)servo_start +
@@ -349,29 +432,46 @@ static void lid_step(uint32_t now) {
         if (app.lid == LID_OPENING && dt == 1200) {
             app.lid = LID_WAIT;
             session_at = now;
+            app.session_at = now;
             lid_clear_at = now;
             beam_seen = beam_event;
         } else if (app.lid == LID_CLOSING) {
             if (beam_blocked) {
                 servo_output(0);
                 app.lid = LID_HELD;
+                app.manual_open = false;
+                app.hold_reason = HOLD_BEAM;
                 app_message("BEAM BLOCKED / LID HELD");
-            } else if (dt == 1200 && lid_closed() && elapsed(now, closed_at, 100)) {
+            } else if (dt == 1200 &&
+                       (!LID_USE_SWITCH || (lid_closed() && elapsed(now, closed_at, 100)))) {
                 app.lid = LID_IDLE;
+                app.manual_open = false;
+                app.hold_reason = HOLD_NONE;
+                app.lid_closed_event = true;
+                app.lid_closed_event_at = now;
                 servo_output(0);
                 stopped_at = now;
             } else if (elapsed(now, lid_at, 2200)) {
                 app.faults |= F_LID;
                 servo_output(0);
                 app.lid = LID_HELD;
+                app.manual_open = false;
+                app.hold_reason = HOLD_FAULT;
             }
         }
         break;
     }
     case LID_WAIT:
-        if (app.mode == MODE_MAINTENANCE)
+        if (app.mode == MODE_MAINTENANCE || app.manual_open)
             break;
         if (convenience_session) {
+            if (beam_event != beam_seen) {
+                beam_seen = beam_event;
+                if (beam_duration >= 30 && beam_duration <= 2000) {
+                    app.beam_pulse_valid = true;
+                    app.beam_pulse_at = now;
+                }
+            }
             if (level(dev.mcp_b, 3, NEAR_ACTIVE_HIGH) || beam_blocked)
                 lid_clear_at = now;
             else if (elapsed(now, lid_clear_at, 2000)) {
@@ -391,14 +491,18 @@ static void lid_step(uint32_t now) {
             uint32_t duration = beam_duration;
             if (duration >= 30 && duration <= 2000) {
                 app.lid = LID_BLOCK;
+                app.beam_pulse_valid = true;
+                app.beam_pulse_at = now;
                 lid_clear_at = now;
             }
         }
         if (beam_blocked && elapsed(now, beam_change, 2000)) {
             app.lid = LID_HELD;
+            app.hold_reason = HOLD_BEAM;
             app_message("BLOCKED: CLEAR THEN CLOSE");
         } else if (elapsed(now, session_at, 10000) && !beam_blocked) {
             app.lid = LID_DELAY;
+            app.deposit_timeout = true;
             lid_at = now;
             app_message("NO DEPOSIT");
         }
@@ -418,6 +522,7 @@ static void lid_step(uint32_t now) {
                 app.lid = LID_COMMIT;
             } else {
                 app.lid = LID_HELD;
+                app.hold_reason = HOLD_STORAGE;
                 app_message("ERR STORAGE / NO CREDIT");
             }
         }
@@ -425,7 +530,7 @@ static void lid_step(uint32_t now) {
     case LID_COMMIT:
         break;
     case LID_DELAY:
-        if (beam_blocked)
+        if (beam_blocked || level(dev.mcp_b, 3, NEAR_ACTIVE_HIGH))
             lid_at = now;
         else if (elapsed(now, lid_at, 2000))
             lid_begin(settings.close_us, LID_CLOSING);
@@ -438,16 +543,22 @@ static void lid_step(uint32_t now) {
 }
 void app_init(void) {
     memset(&app, 0, sizeof(app));
+    app_ui_init();
     app.mode = MODE_DEPOSIT;
     app.servo = 0;
     heartbeat = millis();
     loop_at = millis();
     beam_change = millis();
     beam_blocked = level(gpio_a(), 12, BEAM_ACTIVE_HIGH);
+    idle_beam_seen = beam_event;
+    idle_beam_was_blocked = beam_blocked;
+    near_pending = near_notified = false;
+    closed_prev = lid_closed();
+    closed_at = millis() - 1000u;
     stopped_at = millis();
     motor_off();
     servo_output(0);
-    app_message("BOOT A1 " FW_VERSION " / DISARMED");
+    app_message(BOOT_PREFIX FW_VERSION " / DISARMED");
     char s[80];
     snprintf(s, sizeof(s), "RESET_FLAGS %08lX CLOCK %s\r\n", (unsigned long)reset_cause,
              clock_ok ? "72MHz" : "FAIL");
@@ -480,11 +591,15 @@ void app_step(void) {
             if (ok) {
                 beep(2);
                 audio_queue(3, false);
+                app.deposit_ok = true;
+                app.beam_pulse_valid = true;
+                app.beam_pulse_at = now;
                 app_message("DEPOSIT +1 COMMITTED");
                 app.lid = LID_DELAY;
                 lid_at = now;
             } else {
                 app.lid = LID_HELD;
+                app.hold_reason = HOLD_STORAGE;
                 app_message("ERR DEPOSIT STORAGE");
             }
         } else
@@ -500,7 +615,23 @@ void app_step(void) {
     Uid uid;
     if (rfid_event(&uid))
         app_card(&uid);
-    lid_step(now);
+    lid_step(millis());
+    app.beam_active = beam_blocked;
+    if (app.lid == LID_IDLE) {
+        if (beam_event != idle_beam_seen) {
+            idle_beam_seen = beam_event;
+            if (beam_duration >= 30 && beam_duration <= 2000) {
+                app.beam_pulse_valid = true;
+                app.beam_pulse_at = now;
+            }
+        } else if (beam_blocked && !idle_beam_was_blocked) {
+            app.beam_pulse_valid = true;
+            app.beam_pulse_at = now;
+        }
+    } else {
+        idle_beam_seen = beam_event;
+    }
+    idle_beam_was_blocked = beam_blocked;
     app_ui_step();
     char line[128];
     for (unsigned port = 0; port < 2; port++)
@@ -521,23 +652,25 @@ bool app_line_start(unsigned target) {
     return true;
 }
 bool app_close(void) {
-    if (app.moving || beam_blocked || !app.armed || !settings.calibrated || irq_faults ||
+    uint32_t other_faults = (app.faults | irq_faults) & ~(F_LID | F_ESTOP | F_STOP);
+    if (app.moving || beam_blocked || !app.armed || !settings.calibrated || other_faults ||
         !dev.mcp || !dev.adc_valid || dev.vbat_mv < 7000)
         return false;
-    if (app.faults & ~F_LID)
-        return false;
     app.faults &= ~F_LID;
+    app.manual_open = false;
+    app.hold_reason = HOLD_NONE;
     lid_begin(settings.close_us, LID_CLOSING);
     return true;
 }
 bool app_servo_test(unsigned pulse) {
-    if (!app.armed || app.moving || app.left || app.right || irq_faults || !dev.mcp ||
-        !dev.adc_valid || dev.vbat_mv < 7000 || pulse < 900 || pulse > 2100)
+    if (!app.armed || app.moving || app.left || app.right || (irq_faults & ~F_ESTOP) ||
+        !dev.mcp || !dev.adc_valid || dev.vbat_mv < 7000 || pulse < 900 || pulse > 2100)
         return false;
     if ((!app.servo && pulse != 1500) || (app.servo && abs_i((int)pulse - app.servo) > 20))
         return false;
     app.servo = (uint16_t)pulse;
     servo_output(app.servo);
     app.lid = LID_HELD;
+    app.hold_reason = HOLD_SERVO;
     return true;
 }

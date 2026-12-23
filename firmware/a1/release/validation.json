@@ -1,56 +1,62 @@
 {
-  "flash_image_bytes": 29328,
+  "flash_image_bytes": 33976,
   "flash_limit_bytes": 65536,
   "ram_limit_bytes": 20480,
   "stack_reserved_bytes": 4096,
   "hardware_tested": false,
   "files": {
-    "SmartBin_A1.axf": "6f21ecdc24b119cb64c9c2b16d5c6c44c8d61910473db14dd141fd4631c57d27",
-    "SmartBin_A1.bin": "3ccb173e4a1fccf2311a58a16884d1d8ec46656cbef5bf303d26d61bde162b27",
-    "SmartBin_A1.hex": "46f2af327810e4eca6fb5178c5e2b831f59128fcbed571f4872315f1a3a5e062"
+    "SmartBin_A1.axf": "becafe6696ee67a3825b4ebfe56091fd4c96e787512ba89e69fe5076eff99e8e",
+    "SmartBin_A1.bin": "6b2e3946984107e836549e43badf2ce753d77d75468eaa0aee207989250f6eff",
+    "SmartBin_A1.hex": "21f504351c249402101ecff43118a91d0f4419cd7a2c5a70694826bd08b6e194"
   },
-  "ram_bytes_including_reserved_stack": 15616,
-  "verified_at": "2026-10-13T18:29:02.659090+08:00",
+  "ram_bytes_including_reserved_stack": 15952,
+  "verified_at": "2026-11-01T22:55:17.336638+08:00",
   "keil_rebuild": {
     "errors": 0,
     "warnings": 0,
-    "log": "*** Using Compiler 'V6.24', folder: 'D:\\Keil5\\ARM\\ARMCLANG\\Bin'\nRebuild target 'SmartBin_A1'\nassembling startup.s...\ncompiling nor.c...\ncompiling main.c...\ncompiling rfid.c...\ncompiling storage.c...\ncompiling app.c...\ncompiling devices.c...\ncompiling platform.c...\ncompiling console.c...\nlinking...\nProgram Size: Code=27136 RO-data=2172 RW-data=12 ZI-data=15604  \nFromELF: creating hex file...\n\"..\\build\\keil\\SmartBin_A1.axf\" - 0 Error(s), 0 Warning(s).\nBuild Time Elapsed:  00:00:01\n"
+    "log": "*** Using Compiler 'V6.24', folder: 'D:\\Keil5\\ARM\\ARMCLANG\\Bin'\nRebuild target 'SmartBin_A1'\nassembling startup.s...\ncompiling main.c...\ncompiling nor.c...\ncompiling rfid.c...\ncompiling storage.c...\ncompiling platform.c...\ncompiling app.c...\ncompiling devices.c...\ncompiling console.c...\nlinking...\nProgram Size: Code=31144 RO-data=2816 RW-data=16 ZI-data=15936  \nFromELF: creating hex file...\n\"..\\build\\keil\\SmartBin_A1.axf\" - 0 Error(s), 0 Warning(s).\nBuild Time Elapsed:  00:00:02\n"
   },
   "host_tests": [
     {
       "test": "storage",
       "passed": true,
-      "output": "storage_test.c\r\nstorage.c\r\n正在生成代码...\r\nPASS storage: CRC, 4/7/10-byte UID, last-admin guard, 501 power cuts, >1008 transactions, rollover, config, capacity, lost-card, corrupt-media\r\n"
+      "output": "storage_test.c\r\nstorage.c\r\n正在生成代码...\r\nPASS volume storage: legacy snapshot/log fixtures, tagged persistence, endpoints, invalid value rejection and 64 power cuts preserve all users/calibration\r\nPASS storage: CRC, 4/7/10-byte UID, last-admin guard, 760 power cuts, >1008 transactions, rollover, config, capacity, lost-card, role replay/power cuts/data preservation, corrupt-media\r\n"
     },
     {
       "test": "app",
       "passed": true,
-      "output": "app_test.c\r\nstorage.c\r\napp.c\r\nconsole.c\r\n正在生成代码...\r\nPASS app: boot-disarmed, UART permissions, malformed commands, 300ms timeout, STOP latch, estop interlock, stale MCP, direction failure, one-credit session, obstruction hold/close, confirmed admin transaction\r\n"
+      "output": "app_test.c\r\nstorage.c\r\napp.c\r\nconsole.c\r\n正在生成代码...\r\nPASS app: boot-disarmed, UART permissions, malformed commands, 300ms timeout, STOP latch, estop interlock, stale MCP, direction failure, one-credit session, obstruction hold/close, confirmed admin transaction, role authorization/confirmation/last-admin guard\r\nPASS buttons: configured polarity, boot-held/stale-input setup lockout, release qualification, single-key rejection, 3-second combo and one-shot initialization\r\nOLED card preview:\r\nUSER 2\r\nPOINTS 999999\r\nCOUNT 4294967295\r\nSTATE ACTIVE\r\n\r\n\r\n\r\n\r\nPASS OLED UI: startup after late OLED readiness, full-screen card details/max counters, menu timeout, persistent registration/confirmation, commit/cancel timeout, 21-column wrapping and automatic live dashboard return\r\nPASS volume UI: physical encoder 0..100 limits, preview/no writes, save without admin, saved-level prompt, red cancel, timeout restore, silent zero and reboot persistence\r\nPASS operation audio: idle fault/full/battery remain silent; deposit attempts report full/low/fault once; query/BACK do not speak alarms and stopping interlocks remain active\r\n"
     },
     {
       "test": "rfid",
       "passed": true,
-      "output": "rfid_test.c\r\nrfid.c\r\n正在生成代码...\r\nPASS RFID: 4/7/10-byte cascade, CRC, 10-second presence dedup, WUPA/HALT, block-4 authentication/write/readback, no business event during card test\r\n"
+      "output": "rfid_test.c\r\nrfid.c\r\n正在生成代码...\r\nPASS RFID: antenna polarity preserved, 4/7/10-byte cascade, CRC, 10-second presence dedup, WUPA/HALT, block-4 authentication/write/readback, no business event during card test\r\n"
     },
     {
       "test": "sensors",
       "passed": true,
-      "output": "sensors_test.c\r\ndevices.c\r\n正在生成代码...\r\nPASS sensors: MCP output preservation/reset detection, DHT checksum/edge timing/16-bit wrap/abort, ultrasonic median/hysteresis/maintenance clear/no-echo unknown\r\n"
+      "output": "sensors_test.c\r\ndevices.c\r\n正在生成代码...\r\nPASS sensors: MCP output preservation/reset detection, DHT checksum/edge timing/16-bit wrap/abort, ultrasonic median/hysteresis/maintenance clear/no-echo unknown\r\nPASS sensors startup: delayed OLED/MPU power recovers without MCU reset; rate-limited retries, failed frame restarts at page zero, MCP outputs preserved\r\nPASS large splash: SMART/BIN and Chinese owner/student ID have full-panel page/data output, line gap/margins preserved, dashboard clears oversized glyphs\r\nPASS large card: full-width identity/points/count and status, max-counter final digit visible, admin/unknown screens, dashboard clears large glyphs\r\nPASS full-screen panels: 1/2/3/4-line scaling, dense pagination/wrap, single-page controls, negative/decimal/percent glyphs, complete 21-column final digit\r\nPASS audio volume: delayed startup, volume before playback, 0..100 to 0..30 mapping, preview cancellation, persisted setting changes and silent zero\r\nPASS continuous range: open/moving live distance, 100ms cadence, closed fresh-sample full interlock, maintenance clear, missing echo unknown\r\n"
+    },
+    {
+      "test": "nor",
+      "passed": true,
+      "output": "nor_test.c\r\nnor.c\r\n正在生成代码...\r\nPASS NOR: Winbond and exact Boya 684017 allowlist, failed-init lockout, capacity/page/sector bounds, write enable, program/readback, sector erase, BUSY and timeout\r\n"
     }
   ],
   "source_sha256": {
-    "src/app.c": "c597871de525368a4362ced1a3845950bbc3d0fb9a15d5ca7456eeed2c02f020",
-    "src/console.c": "502d95c030e145d1b27e3fb1770f7ccaaeb690a1ddfc2f867292eefaa0d5b205",
-    "src/devices.c": "2585ad37998a64fb42e0e28f123dd592cd268f3d4e1bb90fee133b56759e71f9",
+    "src/app.c": "a72e6e3b6b88b1e9ae38734f53f079e4153bcd2d6eea12676b2a22d3731b12fd",
+    "src/console.c": "8d5b1ca42d714547e1a9a11b5449fb99e14c85afbc72604454749671da6bdd7c",
+    "src/devices.c": "4b65a194cc0aa18314771be614e9553eb926f73d91e8d2579485281eb1ec9200",
     "src/main.c": "bb2c2aa5d4ddeddca7b04ebfa746fccf927b8d8a6df2674eeb82e49737d05e1c",
-    "src/nor.c": "6e307590daee96f0a49fd43746f4cfeb7f91cce215f2f89ed373aa35a08b195d",
-    "src/platform.c": "047bedf5779f52c6ad63d5aa94dbd05570822f672ac670ccdc3c689c88c43961",
-    "src/rfid.c": "7e305aa33d64d79a4ed4444f45b3d3efbcebe4e8cae838cc775ed3e5f044e1f2",
+    "src/nor.c": "f6b2d83c1aab9a51c373638c5690ff1d72c3440357189469de7092c387a58fc2",
+    "src/platform.c": "75cea582b25dc88a4ae0e6a69b58b7700fd930c6b38a0ee71b783542433f288b",
+    "src/rfid.c": "ba5fb9fcda572b52188300124c8fe3c991631386fe0a3bb5a3d70a9f5667bb33",
     "src/startup.s": "18c5920e208c55b11b7a502069f5888d0b1f4e54d8d4c07a7e1539c4aacb94ff",
-    "src/storage.c": "f6d0f6cb3588fe871ef50436e498d9f30828a95e090472ad9e78787c295041de",
-    "include/app.h": "09ff5afc60f78194a8013fb256f6f7ba7f6081424fea58965fdbd6c3c40941db",
-    "include/config.h": "d37bdf9af1cdb7195bb02daef50b8cdd901f0cb10a17106e879b2589785d9b3d",
-    "include/devices.h": "4088cda2386b83dbb1f4a8b62a2584d9a8bff48e38d07bf1b1f8ff25b92de257",
+    "src/storage.c": "1c93c03ca9189c50dc89a9eaccf3469382978b671d9a5401aa49bafd728aa660",
+    "include/app.h": "ce940f44f407130603e0e712767741676b785b94c20e208f40e1503893ab97e3",
+    "include/boot_name_glyphs.h": "34c24578a1af2cb36176c8621c6ba23d5d9cec613ae2f1772ab6161e2886cb9c",
+    "include/config.h": "96727933aae402ab768fabd03fbe41a11124189973662d29f6e5ff35a83c1a9a",
+    "include/devices.h": "4b7acad26639d9fa3e7ec352996f3ab8fcb976fd22af97357bca66151f6ff50a",
     "include/platform.h": "05dcd81d8f7c5f39c537e3c6047cf53b0582d65a30bc80443ed6a3adef443ade",
     "include/storage.h": "77c626ff6e90944094a502b75b72cd911864b11b1fd154f239ed29fc15e6aa26",
     "vendor/CMSIS5_Core/cmsis_armclang.h": "d5da2b48204f0d0cf1ff38ffccb527e5706cd0a091ff0a331eb41d6596c33fe5",
@@ -64,17 +70,18 @@
     "tools/build.py": "334ae11b4ad29e723b2913ee0bce33bf43d42dd4fd2ab76ad052114fb1222b07",
     "tools/build_keil.py": "7beb14de535cac58e5fa899dfd46c5ca69b354497a5f32900dce33caaae971de",
     "tools/make_project.py": "fb9ea470630a43688bd4acf6b4438aa7e410f4a6592a1ba57ac696abb0556cd9",
-    "tools/package.py": "ca6f16ab0554084fc5258a453cef99364b322768ffc9a576a05e48e627ed9ea3",
-    "tools/test.py": "5b401ec67f10000ced803fb01ebe3a35f5c8f37fadd5a5dd5697346f2aa28e65",
-    "tests/app_test.c": "c11ad7d94e27a557886a2f1ced1112a072d826959af13a2aee436094aaca4a3e",
-    "tests/rfid_test.c": "6df188e7aa35eabf034f70807194fec1c8e99eff86e69cab2a12878cf0ecefa0",
-    "tests/sensors_test.c": "2d58544ccf78cef236beb0b0609b1a324424b9d76c9236eaa1785ca27954b0e3",
-    "tests/storage_test.c": "356fb679168752f9e746503f9b9f0d0dfd6568d9621d8a59b0dad83c6e3ebb93"
+    "tools/package.py": "3e8b9082e6c722c745cf465a6c48f905c9292901e8833c869f85f5a100471251",
+    "tools/test.py": "e343d5dbbead7960059a602ad68de9656f4da675d8739bf745e541a2ffd176ad",
+    "tests/app_test.c": "7bb3ab35154af775c6fd4f0203c7f3b186a3c44989dc556effbfc9f3affe18eb",
+    "tests/nor_test.c": "e737ed62a4001791fdd3394306839923139157014fd45dccde91d97f6f8921d0",
+    "tests/rfid_test.c": "b3f089e5cebd0bb4b8357b177b85153b14e70982861822d6231c115d0290502f",
+    "tests/sensors_test.c": "4bbda2cd892cce29a8d07aef58b45b5c52d6de353f3a2d10feedc7a6b53ce5e3",
+    "tests/storage_test.c": "5b5863cdafa430e459d285e13aa4d9b22ff1fbd0559cac6686ee8426e5a3f478"
   },
   "source_hash_normalization": "CRLF to LF; UTF-8 bytes otherwise unchanged",
   "limitations": [
-    "No target hardware attached or flashed",
-    "Physical calibration and acceptance remain pending",
+    "This packaging script does not access hardware; consult separate bench-validation records",
+    "Physical calibration and full-system acceptance remain pending",
     "Command-line legacy assembler reports a deprecation warning; uVision build reports 0 warnings"
   ]
 }

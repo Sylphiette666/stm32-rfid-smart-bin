@@ -1,0 +1,51 @@
+{
+  "compiler": "arm-none-eabi-gcc (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623",
+  "flash_image_bytes": 39120,
+  "flash_limit_bytes": 65536,
+  "ram_static_bytes": 11968,
+  "stack_reserved_bytes": 4096,
+  "ram_limit_bytes": 20480,
+  "hardware_tested": false,
+  "vector_entries_checked": 59,
+  "vector_order_matches_keil": true,
+  "files": {
+    "SmartBin_A1.bin": "fcaaeb1014566986c24590faec2a20ca97dc34f3fc57c98296437600f133d4fa",
+    "SmartBin_A1.elf": "5549d7a1e16b5b7ac6dd3228ecdcef5f8cfbe3c43c7698b5a93ce7d0b0f9ea2b",
+    "SmartBin_A1.hex": "ddb9636464895510cb84e9fbbe64e726b5060e1c6c039b068ea95c3a7fbf8d01"
+  },
+  "date": "2026-11-12",
+  "cubeide_project": "SmartBin_A1_Mac/GCC",
+  "cubeide_clean_build": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "host_scenarios_passed": 15,
+  "gdb_elf_symbols_checked": true,
+  "stlink_server_native_version": "7.14.0",
+  "cmsis_gcc_source": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_gcc.h",
+  "cmsis_gcc_sha256": "43bfd1fe69fbbc2ca70aaf7d43cc3e20f16e0c7f66e1bdef9b51af6dc14b2617",
+  "core_board_bench": {
+    "date": "2026-11-12",
+    "swd_khz": 125,
+    "device_id": "0x410",
+    "flash_kib": 64,
+    "backup_bytes": 65536,
+    "backup_two_reads_match": true,
+    "program_verified": true,
+    "main_breakpoint_hit": true,
+    "app_step_breakpoint_hit": true,
+    "system_core_clock_hz": 72000000,
+    "clock_ok": true,
+    "runtime_tick_observed": 25230,
+    "peripherals_recognized": {
+      "oled": false,
+      "rfid": false,
+      "nor": false,
+      "mcp": false,
+      "mpu": false
+    },
+    "storage_state": "STORE_OFFLINE",
+    "full_system_tested": false,
+    "firmware_bin_sha256": "fcaaeb1014566986c24590faec2a20ca97dc34f3fc57c98296437600f133d4fa"
+  }
+}

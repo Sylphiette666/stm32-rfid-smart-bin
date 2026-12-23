@@ -18,6 +18,7 @@ bool serial_send(uint8_t p, const char *s) {
     strcat(serial_log, s);
     return true;
 }
+void serial_notify(const char *s) { serial_send(0, s); }
 static uint16_t crc(const uint8_t *p, unsigned n) {
     uint16_t c = 0x6363;
     while (n--) {
@@ -39,7 +40,9 @@ static void transceive(void) {
     regfile[6] = 0;
     regfile[12] = 0;
     regfile[4] = 0x30;
-    if (!card_present) {
+    /* The module's differential antenna needs TX2 inverted as at reset.
+       Register access still works when the RF field is misconfigured. */
+    if (!card_present || (regfile[0x14] & 0x83) != 0x83) {
         regfile[4] = 1;
         return;
     }
@@ -121,8 +124,10 @@ bool spi_transfer(bool flash, const uint8_t *tx, uint8_t *rx, uint16_t n) {
             out[out_n++] = v;
         } else {
             regfile[r] = v;
-            if (r == 1 && v == 0x0f)
+            if (r == 1 && v == 0x0f) {
                 regfile[1] = 0;
+                regfile[0x14] = 0x80; /* MFRC522 Rev. 3.9, table 61. */
+            }
             if (r == 1 && v == 0x0e) {
                 assert(out_n == 12 && out[0] == 0x60 && out[1] == 4);
                 assert(!memcmp(out + 8, uid + uid_len - 4, 4));
@@ -160,6 +165,7 @@ int main(void) {
         rfid_init();
         Uid last;
         assert(run(1000, &last) == 1);
+        assert(regfile[0x14] == 0x83);
         assert(last.len == len && !memcmp(last.b, uid, len));
         assert(run(10000, 0) == 0);
         assert(halts > 0);
@@ -178,7 +184,7 @@ int main(void) {
     assert(rfid_card_test(false, 0));
     run(1000, 0);
     assert(writes == 1);
-    puts("PASS RFID: 4/7/10-byte cascade, CRC, 10-second presence dedup, WUPA/HALT, block-4 "
+    puts("PASS RFID: antenna polarity preserved, 4/7/10-byte cascade, CRC, 10-second presence dedup, WUPA/HALT, block-4 "
          "authentication/write/readback, no business event during card test");
     return 0;
 }

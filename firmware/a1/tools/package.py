@@ -13,7 +13,7 @@ p.add_argument('--archive',type=Path,required=True)
 a=p.parse_args()
 build=ROOT/'build'
 tests=json.loads((build/'host/results.json').read_text(encoding='utf-8'))
-assert len(tests)==4 and all(t['passed'] for t in tests)
+assert {t['test'] for t in tests}=={'storage','app','rfid','sensors','nor'} and all(t['passed'] for t in tests)
 keil_log=(build/'keil/rebuild.log').read_text(encoding='utf-8',errors='replace')
 assert '0 Error(s), 0 Warning(s)' in keil_log
 result=json.loads((build/'build_results.json').read_text(encoding='utf-8'))
@@ -35,7 +35,8 @@ validation={**result,'ram_bytes_including_reserved_stack':ram,
             'verified_at':datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(),
             'keil_rebuild':{'errors':0,'warnings':0,'log':keil_log},
             'host_tests':tests,'source_sha256':sources,'source_hash_normalization':'CRLF to LF; UTF-8 bytes otherwise unchanged',
-            'limitations':['No target hardware attached or flashed','Physical calibration and acceptance remain pending',
+            'limitations':['This packaging script does not access hardware; consult separate bench-validation records',
+                           'Physical calibration and full-system acceptance remain pending',
                            'Command-line legacy assembler reports a deprecation warning; uVision build reports 0 warnings']}
 (release/'validation.json').write_text(json.dumps(validation,ensure_ascii=False,indent=2),encoding='utf-8')
 (release/'SHA256SUMS.txt').write_text(''.join(sha+'  '+name+'\n' for name,sha in result['files'].items()),encoding='ascii')
@@ -49,6 +50,6 @@ with zipfile.ZipFile(a.archive,'w',compression=zipfile.ZIP_DEFLATED) as z:
     for name in ('stm32f10x.h','system_stm32f10x.h'):
         f=ROOT.parent/'legacy/SmartBin_F103/CMSIS/Device'/name
         z.write(f,'SmartBin_A1/firmware/legacy/SmartBin_F103/CMSIS/Device/'+name)
-    z.writestr('SmartBin_A1/00_README.txt','打开 firmware/a1/README.md 阅读说明。\nKeil工程：firmware/a1/MDK/SmartBin_A1.uvprojx\n烧录文件：firmware/a1/release/SmartBin_A1.hex\n首次调试：firmware/a1/LAB_CHECKLIST.md\n已完成代码编译和模拟测试，未进行实物烧录或验收。\n')
+    z.writestr('SmartBin_A1/00_README.txt','打开 firmware/a1/README.md 阅读说明。\nKeil工程：firmware/a1/MDK/SmartBin_A1.uvprojx\n烧录文件：firmware/a1/release/SmartBin_A1.hex\n首次调试：firmware/a1/LAB_CHECKLIST.md\n本打包脚本仅检查编译和主机测试；实物调试结果以单独记录为准，整机验收仍待完成。\n')
 print(json.dumps({'archive':str(a.archive),'bytes':a.archive.stat().st_size,
                   'flash':result['flash_image_bytes'],'ram_including_stack':ram},ensure_ascii=True))

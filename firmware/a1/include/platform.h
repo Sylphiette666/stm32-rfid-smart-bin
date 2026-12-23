@@ -13,7 +13,9 @@ uint16_t gpio_b(void);
 void motor_off(void);
 bool motor_output(uint16_t left, uint16_t right);
 void servo_output(uint16_t pulse);
+#if !BUZZER_USE_SPEAKER
 void buzzer_output(bool on);
+#endif
 void trigger_output(bool on);
 void dht_drive(bool low);
 void dht_arm(bool on);

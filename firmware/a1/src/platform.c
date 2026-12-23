@@ -6,6 +6,7 @@ bool clock_ok;
 uint32_t reset_cause;
 uint32_t SystemCoreClock = 8000000;
 static volatile uint32_t ticks;
+static void i2c_bus_clear(void);
 typedef struct {
     volatile uint16_t rh, rt, th, tt;
     volatile bool overflow;
@@ -80,6 +81,7 @@ bool motor_output(uint16_t l, uint16_t r) {
     return ok;
 }
 void servo_output(uint16_t pulse) { TIM2->CCR1 = pulse >= 900 && pulse <= 2100 ? pulse : 0; }
+#if !BUZZER_USE_SPEAKER
 void buzzer_output(bool on) {
 #if BUZZER_PASSIVE
     TIM4->CCR4 = on ? 250 : 0;
@@ -90,6 +92,7 @@ void buzzer_output(bool on) {
         GPIOB->BRR = BIT(9);
 #endif
 }
+#endif
 void trigger_output(bool on) {
     if (on)
         GPIOB->BSRR = BIT(15);
@@ -125,7 +128,7 @@ void platform_init(void) {
     RCC->APB2ENR |= RCC_APB2ENR_AFIOEN | RCC_APB2ENR_IOPAEN | RCC_APB2ENR_IOPBEN |
                     RCC_APB2ENR_TIM1EN | RCC_APB2ENR_SPI1EN | RCC_APB2ENR_USART1EN |
                     RCC_APB2ENR_ADC1EN;
-    RCC->APB1ENR |= RCC_APB1ENR_TIM2EN | RCC_APB1ENR_TIM3EN | RCC_APB1ENR_TIM4EN |
+    RCC->APB1ENR |= RCC_APB1ENR_TIM2EN | RCC_APB1ENR_TIM3EN |
                     RCC_APB1ENR_USART2EN | RCC_APB1ENR_USART3EN;
     AFIO->MAPR = AFIO_MAPR_SWJ_CFG_JTAGDISABLE;
     GPIOA->BSRR = BIT(4) | BIT(15);
@@ -151,8 +154,17 @@ void platform_init(void) {
     pin(GPIOB, 6, 7);
     pin(GPIOB, 7, 7);
     pin(GPIOB, 11, 7); /* bounded software I2C, open drain */
+#if BUZZER_USE_SPEAKER
+    /* PB9 also feeds the A1 level shifter. Bias it inactive without driving the header. */
+    if (BUZZER_ACTIVE_LOW)
+        GPIOB->BSRR = BIT(9);
+    else
+        GPIOB->BRR = BIT(9);
+    pin(GPIOB, 9, 8); /* Input with pull-up/down. */
+#else
     pin(GPIOB, 9, BUZZER_PASSIVE ? 0xb : 3);
     buzzer_output(false);
+#endif
     pin(GPIOA, 12, 8);
     GPIOA->BSRR = BIT(12);
     const uint8_t inputs[] = {1, 3, 4, 8, 12, 13, 14};
@@ -179,12 +191,15 @@ void platform_init(void) {
     TIM3->ARR = 65535;
     TIM3->EGR = 1;
     TIM3->CR1 = 1;
+#if !BUZZER_USE_SPEAKER && BUZZER_PASSIVE
+    RCC->APB1ENR |= RCC_APB1ENR_TIM4EN;
     TIM4->PSC = SystemCoreClock / 1000000 - 1;
     TIM4->ARR = 499;
     TIM4->CCMR2 = 0x6800;
     TIM4->CCER = BIT(12);
     TIM4->EGR = 1;
     TIM4->CR1 = 0x81;
+#endif
     SPI1->CR1 = SPI_CR1_MSTR | SPI_CR1_SSM | SPI_CR1_SSI | (5u << 3) | SPI_CR1_SPE;
     uint32_t pclk1 = clock_ok ? 36000000 : 8000000;
     uart_init(0, SystemCoreClock, 115200);
@@ -210,6 +225,7 @@ void platform_init(void) {
     NVIC_EnableIRQ(EXTI1_IRQn);
     SysTick_Config(SystemCoreClock / 1000);
     NVIC_SetPriority(SysTick_IRQn, 2);
+    i2c_bus_clear();
 #if ENABLE_WATCHDOG
     IWDG->KR = 0x5555;
     IWDG->PR = 3;
@@ -267,6 +283,23 @@ static void i_stop(void) {
     (void)scl_hi();
     sda(true);
     delay_us(4);
+}
+static void i2c_bus_clear(void) {
+    /* UM10204 3.1.16: a core reset may interrupt a slave mid-byte or on ACK.
+       Clock SCL until SDA releases (stop immediately so a write-ACK slave does
+       not receive another full 0xFF byte and re-assert ACK), then issue STOP. */
+    sda(true);
+    if (!scl_hi() || (GPIOB->IDR & BIT(7)))
+        return;
+    for (unsigned i = 0; i < 18; i++) {
+        scl_lo();
+        if (!scl_hi())
+            return;
+        if (GPIOB->IDR & BIT(7))
+            break;
+    }
+    scl_lo();
+    i_stop();
 }
 static bool i_byte(uint8_t b) {
     for (unsigned i = 0; i < 8; i++) {
