@@ -1,1 +1,1 @@
-9542a834cecdbb623d15f9ca995e15d71e73945d6089d58dc1178361b5566765  release/SmartBin_Control.apk
+b5df289fea570460d013dfa62bc1758a67be653c85e4c13b9a966ee4ff1ff50f  release/SmartBin_Control.apk

@@ -131,7 +131,7 @@ private fun SmartBinAppRoot(viewModel: SmartBinViewModel) {
 
     val tabs = remember {
         listOf(
-            NavTab("总览", Icons.Default.Dashboard),
+            NavTab("模型", Icons.Default.Dashboard),
             NavTab("遥控", Icons.Default.Gamepad),
             NavTab("账户", Icons.Default.People),
             NavTab("传感", Icons.Default.Sensors),
@@ -203,13 +203,15 @@ private fun SmartBinAppRoot(viewModel: SmartBinViewModel) {
                         onArm = viewModel::armActuators,
                         onDisarm = viewModel::disarmActuators,
                         onClearFaults = viewModel::clearFaults,
+                        onEmergencyStop = viewModel::emergencyStop,
                         onSwitchMode = viewModel::switchMode,
                         onOpenLid = viewModel::openLid,
                         onCloseLid = viewModel::closeLid,
                         onSetLightMode = viewModel::setLightMode,
                         onSetVolume = viewModel::setVolume,
                         onSetMute = viewModel::setMute,
-                        onTestBeep = viewModel::testBeep
+                        onTestBeep = viewModel::testBeep,
+                        onNavigateToTab = { tabIdx -> selectedTab = tabIdx }
                     )
 
                     1 -> DriveScreen(
