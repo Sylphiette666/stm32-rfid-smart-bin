@@ -1,0 +1,65 @@
+{
+  "project": "SmartBin_C1_98",
+  "pcb_size_mm": [
+    98,
+    98
+  ],
+  "pcb_corner_centers_mm": [
+    [
+      6.0,
+      6.0
+    ],
+    [
+      6.0,
+      92.0
+    ],
+    [
+      92.0,
+      6.0
+    ],
+    [
+      92.0,
+      92.0
+    ]
+  ],
+  "pcb_corner_diameter_mm": 3.2,
+  "required_chassis_centers_mm": [
+    [
+      53,
+      76
+    ],
+    [
+      53,
+      162
+    ],
+    [
+      139,
+      76
+    ],
+    [
+      139,
+      162
+    ]
+  ],
+  "hole_spacing_mm": [
+    86,
+    86
+  ],
+  "layer_count": 2,
+  "verified_footprint_poses": 126,
+  "verified_original_pad_net_assignments": 438,
+  "verified_harness_pins": 76,
+  "refs_on_bottom": [
+    "C1",
+    "C2",
+    "C3",
+    "C7",
+    "C8",
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "pcb_to_print_aligned": true,
+  "pcb_seating_z_mm": 27,
+  "nominal_bottom_clearance_mm": 22
+}

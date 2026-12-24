@@ -1,0 +1,1011 @@
+{
+  "version": 1,
+  "xy_convention": "PCB lower-left, X right, Y up, top view",
+  "anchor": "electrical pad-row midpoint",
+  "assets": {
+    "MINIFIT_2": {
+      "footprint": "MINIFIT_2.footprint.json",
+      "symbol": "MINIFIT_2.symbol.json",
+      "mpn": "39-28-1023",
+      "housing": "39-01-2020",
+      "contact": "39-00-0039",
+      "pitch_mm": 5.5,
+      "body_bbox_local_mm": [
+        -5.0,
+        -2.7,
+        6.0,
+        2.7
+      ],
+      "height_allowance_mm": 26,
+      "pin1_local_mm": [
+        -2.75,
+        0
+      ],
+      "finished_pth_mm": 1.4,
+      "sources": [
+        "https://www.molex.com/en-us/products/part-detail/39281023",
+        "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/556/5566/039281043_sd.pdf"
+      ]
+    },
+    "VH_4": {
+      "footprint": "VH_4.footprint.json",
+      "symbol": "VH_4.symbol.json",
+      "mpn": "B4P-VH",
+      "housing": "VHR-4N",
+      "contact": "SVH-21T-P1.1",
+      "pitch_mm": 3.96,
+      "body_bbox_local_mm": [
+        -7.89,
+        -4.8,
+        7.89,
+        3.7
+      ],
+      "height_allowance_mm": 17,
+      "pin1_local_mm": [
+        -5.94,
+        0
+      ],
+      "finished_pth_mm": 1.7,
+      "sources": [
+        "https://www.jst-mfg.com/product/pdf/eng/eVH.pdf"
+      ]
+    },
+    "VH_2": {
+      "footprint": "VH_2.footprint.json",
+      "symbol": "VH_2.symbol.json",
+      "mpn": "B2P-VH",
+      "housing": "VHR-2N",
+      "contact": "SVH-21T-P1.1",
+      "pitch_mm": 3.96,
+      "body_bbox_local_mm": [
+        -3.9299999999999997,
+        -4.8,
+        3.9299999999999997,
+        3.7
+      ],
+      "height_allowance_mm": 17,
+      "pin1_local_mm": [
+        -1.98,
+        0
+      ],
+      "finished_pth_mm": 1.7,
+      "sources": [
+        "https://www.jst-mfg.com/product/pdf/eng/eVH.pdf"
+      ]
+    },
+    "VH_3": {
+      "footprint": "VH_3.footprint.json",
+      "symbol": "VH_3.symbol.json",
+      "mpn": "B3P-VH",
+      "housing": "VHR-3N",
+      "contact": "SVH-21T-P1.1",
+      "pitch_mm": 3.96,
+      "body_bbox_local_mm": [
+        -5.91,
+        -4.8,
+        5.91,
+        3.7
+      ],
+      "height_allowance_mm": 17,
+      "pin1_local_mm": [
+        -3.96,
+        0
+      ],
+      "finished_pth_mm": 1.7,
+      "sources": [
+        "https://www.jst-mfg.com/product/pdf/eng/eVH.pdf"
+      ]
+    },
+    "XH_4": {
+      "footprint": "XH_4.footprint.json",
+      "symbol": "XH_4.symbol.json",
+      "mpn": "B4B-XH-A",
+      "housing": "XHP-4",
+      "contact": "SXH-001T-P0.6",
+      "pitch_mm": 2.5,
+      "body_bbox_local_mm": [
+        -6.2,
+        -3.4,
+        6.2,
+        2.35
+      ],
+      "height_allowance_mm": 10,
+      "pin1_local_mm": [
+        -3.75,
+        0
+      ],
+      "finished_pth_mm": 1.0,
+      "sources": [
+        "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+      ]
+    },
+    "HDR254_3": {
+      "footprint": "HDR254_3.footprint.json",
+      "symbol": "HDR254_3.symbol.json",
+      "mpn": "TSW-103-07-G-S",
+      "housing": "Three 2.54 mm female test leads",
+      "contact": "",
+      "pitch_mm": 2.54,
+      "body_bbox_local_mm": [
+        -3.81,
+        -1.27,
+        3.81,
+        1.27
+      ],
+      "height_allowance_mm": 12,
+      "pin1_local_mm": [
+        -2.54,
+        0
+      ],
+      "finished_pth_mm": 1.1,
+      "sources": [
+        "https://www.samtec.com/products/tsw-103-07-g-s"
+      ]
+    },
+    "PH_4": {
+      "footprint": "PH_4.footprint.json",
+      "symbol": "PH_4.symbol.json",
+      "mpn": "B4B-PH-K-S",
+      "housing": "PHR-4",
+      "contact": "SPH-002T-P0.5S",
+      "pitch_mm": 2.0,
+      "body_bbox_local_mm": [
+        -4.95,
+        -2.8,
+        4.95,
+        1.7
+      ],
+      "height_allowance_mm": 8,
+      "pin1_local_mm": [
+        -3.0,
+        0
+      ],
+      "finished_pth_mm": 0.8,
+      "sources": [
+        "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+      ]
+    },
+    "PH_7": {
+      "footprint": "PH_7.footprint.json",
+      "symbol": "PH_7.symbol.json",
+      "mpn": "B7B-PH-K-S",
+      "housing": "PHR-7",
+      "contact": "SPH-002T-P0.5S",
+      "pitch_mm": 2.0,
+      "body_bbox_local_mm": [
+        -7.95,
+        -2.8,
+        7.95,
+        1.7
+      ],
+      "height_allowance_mm": 8,
+      "pin1_local_mm": [
+        -6.0,
+        0
+      ],
+      "finished_pth_mm": 0.8,
+      "sources": [
+        "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+      ]
+    },
+    "PH_5": {
+      "footprint": "PH_5.footprint.json",
+      "symbol": "PH_5.symbol.json",
+      "mpn": "B5B-PH-K-S",
+      "housing": "PHR-5",
+      "contact": "SPH-002T-P0.5S",
+      "pitch_mm": 2.0,
+      "body_bbox_local_mm": [
+        -5.95,
+        -2.8,
+        5.95,
+        1.7
+      ],
+      "height_allowance_mm": 8,
+      "pin1_local_mm": [
+        -4.0,
+        0
+      ],
+      "finished_pth_mm": 0.8,
+      "sources": [
+        "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+      ]
+    },
+    "PH_3": {
+      "footprint": "PH_3.footprint.json",
+      "symbol": "PH_3.symbol.json",
+      "mpn": "B3B-PH-K-S",
+      "housing": "PHR-3",
+      "contact": "SPH-002T-P0.5S",
+      "pitch_mm": 2.0,
+      "body_bbox_local_mm": [
+        -3.95,
+        -2.8,
+        3.95,
+        1.7
+      ],
+      "height_allowance_mm": 8,
+      "pin1_local_mm": [
+        -2.0,
+        0
+      ],
+      "finished_pth_mm": 0.8,
+      "sources": [
+        "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+      ]
+    },
+    "PH_2": {
+      "footprint": "PH_2.footprint.json",
+      "symbol": "PH_2.symbol.json",
+      "mpn": "B2B-PH-K-S",
+      "housing": "PHR-2",
+      "contact": "SPH-002T-P0.5S",
+      "pitch_mm": 2.0,
+      "body_bbox_local_mm": [
+        -2.95,
+        -2.8,
+        2.95,
+        1.7
+      ],
+      "height_allowance_mm": 8,
+      "pin1_local_mm": [
+        -1.0,
+        0
+      ],
+      "finished_pth_mm": 0.8,
+      "sources": [
+        "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+      ]
+    }
+  },
+  "placements": [
+    {
+      "ref": "J1",
+      "function": "受保护2S电池输入",
+      "tag": "BAT",
+      "library_key": "MINIFIT_2",
+      "footprint": "MINIFIT_2.footprint.json",
+      "symbol": "MINIFIT_2.symbol.json",
+      "mpn": "39-28-1023",
+      "xy_mm": [
+        71.65,
+        5.75
+      ],
+      "xy_mil": [
+        2820.8661,
+        226.378
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "VBAT_SW",
+        "2": "GND"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "−Y",
+      "body_bbox_chassis_mm": [
+        84.65,
+        59.05,
+        95.65,
+        64.45
+      ]
+    },
+    {
+      "ref": "J2",
+      "function": "主降压往返",
+      "tag": "BUCK IN/OUT",
+      "library_key": "VH_4",
+      "footprint": "VH_4.footprint.json",
+      "symbol": "VH_4.symbol.json",
+      "mpn": "B4P-VH",
+      "xy_mm": [
+        90.05,
+        6.3
+      ],
+      "xy_mil": [
+        3545.2756,
+        248.0315
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "VBAT_SW",
+        "2": "GND",
+        "3": "5V_BUS",
+        "4": "GND"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "−Y",
+      "body_bbox_chassis_mm": [
+        100.16,
+        57.5,
+        115.94,
+        66.0
+      ]
+    },
+    {
+      "ref": "J3",
+      "function": "左轮",
+      "tag": "MOTOR L",
+      "library_key": "VH_2",
+      "footprint": "VH_2.footprint.json",
+      "symbol": "VH_2.symbol.json",
+      "mpn": "B2P-VH",
+      "xy_mm": [
+        107.95,
+        6.3
+      ],
+      "xy_mil": [
+        4250.0,
+        248.0315
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "MOTOR_A1",
+        "2": "MOTOR_A2"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "−Y",
+      "body_bbox_chassis_mm": [
+        122.02,
+        57.5,
+        129.88,
+        66.0
+      ]
+    },
+    {
+      "ref": "J4",
+      "function": "右轮",
+      "tag": "MOTOR R",
+      "library_key": "VH_2",
+      "footprint": "VH_2.footprint.json",
+      "symbol": "VH_2.symbol.json",
+      "mpn": "B2P-VH",
+      "xy_mm": [
+        121.45,
+        6.3
+      ],
+      "xy_mil": [
+        4781.4961,
+        248.0315
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "MOTOR_B1",
+        "2": "MOTOR_B2"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "−Y",
+      "body_bbox_chassis_mm": [
+        135.52,
+        57.5,
+        143.38,
+        66.0
+      ]
+    },
+    {
+      "ref": "J5",
+      "function": "SG90",
+      "tag": "SERVO",
+      "library_key": "VH_3",
+      "footprint": "VH_3.footprint.json",
+      "symbol": "VH_3.symbol.json",
+      "mpn": "B3P-VH",
+      "xy_mm": [
+        137.15,
+        6.3
+      ],
+      "xy_mil": [
+        5399.6063,
+        248.0315
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "GND",
+        "2": "5V_BUS",
+        "3": "SERVO_SIG_5V"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "−Y",
+      "body_bbox_chassis_mm": [
+        149.24,
+        57.5,
+        161.06,
+        66.0
+      ]
+    },
+    {
+      "ref": "J6",
+      "function": "急停双独立NC",
+      "tag": "E-STOP",
+      "library_key": "XH_4",
+      "footprint": "XH_4.footprint.json",
+      "symbol": "XH_4.symbol.json",
+      "mpn": "B4B-XH-A",
+      "xy_mm": [
+        140.0,
+        106.025
+      ],
+      "xy_mil": [
+        5511.811,
+        4174.2126
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "VBAT_SW",
+        "2": "ESTOP_NC1_RETURN",
+        "3": "VBAT_SW",
+        "4": "ESTOP_NC2_RETURN"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        151.8,
+        158.625,
+        164.2,
+        164.375
+      ]
+    },
+    {
+      "ref": "J7",
+      "function": "调试串口",
+      "tag": "UART",
+      "library_key": "HDR254_3",
+      "footprint": "HDR254_3.footprint.json",
+      "symbol": "HDR254_3.symbol.json",
+      "mpn": "TSW-103-07-G-S",
+      "xy_mm": [
+        5.0,
+        42.5
+      ],
+      "xy_mil": [
+        196.8504,
+        1673.2283
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "GND",
+        "2": "PA9",
+        "3": "PA10"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "−X",
+      "body_bbox_chassis_mm": [
+        19.19,
+        97.23,
+        26.81,
+        99.77
+      ]
+    },
+    {
+      "ref": "J8",
+      "function": "OLED",
+      "tag": "OLED",
+      "library_key": "PH_4",
+      "footprint": "PH_4.footprint.json",
+      "symbol": "PH_4.symbol.json",
+      "mpn": "B4B-PH-K-S",
+      "xy_mm": [
+        29.8,
+        115.45
+      ],
+      "xy_mil": [
+        1173.2283,
+        4545.2756
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND",
+        "3": "I2C_SCL",
+        "4": "I2C_SDA"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        42.85,
+        168.65,
+        52.75,
+        173.15
+      ]
+    },
+    {
+      "ref": "J9",
+      "function": "RC522",
+      "tag": "RFID",
+      "library_key": "PH_7",
+      "footprint": "PH_7.footprint.json",
+      "symbol": "PH_7.symbol.json",
+      "mpn": "B7B-PH-K-S",
+      "xy_mm": [
+        45.6,
+        115.45
+      ],
+      "xy_mil": [
+        1795.2756,
+        4545.2756
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND",
+        "3": "PA4",
+        "4": "PA5",
+        "5": "PA7",
+        "6": "PA6",
+        "7": "MCP_GPA4"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        55.65,
+        168.65,
+        71.55,
+        173.15
+      ]
+    },
+    {
+      "ref": "J10",
+      "function": "编码器",
+      "tag": "ENCODER",
+      "library_key": "PH_5",
+      "footprint": "PH_5.footprint.json",
+      "symbol": "PH_5.symbol.json",
+      "mpn": "B5B-PH-K-S",
+      "xy_mm": [
+        62.4,
+        115.45
+      ],
+      "xy_mil": [
+        2456.6929,
+        4545.2756
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND",
+        "3": "PB3",
+        "4": "PB4",
+        "5": "MCP_GPB4"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        74.45,
+        168.65,
+        86.35,
+        173.15
+      ]
+    },
+    {
+      "ref": "J11",
+      "function": "MODE",
+      "tag": "MODE",
+      "library_key": "PH_3",
+      "footprint": "PH_3.footprint.json",
+      "symbol": "PH_3.symbol.json",
+      "mpn": "B3B-PH-K-S",
+      "xy_mm": [
+        75.2,
+        115.45
+      ],
+      "xy_mil": [
+        2960.6299,
+        4545.2756
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND",
+        "3": "MCP_GPB5"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        89.25,
+        168.65,
+        97.15,
+        173.15
+      ]
+    },
+    {
+      "ref": "J12",
+      "function": "BACK",
+      "tag": "BACK",
+      "library_key": "PH_3",
+      "footprint": "PH_3.footprint.json",
+      "symbol": "PH_3.symbol.json",
+      "mpn": "B3B-PH-K-S",
+      "xy_mm": [
+        86.0,
+        115.45
+      ],
+      "xy_mil": [
+        3385.8268,
+        4545.2756
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND",
+        "3": "MCP_GPB6"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        100.05,
+        168.65,
+        107.95,
+        173.15
+      ]
+    },
+    {
+      "ref": "J13",
+      "function": "喇叭",
+      "tag": "SPK",
+      "library_key": "PH_2",
+      "footprint": "PH_2.footprint.json",
+      "symbol": "PH_2.symbol.json",
+      "mpn": "B2B-PH-K-S",
+      "xy_mm": [
+        95.8,
+        115.45
+      ],
+      "xy_mil": [
+        3771.6535,
+        4545.2756
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "SPK_L6",
+        "2": "SPK_L8"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        110.85,
+        168.65,
+        116.75,
+        173.15
+      ]
+    },
+    {
+      "ref": "J14",
+      "function": "HC-SR04",
+      "tag": "SONAR",
+      "library_key": "PH_4",
+      "footprint": "PH_4.footprint.json",
+      "symbol": "PH_4.symbol.json",
+      "mpn": "B4B-PH-K-S",
+      "xy_mm": [
+        29.8,
+        122.65
+      ],
+      "xy_mil": [
+        1173.2283,
+        4828.7402
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND",
+        "3": "US_TRIG_5V",
+        "4": "US_ECHO_RAW"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        42.85,
+        175.85,
+        52.75,
+        180.35
+      ]
+    },
+    {
+      "ref": "J15",
+      "function": "DHT11",
+      "tag": "DHT11",
+      "library_key": "PH_3",
+      "footprint": "PH_3.footprint.json",
+      "symbol": "PH_3.symbol.json",
+      "mpn": "B3B-PH-K-S",
+      "xy_mm": [
+        41.6,
+        122.65
+      ],
+      "xy_mil": [
+        1637.7953,
+        4828.7402
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND",
+        "3": "PB11"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        55.65,
+        175.85,
+        63.55,
+        180.35
+      ]
+    },
+    {
+      "ref": "J16",
+      "function": "光敏",
+      "tag": "LIGHT",
+      "library_key": "PH_3",
+      "footprint": "PH_3.footprint.json",
+      "symbol": "PH_3.symbol.json",
+      "mpn": "B3B-PH-K-S",
+      "xy_mm": [
+        52.4,
+        122.65
+      ],
+      "xy_mil": [
+        2062.9921,
+        4828.7402
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND",
+        "3": "PB0"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        66.45,
+        175.85,
+        74.35,
+        180.35
+      ]
+    },
+    {
+      "ref": "J17",
+      "function": "F3发射",
+      "tag": "F3 TX",
+      "library_key": "PH_2",
+      "footprint": "PH_2.footprint.json",
+      "symbol": "PH_2.symbol.json",
+      "mpn": "B2B-PH-K-S",
+      "xy_mm": [
+        62.2,
+        122.65
+      ],
+      "xy_mil": [
+        2448.8189,
+        4828.7402
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        77.25,
+        175.85,
+        83.15,
+        180.35
+      ]
+    },
+    {
+      "ref": "J18",
+      "function": "F3接收",
+      "tag": "F3 RX",
+      "library_key": "PH_3",
+      "footprint": "PH_3.footprint.json",
+      "symbol": "PH_3.symbol.json",
+      "mpn": "B3B-PH-K-S",
+      "xy_mm": [
+        72.0,
+        122.65
+      ],
+      "xy_mil": [
+        2834.6457,
+        4828.7402
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND",
+        "3": "IR5_RAW"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        86.05,
+        175.85,
+        93.95,
+        180.35
+      ]
+    },
+    {
+      "ref": "J19",
+      "function": "闭盖NO",
+      "tag": "LID SW",
+      "library_key": "PH_2",
+      "footprint": "PH_2.footprint.json",
+      "symbol": "PH_2.symbol.json",
+      "mpn": "B2B-PH-K-S",
+      "xy_mm": [
+        81.8,
+        122.65
+      ],
+      "xy_mil": [
+        3220.4724,
+        4828.7402
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "PB14",
+        "2": "GND"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        96.85,
+        175.85,
+        102.75,
+        180.35
+      ]
+    },
+    {
+      "ref": "J20",
+      "function": "照明",
+      "tag": "LAMP",
+      "library_key": "PH_2",
+      "footprint": "PH_2.footprint.json",
+      "symbol": "PH_2.symbol.json",
+      "mpn": "B2B-PH-K-S",
+      "xy_mm": [
+        90.6,
+        122.65
+      ],
+      "xy_mil": [
+        3566.9291,
+        4828.7402
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "LED_POS",
+        "2": "LED_NEG"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        105.65,
+        175.85,
+        111.55,
+        180.35
+      ]
+    },
+    {
+      "ref": "J21",
+      "function": "靠近",
+      "tag": "PROX",
+      "library_key": "PH_3",
+      "footprint": "PH_3.footprint.json",
+      "symbol": "PH_3.symbol.json",
+      "mpn": "B3B-PH-K-S",
+      "xy_mm": [
+        100.4,
+        122.65
+      ],
+      "xy_mil": [
+        3952.7559,
+        4828.7402
+      ],
+      "rotation_deg": 0,
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND",
+        "3": "IR3_RAW"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+Y",
+      "body_bbox_chassis_mm": [
+        114.45,
+        175.85,
+        122.35,
+        180.35
+      ]
+    },
+    {
+      "ref": "J22",
+      "function": "循迹",
+      "tag": "TRACK",
+      "library_key": "PH_5",
+      "footprint": "PH_5.footprint.json",
+      "symbol": "PH_5.symbol.json",
+      "mpn": "B5B-PH-K-S",
+      "xy_mm": [
+        149.35,
+        54.3
+      ],
+      "xy_mil": [
+        5879.9213,
+        2137.7953
+      ],
+      "rotation_deg": 90,
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND",
+        "3": "IR0_RAW",
+        "4": "IR1_RAW",
+        "5": "IR2_RAW"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+X",
+      "body_bbox_chassis_mm": [
+        165.65,
+        104.35,
+        170.15,
+        116.25
+      ]
+    },
+    {
+      "ref": "J23",
+      "function": "前避障",
+      "tag": "FRONT IR",
+      "library_key": "PH_3",
+      "footprint": "PH_3.footprint.json",
+      "symbol": "PH_3.symbol.json",
+      "mpn": "B3B-PH-K-S",
+      "xy_mm": [
+        149.35,
+        67.1
+      ],
+      "xy_mil": [
+        5879.9213,
+        2641.7323
+      ],
+      "rotation_deg": 90,
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND",
+        "3": "IR4_RAW"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+X",
+      "body_bbox_chassis_mm": [
+        165.65,
+        119.15,
+        170.15,
+        127.05
+      ]
+    },
+    {
+      "ref": "J24",
+      "function": "碰撞双NC串联",
+      "tag": "BUMPER",
+      "library_key": "PH_2",
+      "footprint": "PH_2.footprint.json",
+      "symbol": "PH_2.symbol.json",
+      "mpn": "B2B-PH-K-S",
+      "xy_mm": [
+        149.35,
+        76.9
+      ],
+      "xy_mil": [
+        5879.9213,
+        3027.5591
+      ],
+      "rotation_deg": 90,
+      "pins": {
+        "1": "PB12",
+        "2": "GND"
+      },
+      "insertion_axis": "+Z",
+      "loom_exit_after_insertion": "+X",
+      "body_bbox_chassis_mm": [
+        165.65,
+        129.95,
+        170.15,
+        135.85
+      ]
+    }
+  ]
+}

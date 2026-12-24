@@ -87,6 +87,7 @@ object ProtocolParser {
             lineStationsPassed = stParts.getOrNull(0)?.toIntOrNull() ?: 0,
             lineTargetStation = stParts.getOrNull(1)?.toIntOrNull() ?: 0,
             selectedUserId = kv["SEL"]?.toIntOrNull() ?: 0,
+            sensorOffMask = kv["SOFF"]?.toIntOrNull(16) ?: 0,
             firmwareVersion = kv["VER"] ?: "--",
             updatedAtMs = nowMs
         )

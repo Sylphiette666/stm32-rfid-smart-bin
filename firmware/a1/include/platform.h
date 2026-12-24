@@ -28,6 +28,7 @@ bool serial_send(uint8_t port, const char *s);
 bool audio_send(const uint8_t *p, uint16_t len);
 void watchdog_feed(void);
 bool clear_irq_faults(void);
+void clear_irq_bit(uint32_t bit);
 void safety_tick_irq(void);
 void sensor_edge_irq(uint8_t pin, bool high, uint16_t at);
 void sensor_abort_irq(void);

@@ -1,0 +1,179 @@
+[
+  {
+    "工程": "01_下平台_C1_100_P2S_R3D_PETG.3mf",
+    "模型支撑和裙边挤出段": 624335,
+    "各类挤出段": {
+      "Support": 57281,
+      "Brim": 1659,
+      "Outer wall": 57960,
+      "Inner wall": 156924,
+      "Bottom surface": 3,
+      "Internal solid infill": 13162,
+      "Top surface": 1274,
+      "Sparse infill": 299792,
+      "Support transition": 1203,
+      "Support interface": 1449,
+      "Floating vertical shell": 16027,
+      "Overhang wall": 544,
+      "Bridge": 984,
+      "Gap infill": 16073
+    },
+    "含圆弧极值XY及Z范围_mm": [
+      [
+        22.319,
+        22.319,
+        0.2
+      ],
+      [
+        233.687,
+        233.687,
+        220.04
+      ]
+    ],
+    "层数": 1375,
+    "首层类型": [
+      "Bottom surface",
+      "Brim",
+      "Inner wall",
+      "Outer wall",
+      "Support"
+    ],
+    "包含机器自检挤出": false,
+    "G-code_MD5": "10fc77d9290084a2df91cff1c3430aa0",
+    "3MF_SHA256": "acdd419304f7689699c4235f1a79ac5b03e79b83e80fe8805ad5d48909ed2cd3",
+    "材料": [
+      "R3D PETG @BBL P2S 0.4 nozzle"
+    ],
+    "喷嘴直径_mm": [
+      "0.4"
+    ],
+    "喷嘴温度_C": [
+      "250"
+    ],
+    "纹理板温度_C": [
+      "60"
+    ],
+    "P2S全层床面检查": "通过",
+    "机型": "Bambu Lab P2S",
+    "层高_mm": 0.16,
+    "对象数": 1,
+    "切片警告": []
+  },
+  {
+    "工程": "02_安装件与H4_P2S_R3D_PETG.3mf",
+    "模型支撑和裙边挤出段": 1204858,
+    "各类挤出段": {
+      "Brim": 5251,
+      "Outer wall": 193206,
+      "Gap infill": 54020,
+      "Inner wall": 456686,
+      "Bottom surface": 3309,
+      "Support": 53516,
+      "Internal solid infill": 84657,
+      "Overhang wall": 1456,
+      "Support transition": 2229,
+      "Support interface": 2166,
+      "Sparse infill": 324976,
+      "Floating vertical shell": 13439,
+      "Bridge": 5029,
+      "Top surface": 4918
+    },
+    "含圆弧极值XY及Z范围_mm": [
+      [
+        10.387,
+        17.386,
+        0.2
+      ],
+      [
+        243.614,
+        244.114,
+        47.0
+      ]
+    ],
+    "层数": 391,
+    "首层类型": [
+      "Bottom surface",
+      "Brim",
+      "Gap infill",
+      "Inner wall",
+      "Outer wall",
+      "Support"
+    ],
+    "包含机器自检挤出": false,
+    "G-code_MD5": "473e7bf8edc72c64b8273b1f93d73ebc",
+    "3MF_SHA256": "e0ca980cc0fe504eb87e02382f3c21088873cc4c2a99da6ece94f2291fb8756d",
+    "材料": [
+      "R3D PETG @BBL P2S 0.4 nozzle"
+    ],
+    "喷嘴直径_mm": [
+      "0.4"
+    ],
+    "喷嘴温度_C": [
+      "250"
+    ],
+    "纹理板温度_C": [
+      "60"
+    ],
+    "P2S全层床面检查": "通过",
+    "机型": "Bambu Lab P2S",
+    "层高_mm": 0.12,
+    "对象数": 14,
+    "切片警告": []
+  },
+  {
+    "工程": "03_可选调平件_P2S_R3D_PETG.3mf",
+    "模型支撑和裙边挤出段": 111627,
+    "各类挤出段": {
+      "Brim": 1573,
+      "Outer wall": 15271,
+      "Inner wall": 29158,
+      "Gap infill": 475,
+      "Bottom surface": 675,
+      "Internal solid infill": 12667,
+      "Top surface": 356,
+      "Sparse infill": 50532,
+      "Floating vertical shell": 207,
+      "Bridge": 713
+    },
+    "含圆弧极值XY及Z范围_mm": [
+      [
+        64.386,
+        96.386,
+        0.2
+      ],
+      [
+        188.407,
+        157.614,
+        5.0
+      ]
+    ],
+    "层数": 49,
+    "首层类型": [
+      "Bottom surface",
+      "Brim",
+      "Gap infill",
+      "Inner wall",
+      "Outer wall"
+    ],
+    "包含机器自检挤出": false,
+    "G-code_MD5": "503a9f2c0dc2a4198dce2128e5704cf9",
+    "3MF_SHA256": "eed331b51fc692a524ed6e8daebde920699c9f9b81fc61a966dc91384a836694",
+    "材料": [
+      "R3D PETG @BBL P2S 0.4 nozzle"
+    ],
+    "喷嘴直径_mm": [
+      "0.4"
+    ],
+    "喷嘴温度_C": [
+      "250"
+    ],
+    "纹理板温度_C": [
+      "60"
+    ],
+    "P2S全层床面检查": "通过",
+    "机型": "Bambu Lab P2S",
+    "层高_mm": 0.1,
+    "对象数": 4,
+    "切片警告": []
+  }
+]

@@ -1,0 +1,316 @@
+{
+  "outline": [
+    -70,
+    130,
+    70,
+    130,
+    70,
+    -130,
+    -70,
+    -130,
+    -70,
+    130
+  ],
+  "pins": [
+    {
+      "number": "C10",
+      "name": "VCC",
+      "x": -90,
+      "y": 120,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Power"
+    },
+    {
+      "number": "B01",
+      "name": "VCC",
+      "x": -90,
+      "y": 105,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Power"
+    },
+    {
+      "number": "C09",
+      "name": "GND",
+      "x": -90,
+      "y": 90,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Ground"
+    },
+    {
+      "number": "A01",
+      "name": "GND",
+      "x": -90,
+      "y": 75,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Ground"
+    },
+    {
+      "number": "C01",
+      "name": "ADDR_A2",
+      "x": -90,
+      "y": 45,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "C02",
+      "name": "ADDR_A1",
+      "x": -90,
+      "y": 30,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "C03",
+      "name": "ADDR_A0",
+      "x": -90,
+      "y": 15,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "C04",
+      "name": "RESET",
+      "x": -90,
+      "y": 0,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "C07",
+      "name": "SDA/SI",
+      "x": -90,
+      "y": -30,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "C08",
+      "name": "SCL/SCK",
+      "x": -90,
+      "y": -45,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "A02",
+      "name": "INTA",
+      "x": -90,
+      "y": -60,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "B02",
+      "name": "INTB",
+      "x": -90,
+      "y": -75,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "C05",
+      "name": "NC/SO",
+      "x": -90,
+      "y": -105,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Undefined"
+    },
+    {
+      "number": "C06",
+      "name": "NC/CS",
+      "x": -90,
+      "y": -120,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Undefined"
+    },
+    {
+      "number": "A03",
+      "name": "GPA0",
+      "x": 90,
+      "y": 120,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "A04",
+      "name": "GPA1",
+      "x": 90,
+      "y": 105,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "A05",
+      "name": "GPA2",
+      "x": 90,
+      "y": 90,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "A06",
+      "name": "GPA3",
+      "x": 90,
+      "y": 75,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "A07",
+      "name": "GPA4",
+      "x": 90,
+      "y": 60,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "A08",
+      "name": "GPA5",
+      "x": 90,
+      "y": 45,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "A09",
+      "name": "GPA6",
+      "x": 90,
+      "y": 30,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "A10",
+      "name": "GPA7",
+      "x": 90,
+      "y": 15,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "B03",
+      "name": "GPB0",
+      "x": 90,
+      "y": -15,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "B04",
+      "name": "GPB1",
+      "x": 90,
+      "y": -30,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "B05",
+      "name": "GPB2",
+      "x": 90,
+      "y": -45,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "B06",
+      "name": "GPB3",
+      "x": 90,
+      "y": -60,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "B07",
+      "name": "GPB4",
+      "x": 90,
+      "y": -75,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "B08",
+      "name": "GPB5",
+      "x": 90,
+      "y": -90,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "B09",
+      "name": "GPB6",
+      "x": 90,
+      "y": -105,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "B10",
+      "name": "GPB7",
+      "x": 90,
+      "y": -120,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    }
+  ]
+}

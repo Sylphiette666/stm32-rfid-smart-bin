@@ -40,7 +40,24 @@ class SimulatedSmartBinTest {
             sim.sendLine("MOVE F 20")
             assertEquals("OK", moveDef.await().first())
 
-            // Wait past 300 ms watchdog -> F_COMMAND (bit 10) must latch
+            // Clean release stop via MOVE F 0 must NOT latch F_STOP
+            val stopZeroDef = async { sim.incomingLines.take(1).toList() }
+            delay(20)
+            sim.sendLine("MOVE F 0")
+            assertEquals("OK", stopZeroDef.await().first())
+
+            val stCleanDef = async { sim.incomingLines.take(1).toList() }
+            delay(20)
+            sim.sendLine("STATUS")
+            val stClean = ProtocolParser.parseStatusLine(stCleanDef.await().first())!!
+            assertEquals(0L, stClean.faultMask)
+
+            // Restart driving and wait past 300 ms watchdog -> F_COMMAND (bit 10) must latch
+            val move2Def = async { sim.incomingLines.take(1).toList() }
+            delay(20)
+            sim.sendLine("MOVE F 20")
+            assertEquals("OK", move2Def.await().first())
+
             delay(380)
             val st2Def = async { sim.incomingLines.take(1).toList() }
             delay(20)
@@ -60,6 +77,26 @@ class SimulatedSmartBinTest {
             sim.sendLine("VOLUME 60")
             val volLines = volDef.await()
             assertTrue(volLines.any { it == "VOLUME 60/100 SAVED" })
+
+            // Sensor toggle off/on + C1 line polarity check
+            val sOffDef = async { sim.incomingLines.take(1).toList() }
+            delay(20)
+            sim.sendLine("SENSOR 4 0")
+            assertEquals("OK", sOffDef.await().first())
+
+            val cfgDef = async { sim.incomingLines.take(1).toList() }
+            delay(20)
+            sim.sendLine("CFG")
+            val cfg = ProtocolParser.parseCfgLine(cfgDef.await().first())!!
+            assertEquals(1 shl 4, cfg.sensorOffMask)
+
+            val rawDef = async { sim.incomingLines.take(1).toList() }
+            delay(20)
+            sim.sendLine("RAW")
+            val raw = ProtocolParser.parseRawLine(rawDef.await().first())!!
+            assertEquals(false, raw.lineLeft)
+            assertEquals(true, raw.lineCenter)
+            assertEquals(false, raw.lineRight)
 
             // Users CSV fast export
             val usersDef = async { sim.incomingLines.take(6).toList() }

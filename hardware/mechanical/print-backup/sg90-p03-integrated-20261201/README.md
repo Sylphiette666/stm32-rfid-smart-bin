@@ -4,9 +4,10 @@
 
 ## 文件
 
-- [P2S 打印工程](P2S_P03_SG90_INTEGRATED_PLA_012.3mf)，单件原比例，P2S、0.4 mm 喷嘴、PLA、0.12 mm 层高、5 墙、40% Gyroid、3 mm 外沿，关闭支撑。切片估算约 6 小时 9 分钟、46.77 g。
+- [P2S PETG 打印工程](P2S_P03_SG90_INTEGRATED_PETG_012.3mf)，单件原比例，Generic PETG、0.4 mm 喷嘴、0.12 mm 层高、5 墙、40% Gyroid、3 mm 外沿，关闭支撑。切片估算约 6 小时 13 分钟、46.43 g。[PETG 回读切片记录](P2S_P03_SG90_INTEGRATED_PETG_012.slice-check.json)
+- [P2S PLA 打印工程](P2S_P03_SG90_INTEGRATED_PLA_012.3mf)，同一摆放，PLA 材料配置。切片估算约 6 小时 9 分钟、46.77 g。[PLA 回读切片记录](P2S_P03_SG90_INTEGRATED_PLA_012.slice-check.json)
 - [打印 STL](P03_SG90_INTEGRATED_PRINT.stl)，外侧承力面已转到热床。装配坐标使用 [STEP](P03_SG90_INTEGRATED.step)。
-- [CAD 核对](cad-check.json)记录硬件和连杆的数字验证。[切片记录](P2S_P03_SG90_INTEGRATED_PLA_012.slice-check.json)记录 P2S 工程回读验证。
+- [CAD 核对](cad-check.json)记录硬件和连杆的数字验证。
 
 ## 对齐与安装
 
@@ -17,4 +18,10 @@
 
 CAD 对三个底脚偏移位置做了上半主体、螺丝通道和连杆包络核对，以 2° 间隔检查闭盖至开盖 70°。舵机实装、线束转动净隙和载荷仍需在打印件上验证。
 
-`python build.py` 使用 CadQuery 与 trimesh 生成 STEP、STL 和 CAD 核对记录。用 Bambu Studio macOS CLI 执行 `python3 package-p2s.py P03_SG90_INTEGRATED_PRINT.stl --output /path/to/rebuilt.3mf` 可从配套工程配置重新打包和回读切片。
+## PETG 承载初核
+
+取 45 g 活动件、重心在合页前约 81 mm，预计闭盖起升的静态杆力约 3.5 N，尚未计合页摩擦和启停冲击。采用理想夹紧的两个底脚、等效实心各向同性弹性模量 1.7 GPa，三组四面体网格的估算显示该杆力下舵盘球心总位移约 0.9～1.0 mm，桶内外位移约 0.4～0.6 mm。另施加 1 N 桶内外方向力时，侧向位移约 1.3～1.6 mm。该模型用来识别变形方向，实际 40% 填充、层间结合、底脚与平台的夹紧、循环寿命需实测。[PETG 弹性模量的参考量级](https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/polymax-tm-petg)
+
+首次装配检查 M2 耳孔附近的桥接底面、两颗 M3 底脚及杆端共面情况。脱杆手动开合，确认顺畅再做低速单次带盖开合，观察顶部是否向桶内外偏摆。
+
+`python build.py` 使用 CadQuery 与 trimesh 生成 STEP、STL 和 CAD 核对记录。用 Bambu Studio macOS CLI 执行 `python3 package-p2s.py P03_SG90_INTEGRATED_PRINT.stl --material PETG --output /path/to/rebuilt.3mf` 可重新打包和回读 PETG 切片。

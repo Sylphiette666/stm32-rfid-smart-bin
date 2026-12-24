@@ -1,0 +1,2782 @@
+{
+  "status": "four_module_symbols_and_pcb_sockets_with_verified_pin_nets_unrouted",
+  "project": "SmartBin_C1",
+  "library": "SmartBin_C1_Module_Sockets",
+  "manufacture_released": false,
+  "footprints": {
+    "M01": {
+      "asset_uuid": "de8c03f93a47413e92bc710f7140edb1",
+      "verified_pads": 40,
+      "slots": 0,
+      "geometry_readback_unit": "mil",
+      "pads": [
+        {
+          "n": "L01",
+          "x": -950,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -986.4173,
+            "minY": -336.4173,
+            "maxX": -913.5827,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L02",
+          "x": -850,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -886.4173,
+            "minY": -336.4173,
+            "maxX": -813.5827,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L03",
+          "x": -750,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -786.4173,
+            "minY": -336.4173,
+            "maxX": -713.5827,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L04",
+          "x": -650,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -686.4173,
+            "minY": -336.4173,
+            "maxX": -613.5826999999999,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L05",
+          "x": -550,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -586.4173000000001,
+            "minY": -336.4173,
+            "maxX": -513.5826999999999,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L06",
+          "x": -450,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -486.4173,
+            "minY": -336.4173,
+            "maxX": -413.5827,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L07",
+          "x": -350,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -386.4173,
+            "minY": -336.4173,
+            "maxX": -313.5827,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L08",
+          "x": -250,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -286.4173,
+            "minY": -336.4173,
+            "maxX": -213.58270000000002,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L09",
+          "x": -150,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -186.41729999999998,
+            "minY": -336.4173,
+            "maxX": -113.58270000000002,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L10",
+          "x": -50,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -86.41729999999998,
+            "minY": -336.4173,
+            "maxX": -13.5827,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L11",
+          "x": 50,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 13.5827,
+            "minY": -336.4173,
+            "maxX": 86.41729999999998,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L12",
+          "x": 150,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 113.58270000000002,
+            "minY": -336.4173,
+            "maxX": 186.41729999999998,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L13",
+          "x": 250,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 213.58270000000002,
+            "minY": -336.4173,
+            "maxX": 286.4173,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L14",
+          "x": 350,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 313.5827,
+            "minY": -336.4173,
+            "maxX": 386.4173,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L15",
+          "x": 450,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 413.5827,
+            "minY": -336.4173,
+            "maxX": 486.4173,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L16",
+          "x": 550,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 513.5826999999999,
+            "minY": -336.4173,
+            "maxX": 586.4173000000001,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L17",
+          "x": 650,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 613.5826999999999,
+            "minY": -336.4173,
+            "maxX": 686.4173,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L18",
+          "x": 750,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 713.5827,
+            "minY": -336.4173,
+            "maxX": 786.4173,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L19",
+          "x": 850,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 813.5827,
+            "minY": -336.4173,
+            "maxX": 886.4173,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "L20",
+          "x": 950,
+          "y": -300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 913.5827,
+            "minY": -336.4173,
+            "maxX": 986.4173,
+            "maxY": -263.5827
+          }
+        },
+        {
+          "n": "R01",
+          "x": -950,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -986.4173,
+            "minY": 263.5827,
+            "maxX": -913.5827,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R02",
+          "x": -850,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -886.4173,
+            "minY": 263.5827,
+            "maxX": -813.5827,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R03",
+          "x": -750,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -786.4173,
+            "minY": 263.5827,
+            "maxX": -713.5827,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R04",
+          "x": -650,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -686.4173,
+            "minY": 263.5827,
+            "maxX": -613.5826999999999,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R05",
+          "x": -550,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -586.4173000000001,
+            "minY": 263.5827,
+            "maxX": -513.5826999999999,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R06",
+          "x": -450,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -486.4173,
+            "minY": 263.5827,
+            "maxX": -413.5827,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R07",
+          "x": -350,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -386.4173,
+            "minY": 263.5827,
+            "maxX": -313.5827,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R08",
+          "x": -250,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -286.4173,
+            "minY": 263.5827,
+            "maxX": -213.58270000000002,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R09",
+          "x": -150,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -186.41729999999998,
+            "minY": 263.5827,
+            "maxX": -113.58270000000002,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R10",
+          "x": -50,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -86.41729999999998,
+            "minY": 263.5827,
+            "maxX": -13.5827,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R11",
+          "x": 50,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 13.5827,
+            "minY": 263.5827,
+            "maxX": 86.41729999999998,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R12",
+          "x": 150,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 113.58270000000002,
+            "minY": 263.5827,
+            "maxX": 186.41729999999998,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R13",
+          "x": 250,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 213.58270000000002,
+            "minY": 263.5827,
+            "maxX": 286.4173,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R14",
+          "x": 350,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 313.5827,
+            "minY": 263.5827,
+            "maxX": 386.4173,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R15",
+          "x": 450,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 413.5827,
+            "minY": 263.5827,
+            "maxX": 486.4173,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R16",
+          "x": 550,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 513.5826999999999,
+            "minY": 263.5827,
+            "maxX": 586.4173000000001,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R17",
+          "x": 650,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 613.5826999999999,
+            "minY": 263.5827,
+            "maxX": 686.4173,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R18",
+          "x": 750,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 713.5827,
+            "minY": 263.5827,
+            "maxX": 786.4173,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R19",
+          "x": 850,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 813.5827,
+            "minY": 263.5827,
+            "maxX": 886.4173,
+            "maxY": 336.4173
+          }
+        },
+        {
+          "n": "R20",
+          "x": 950,
+          "y": 300,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 913.5827,
+            "minY": 263.5827,
+            "maxX": 986.4173,
+            "maxY": 336.4173
+          }
+        }
+      ],
+      "symbol_candidate_uuid": "268b9163702842f49b4236d14c769130",
+      "symbol_build_verified": true,
+      "device": {
+        "device": {
+          "association": {
+            "footprint": {
+              "libraryUuid": null,
+              "uuid": "de8c03f93a47413e92bc710f7140edb1"
+            },
+            "footprintUuid": "de8c03f93a47413e92bc710f7140edb1",
+            "images": [],
+            "symbol": {
+              "libraryUuid": null,
+              "type": 2,
+              "uuid": "268b9163702842f49b4236d14c769130"
+            },
+            "symbolType": 2,
+            "symbolUuid": "268b9163702842f49b4236d14c769130"
+          },
+          "classification": [],
+          "description": "",
+          "libraryType": "3",
+          "libraryUuid": null,
+          "name": "EA_AGENT__SMARTBIN_C1_M01_MODULE_REVB",
+          "property": {
+            "addIntoBom": true,
+            "addIntoPcb": true,
+            "designator": "M",
+            "name": "EA_AGENT__SMARTBIN_C1_M01_MODULE_REVB",
+            "otherProperty": {
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Description": "",
+              "Designator": "M",
+              "Footprint": "de8c03f93a47413e92bc710f7140edb1",
+              "FootprintName": {
+                "name": "EA_AGENT__SMARTBIN_C1_M01_STM32_SOCKET",
+                "source": "",
+                "uuid": "de8c03f93a47413e92bc710f7140edb1"
+              },
+              "Name": "",
+              "Symbol": "268b9163702842f49b4236d14c769130",
+              "SymbolName": {
+                "name": "EA_AGENT__SMARTBIN_C1_M01_SYMBOL_OUTWARD",
+                "source": "",
+                "uuid": "268b9163702842f49b4236d14c769130"
+              }
+            }
+          },
+          "subPartNames": [
+            "EA_AGENT__SMARTBIN_C1_M01_SYMBOL_OUTWARD.1"
+          ],
+          "uuid": "78c28f26ac6e459f968db02dde45716a"
+        },
+        "libraryUuid": "SmartBin_C1_Module_Sockets",
+        "name": "EA_AGENT__SMARTBIN_C1_M01_MODULE_REVB",
+        "namespace": "EA_AGENT",
+        "requestedName": "SmartBin_C1_M01_Module_RevB",
+        "uuid": "78c28f26ac6e459f968db02dde45716a",
+        "verified": true
+      },
+      "schematic_instance": "ae27f4a5fc75be20",
+      "schematic_verified_pin_count": 40,
+      "pcb_instance": {
+        "assignedNets": 33,
+        "bindingVerified": true,
+        "designator": "M01",
+        "padCount": 40,
+        "primitiveId": "8491bbd170047c87",
+        "uniqueId": "gge1",
+        "unmatchedPads": []
+      },
+      "schematic_verified_net_count": 33,
+      "schematic_nc_count": 7,
+      "pcb_readback": {
+        "unique_id": "gge1",
+        "center_mm": [
+          38.5,
+          26
+        ],
+        "pads": 40,
+        "nets_assigned": 33
+      }
+    },
+    "M02": {
+      "asset_uuid": "4bc4432ec5dc4165935b1a6945f7e09c",
+      "verified_pads": 30,
+      "slots": 0,
+      "geometry_readback_unit": "mil",
+      "pads": [
+        {
+          "n": "A01",
+          "x": 450,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 413.5827,
+            "minY": 313.5827,
+            "maxX": 486.4173,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "A02",
+          "x": 350,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 313.5827,
+            "minY": 313.5827,
+            "maxX": 386.4173,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "A03",
+          "x": 250,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 213.58270000000002,
+            "minY": 313.5827,
+            "maxX": 286.4173,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "A04",
+          "x": 150,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 113.58270000000002,
+            "minY": 313.5827,
+            "maxX": 186.41729999999998,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "A05",
+          "x": 50,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 13.5827,
+            "minY": 313.5827,
+            "maxX": 86.41729999999998,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "A06",
+          "x": -50,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -86.41729999999998,
+            "minY": 313.5827,
+            "maxX": -13.5827,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "A07",
+          "x": -150,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -186.41729999999998,
+            "minY": 313.5827,
+            "maxX": -113.58270000000002,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "A08",
+          "x": -250,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -286.4173,
+            "minY": 313.5827,
+            "maxX": -213.58270000000002,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "A09",
+          "x": -350,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -386.4173,
+            "minY": 313.5827,
+            "maxX": -313.5827,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "A10",
+          "x": -450,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -486.4173,
+            "minY": 313.5827,
+            "maxX": -413.5827,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "B01",
+          "x": 450,
+          "y": 250,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 413.5827,
+            "minY": 213.58270000000002,
+            "maxX": 486.4173,
+            "maxY": 286.4173
+          }
+        },
+        {
+          "n": "B02",
+          "x": 350,
+          "y": 250,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 313.5827,
+            "minY": 213.58270000000002,
+            "maxX": 386.4173,
+            "maxY": 286.4173
+          }
+        },
+        {
+          "n": "B03",
+          "x": 250,
+          "y": 250,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 213.58270000000002,
+            "minY": 213.58270000000002,
+            "maxX": 286.4173,
+            "maxY": 286.4173
+          }
+        },
+        {
+          "n": "B04",
+          "x": 150,
+          "y": 250,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 113.58270000000002,
+            "minY": 213.58270000000002,
+            "maxX": 186.41729999999998,
+            "maxY": 286.4173
+          }
+        },
+        {
+          "n": "B05",
+          "x": 50,
+          "y": 250,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 13.5827,
+            "minY": 213.58270000000002,
+            "maxX": 86.41729999999998,
+            "maxY": 286.4173
+          }
+        },
+        {
+          "n": "B06",
+          "x": -50,
+          "y": 250,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -86.41729999999998,
+            "minY": 213.58270000000002,
+            "maxX": -13.5827,
+            "maxY": 286.4173
+          }
+        },
+        {
+          "n": "B07",
+          "x": -150,
+          "y": 250,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -186.41729999999998,
+            "minY": 213.58270000000002,
+            "maxX": -113.58270000000002,
+            "maxY": 286.4173
+          }
+        },
+        {
+          "n": "B08",
+          "x": -250,
+          "y": 250,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -286.4173,
+            "minY": 213.58270000000002,
+            "maxX": -213.58270000000002,
+            "maxY": 286.4173
+          }
+        },
+        {
+          "n": "B09",
+          "x": -350,
+          "y": 250,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -386.4173,
+            "minY": 213.58270000000002,
+            "maxX": -313.5827,
+            "maxY": 286.4173
+          }
+        },
+        {
+          "n": "B10",
+          "x": -450,
+          "y": 250,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -486.4173,
+            "minY": 213.58270000000002,
+            "maxX": -413.5827,
+            "maxY": 286.4173
+          }
+        },
+        {
+          "n": "C01",
+          "x": 450,
+          "y": -350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 413.5827,
+            "minY": -386.4173,
+            "maxX": 486.4173,
+            "maxY": -313.5827
+          }
+        },
+        {
+          "n": "C02",
+          "x": 350,
+          "y": -350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 313.5827,
+            "minY": -386.4173,
+            "maxX": 386.4173,
+            "maxY": -313.5827
+          }
+        },
+        {
+          "n": "C03",
+          "x": 250,
+          "y": -350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 213.58270000000002,
+            "minY": -386.4173,
+            "maxX": 286.4173,
+            "maxY": -313.5827
+          }
+        },
+        {
+          "n": "C04",
+          "x": 150,
+          "y": -350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 113.58270000000002,
+            "minY": -386.4173,
+            "maxX": 186.41729999999998,
+            "maxY": -313.5827
+          }
+        },
+        {
+          "n": "C05",
+          "x": 50,
+          "y": -350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 13.5827,
+            "minY": -386.4173,
+            "maxX": 86.41729999999998,
+            "maxY": -313.5827
+          }
+        },
+        {
+          "n": "C06",
+          "x": -50,
+          "y": -350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -86.41729999999998,
+            "minY": -386.4173,
+            "maxX": -13.5827,
+            "maxY": -313.5827
+          }
+        },
+        {
+          "n": "C07",
+          "x": -150,
+          "y": -350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -186.41729999999998,
+            "minY": -386.4173,
+            "maxX": -113.58270000000002,
+            "maxY": -313.5827
+          }
+        },
+        {
+          "n": "C08",
+          "x": -250,
+          "y": -350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -286.4173,
+            "minY": -386.4173,
+            "maxX": -213.58270000000002,
+            "maxY": -313.5827
+          }
+        },
+        {
+          "n": "C09",
+          "x": -350,
+          "y": -350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -386.4173,
+            "minY": -386.4173,
+            "maxX": -313.5827,
+            "maxY": -313.5827
+          }
+        },
+        {
+          "n": "C10",
+          "x": -450,
+          "y": -350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -486.4173,
+            "minY": -386.4173,
+            "maxX": -413.5827,
+            "maxY": -313.5827
+          }
+        }
+      ],
+      "symbol_candidate_uuid": "866d7c4cf349438d9b9de03071aefd4b",
+      "symbol_build_verified": true,
+      "device": {
+        "device": {
+          "association": {
+            "footprint": {
+              "libraryUuid": null,
+              "uuid": "4bc4432ec5dc4165935b1a6945f7e09c"
+            },
+            "footprintUuid": "4bc4432ec5dc4165935b1a6945f7e09c",
+            "images": [],
+            "symbol": {
+              "libraryUuid": null,
+              "type": 2,
+              "uuid": "866d7c4cf349438d9b9de03071aefd4b"
+            },
+            "symbolType": 2,
+            "symbolUuid": "866d7c4cf349438d9b9de03071aefd4b"
+          },
+          "classification": [],
+          "description": "",
+          "libraryType": "3",
+          "libraryUuid": null,
+          "name": "EA_AGENT__SMARTBIN_C1_M02_MODULE_REVB",
+          "property": {
+            "addIntoBom": true,
+            "addIntoPcb": true,
+            "designator": "M",
+            "name": "EA_AGENT__SMARTBIN_C1_M02_MODULE_REVB",
+            "otherProperty": {
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Description": "",
+              "Designator": "M",
+              "Footprint": "4bc4432ec5dc4165935b1a6945f7e09c",
+              "FootprintName": {
+                "name": "EA_AGENT__SMARTBIN_C1_M02_MCP23017_SOCKET",
+                "source": "",
+                "uuid": "4bc4432ec5dc4165935b1a6945f7e09c"
+              },
+              "Name": "",
+              "Symbol": "866d7c4cf349438d9b9de03071aefd4b",
+              "SymbolName": {
+                "name": "EA_AGENT__SMARTBIN_C1_M02_SYMBOL_OUTWARD",
+                "source": "",
+                "uuid": "866d7c4cf349438d9b9de03071aefd4b"
+              }
+            }
+          },
+          "subPartNames": [
+            "EA_AGENT__SMARTBIN_C1_M02_SYMBOL_OUTWARD.1"
+          ],
+          "uuid": "e8f1b2c0541f4835875dfdc994c26985"
+        },
+        "libraryUuid": "SmartBin_C1_Module_Sockets",
+        "name": "EA_AGENT__SMARTBIN_C1_M02_MODULE_REVB",
+        "namespace": "EA_AGENT",
+        "requestedName": "SmartBin_C1_M02_Module_RevB",
+        "uuid": "e8f1b2c0541f4835875dfdc994c26985",
+        "verified": true
+      },
+      "schematic_instance": "6d6cff79913aff88",
+      "schematic_verified_pin_count": 30,
+      "pcb_instance": {
+        "assignedNets": 24,
+        "bindingVerified": true,
+        "designator": "M02",
+        "padCount": 30,
+        "primitiveId": "757d388afae0c33f",
+        "uniqueId": "gge2",
+        "unmatchedPads": []
+      },
+      "schematic_verified_net_count": 24,
+      "schematic_nc_count": 6,
+      "pcb_readback": {
+        "unique_id": "gge2",
+        "center_mm": [
+          74,
+          59.5
+        ],
+        "pads": 30,
+        "nets_assigned": 24
+      }
+    },
+    "M06": {
+      "asset_uuid": "c8000277c4464f7a8de6f6bf4823b3f2",
+      "verified_pads": 16,
+      "slots": 8,
+      "geometry_readback_unit": "mil",
+      "pads": [
+        {
+          "n": "L01",
+          "x": 350,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 313.5827,
+            "minY": 313.5827,
+            "maxX": 386.4173,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "L02",
+          "x": 250,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 213.58270000000002,
+            "minY": 313.5827,
+            "maxX": 286.4173,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "L03",
+          "x": 150,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 113.58270000000002,
+            "minY": 313.5827,
+            "maxX": 186.41729999999998,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "L04",
+          "x": 50,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 13.5827,
+            "minY": 313.5827,
+            "maxX": 86.41729999999998,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "L05",
+          "x": -50,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -86.41729999999998,
+            "minY": 313.5827,
+            "maxX": -13.5827,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "L06",
+          "x": -150,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -186.41729999999998,
+            "minY": 313.5827,
+            "maxX": -113.58270000000002,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "L07",
+          "x": -250,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -286.4173,
+            "minY": 313.5827,
+            "maxX": -213.58270000000002,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "L08",
+          "x": -350,
+          "y": 350,
+          "r": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -386.4173,
+            "minY": 313.5827,
+            "maxX": -313.5827,
+            "maxY": 386.4173
+          }
+        },
+        {
+          "n": "R01",
+          "x": 350,
+          "y": -354.9,
+          "r": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            94.4882
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 313.5827,
+            "minY": -412.00790000000006,
+            "maxX": 386.4173,
+            "maxY": -297.83470000000005
+          }
+        },
+        {
+          "n": "R02",
+          "x": 250,
+          "y": -354.9,
+          "r": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            94.4882
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 213.58270000000002,
+            "minY": -412.0078999999999,
+            "maxX": 286.4173,
+            "maxY": -297.8346999999999
+          }
+        },
+        {
+          "n": "R03",
+          "x": 150,
+          "y": -354.9,
+          "r": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            94.4882
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 113.58270000000002,
+            "minY": -412.00789999999995,
+            "maxX": 186.41729999999998,
+            "maxY": -297.83470000000005
+          }
+        },
+        {
+          "n": "R04",
+          "x": 50,
+          "y": -354.9,
+          "r": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            94.4882
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": 13.5827,
+            "minY": -412.00789999999995,
+            "maxX": 86.41729999999998,
+            "maxY": -297.8347
+          }
+        },
+        {
+          "n": "R05",
+          "x": -50,
+          "y": -354.9,
+          "r": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            94.4882
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -86.41729999999998,
+            "minY": -412.00789999999995,
+            "maxX": -13.5827,
+            "maxY": -297.8347
+          }
+        },
+        {
+          "n": "R06",
+          "x": -150,
+          "y": -354.9,
+          "r": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            94.4882
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -186.41729999999998,
+            "minY": -412.00790000000006,
+            "maxX": -113.58270000000002,
+            "maxY": -297.8347
+          }
+        },
+        {
+          "n": "R07",
+          "x": -250,
+          "y": -354.9,
+          "r": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            94.4882
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -286.4173,
+            "minY": -412.00789999999995,
+            "maxX": -213.58270000000002,
+            "maxY": -297.8347
+          }
+        },
+        {
+          "n": "R08",
+          "x": -350,
+          "y": -354.9,
+          "r": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            94.4882
+          ],
+          "holeAngle": 0,
+          "pth": true,
+          "bbox": {
+            "minX": -386.41730000000007,
+            "minY": -412.00789999999995,
+            "maxX": -313.5827000000001,
+            "maxY": -297.8347
+          }
+        }
+      ],
+      "symbol_candidate_uuid": "aaa6be20b4c7454ab2a283b04f3a3f9f",
+      "symbol_build_verified": true,
+      "device": {
+        "device": {
+          "association": {
+            "footprint": {
+              "libraryUuid": null,
+              "uuid": "c8000277c4464f7a8de6f6bf4823b3f2"
+            },
+            "footprintUuid": "c8000277c4464f7a8de6f6bf4823b3f2",
+            "images": [],
+            "symbol": {
+              "libraryUuid": null,
+              "type": 2,
+              "uuid": "aaa6be20b4c7454ab2a283b04f3a3f9f"
+            },
+            "symbolType": 2,
+            "symbolUuid": "aaa6be20b4c7454ab2a283b04f3a3f9f"
+          },
+          "classification": [],
+          "description": "",
+          "libraryType": "3",
+          "libraryUuid": null,
+          "name": "EA_AGENT__SMARTBIN_C1_M06_MODULE_REVB",
+          "property": {
+            "addIntoBom": true,
+            "addIntoPcb": true,
+            "designator": "M",
+            "name": "EA_AGENT__SMARTBIN_C1_M06_MODULE_REVB",
+            "otherProperty": {
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Description": "",
+              "Designator": "M",
+              "Footprint": "c8000277c4464f7a8de6f6bf4823b3f2",
+              "FootprintName": {
+                "name": "EA_AGENT__SMARTBIN_C1_M06_DFPLAYER_SOCKET",
+                "source": "",
+                "uuid": "c8000277c4464f7a8de6f6bf4823b3f2"
+              },
+              "Name": "",
+              "Symbol": "aaa6be20b4c7454ab2a283b04f3a3f9f",
+              "SymbolName": {
+                "name": "EA_AGENT__SMARTBIN_C1_M06_SYMBOL_OUTWARD",
+                "source": "",
+                "uuid": "aaa6be20b4c7454ab2a283b04f3a3f9f"
+              }
+            }
+          },
+          "subPartNames": [
+            "EA_AGENT__SMARTBIN_C1_M06_SYMBOL_OUTWARD.1"
+          ],
+          "uuid": "cf1ef7db257040f0a30e131a4270e891"
+        },
+        "libraryUuid": "SmartBin_C1_Module_Sockets",
+        "name": "EA_AGENT__SMARTBIN_C1_M06_MODULE_REVB",
+        "namespace": "EA_AGENT",
+        "requestedName": "SmartBin_C1_M06_Module_RevB",
+        "uuid": "cf1ef7db257040f0a30e131a4270e891",
+        "verified": true
+      },
+      "schematic_instance": "b40dd721078d6b6b",
+      "schematic_verified_pin_count": 16,
+      "pcb_instance": {
+        "assignedNets": 7,
+        "bindingVerified": true,
+        "designator": "M06",
+        "padCount": 16,
+        "primitiveId": "254d5bc16afe7c09",
+        "uniqueId": "gge4",
+        "unmatchedPads": []
+      },
+      "schematic_verified_net_count": 7,
+      "schematic_nc_count": 9,
+      "pcb_readback": {
+        "unique_id": "gge4",
+        "center_mm": [
+          22.75,
+          61.25
+        ],
+        "pads": 16,
+        "nets_assigned": 7
+      }
+    },
+    "M04": {
+      "asset_uuid": "0a0965e1a68444819a871ff07349aa09",
+      "symbol_candidate_uuid": "ac8e2b5fd9da42d681cef27ff9cb9881",
+      "symbol_build_verified": true,
+      "device": {
+        "device": {
+          "association": {
+            "footprint": {
+              "libraryUuid": null,
+              "uuid": "0a0965e1a68444819a871ff07349aa09"
+            },
+            "footprintUuid": "0a0965e1a68444819a871ff07349aa09",
+            "images": [],
+            "symbol": {
+              "libraryUuid": null,
+              "type": 2,
+              "uuid": "ac8e2b5fd9da42d681cef27ff9cb9881"
+            },
+            "symbolType": 2,
+            "symbolUuid": "ac8e2b5fd9da42d681cef27ff9cb9881"
+          },
+          "classification": [],
+          "description": "",
+          "libraryType": "3",
+          "libraryUuid": null,
+          "name": "EA_AGENT__SMARTBIN_C1_M04_MODULE_REVB",
+          "property": {
+            "addIntoBom": true,
+            "addIntoPcb": true,
+            "designator": "M",
+            "name": "EA_AGENT__SMARTBIN_C1_M04_MODULE_REVB",
+            "otherProperty": {
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Description": "",
+              "Designator": "M",
+              "Footprint": "0a0965e1a68444819a871ff07349aa09",
+              "FootprintName": {
+                "name": "EA_AGENT__SMARTBIN_C1_M04_TB6612_SOCKET",
+                "source": "",
+                "uuid": "0a0965e1a68444819a871ff07349aa09"
+              },
+              "Name": "",
+              "Symbol": "ac8e2b5fd9da42d681cef27ff9cb9881",
+              "SymbolName": {
+                "name": "EA_AGENT__SMARTBIN_C1_M04_TB6612_PINS",
+                "source": "",
+                "uuid": "ac8e2b5fd9da42d681cef27ff9cb9881"
+              }
+            }
+          },
+          "subPartNames": [
+            "EA_AGENT__SMARTBIN_C1_M04_TB6612_PINS.1"
+          ],
+          "uuid": "14c86c20c1dd4e8a931ba2b95defdb59"
+        },
+        "libraryUuid": "SmartBin_C1_Module_Sockets",
+        "name": "EA_AGENT__SMARTBIN_C1_M04_MODULE_REVB",
+        "namespace": "EA_AGENT",
+        "requestedName": "SmartBin_C1_M04_Module_RevB",
+        "uuid": "14c86c20c1dd4e8a931ba2b95defdb59",
+        "verified": true
+      },
+      "geometry_status": "nominal carrier geometry with transverse adjustment",
+      "schematic_instance": "db61fd3c59564654",
+      "schematic_verified_pin_count": 16,
+      "pcb_instance": {
+        "assignedNets": 16,
+        "bindingVerified": true,
+        "designator": "M04",
+        "padCount": 16,
+        "primitiveId": "2389d6f7789f07c2",
+        "uniqueId": "gge3",
+        "unmatchedPads": []
+      },
+      "schematic_verified_net_count": 16,
+      "schematic_nc_count": 0,
+      "verified_pads": 16,
+      "pcb_readback": {
+        "unique_id": "gge3",
+        "center_mm": [
+          124.5,
+          31.5
+        ],
+        "pads": 16,
+        "nets_assigned": 16
+      },
+      "slots": 8,
+      "pcb_pad_readback": [
+        {
+          "padNumber": "L01",
+          "net": "5V_BUS",
+          "x": 4551.6,
+          "y": 840.2,
+          "rotation": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "L02",
+          "net": "3V3_EXT",
+          "x": 4651.6,
+          "y": 840.2,
+          "rotation": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "L03",
+          "net": "GND",
+          "x": 4751.6,
+          "y": 840.2,
+          "rotation": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "L04",
+          "net": "MOTOR_A1",
+          "x": 4851.6,
+          "y": 840.2,
+          "rotation": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "L05",
+          "net": "MOTOR_A2",
+          "x": 4951.6,
+          "y": 840.2,
+          "rotation": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "L06",
+          "net": "MOTOR_B2",
+          "x": 5051.6,
+          "y": 840.2,
+          "rotation": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "L07",
+          "net": "MOTOR_B1",
+          "x": 5151.6,
+          "y": 840.2,
+          "rotation": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "L08",
+          "net": "GND",
+          "x": 5251.6,
+          "y": 840.2,
+          "rotation": 0,
+          "hole": [
+            "ROUND",
+            43.3071
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "R01",
+          "net": "MOTOR_PWM_A",
+          "x": 4551.6,
+          "y": 1640.2,
+          "rotation": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            133.8583
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "R02",
+          "net": "MCP_GPA1",
+          "x": 4651.6,
+          "y": 1640.2,
+          "rotation": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            133.8583
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "R03",
+          "net": "MCP_GPA0",
+          "x": 4751.6,
+          "y": 1640.2,
+          "rotation": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            133.8583
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "R04",
+          "net": "STBY_OUT",
+          "x": 4851.6,
+          "y": 1640.2,
+          "rotation": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            133.8583
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "R05",
+          "net": "MCP_GPA2",
+          "x": 4951.6,
+          "y": 1640.2,
+          "rotation": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            133.8583
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "R06",
+          "net": "MCP_GPA3",
+          "x": 5051.6,
+          "y": 1640.2,
+          "rotation": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            133.8583
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "R07",
+          "net": "MOTOR_PWM_B",
+          "x": 5151.6,
+          "y": 1640.2,
+          "rotation": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            133.8583
+          ],
+          "metallization": true
+        },
+        {
+          "padNumber": "R08",
+          "net": "GND",
+          "x": 5251.6,
+          "y": 1640.2,
+          "rotation": 90,
+          "hole": [
+            "SLOT",
+            43.3071,
+            133.8583
+          ],
+          "metallization": true
+        }
+      ],
+      "orientation_silk_id": "3c92f71921b5eea6"
+    }
+  },
+  "board_outline": {
+    "project_uuid": "58ab7d01ea1d530b8a4badcc6c9f3237926133bfba49317194a99e852b722f63",
+    "document_uuid": "bfd06b7ee5e6b47f",
+    "size_mm": [
+      156.0,
+      126.0
+    ],
+    "locked": true,
+    "saved_reopened": true,
+    "copper_layers": 2
+  },
+  "cam_geometry_probe": {
+    "status": "test_export_only",
+    "round_pth_count": 86,
+    "round_diameter_mm": 1.1,
+    "transverse_slot_count": 16,
+    "mount_cutouts": 6,
+    "slots_by_module": {
+      "M04": [
+        1.1,
+        3.4,
+        8
+      ],
+      "M06": [
+        1.1,
+        2.4,
+        8
+      ]
+    },
+    "source": "临时制造导出，仅用于孔径与方向校核。"
+  },
+  "persistence": "P1 and PCB1 saved and reopened, 102 module pad positions checked, 80 net assignments plus 22 explicit NC and six round mounting profiles.",
+  "mounting_holes": {
+    "nominal_drill_mm": 3.2,
+    "instances": {
+      "MH1": {
+        "xy_mil": [
+          236.2205,
+          236.2205
+        ],
+        "washer_copper_keepout": {
+          "layer": 12,
+          "lineWidth": 0.2,
+          "locked": true,
+          "primitiveId": "d030573e0987de7f",
+          "regionName": null,
+          "ruleType": [
+            6,
+            5,
+            7
+          ],
+          "ruleTypeNames": [
+            "no-fills",
+            "no-wires",
+            "no-pours"
+          ],
+          "source": [
+            374.6825,
+            236.2205,
+            "L",
+            372.022,
+            209.2079,
+            364.1427,
+            183.2334,
+            351.3475,
+            159.2951,
+            334.1279,
+            138.3131,
+            313.1459,
+            121.0935,
+            289.2076,
+            108.2983,
+            263.2331,
+            100.419,
+            236.2205,
+            97.7585,
+            209.2079,
+            100.419,
+            183.2334,
+            108.2983,
+            159.2951,
+            121.0935,
+            138.3131,
+            138.3131,
+            121.0935,
+            159.2951,
+            108.2983,
+            183.2334,
+            100.419,
+            209.2079,
+            97.7585,
+            236.2205,
+            100.419,
+            263.2331,
+            108.2983,
+            289.2076,
+            121.0935,
+            313.1459,
+            138.3131,
+            334.1279,
+            159.2951,
+            351.3475,
+            183.2334,
+            364.1427,
+            209.2079,
+            372.022,
+            236.2205,
+            374.6825,
+            263.2331,
+            372.022,
+            289.2076,
+            364.1427,
+            313.1459,
+            351.3475,
+            334.1279,
+            334.1279,
+            351.3475,
+            313.1459,
+            364.1427,
+            289.2076,
+            372.022,
+            263.2331,
+            374.6825,
+            236.2205
+          ],
+          "verified": true
+        },
+        "cutout_primitive": "015cc0d965eb5db8",
+        "washer_keepout_verified": true,
+        "cutout_readback_verified": true
+      },
+      "MH2": {
+        "xy_mil": [
+          5905.5118,
+          236.2205
+        ],
+        "washer_copper_keepout": {
+          "layer": 12,
+          "lineWidth": 0.2,
+          "locked": true,
+          "primitiveId": "abc503e1db32c480",
+          "regionName": null,
+          "ruleType": [
+            6,
+            5,
+            7
+          ],
+          "ruleTypeNames": [
+            "no-fills",
+            "no-wires",
+            "no-pours"
+          ],
+          "source": [
+            6043.9738,
+            236.2205,
+            "L",
+            6041.3133,
+            209.2079,
+            6033.434,
+            183.2334,
+            6020.6388,
+            159.2951,
+            6003.4192,
+            138.3131,
+            5982.4372,
+            121.0935,
+            5958.4989,
+            108.2983,
+            5932.5244,
+            100.419,
+            5905.5118,
+            97.7585,
+            5878.4992,
+            100.419,
+            5852.5247,
+            108.2983,
+            5828.5864,
+            121.0935,
+            5807.6044,
+            138.3131,
+            5790.3848,
+            159.2951,
+            5777.5896,
+            183.2334,
+            5769.7103,
+            209.2079,
+            5767.0498,
+            236.2205,
+            5769.7103,
+            263.2331,
+            5777.5896,
+            289.2076,
+            5790.3848,
+            313.1459,
+            5807.6044,
+            334.1279,
+            5828.5864,
+            351.3475,
+            5852.5247,
+            364.1427,
+            5878.4992,
+            372.022,
+            5905.5118,
+            374.6825,
+            5932.5244,
+            372.022,
+            5958.4989,
+            364.1427,
+            5982.4372,
+            351.3475,
+            6003.4192,
+            334.1279,
+            6020.6388,
+            313.1459,
+            6033.434,
+            289.2076,
+            6041.3133,
+            263.2331,
+            6043.9738,
+            236.2205
+          ],
+          "verified": true
+        },
+        "cutout_primitive": "5b99dc491961d9bb",
+        "washer_keepout_verified": true,
+        "cutout_readback_verified": true
+      },
+      "MH3": {
+        "xy_mil": [
+          236.2205,
+          4724.4094
+        ],
+        "washer_copper_keepout": {
+          "layer": 12,
+          "lineWidth": 0.2,
+          "locked": true,
+          "primitiveId": "02e7a61280e9ee16",
+          "regionName": null,
+          "ruleType": [
+            6,
+            5,
+            7
+          ],
+          "ruleTypeNames": [
+            "no-fills",
+            "no-wires",
+            "no-pours"
+          ],
+          "source": [
+            374.6825,
+            4724.4094,
+            "L",
+            372.022,
+            4697.3968,
+            364.1427,
+            4671.4223,
+            351.3475,
+            4647.484,
+            334.1279,
+            4626.502,
+            313.1459,
+            4609.2824,
+            289.2076,
+            4596.4872,
+            263.2331,
+            4588.6079,
+            236.2205,
+            4585.9474,
+            209.2079,
+            4588.6079,
+            183.2334,
+            4596.4872,
+            159.2951,
+            4609.2824,
+            138.3131,
+            4626.502,
+            121.0935,
+            4647.484,
+            108.2983,
+            4671.4223,
+            100.419,
+            4697.3968,
+            97.7585,
+            4724.4094,
+            100.419,
+            4751.422,
+            108.2983,
+            4777.3965,
+            121.0935,
+            4801.3348,
+            138.3131,
+            4822.3168,
+            159.2951,
+            4839.5364,
+            183.2334,
+            4852.3316,
+            209.2079,
+            4860.2109,
+            236.2205,
+            4862.8714,
+            263.2331,
+            4860.2109,
+            289.2076,
+            4852.3316,
+            313.1459,
+            4839.5364,
+            334.1279,
+            4822.3168,
+            351.3475,
+            4801.3348,
+            364.1427,
+            4777.3965,
+            372.022,
+            4751.422,
+            374.6825,
+            4724.4094
+          ],
+          "verified": true
+        },
+        "cutout_primitive": "ba03c3731ba18b10",
+        "washer_keepout_verified": true,
+        "cutout_readback_verified": true
+      },
+      "MH4": {
+        "xy_mil": [
+          5905.5118,
+          4724.4094
+        ],
+        "washer_copper_keepout": {
+          "layer": 12,
+          "lineWidth": 0.2,
+          "locked": true,
+          "primitiveId": "42e039d660198347",
+          "regionName": null,
+          "ruleType": [
+            6,
+            5,
+            7
+          ],
+          "ruleTypeNames": [
+            "no-fills",
+            "no-wires",
+            "no-pours"
+          ],
+          "source": [
+            6043.9738,
+            4724.4094,
+            "L",
+            6041.3133,
+            4697.3968,
+            6033.434,
+            4671.4223,
+            6020.6388,
+            4647.484,
+            6003.4192,
+            4626.502,
+            5982.4372,
+            4609.2824,
+            5958.4989,
+            4596.4872,
+            5932.5244,
+            4588.6079,
+            5905.5118,
+            4585.9474,
+            5878.4992,
+            4588.6079,
+            5852.5247,
+            4596.4872,
+            5828.5864,
+            4609.2824,
+            5807.6044,
+            4626.502,
+            5790.3848,
+            4647.484,
+            5777.5896,
+            4671.4223,
+            5769.7103,
+            4697.3968,
+            5767.0498,
+            4724.4094,
+            5769.7103,
+            4751.422,
+            5777.5896,
+            4777.3965,
+            5790.3848,
+            4801.3348,
+            5807.6044,
+            4822.3168,
+            5828.5864,
+            4839.5364,
+            5852.5247,
+            4852.3316,
+            5878.4992,
+            4860.2109,
+            5905.5118,
+            4862.8714,
+            5932.5244,
+            4860.2109,
+            5958.4989,
+            4852.3316,
+            5982.4372,
+            4839.5364,
+            6003.4192,
+            4822.3168,
+            6020.6388,
+            4801.3348,
+            6033.434,
+            4777.3965,
+            6041.3133,
+            4751.422,
+            6043.9738,
+            4724.4094
+          ],
+          "verified": true
+        },
+        "cutout_primitive": "8c9d1b606ef4eeff",
+        "washer_keepout_verified": true,
+        "cutout_readback_verified": true
+      },
+      "MH5": {
+        "xy_mil": [
+          4173.2283,
+          1889.7638
+        ],
+        "washer_copper_keepout": {
+          "layer": 12,
+          "lineWidth": 0.2,
+          "locked": true,
+          "primitiveId": "b7e46fdbf611ff6a",
+          "regionName": null,
+          "ruleType": [
+            6,
+            5,
+            7
+          ],
+          "ruleTypeNames": [
+            "no-fills",
+            "no-wires",
+            "no-pours"
+          ],
+          "source": [
+            4311.6903,
+            1889.7638,
+            "L",
+            4309.0298,
+            1862.7512,
+            4301.1505,
+            1836.7767,
+            4288.3553,
+            1812.8384,
+            4271.1357,
+            1791.8564,
+            4250.1537,
+            1774.6368,
+            4226.2154,
+            1761.8416,
+            4200.2409,
+            1753.9623,
+            4173.2283,
+            1751.3018,
+            4146.2157,
+            1753.9623,
+            4120.2412,
+            1761.8416,
+            4096.3029,
+            1774.6368,
+            4075.3209,
+            1791.8564,
+            4058.1013,
+            1812.8384,
+            4045.3061,
+            1836.7767,
+            4037.4268,
+            1862.7512,
+            4034.7663,
+            1889.7638,
+            4037.4268,
+            1916.7764,
+            4045.3061,
+            1942.7509,
+            4058.1013,
+            1966.6892,
+            4075.3209,
+            1987.6712,
+            4096.3029,
+            2004.8908,
+            4120.2412,
+            2017.686,
+            4146.2157,
+            2025.5653,
+            4173.2283,
+            2028.2258,
+            4200.2409,
+            2025.5653,
+            4226.2154,
+            2017.686,
+            4250.1537,
+            2004.8908,
+            4271.1357,
+            1987.6712,
+            4288.3553,
+            1966.6892,
+            4301.1505,
+            1942.7509,
+            4309.0298,
+            1916.7764,
+            4311.6903,
+            1889.7638
+          ],
+          "verified": true
+        },
+        "cutout_primitive": "ad2ea32fd10e021f",
+        "washer_keepout_verified": true,
+        "cutout_readback_verified": true
+      },
+      "MH6": {
+        "xy_mil": [
+          2755.9055,
+          3031.4961
+        ],
+        "washer_copper_keepout": {
+          "layer": 12,
+          "lineWidth": 0.2,
+          "locked": true,
+          "primitiveId": "d6abbce2292b16a1",
+          "regionName": null,
+          "ruleType": [
+            6,
+            5,
+            7
+          ],
+          "ruleTypeNames": [
+            "no-fills",
+            "no-wires",
+            "no-pours"
+          ],
+          "source": [
+            2894.3675,
+            3031.4961,
+            "L",
+            2891.707,
+            3004.4835,
+            2883.8277,
+            2978.509,
+            2871.0325,
+            2954.5707,
+            2853.8129,
+            2933.5887,
+            2832.8309,
+            2916.3691,
+            2808.8926,
+            2903.5739,
+            2782.9181,
+            2895.6946,
+            2755.9055,
+            2893.0341,
+            2728.8929,
+            2895.6946,
+            2702.9184,
+            2903.5739,
+            2678.9801,
+            2916.3691,
+            2657.9981,
+            2933.5887,
+            2640.7785,
+            2954.5707,
+            2627.9833,
+            2978.509,
+            2620.104,
+            3004.4835,
+            2617.4435,
+            3031.4961,
+            2620.104,
+            3058.5087,
+            2627.9833,
+            3084.4832,
+            2640.7785,
+            3108.4215,
+            2657.9981,
+            3129.4035,
+            2678.9801,
+            3146.6231,
+            2702.9184,
+            3159.4183,
+            2728.8929,
+            3167.2976,
+            2755.9055,
+            3169.9581,
+            2782.9181,
+            3167.2976,
+            2808.8926,
+            3159.4183,
+            2832.8309,
+            3146.6231,
+            2853.8129,
+            3129.4035,
+            2871.0325,
+            3108.4215,
+            2883.8277,
+            3084.4832,
+            2891.707,
+            3058.5087,
+            2894.3675,
+            3031.4961
+          ],
+          "verified": true
+        },
+        "cutout_primitive": "c83d7813b8c5caae",
+        "washer_keepout_verified": true,
+        "cutout_readback_verified": true
+      }
+    },
+    "status": "saved_reopened_verified_round_cutouts_and_copper_keepouts",
+    "shape_segments": 64,
+    "machining_output": "six closed BoardOutlineLayer cutout profiles, with no copper at the hole locations",
+    "cam_verified": {
+      "nominal_hole_diameter_mm": 3.2,
+      "profile_count": 6,
+      "centers_mm": [
+        [
+          6.0,
+          6.0
+        ],
+        [
+          6.0,
+          120.0
+        ],
+        [
+          70.0,
+          77.0
+        ],
+        [
+          106.0,
+          48.0
+        ],
+        [
+          150.0,
+          6.0
+        ],
+        [
+          150.0,
+          120.0
+        ]
+      ],
+      "washer_copper_keepout_diameter_mm": 7
+    }
+  },
+  "schematic_module_page_check": {
+    "sheet": "P1",
+    "reported_findings": 0,
+    "pin_net_reattested_after_reopen": 102,
+    "scope": "four populated module interfaces only"
+  }
+}

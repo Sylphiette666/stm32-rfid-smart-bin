@@ -208,6 +208,7 @@ private fun SmartBinAppRoot(viewModel: SmartBinViewModel) {
                         onOpenLid = viewModel::openLid,
                         onCloseLid = viewModel::closeLid,
                         onSetLightMode = viewModel::setLightMode,
+                        onSetSensorEnabled = viewModel::setSensorEnabled,
                         onSetVolume = viewModel::setVolume,
                         onSetMute = viewModel::setMute,
                         onTestBeep = viewModel::testBeep,
@@ -216,6 +217,7 @@ private fun SmartBinAppRoot(viewModel: SmartBinViewModel) {
 
                     1 -> DriveScreen(
                         uiState = uiState,
+                        onPrepareManualDrive = viewModel::prepareForManualDrive,
                         onSwitchToManual = { viewModel.switchMode(OperatingMode.MANUAL) },
                         onArm = viewModel::armActuators,
                         onClearFaults = viewModel::clearFaults,
@@ -223,7 +225,8 @@ private fun SmartBinAppRoot(viewModel: SmartBinViewModel) {
                         onStartDrive = viewModel::startDriving,
                         onStopDrive = { viewModel.stopDriving(sendStopCommand = true) },
                         onEmergencyStop = viewModel::emergencyStop,
-                        onStartLineStation = viewModel::startLineFollowing
+                        onStartLineStation = viewModel::startLineFollowing,
+                        onSetMaxPwm = { pwm -> viewModel.sendSetConfig("PWM", pwm) }
                     )
 
                     2 -> UsersScreen(

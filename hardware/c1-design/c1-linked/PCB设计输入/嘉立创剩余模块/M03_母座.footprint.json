@@ -1,0 +1,141 @@
+{
+  "pads": [
+    {
+      "number": "P01",
+      "layer": 12,
+      "x": -362.2047,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "RECT",
+        72.8346,
+        72.8346,
+        0
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "P02",
+      "layer": 12,
+      "x": -362.2047,
+      "y": 150.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "P03",
+      "layer": 12,
+      "x": -362.2047,
+      "y": 50.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "P04",
+      "layer": 12,
+      "x": -362.2047,
+      "y": -50.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "P05",
+      "layer": 12,
+      "x": -362.2047,
+      "y": -150.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "P06",
+      "layer": 12,
+      "x": -362.2047,
+      "y": -250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    }
+  ],
+  "lines": [
+    {
+      "layer": 3,
+      "startX": -472.4409,
+      "startY": -393.7008,
+      "endX": 472.4409,
+      "endY": -393.7008,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": 472.4409,
+      "startY": -393.7008,
+      "endX": 472.4409,
+      "endY": 393.7008,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": 472.4409,
+      "startY": 393.7008,
+      "endX": -472.4409,
+      "endY": 393.7008,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": -472.4409,
+      "startY": 393.7008,
+      "endX": -472.4409,
+      "endY": -393.7008,
+      "width": 6
+    }
+  ]
+}

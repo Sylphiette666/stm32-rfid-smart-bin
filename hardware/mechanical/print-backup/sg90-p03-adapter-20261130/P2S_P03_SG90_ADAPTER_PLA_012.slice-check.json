@@ -1,0 +1,44 @@
+{
+  "project": "P2S_P03_SG90_ADAPTER_PLA_012.3mf",
+  "printer": "Bambu Lab P2S",
+  "filament": [
+    "Generic PLA @BBL P2S"
+  ],
+  "nozzle_mm": 0.4,
+  "layer_height_mm": 0.12,
+  "supports": false,
+  "objects": [
+    {
+      "bbox": {
+        "depth": 31.0000057220459,
+        "height": 39.0,
+        "width": 75.0,
+        "x": 90.50000762939453,
+        "y": 130.49998474121094,
+        "z": 0.0
+      },
+      "id": 5,
+      "name": "A01_P03_offset_base.stl",
+      "triangle_count": 4564
+    },
+    {
+      "bbox": {
+        "depth": 34.0,
+        "height": 11.5,
+        "width": 58.000003814697266,
+        "x": 99.00000762939453,
+        "y": 94.50003051757812,
+        "z": 0.0
+      },
+      "id": 9,
+      "name": "A02_SG90_sliding_seat.stl",
+      "triangle_count": 3468
+    }
+  ],
+  "estimated_seconds": 14485,
+  "estimated_grams": 32.0,
+  "slice_warning": "",
+  "verified_by": "native 3MF project reload and CLI reslice",
+  "printer_job_sent": false,
+  "project_sha256": "cf2904269d43539150c03a0b9f7578c6289e8e47aac79de9685b31c6fddc4737"
+}

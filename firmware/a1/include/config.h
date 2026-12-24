@@ -20,9 +20,34 @@
 #define BOARD_NAME "C1"
 /* C1 drives GPB0..3 through buffers and pulls GPB5/6 down externally. */
 #define MCP_GPPUB_INIT 0x10
+/* Bench-verified C1 100mm motor wiring (2026-12-23):
+   Hardware Ch A (PA8/GPA0-1/J3) drives chassis right wheel (+ forward).
+   Hardware Ch B (PA11/GPA2-3/J4) drives chassis left wheel (- forward). */
+#define MOTOR_SWAP_LR 1
+#define MOTOR_LEFT_INVERT 1
+#define MOTOR_RIGHT_INVERT 0
+/* Bench-verified C1 3-way tracker: reflective white=0, black tape/air=1. */
+#define LINE_ACTIVE_HIGH 1
+#define LINE_SWAP_LR 0
+/* 5V VM requires >=40% to start unloaded; 50% default for offline floor tuning. */
+#define LINE_DEFAULT_PWM 50
+/* J23 front obstacle sits at ~1.65V (PB8=0) pending external 4.7k pull-up;
+   set back to 1 after J23 pull-up is verified. E-stop & collision stay active. */
+#ifndef OBSTACLE_USE_SENSOR
+#define OBSTACLE_USE_SENSOR 0
+#endif
 #else
 #define BOARD_NAME "A1"
 #define MCP_GPPUB_INIT 0x7f
+#define MOTOR_SWAP_LR 0
+#define MOTOR_LEFT_INVERT 0
+#define MOTOR_RIGHT_INVERT 0
+#define LINE_ACTIVE_HIGH 0
+#define LINE_SWAP_LR 0
+#define LINE_DEFAULT_PWM 25
+#ifndef OBSTACLE_USE_SENSOR
+#define OBSTACLE_USE_SENSOR 1
+#endif
 #endif
 #define BOOT_PREFIX "BOOT " BOARD_NAME " "
 #if BUZZER_USE_SPEAKER
@@ -32,8 +57,6 @@
 #endif
 #define AUDIO_TRACK_BEEP_1 8
 #define AUDIO_TRACK_BEEP_2 9
-#define MOTOR_LEFT_INVERT 0
-#define MOTOR_RIGHT_INVERT 0
 #define ENCODER_EDGES 4
 #define BEAM_ACTIVE_HIGH 0
 #define OBSTACLE_ACTIVE_HIGH 0
@@ -43,7 +66,6 @@
 #ifndef LID_USE_SWITCH
 #define LID_USE_SWITCH 0
 #endif
-#define LINE_ACTIVE_HIGH 0
 #define NEAR_ACTIVE_HIGH 0
 #define AUDIO_BUSY_HIGH 0
 /* Bench DFPlayer BUSY is 3.45V: 20k series / 100k to GND before GPA6. */
@@ -101,4 +123,17 @@ enum {
     F_SCHED = BIT(12),
     F_ADC = BIT(13)
 };
+enum {
+    S_RANGE = BIT(0),
+    S_BEAM = BIT(1),
+    S_DHT = BIT(2),
+    S_LIGHT = BIT(3),
+    S_NEAR = BIT(4),
+    S_COLL = BIT(5),
+    S_OBS = BIT(6),
+    S_MPU = BIT(7),
+    S_RFID = BIT(8),
+    S_LINE = BIT(9)
+};
+#define SENSOR_OFF_DEFAULT (OBSTACLE_USE_SENSOR ? 0u : S_OBS)
 #endif

@@ -1,0 +1,106 @@
+﻿位号,名称或参数,数量,KiCad封装,类别,采购与装配说明
+C1,10uF_10V_X7R,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C2,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C3,10uF_10V_X7R,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C4,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C5,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C6,10uF_10V_X7R,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C7,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C8,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C9,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C10,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C11,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C12,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C13,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C14,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+C15,100nF,1,Capacitor_SMD:C_0805_2012Metric,capacitor,0805，陶瓷；100nF建议X7R/16 V；10uF采用10 V X7R并核对有效容量
+D1,POWER_GREEN,1,LED_SMD:LED_0805_2012Metric,led,0805绿色LED，1K/2A；核对采购件极性标记
+F1,750mA_FAST,1,Fuse:Fuse_1206_3216Metric,fuse,750mA快断初选；采购前确定厂家型号、额定直流电压及浪涌能力
+H1,M3_NPTH,1,MountingHole:MountingHole_3.2mm_M3,mount,PCB加工特征；3.2 mm非金属化孔，不作为贴装元件采购
+H2,M3_NPTH,1,MountingHole:MountingHole_3.2mm_M3,mount,PCB加工特征；3.2 mm非金属化孔，不作为贴装元件采购
+H3,M3_NPTH,1,MountingHole:MountingHole_3.2mm_M3,mount,PCB加工特征；3.2 mm非金属化孔，不作为贴装元件采购
+H4,M3_NPTH,1,MountingHole:MountingHole_3.2mm_M3,mount,PCB加工特征；3.2 mm非金属化孔，不作为贴装元件采购
+J1,BLUEPILL_LEFT,1,Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical,connector,1x20排母，2.54mm间距；核心板型号/排距/插装方向待实测
+J2,BLUEPILL_RIGHT,1,Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical,connector,1x20排母，2.54mm间距；核心板型号/排距/插装方向待实测
+J3,REGULATED_5V_IN,1,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",connector,5.08mm双位接线端子；按实际PCB封装核对定位柱/出线方向
+J4,POWER_TEST,1,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J5,RC522_3V3,1,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J6,OLED_I2C,1,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J7,MPU6050_I2C,1,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J8,SPI_FLASH_3V3,1,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J9,HC05_5V,1,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J10,SERVO_SIGNAL_ONLY,1,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J11,MOTOR_CTRL_3V3,1,Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J12,HC_SR04,1,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J13,DS18B20,1,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J14,ADC_3V3_ONLY,1,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J15,ENCODER_OPTION,1,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J16,LINE_5V,1,Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J17,DEPOSIT_5V,1,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J18,PINCH_CLEAR_HIGH,1,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J19,BUZZER_LOW_ACTIVE,1,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J20,MODE_BUTTON,1,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J21,ESTOP_AUX_NC,1,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J22,LID_CLOSED_NO,1,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+J23,RESET_BUTTON,1,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,connector,板端连接器；另配线端插壳/端子；按逐针对照表制作线束
+JP1,CORE_PWR_SHUNT,1,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,connector,1x2排针另配短路帽；测试前按供电方式设置
+Q1,AO3401A,1,Package_TO_SOT_SMD:SOT-23,pmos,P沟道反接保护；1G/2S/3D，核对实物封装
+Q2,2N7002,1,Package_TO_SOT_SMD:SOT-23,nmos,N沟道开漏，仅拉低蜂鸣器模块控制输入；1G/2S/3D
+R1,2.2k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R2,4.7k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R3,4.7k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R4,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R5,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R6,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R7,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R8,100k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R9,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R10,47k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R11,47k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R12,47k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R13,47k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R14,47k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R15,47k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R16,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R17,15k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R18,100k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R19,4.7k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R20,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R21,100R,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R22,100R,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R23,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R24,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R25,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R26,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R27,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R28,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R29,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R30,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R31,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R32,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R33,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R34,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R35,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R36,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R37,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R38,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R39,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R40,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R41,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R42,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R43,47k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R44,47k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R45,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R46,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R47,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R48,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R49,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R50,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R51,1k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R52,0R,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+R53,10k,1,Resistor_SMD:R_0805_2012Metric,resistor,0805，建议1%，至少0.1 W；0Ω为连接配置
+U1,TLV1117LV33DCYR,1,Package_TO_SOT_SMD:SOT-223-3_TabPin2,ldo,必须核对LV版本；Tab=OUT；不是普通AMS1117的无条件替代
+U2,PCF8574T,1,Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm,expander,PCF8574T宽体SO16；非A地址版本；不可错购窄体或SSOP20
+U3,SN74LVC14AD,1,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,schmitt,SN74LVC14AD，SOIC14；不以74HC14直接替代
+U4,SN74LVC14AD,1,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,schmitt,SN74LVC14AD，SOIC14；不以74HC14直接替代
+U5,SN74AHCT1G125DBVR,1,Package_TO_SOT_SMD:SOT-23-5,buffer,SN74AHCT1G125DBVR，SOT23-5；5 V供电，TTL输入

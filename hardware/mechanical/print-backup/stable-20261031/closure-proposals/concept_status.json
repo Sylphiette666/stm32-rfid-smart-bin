@@ -1,0 +1,11 @@
+{
+  "status": "concept_only_awaiting_user_selection",
+  "manufacturing_models_exported": false,
+  "module_in_images": "Generic example only; no final module-specific contact geometry.",
+  "A": "hinge pressure frame and indexed quarter-turn keeper",
+  "B": "hinge pressure frame and removable hand knob with captive metal nut on external stud",
+  "recommended": "B",
+  "hinge": "Metal axle, not a PLA living hinge",
+  "clamping": "Board edge contacts with rigid underside support and hard height stops",
+  "no_final_fit_strength_or_cycle_test": true
+}

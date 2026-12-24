@@ -1,0 +1,40 @@
+{
+  "status": "STATIC_DATA_AUDIT_PASSED_NATIVE_GUI_DRC_PENDING",
+  "converter": "Installed LCEDA Pro 3.2.91 / chameleon 3.2.13.c7cfec74",
+  "source_sha256": "234045682af3438b24ef1218106cac81e8d93923e9ffff2ff8f9ad7b972ed032",
+  "native_sha256": "63c65ab658ef153fa7ef6b9f6ddd58b3479fb857acc6db4873ea77b5d182d589",
+  "footprints": 112,
+  "physical_pads": 346,
+  "schematic_pcb_unique_id_matches": 112,
+  "schematic_pages": 4,
+  "copper_segments": 961,
+  "vias": 125,
+  "restored_sub_3um_segments": [
+    {
+      "net": "GND",
+      "length_mm": 0.00010000000000331966
+    },
+    {
+      "net": "GND",
+      "length_mm": 0.00010000000000331966
+    },
+    {
+      "net": "GND",
+      "length_mm": 0.001979898987327767
+    },
+    {
+      "net": "ENC_A",
+      "length_mm": 0.002404163056033683
+    }
+  ],
+  "pad_position_drill_plating_net_mismatches": [],
+  "non_nc_networks": 80,
+  "not_validated": [
+    "Native editor project opening",
+    "Native schematic ERC / PCB DRC and unrouted count",
+    "Native recalculated copper pours",
+    "Native exported Gerber CAM review",
+    "Physical prototype"
+  ],
+  "scope": "Static field and coordinate comparison is not electrical DRC or fabrication release."
+}

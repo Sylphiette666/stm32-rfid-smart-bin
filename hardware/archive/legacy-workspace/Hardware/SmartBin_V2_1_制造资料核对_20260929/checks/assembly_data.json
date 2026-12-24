@@ -1,0 +1,908 @@
+{
+  "smt_bom": [
+    {
+      "Comment": "10uF_10V_X7R",
+      "Designator": "C1,C3,C6",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "Quantity": 3,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "100nF",
+      "Designator": "C2,C4,C5,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16,C17",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "Quantity": 14,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "POWER_GREEN",
+      "Designator": "D1",
+      "Footprint": "LED_SMD:LED_0805_2012Metric",
+      "Quantity": 1,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "750mA_FAST",
+      "Designator": "F1",
+      "Footprint": "Fuse:Fuse_1206_3216Metric",
+      "Quantity": 1,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "AO3401A",
+      "Designator": "Q1",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23",
+      "Quantity": 1,
+      "Manufacturer Part": "AO3401A",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "2N7002",
+      "Designator": "Q2",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23",
+      "Quantity": 1,
+      "Manufacturer Part": "2N7002",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "BSS138",
+      "Designator": "Q3",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23",
+      "Quantity": 1,
+      "Manufacturer Part": "BSS138",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "2.2k",
+      "Designator": "R1",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Quantity": 1,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "4.7k",
+      "Designator": "R2,R3,R20,R21",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Quantity": 4,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "10k",
+      "Designator": "R4,R10,R17,R25,R26,R28,R31,R34,R37,R40,R43,R47,R49,R51,R53,R56",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Quantity": 16,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "1k",
+      "Designator": "R5,R6,R22,R27,R29,R30,R32,R33,R35,R36,R38,R39,R41,R42,R44,R48,R50,R52,R54",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Quantity": 19,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "220R",
+      "Designator": "R7",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Quantity": 1,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "100k",
+      "Designator": "R8,R9,R19",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Quantity": 3,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "47k",
+      "Designator": "R11,R12,R13,R14,R15,R16,R45,R46",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Quantity": 8,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "15k",
+      "Designator": "R18",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Quantity": 1,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "100R",
+      "Designator": "R23,R24",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Quantity": 2,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "0R",
+      "Designator": "R55",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Quantity": 1,
+      "Manufacturer Part": "",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "TLV1117LV33DCYR",
+      "Designator": "U1",
+      "Footprint": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+      "Quantity": 1,
+      "Manufacturer Part": "TLV1117LV33DCYR",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "PCF8574T",
+      "Designator": "U2",
+      "Footprint": "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm",
+      "Quantity": 1,
+      "Manufacturer Part": "PCF8574T",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "SN74LVC14AD",
+      "Designator": "U3,U4",
+      "Footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+      "Quantity": 2,
+      "Manufacturer Part": "SN74LVC14AD",
+      "LCSC Part #": ""
+    },
+    {
+      "Comment": "SN74AHCT1G125DBVR",
+      "Designator": "U5,U6",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "Quantity": 2,
+      "Manufacturer Part": "SN74AHCT1G125DBVR",
+      "LCSC Part #": ""
+    }
+  ],
+  "smt_pnp": [
+    {
+      "Designator": "R38",
+      "Mid X": 94.0,
+      "Mid Y": -84.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C2",
+      "Mid X": 79.0,
+      "Mid Y": -56.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "U6",
+      "Mid X": 157.0,
+      "Mid Y": -126.5,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "U1",
+      "Mid X": 83.0,
+      "Mid Y": -49.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "Q1",
+      "Mid X": 72.0,
+      "Mid Y": -49.0,
+      "Layer": "Top",
+      "Rotation": 180
+    },
+    {
+      "Designator": "F1",
+      "Mid X": 65.5,
+      "Mid Y": -49.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "U2",
+      "Mid X": 84.0,
+      "Mid Y": -76.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "U4",
+      "Mid X": 140.0,
+      "Mid Y": -64.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "D1",
+      "Mid X": 97.0,
+      "Mid Y": -54.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "C1",
+      "Mid X": 75.0,
+      "Mid Y": -56.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C3",
+      "Mid X": 89.0,
+      "Mid Y": -56.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C4",
+      "Mid X": 94.0,
+      "Mid Y": -56.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C5",
+      "Mid X": 57.0,
+      "Mid Y": -85.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C6",
+      "Mid X": 62.0,
+      "Mid Y": -85.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C7",
+      "Mid X": 160.0,
+      "Mid Y": -122.5,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C8",
+      "Mid X": 86.0,
+      "Mid Y": -122.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C9",
+      "Mid X": 98.0,
+      "Mid Y": -111.5,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C10",
+      "Mid X": 122.0,
+      "Mid Y": -135.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C11",
+      "Mid X": 87.0,
+      "Mid Y": -66.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C12",
+      "Mid X": 65.0,
+      "Mid Y": -66.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C13",
+      "Mid X": 132.0,
+      "Mid Y": -56.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C14",
+      "Mid X": 135.0,
+      "Mid Y": -80.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C15",
+      "Mid X": 135.0,
+      "Mid Y": -90.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C16",
+      "Mid X": 135.0,
+      "Mid Y": -100.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "C17",
+      "Mid X": 98.0,
+      "Mid Y": -62.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "Q2",
+      "Mid X": 157.0,
+      "Mid Y": -101.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "Q3",
+      "Mid X": 97.0,
+      "Mid Y": -120.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R1",
+      "Mid X": 96.0,
+      "Mid Y": -47.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R2",
+      "Mid X": 82.0,
+      "Mid Y": -102.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R3",
+      "Mid X": 87.0,
+      "Mid Y": -102.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R4",
+      "Mid X": 58.0,
+      "Mid Y": -131.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R5",
+      "Mid X": 155.0,
+      "Mid Y": -116.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R6",
+      "Mid X": 155.0,
+      "Mid Y": -121.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R7",
+      "Mid X": 154.0,
+      "Mid Y": -131.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R8",
+      "Mid X": 147.0,
+      "Mid Y": -127.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R9",
+      "Mid X": 154.0,
+      "Mid Y": -137.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R10",
+      "Mid X": 141.0,
+      "Mid Y": -117.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R11",
+      "Mid X": 136.0,
+      "Mid Y": -124.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R12",
+      "Mid X": 142.0,
+      "Mid Y": -124.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R13",
+      "Mid X": 136.0,
+      "Mid Y": -130.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R14",
+      "Mid X": 142.0,
+      "Mid Y": -130.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R15",
+      "Mid X": 136.0,
+      "Mid Y": -136.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R16",
+      "Mid X": 142.0,
+      "Mid Y": -136.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R17",
+      "Mid X": 82.0,
+      "Mid Y": -130.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R18",
+      "Mid X": 88.0,
+      "Mid Y": -130.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R19",
+      "Mid X": 87.0,
+      "Mid Y": -117.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R20",
+      "Mid X": 101.0,
+      "Mid Y": -130.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R21",
+      "Mid X": 94.0,
+      "Mid Y": -115.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R22",
+      "Mid X": 121.0,
+      "Mid Y": -129.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R23",
+      "Mid X": 154.0,
+      "Mid Y": -76.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R24",
+      "Mid X": 154.0,
+      "Mid Y": -81.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R25",
+      "Mid X": 148.0,
+      "Mid Y": -76.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R26",
+      "Mid X": 148.0,
+      "Mid Y": -81.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R27",
+      "Mid X": 57.0,
+      "Mid Y": -90.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R28",
+      "Mid X": 57.0,
+      "Mid Y": -92.7,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R29",
+      "Mid X": 94.0,
+      "Mid Y": -72.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R30",
+      "Mid X": 65.0,
+      "Mid Y": -90.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R31",
+      "Mid X": 65.0,
+      "Mid Y": -92.7,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R32",
+      "Mid X": 94.0,
+      "Mid Y": -76.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R33",
+      "Mid X": 73.0,
+      "Mid Y": -90.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R34",
+      "Mid X": 73.0,
+      "Mid Y": -92.7,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R35",
+      "Mid X": 94.0,
+      "Mid Y": -80.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R36",
+      "Mid X": 57.0,
+      "Mid Y": -96.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R37",
+      "Mid X": 57.0,
+      "Mid Y": -98.7,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R39",
+      "Mid X": 65.0,
+      "Mid Y": -96.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R40",
+      "Mid X": 65.0,
+      "Mid Y": -98.7,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R41",
+      "Mid X": 94.0,
+      "Mid Y": -88.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R42",
+      "Mid X": 73.0,
+      "Mid Y": -96.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R43",
+      "Mid X": 73.0,
+      "Mid Y": -98.7,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R44",
+      "Mid X": 149.0,
+      "Mid Y": -59.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R45",
+      "Mid X": 155.0,
+      "Mid Y": -59.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R46",
+      "Mid X": 129.0,
+      "Mid Y": -63.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R47",
+      "Mid X": 157.0,
+      "Mid Y": -95.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R48",
+      "Mid X": 156.0,
+      "Mid Y": -107.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R49",
+      "Mid X": 135.0,
+      "Mid Y": -73.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R50",
+      "Mid X": 135.0,
+      "Mid Y": -77.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R51",
+      "Mid X": 135.0,
+      "Mid Y": -83.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R52",
+      "Mid X": 135.0,
+      "Mid Y": -87.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R53",
+      "Mid X": 135.0,
+      "Mid Y": -93.0,
+      "Layer": "Top",
+      "Rotation": 90
+    },
+    {
+      "Designator": "R54",
+      "Mid X": 135.0,
+      "Mid Y": -97.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R55",
+      "Mid X": 94.0,
+      "Mid Y": -67.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "R56",
+      "Mid X": 58.0,
+      "Mid Y": -69.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "U3",
+      "Mid X": 67.0,
+      "Mid Y": -76.0,
+      "Layer": "Top",
+      "Rotation": 0
+    },
+    {
+      "Designator": "U5",
+      "Mid X": 80.0,
+      "Mid Y": -121.0,
+      "Layer": "Top",
+      "Rotation": 0
+    }
+  ],
+  "tht_bom": [
+    {
+      "Designator": "J1",
+      "Value": "MCU_PA_CABLE",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J2",
+      "Value": "MCU_PB_CABLE",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J3",
+      "Value": "REGULATED_5V_IN",
+      "Footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J4",
+      "Value": "POWER_TEST",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J5",
+      "Value": "RC522_3V3",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J6",
+      "Value": "OLED_I2C",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J7",
+      "Value": "MPU6050_I2C",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J8",
+      "Value": "SPI_FLASH_3V3",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J9",
+      "Value": "HC05_5V",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J10",
+      "Value": "SERVO_SIGNAL_ONLY",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J11",
+      "Value": "MOTOR_CTRL_3V3",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J12",
+      "Value": "HC_SR04",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J13",
+      "Value": "DHT11_5V",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J14",
+      "Value": "ADC_3V3_ONLY",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J15",
+      "Value": "ENCODER_OPTION",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J16",
+      "Value": "LINE_5V",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J17",
+      "Value": "DEPOSIT_5V",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J18",
+      "Value": "PINCH_CLEAR_HIGH",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J19",
+      "Value": "BUZZER_SELECT",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J20",
+      "Value": "MODE_BUTTON",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J21",
+      "Value": "ESTOP_AUX_NC",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J22",
+      "Value": "LID_CLOSED_NO",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "J23",
+      "Value": "RESET_BUTTON",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "Quantity": 1
+    },
+    {
+      "Designator": "JP1",
+      "Value": "CORE_PWR_SHUNT",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "Quantity": 1
+    }
+  ]
+}

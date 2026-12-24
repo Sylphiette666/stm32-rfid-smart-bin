@@ -1,0 +1,833 @@
+{
+  "source": "/Users/wanghiry/项目/嵌入式课设/SmartBin_C1_98mm_联动设计/.easyeda/布局最终_重载回读.json",
+  "method": "Saved project native pad net, anchor and angle comparison with 156 mm release. Bottom through-holes use the original handedness in top-view PCB coordinates; every remaining bottom footprint can be physically oriented to its pads.",
+  "same_pad_nets": 438,
+  "board": {
+    "M01": {
+      "rows": {
+        "L": [
+          32.8702,
+          3.97972,
+          84.6302,
+          6.779719999999999
+        ],
+        "R": [
+          32.8702,
+          19.21972,
+          84.6302,
+          22.019719999999996
+        ]
+      },
+      "occupants": [
+        {
+          "ref": "U1",
+          "height_mm": 3.9,
+          "height_budget_mm": 1.98,
+          "body_mm": [
+            34.85,
+            10.325,
+            54.15,
+            16.675
+          ],
+          "socket_planar_clearance_mm": 2.545
+        },
+        {
+          "ref": "R6",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            54.906,
+            11.81,
+            57.056,
+            13.21
+          ],
+          "socket_planar_clearance_mm": 5.03
+        },
+        {
+          "ref": "R7",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            39.286,
+            22.61,
+            41.436,
+            24.01
+          ],
+          "socket_planar_clearance_mm": 0.59
+        },
+        {
+          "ref": "R10",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            85.375,
+            22.05,
+            87.525,
+            23.45
+          ],
+          "socket_planar_clearance_mm": 0.745
+        },
+        {
+          "ref": "R11",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            52.875,
+            1.9,
+            55.025,
+            3.3
+          ],
+          "socket_planar_clearance_mm": 0.68
+        },
+        {
+          "ref": "R17",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            57.425,
+            24.0,
+            59.575,
+            25.4
+          ],
+          "socket_planar_clearance_mm": 1.98
+        },
+        {
+          "ref": "R18",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            46.75,
+            22.975,
+            48.15,
+            25.125
+          ],
+          "socket_planar_clearance_mm": 0.955
+        },
+        {
+          "ref": "R24",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            57.225,
+            14.45,
+            59.375,
+            15.85
+          ],
+          "socket_planar_clearance_mm": 3.37
+        },
+        {
+          "ref": "R27",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            73.025,
+            22.7,
+            75.175,
+            24.1
+          ],
+          "socket_planar_clearance_mm": 0.68
+        },
+        {
+          "ref": "R28",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            72.1,
+            15.825,
+            73.5,
+            17.975
+          ],
+          "socket_planar_clearance_mm": 1.245
+        },
+        {
+          "ref": "R29",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            54.825,
+            16.85,
+            56.975,
+            18.25
+          ],
+          "socket_planar_clearance_mm": 0.97
+        },
+        {
+          "ref": "R31",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            57.05,
+            8.275,
+            58.45,
+            10.425
+          ],
+          "socket_planar_clearance_mm": 1.495
+        },
+        {
+          "ref": "R32",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            43.125,
+            22.7,
+            45.275,
+            24.1
+          ],
+          "socket_planar_clearance_mm": 0.68
+        },
+        {
+          "ref": "U6",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            62.175,
+            15.4,
+            65.225,
+            18.4
+          ],
+          "socket_planar_clearance_mm": 0.82
+        },
+        {
+          "ref": "R46",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            67.175,
+            16.2,
+            69.325,
+            17.6
+          ],
+          "socket_planar_clearance_mm": 1.62
+        },
+        {
+          "ref": "R47",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            67.175,
+            13.6,
+            69.325,
+            15.0
+          ],
+          "socket_planar_clearance_mm": 4.22
+        },
+        {
+          "ref": "C13",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            61.325,
+            12.95,
+            63.475,
+            14.35
+          ],
+          "socket_planar_clearance_mm": 4.87
+        },
+        {
+          "ref": "U7",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            74.525,
+            7.6,
+            77.575,
+            10.6
+          ],
+          "socket_planar_clearance_mm": 0.82
+        },
+        {
+          "ref": "R48",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            73.675,
+            12.3,
+            75.825,
+            13.7
+          ],
+          "socket_planar_clearance_mm": 5.52
+        },
+        {
+          "ref": "R49",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            68.2,
+            9.975,
+            69.6,
+            12.125
+          ],
+          "socket_planar_clearance_mm": 3.195
+        },
+        {
+          "ref": "C14",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            78.6,
+            8.025,
+            80.0,
+            10.175
+          ],
+          "socket_planar_clearance_mm": 1.245
+        },
+        {
+          "ref": "R56",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            65.6,
+            9.975,
+            67.0,
+            12.125
+          ],
+          "socket_planar_clearance_mm": 3.195
+        },
+        {
+          "ref": "D4",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            70.625,
+            7.725,
+            73.675,
+            10.475
+          ],
+          "socket_planar_clearance_mm": 0.945
+        },
+        {
+          "ref": "R57",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            77.575,
+            12.3,
+            79.725,
+            13.7
+          ],
+          "socket_planar_clearance_mm": 5.52
+        }
+      ]
+    },
+    "M02": {
+      "rows": {
+        "AB": [
+          61.26994,
+          41.160239999999995,
+          87.62993999999999,
+          46.50023999999999
+        ],
+        "C": [
+          61.26994,
+          25.92024,
+          87.62993999999999,
+          28.720239999999997
+        ]
+      },
+      "occupants": [
+        {
+          "ref": "R8",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            67.55,
+            29.475,
+            68.95,
+            31.625
+          ],
+          "socket_planar_clearance_mm": 0.755
+        },
+        {
+          "ref": "R9",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            70.15,
+            29.475,
+            71.55,
+            31.625
+          ],
+          "socket_planar_clearance_mm": 0.755
+        },
+        {
+          "ref": "R25",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            87.7,
+            42.475,
+            89.1,
+            44.625
+          ],
+          "socket_planar_clearance_mm": 0.07
+        },
+        {
+          "ref": "R26",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            87.7,
+            38.575,
+            89.1,
+            40.725
+          ],
+          "socket_planar_clearance_mm": 0.441
+        },
+        {
+          "ref": "R33",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            68.475,
+            38.95,
+            70.625,
+            40.35
+          ],
+          "socket_planar_clearance_mm": 0.81
+        },
+        {
+          "ref": "R35",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            64.95,
+            37.925,
+            66.35,
+            40.075
+          ],
+          "socket_planar_clearance_mm": 1.085
+        },
+        {
+          "ref": "U2",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            80.375,
+            47.25,
+            83.425,
+            50.25
+          ],
+          "socket_planar_clearance_mm": 0.75
+        },
+        {
+          "ref": "C9",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            84.45,
+            47.675,
+            85.85,
+            49.825
+          ],
+          "socket_planar_clearance_mm": 1.175
+        },
+        {
+          "ref": "U3",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            75.175,
+            47.25,
+            78.225,
+            50.25
+          ],
+          "socket_planar_clearance_mm": 0.75
+        },
+        {
+          "ref": "U5",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            69.975,
+            47.25,
+            73.025,
+            50.25
+          ],
+          "socket_planar_clearance_mm": 0.75
+        },
+        {
+          "ref": "R44",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            72.375,
+            38.95,
+            74.525,
+            40.35
+          ],
+          "socket_planar_clearance_mm": 0.81
+        },
+        {
+          "ref": "R45",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            76.275,
+            38.95,
+            78.425,
+            40.35
+          ],
+          "socket_planar_clearance_mm": 0.81
+        },
+        {
+          "ref": "U8",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            62.825,
+            47.25,
+            65.875,
+            50.25
+          ],
+          "socket_planar_clearance_mm": 0.75
+        },
+        {
+          "ref": "U10",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            58.925,
+            34.25,
+            61.975,
+            37.25
+          ],
+          "socket_planar_clearance_mm": 3.91
+        },
+        {
+          "ref": "C17",
+          "height_mm": 1.45,
+          "height_budget_mm": 4.43,
+          "body_mm": [
+            59.375,
+            38.95,
+            61.525,
+            40.35
+          ],
+          "socket_planar_clearance_mm": 0.81
+        },
+        {
+          "ref": "R59",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            63.0,
+            34.025,
+            64.4,
+            36.175
+          ],
+          "socket_planar_clearance_mm": 4.985
+        },
+        {
+          "ref": "R60",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            61.325,
+            31.15,
+            63.475,
+            32.55
+          ],
+          "socket_planar_clearance_mm": 2.43
+        },
+        {
+          "ref": "R55",
+          "height_mm": 0.7,
+          "height_budget_mm": 5.18,
+          "body_mm": [
+            72.375,
+            36.35,
+            74.525,
+            37.75
+          ],
+          "socket_planar_clearance_mm": 3.41
+        }
+      ]
+    }
+  },
+  "scope": {
+    "socket_max_half_width_mm": 1.4,
+    "socket_end_overhang_mm": 1.75,
+    "samtec_nominal_height_mm": 8.51,
+    "samtec_min_height_mm": 8.38,
+    "allowed_module_underlay_mm": 2.0,
+    "flatness_and_application_budget_mm": 0.5,
+    "notes": "Install low-profile parts first, direct-solder U1 on top without DIP socket, seat M01/M02 with high-profile straight sockets. First fit checks physical modules and verified clearance.",
+    "pcb_mounting_hole_mm": 3.2,
+    "mechanical_pillar_bore_mm": 3.4,
+    "backside_fit": "C1–C3 <=20 mm including lead lift; prefer pins flush to seating plane; minimum backside body-box separation 0.45 mm (C1 vs C7). For Q1–Q3 install on back with the emitter aligned to the GND pad, orient actual package from the rear pin map, flat face according to onsemi 2N3904 TO-92 front illustration. C1–C3 positive wire goes to pin 1/5V_BUS, negative pin 2/GND. C7/C8 are nonpolar."
+  },
+  "backside": {
+    "C1": {
+      "max_xy_error_mil": 0.084,
+      "pad_count": 2,
+      "pads_in_top_xy_mm": [
+        {
+          "pin": "1",
+          "net": "5V_BUS",
+          "xy_mm": [
+            36.5,
+            59.149
+          ]
+        },
+        {
+          "pin": "2",
+          "net": "GND",
+          "xy_mm": [
+            41.501,
+            59.149
+          ]
+        }
+      ],
+      "actual_assembly_body_mm": [
+        32.5,
+        52.65,
+        45.5,
+        65.65
+      ]
+    },
+    "C2": {
+      "max_xy_error_mil": 0.06,
+      "pad_count": 2,
+      "pads_in_top_xy_mm": [
+        {
+          "pin": "1",
+          "net": "5V_BUS",
+          "xy_mm": [
+            18.951,
+            65.001
+          ]
+        },
+        {
+          "pin": "2",
+          "net": "GND",
+          "xy_mm": [
+            23.95,
+            65.001
+          ]
+        }
+      ],
+      "actual_assembly_body_mm": [
+        14.95,
+        58.5,
+        27.95,
+        71.5
+      ]
+    },
+    "C3": {
+      "max_xy_error_mil": 0.07,
+      "pad_count": 2,
+      "pads_in_top_xy_mm": [
+        {
+          "pin": "1",
+          "net": "5V_BUS",
+          "xy_mm": [
+            5.301,
+            65.649
+          ]
+        },
+        {
+          "pin": "2",
+          "net": "GND",
+          "xy_mm": [
+            10.3,
+            65.649
+          ]
+        }
+      ],
+      "actual_assembly_body_mm": [
+        1.3,
+        59.15,
+        14.3,
+        72.15
+      ]
+    },
+    "C7": {
+      "max_xy_error_mil": 0.092,
+      "pad_count": 2,
+      "pads_in_top_xy_mm": [
+        {
+          "pin": "1",
+          "net": "BAT_ADC_DIV",
+          "xy_mm": [
+            40.201,
+            50.701
+          ]
+        },
+        {
+          "pin": "2",
+          "net": "GND",
+          "xy_mm": [
+            35.199,
+            50.701
+          ]
+        }
+      ],
+      "actual_assembly_body_mm": [
+        34.15,
+        49.2,
+        41.25,
+        52.2
+      ]
+    },
+    "C8": {
+      "max_xy_error_mil": 0.08,
+      "pad_count": 2,
+      "pads_in_top_xy_mm": [
+        {
+          "pin": "1",
+          "net": "5V_BUS",
+          "xy_mm": [
+            55.27,
+            9.99
+          ]
+        },
+        {
+          "pin": "2",
+          "net": "GND",
+          "xy_mm": [
+            55.27,
+            14.991
+          ]
+        }
+      ],
+      "actual_assembly_body_mm": [
+        53.771,
+        8.94,
+        56.771,
+        16.04
+      ]
+    },
+    "Q1": {
+      "max_xy_error_mil": 0.068,
+      "pad_count": 3,
+      "pads_in_top_xy_mm": [
+        {
+          "pin": "1",
+          "net": "GND",
+          "xy_mm": [
+            83.261,
+            79.949
+          ]
+        },
+        {
+          "pin": "2",
+          "net": "ES1_BASE",
+          "xy_mm": [
+            85.801,
+            79.949
+          ]
+        },
+        {
+          "pin": "3",
+          "net": "KILL_BASE",
+          "xy_mm": [
+            88.341,
+            79.949
+          ]
+        }
+      ],
+      "actual_assembly_body_mm": [
+        82.25,
+        77.22,
+        89.35,
+        81.96
+      ]
+    },
+    "Q2": {
+      "max_xy_error_mil": 0.068,
+      "pad_count": 3,
+      "pads_in_top_xy_mm": [
+        {
+          "pin": "1",
+          "net": "GND",
+          "xy_mm": [
+            75.461,
+            79.949
+          ]
+        },
+        {
+          "pin": "2",
+          "net": "KILL_BASE",
+          "xy_mm": [
+            78.001,
+            79.949
+          ]
+        },
+        {
+          "pin": "3",
+          "net": "STBY_PRE",
+          "xy_mm": [
+            80.541,
+            79.949
+          ]
+        }
+      ],
+      "actual_assembly_body_mm": [
+        74.45,
+        77.22,
+        81.55,
+        81.96
+      ]
+    },
+    "Q3": {
+      "max_xy_error_mil": 0.088,
+      "pad_count": 3,
+      "pads_in_top_xy_mm": [
+        {
+          "pin": "1",
+          "net": "GND",
+          "xy_mm": [
+            50.109,
+            24.699
+          ]
+        },
+        {
+          "pin": "2",
+          "net": "ES2_BASE",
+          "xy_mm": [
+            52.649,
+            24.699
+          ]
+        },
+        {
+          "pin": "3",
+          "net": "PB13",
+          "xy_mm": [
+            55.189,
+            24.699
+          ]
+        }
+      ],
+      "actual_assembly_body_mm": [
+        49.1,
+        21.97,
+        56.2,
+        26.71
+      ]
+    }
+  },
+  "references": {
+    "U1_PDIP_N14_maximum_height": "https://www.ti.com/packaging/docs/searchtipackages.tsp?packageName=DIP",
+    "SOT23_DBV": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+    "M01_M02_socket_dimensions": "https://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf",
+    "Q1_Q2_Q3_2N3904_TO92_pin_order": "https://www.onsemi.com/pdf/datasheet/2n3904-d.pdf",
+    "MLCC_0805_profile_example": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H104K085AA"
+  },
+  "U1": {
+    "height_mm": 3.9,
+    "package_length_width_mm": [
+      19.3,
+      6.35
+    ],
+    "orientation": "top side, notch +X; solder directly, no separate DIP socket",
+    "pin1_pcb_top_xy_mm": [
+      52.121,
+      17.31
+    ],
+    "pin14_pcb_top_xy_mm": [
+      52.121,
+      9.69
+    ],
+    "supply_cap_C8_positive_pin_distance_mm": 3.16
+  }
+}

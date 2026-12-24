@@ -1,0 +1,125 @@
+﻿连接器,接口名称,针号,核心板标注,底板网络,去向或用途,接口约束
+J1,BLUEPILL_LEFT,1,VBAT,VBAT_CORE,VBAT,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,2,PC13,NC,PC13,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,3,PC14,NC,PC14,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,4,PC15,NC,PC15,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,5,PA0,MOTOR_EN,PA0,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,6,PA1,US_ECHO,PA1,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,7,PA2,US_TRIG,PA2,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,8,PA3,TEMP_DQ,PA3,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,9,PA4,RFID_CS,PA4,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,10,PA5,SPI_SCK,PA5,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,11,PA6,SPI_MISO,PA6,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,12,PA7,SPI_MOSI,PA7,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,13,PB0,RFID_RST,PB0,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,14,PB1,ADC_IN,PB1,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,15,PB10,I2C_SCL,PB10,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,16,PB11,I2C_SDA,PB11,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,17,NRST,NRST,NRST,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,18,3V3,3V3_CORE,3V3,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,19,GND,GND,GND,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J1,BLUEPILL_LEFT,20,GND,GND,GND,核心板左排；针序为参考 Blue Pill；必须对照实际板图与实物核对。VBAT经0Ω接3V3_CORE，不装备用电池。
+J2,BLUEPILL_RIGHT,1,3V3,3V3_CORE,3V3,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,2,GND,GND,GND,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,3,5V,5V_CORE,5V,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,4,PB9,LID_CLOSED_N,PB9,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,5,PB8,ALARM_CMD,PB8,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,6,PB7,MOTOR_PWMB,PB7,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,7,PB6,MOTOR_PWMA,PB6,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,8,PB5,DEPOSIT_N,PB5,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,9,PB4,PINCH_FAULT,PB4,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,10,PB3,MODE_N,PB3,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,11,PA15,ESTOP_N,PA15,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,12,PA12,ENC_B,PA12,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,13,PA11,ENC_A,PA11,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,14,PA10,UART_RX,PA10,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,15,PA9,UART_TX,PA9,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,16,PA8,SERVO_PWM,PA8,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,17,PB15,MOTOR_BIN2,PB15,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,18,PB14,MOTOR_BIN1,PB14,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,19,PB13,MOTOR_AIN2,PB13,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J2,BLUEPILL_RIGHT,20,PB12,MOTOR_AIN1,PB12,核心板右排；PB3/PB4/PA15关闭JTAG并保留SWD；PA11/PA12编码器启用时禁用USB。
+J3,REGULATED_5V_IN,1,,5V_IN,外部稳压5 V输入,仅接外部稳压5 V，建议4.75-5.25 V。禁止2S电池直接接入。1正2地。
+J3,REGULATED_5V_IN,2,,GND,公共信号地,仅接外部稳压5 V，建议4.75-5.25 V。禁止2S电池直接接入。1正2地。
+J4,POWER_TEST,1,,GND,公共信号地,仅测量电源；3V3_CORE与3V3_IO不可短接、不可并联。
+J4,POWER_TEST,2,,5V_LOGIC,底板5 V逻辑供电,仅测量电源；3V3_CORE与3V3_IO不可短接、不可并联。
+J4,POWER_TEST,3,,3V3_IO,底板LDO输出,仅测量电源；3V3_CORE与3V3_IO不可短接、不可并联。
+J4,POWER_TEST,4,,3V3_CORE,核心板稳压输出/参考电压,仅测量电源；3V3_CORE与3V3_IO不可短接、不可并联。
+J5,RC522_3V3,1,,RFID_CS,PA4 / SPI1片选,RC522：3.3 V供电及逻辑；5脚IRQ未连接。模块标SDA通常是SPI片选。按网名制作线束。
+J5,RC522_3V3,2,,SPI_SCK,PA5 / SPI1_SCK,RC522：3.3 V供电及逻辑；5脚IRQ未连接。模块标SDA通常是SPI片选。按网名制作线束。
+J5,RC522_3V3,3,,SPI_MOSI,PA7 / SPI1_MOSI,RC522：3.3 V供电及逻辑；5脚IRQ未连接。模块标SDA通常是SPI片选。按网名制作线束。
+J5,RC522_3V3,4,,SPI_MISO,PA6 / SPI1_MISO,RC522：3.3 V供电及逻辑；5脚IRQ未连接。模块标SDA通常是SPI片选。按网名制作线束。
+J5,RC522_3V3,5,,NC,未连接，保持空置,RC522：3.3 V供电及逻辑；5脚IRQ未连接。模块标SDA通常是SPI片选。按网名制作线束。
+J5,RC522_3V3,6,,GND,公共信号地,RC522：3.3 V供电及逻辑；5脚IRQ未连接。模块标SDA通常是SPI片选。按网名制作线束。
+J5,RC522_3V3,7,,RFID_RST,PB0 / RFID复位,RC522：3.3 V供电及逻辑；5脚IRQ未连接。模块标SDA通常是SPI片选。按网名制作线束。
+J5,RC522_3V3,8,,3V3_IO,底板LDO输出,RC522：3.3 V供电及逻辑；5脚IRQ未连接。模块标SDA通常是SPI片选。按网名制作线束。
+J6,OLED_I2C,1,,GND,公共信号地,OLED：仅3.3 V兼容I2C模块；确认VCC/GND顺序和模块内部上拉。
+J6,OLED_I2C,2,,3V3_IO,底板LDO输出,OLED：仅3.3 V兼容I2C模块；确认VCC/GND顺序和模块内部上拉。
+J6,OLED_I2C,3,,I2C_SCL,PB10 / I2C2_SCL,OLED：仅3.3 V兼容I2C模块；确认VCC/GND顺序和模块内部上拉。
+J6,OLED_I2C,4,,I2C_SDA,PB11 / I2C2_SDA,OLED：仅3.3 V兼容I2C模块；确认VCC/GND顺序和模块内部上拉。
+J7,MPU6050_I2C,1,,GND,公共信号地,可选MPU6050或兼容I2C模块；本接口不是特定GY-521板的直接插座。
+J7,MPU6050_I2C,2,,3V3_IO,底板LDO输出,可选MPU6050或兼容I2C模块；本接口不是特定GY-521板的直接插座。
+J7,MPU6050_I2C,3,,I2C_SCL,PB10 / I2C2_SCL,可选MPU6050或兼容I2C模块；本接口不是特定GY-521板的直接插座。
+J7,MPU6050_I2C,4,,I2C_SDA,PB11 / I2C2_SDA,可选MPU6050或兼容I2C模块；本接口不是特定GY-521板的直接插座。
+J8,SPI_FLASH_3V3,1,,GND,公共信号地,可选3.3 V SPI Flash模块；CS由PCF8574 P5控制；WP/HOLD等须在模块上正确处理。
+J8,SPI_FLASH_3V3,2,,3V3_IO,底板LDO输出,可选3.3 V SPI Flash模块；CS由PCF8574 P5控制；WP/HOLD等须在模块上正确处理。
+J8,SPI_FLASH_3V3,3,,SPI_SCK,PA5 / SPI1_SCK,可选3.3 V SPI Flash模块；CS由PCF8574 P5控制；WP/HOLD等须在模块上正确处理。
+J8,SPI_FLASH_3V3,4,,SPI_MISO,PA6 / SPI1_MISO,可选3.3 V SPI Flash模块；CS由PCF8574 P5控制；WP/HOLD等须在模块上正确处理。
+J8,SPI_FLASH_3V3,5,,SPI_MOSI,PA7 / SPI1_MOSI,可选3.3 V SPI Flash模块；CS由PCF8574 P5控制；WP/HOLD等须在模块上正确处理。
+J8,SPI_FLASH_3V3,6,,FLASH_CS,PCF8574 P5 / Flash片选,可选3.3 V SPI Flash模块；CS由PCF8574 P5控制；WP/HOLD等须在模块上正确处理。
+J9,HC05_5V,1,,5V_LOGIC,底板5 V逻辑供电,限带稳压底板、可5 V供电且UART为3.3 V电平的HC-05模块。BT_RX为模块RX，BT_TX为模块TX。
+J9,HC05_5V,2,,GND,公共信号地,限带稳压底板、可5 V供电且UART为3.3 V电平的HC-05模块。BT_RX为模块RX，BT_TX为模块TX。
+J9,HC05_5V,3,,BT_RX,来自PA9 / 主控TX,限带稳压底板、可5 V供电且UART为3.3 V电平的HC-05模块。BT_RX为模块RX，BT_TX为模块TX。
+J9,HC05_5V,4,,BT_TX,送PA10 / 主控RX,限带稳压底板、可5 V供电且UART为3.3 V电平的HC-05模块。BT_RX为模块RX，BT_TX为模块TX。
+J10,SERVO_SIGNAL_ONLY,1,,GND,公共信号地,仅舵机信号和地，3.3 V PWM；没有舵机电源针。选择接受3.3 V控制的舵机。
+J10,SERVO_SIGNAL_ONLY,2,,SERVO_OUT,来自PA8 / TIM1_CH1,仅舵机信号和地，3.3 V PWM；没有舵机电源针。选择接受3.3 V控制的舵机。
+J11,MOTOR_CTRL_3V3,1,,3V3_IO,底板LDO输出,外部TB6612兼容逻辑接口；3V3_IO仅给VCC，不能给VM/电机供电。驱动型号及针序待确认。
+J11,MOTOR_CTRL_3V3,2,,GND,公共信号地,外部TB6612兼容逻辑接口；3V3_IO仅给VCC，不能给VM/电机供电。驱动型号及针序待确认。
+J11,MOTOR_CTRL_3V3,3,,MOTOR_PWMA,PB6 / TIM4_CH1,外部TB6612兼容逻辑接口；3V3_IO仅给VCC，不能给VM/电机供电。驱动型号及针序待确认。
+J11,MOTOR_CTRL_3V3,4,,MOTOR_AIN1,PB12,外部TB6612兼容逻辑接口；3V3_IO仅给VCC，不能给VM/电机供电。驱动型号及针序待确认。
+J11,MOTOR_CTRL_3V3,5,,MOTOR_AIN2,PB13,外部TB6612兼容逻辑接口；3V3_IO仅给VCC，不能给VM/电机供电。驱动型号及针序待确认。
+J11,MOTOR_CTRL_3V3,6,,MOTOR_PWMB,PB7 / TIM4_CH2,外部TB6612兼容逻辑接口；3V3_IO仅给VCC，不能给VM/电机供电。驱动型号及针序待确认。
+J11,MOTOR_CTRL_3V3,7,,MOTOR_BIN1,PB14,外部TB6612兼容逻辑接口；3V3_IO仅给VCC，不能给VM/电机供电。驱动型号及针序待确认。
+J11,MOTOR_CTRL_3V3,8,,MOTOR_BIN2,PB15,外部TB6612兼容逻辑接口；3V3_IO仅给VCC，不能给VM/电机供电。驱动型号及针序待确认。
+J11,MOTOR_CTRL_3V3,9,,MOTOR_EN,PA0 / STBY，默认低,外部TB6612兼容逻辑接口；3V3_IO仅给VCC，不能给VM/电机供电。驱动型号及针序待确认。
+J12,HC_SR04,1,,5V_LOGIC,底板5 V逻辑供电,HC-SR04类5 V模块；Trig已升至5 V，Echo经10k/15k分压送PA1。
+J12,HC_SR04,2,,US_TRIG_5V,来自PA2，经AHCT升电平,HC-SR04类5 V模块；Trig已升至5 V，Echo经10k/15k分压送PA1。
+J12,HC_SR04,3,,US_ECHO_5V,分压后送PA1 / TIM2_CH2,HC-SR04类5 V模块；Trig已升至5 V，Echo经10k/15k分压送PA1。
+J12,HC_SR04,4,,GND,公共信号地,HC-SR04类5 V模块；Trig已升至5 V，Echo经10k/15k分压送PA1。
+J13,DS18B20,1,,GND,公共信号地,DS18B20三线外部供电，3.3 V；DQ上拉4.7k。此针序不是裸TO-92器件脚序。
+J13,DS18B20,2,,3V3_IO,底板LDO输出,DS18B20三线外部供电，3.3 V；DQ上拉4.7k。此针序不是裸TO-92器件脚序。
+J13,DS18B20,3,,TEMP_DQ,PA3 / 1-Wire,DS18B20三线外部供电，3.3 V；DQ上拉4.7k。此针序不是裸TO-92器件脚序。
+J14,ADC_3V3_ONLY,1,,GND,公共信号地,仅一路0-3.3 V模拟量，火焰/光敏/热敏三选一；基线项目接火焰模块AO。不能同时接多个输出。
+J14,ADC_3V3_ONLY,2,,3V3_IO,底板LDO输出,仅一路0-3.3 V模拟量，火焰/光敏/热敏三选一；基线项目接火焰模块AO。不能同时接多个输出。
+J14,ADC_3V3_ONLY,3,,ADC_EXT,滤波后送PB1 / ADC1_IN9,仅一路0-3.3 V模拟量，火焰/光敏/热敏三选一；基线项目接火焰模块AO。不能同时接多个输出。
+J15,ENCODER_OPTION,1,,GND,公共信号地,可选3.3 V或干接点编码器；A/B串100Ω，SW至PCF P6。PA12已有USB上拉须核实。
+J15,ENCODER_OPTION,2,,3V3_CORE,核心板稳压输出/参考电压,可选3.3 V或干接点编码器；A/B串100Ω，SW至PCF P6。PA12已有USB上拉须核实。
+J15,ENCODER_OPTION,3,,ENC_A_EXT,PA11 / GPIO,可选3.3 V或干接点编码器；A/B串100Ω，SW至PCF P6。PA12已有USB上拉须核实。
+J15,ENCODER_OPTION,4,,ENC_B_EXT,PA12 / GPIO,可选3.3 V或干接点编码器；A/B串100Ω，SW至PCF P6。PA12已有USB上拉须核实。
+J15,ENCODER_OPTION,5,,ENC_SW,PCF8574 P6 / 输入,可选3.3 V或干接点编码器；A/B串100Ω，SW至PCF P6。PA12已有USB上拉须核实。
+J16,LINE_5V,1,,GND,公共信号地,五路循迹模块：5 V供电，输出0-5 V；经过LVC14反相后到PCF P0-P4。
+J16,LINE_5V,2,,5V_LOGIC,底板5 V逻辑供电,五路循迹模块：5 V供电，输出0-5 V；经过LVC14反相后到PCF P0-P4。
+J16,LINE_5V,3,,LINE1_EXT,反相后送PCF8574 P0,五路循迹模块：5 V供电，输出0-5 V；经过LVC14反相后到PCF P0-P4。
+J16,LINE_5V,4,,LINE2_EXT,反相后送PCF8574 P1,五路循迹模块：5 V供电，输出0-5 V；经过LVC14反相后到PCF P0-P4。
+J16,LINE_5V,5,,LINE3_EXT,反相后送PCF8574 P2,五路循迹模块：5 V供电，输出0-5 V；经过LVC14反相后到PCF P0-P4。
+J16,LINE_5V,6,,LINE4_EXT,反相后送PCF8574 P3,五路循迹模块：5 V供电，输出0-5 V；经过LVC14反相后到PCF P0-P4。
+J16,LINE_5V,7,,LINE5_EXT,反相后送PCF8574 P4,五路循迹模块：5 V供电，输出0-5 V；经过LVC14反相后到PCF P0-P4。
+J17,DEPOSIT_5V,1,,GND,公共信号地,投放对射：5 V供电，输出0-5 V；经过LVC14反相后到PB5，双边沿记录。
+J17,DEPOSIT_5V,2,,5V_LOGIC,底板5 V逻辑供电,投放对射：5 V供电，输出0-5 V；经过LVC14反相后到PB5，双边沿记录。
+J17,DEPOSIT_5V,3,,DEPOSIT_EXT,反相后送PB5 / EXTI5,投放对射：5 V供电，输出0-5 V；经过LVC14反相后到PB5，双边沿记录。
+J18,PINCH_CLEAR_HIGH,1,,GND,公共信号地,夹口传感器必须高电平=通光健康；遮挡/失电/断线回落低。47k下拉+反相输出PINCH_FAULT。
+J18,PINCH_CLEAR_HIGH,2,,5V_LOGIC,底板5 V逻辑供电,夹口传感器必须高电平=通光健康；遮挡/失电/断线回落低。47k下拉+反相输出PINCH_FAULT。
+J18,PINCH_CLEAR_HIGH,3,,PINCH_EXT,反相后送PB4 / EXTI4,夹口传感器必须高电平=通光健康；遮挡/失电/断线回落低。47k下拉+反相输出PINCH_FAULT。
+J19,BUZZER_LOW_ACTIVE,1,,GND,公共信号地,仅接自带驱动的5 V低触发蜂鸣器模块；开漏控制。PB8高=响，禁止直接接裸蜂鸣器负载。
+J19,BUZZER_LOW_ACTIVE,2,,5V_LOGIC,底板5 V逻辑供电,仅接自带驱动的5 V低触发蜂鸣器模块；开漏控制。PB8高=响，禁止直接接裸蜂鸣器负载。
+J19,BUZZER_LOW_ACTIVE,3,,BUZZER_ACTIVE_LOW,PB8控制Q2开漏，低触发,仅接自带驱动的5 V低触发蜂鸣器模块；开漏控制。PB8高=响，禁止直接接裸蜂鸣器负载。
+J20,MODE_BUTTON,1,,MODE_N_EXT,PB3 / EXTI3，低有效,模式/开盖按键为干接点，按下短接两针；PB3低有效。
+J20,MODE_BUTTON,2,,GND,公共信号地,模式/开盖按键为干接点，按下短接两针；PB3低有效。
+J21,ESTOP_AUX_NC,1,,ESTOP_N_EXT,PA15 / EXTI15，断开高故障,仅接硬件急停的独立辅助常闭触点；健康短接，断开PA15变高并锁存故障。不能承载动力。
+J21,ESTOP_AUX_NC,2,,GND,公共信号地,仅接硬件急停的独立辅助常闭触点；健康短接，断开PA15变高并锁存故障。不能承载动力。
+J22,LID_CLOSED_NO,1,,LID_CLOSED_N_EXT,PB9 / EXTI9，低到位,闭盖到位干接点：到位闭合，PB9低；开路/断线为未到位。
+J22,LID_CLOSED_NO,2,,GND,公共信号地,闭盖到位干接点：到位闭合，PB9低；开路/断线为未到位。
+J23,RESET_BUTTON,1,,NRST,STM32复位，低有效,外接复位干接点，按下短接NRST和GND；不得接外部电压。
+J23,RESET_BUTTON,2,,GND,公共信号地,外接复位干接点，按下短接NRST和GND；不得接外部电压。
+JP1,CORE_PWR_SHUNT,1,,5V_LOGIC,底板5 V逻辑供电,闭合：外部5V_LOGIC给核心板供电。断开只隔离5 V，不能隔离GPIO回灌。
+JP1,CORE_PWR_SHUNT,2,,5V_CORE,经JP1送核心板5 V,闭合：外部5V_LOGIC给核心板供电。断开只隔离5 V，不能隔离GPIO回灌。

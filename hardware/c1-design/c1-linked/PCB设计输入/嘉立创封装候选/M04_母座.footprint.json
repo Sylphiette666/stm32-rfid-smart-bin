@@ -1,0 +1,319 @@
+{
+  "pads": [
+    {
+      "number": "L01",
+      "layer": 12,
+      "x": -350.0,
+      "y": -400.0,
+      "rotation": 0,
+      "shape": [
+        "RECT",
+        72.8346,
+        72.8346,
+        0
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "L02",
+      "layer": 12,
+      "x": -250.0,
+      "y": -400.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "L03",
+      "layer": 12,
+      "x": -150.0,
+      "y": -400.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "L04",
+      "layer": 12,
+      "x": -50.0,
+      "y": -400.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "L05",
+      "layer": 12,
+      "x": 50.0,
+      "y": -400.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "L06",
+      "layer": 12,
+      "x": 150.0,
+      "y": -400.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "L07",
+      "layer": 12,
+      "x": 250.0,
+      "y": -400.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "L08",
+      "layer": 12,
+      "x": 350.0,
+      "y": -400.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "R01",
+      "layer": 12,
+      "x": -350.0,
+      "y": 400.0,
+      "rotation": 90,
+      "shape": [
+        "OVAL",
+        153.5433,
+        72.8346
+      ],
+      "hole": [
+        "SLOT",
+        43.3071,
+        133.8583
+      ],
+      "metallization": true
+    },
+    {
+      "number": "R02",
+      "layer": 12,
+      "x": -250.0,
+      "y": 400.0,
+      "rotation": 90,
+      "shape": [
+        "OVAL",
+        153.5433,
+        72.8346
+      ],
+      "hole": [
+        "SLOT",
+        43.3071,
+        133.8583
+      ],
+      "metallization": true
+    },
+    {
+      "number": "R03",
+      "layer": 12,
+      "x": -150.0,
+      "y": 400.0,
+      "rotation": 90,
+      "shape": [
+        "OVAL",
+        153.5433,
+        72.8346
+      ],
+      "hole": [
+        "SLOT",
+        43.3071,
+        133.8583
+      ],
+      "metallization": true
+    },
+    {
+      "number": "R04",
+      "layer": 12,
+      "x": -50.0,
+      "y": 400.0,
+      "rotation": 90,
+      "shape": [
+        "OVAL",
+        153.5433,
+        72.8346
+      ],
+      "hole": [
+        "SLOT",
+        43.3071,
+        133.8583
+      ],
+      "metallization": true
+    },
+    {
+      "number": "R05",
+      "layer": 12,
+      "x": 50.0,
+      "y": 400.0,
+      "rotation": 90,
+      "shape": [
+        "OVAL",
+        153.5433,
+        72.8346
+      ],
+      "hole": [
+        "SLOT",
+        43.3071,
+        133.8583
+      ],
+      "metallization": true
+    },
+    {
+      "number": "R06",
+      "layer": 12,
+      "x": 150.0,
+      "y": 400.0,
+      "rotation": 90,
+      "shape": [
+        "OVAL",
+        153.5433,
+        72.8346
+      ],
+      "hole": [
+        "SLOT",
+        43.3071,
+        133.8583
+      ],
+      "metallization": true
+    },
+    {
+      "number": "R07",
+      "layer": 12,
+      "x": 250.0,
+      "y": 400.0,
+      "rotation": 90,
+      "shape": [
+        "OVAL",
+        153.5433,
+        72.8346
+      ],
+      "hole": [
+        "SLOT",
+        43.3071,
+        133.8583
+      ],
+      "metallization": true
+    },
+    {
+      "number": "R08",
+      "layer": 12,
+      "x": 350.0,
+      "y": 400.0,
+      "rotation": 90,
+      "shape": [
+        "OVAL",
+        153.5433,
+        72.8346
+      ],
+      "hole": [
+        "SLOT",
+        43.3071,
+        133.8583
+      ],
+      "metallization": true
+    }
+  ],
+  "lines": [
+    {
+      "layer": 3,
+      "startX": -527.5591,
+      "startY": -527.5591,
+      "endX": 527.5591,
+      "endY": -527.5591,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": 527.5591,
+      "startY": -527.5591,
+      "endX": 527.5591,
+      "endY": 527.5591,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": 527.5591,
+      "startY": 527.5591,
+      "endX": -527.5591,
+      "endY": 527.5591,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": -527.5591,
+      "startY": 527.5591,
+      "endX": -527.5591,
+      "endY": -527.5591,
+      "width": 6
+    }
+  ]
+}

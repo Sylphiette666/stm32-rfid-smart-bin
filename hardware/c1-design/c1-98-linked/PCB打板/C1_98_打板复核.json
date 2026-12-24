@@ -1,0 +1,333 @@
+{
+  "inputs": {
+    "pcb_dump": {
+      "path": "/Users/wanghiry/项目/嵌入式课设/SmartBin_C1_98mm_联动设计/.easyeda/最终_完整回读.json",
+      "sha256": "2dc08696dd5ecdf074f7532eac18a0eb3d56ac36253d9d6975d20877e9eea2b9"
+    },
+    "gerber_zip": {
+      "path": "/Users/wanghiry/项目/嵌入式课设/SmartBin_C1_98mm_联动设计/PCB打板/SmartBin_C1_98_Gerber.zip",
+      "sha256": "753f3a8c91908c72ba2c16b9e7932c10d1ffb6253d45a152098b4ac051d6d27e"
+    },
+    "electrical_source": {
+      "path": "/Users/wanghiry/项目/嵌入式课设/SmartBin_C1_联动设计/PCB设计输入/C1_电气设计输入.json",
+      "sha256": "e69dc900b3d4d348b11b9f9111866ea3b45c2dee0dee61278f8f72e4b7fc8054"
+    },
+    "module_pin_source": {
+      "path": "/Users/wanghiry/项目/嵌入式课设/SmartBin_C1_联动设计/PCB设计输入/C1_模块座与逐脚板网.json",
+      "sha256": "4ab8f4145a5f02a5362d7a8d8e917493d5061c0a0ccea624acd47d50efaeeca0"
+    },
+    "placement": {
+      "path": "/Users/wanghiry/项目/嵌入式课设/SmartBin_C1_98mm_联动设计/PCB设计输入/C1_98_完整布局.json",
+      "sha256": "72c7bea7c737d0a452ae0d598cc8c97d6d3c273defc8ee84565ea48b29c45805"
+    },
+    "old_pad_positions": {
+      "path": "/Users/wanghiry/项目/嵌入式课设/SmartBin_C1_联动设计/.easyeda/C1-assembly/pcb_release.json",
+      "sha256": "24a630c8da4bca5efec8422d829657c88af62c8e94dd5ef5267632e7c3eb4653"
+    },
+    "native_drc": {
+      "path": "/Users/wanghiry/项目/嵌入式课设/SmartBin_C1_98mm_联动设计/.easyeda/最终_DRC.json",
+      "sha256": "05913bd6b1e85c0212db9069f070318dafa467a7da3b1d2672340397a991b3c6"
+    }
+  },
+  "checks": {
+    "components_pads_nets": {
+      "passed": true,
+      "expected_components": 126,
+      "observed_components": 126,
+      "expected_pads": 438,
+      "expected_nc": 41,
+      "verified_module_nc_count": 27,
+      "verified_nc": [
+        "D1.2",
+        "D2.2",
+        "D3.2",
+        "D4.2",
+        "M01.L01",
+        "M01.L02",
+        "M01.L04",
+        "M01.L18",
+        "M01.L19",
+        "M01.R04",
+        "M01.R18",
+        "M02.A02",
+        "M02.A10",
+        "M02.B02",
+        "M02.B10",
+        "M02.C05",
+        "M02.C06",
+        "M06.L03",
+        "M06.L04",
+        "M06.L05",
+        "M06.R02",
+        "M06.R03",
+        "M06.R04",
+        "M06.R05",
+        "M06.R06",
+        "M06.R08",
+        "M07.P01",
+        "M07.P06",
+        "M08.P05",
+        "M08.P06",
+        "M08.P08",
+        "U1.8",
+        "U1.11",
+        "U2.1",
+        "U3.1",
+        "U4.1",
+        "U5.1",
+        "U6.1",
+        "U7.1",
+        "U8.1",
+        "U9.1"
+      ],
+      "problems": []
+    },
+    "native_copper": {
+      "passed": true,
+      "copper_layers": 2,
+      "native_outline_polygon_size_mm": [
+        97.99999958,
+        97.99999958
+      ],
+      "min_required_trace_mm": 0.127,
+      "native_rule_min_trace_mm": 0.127,
+      "requested_min_trace_mm": null,
+      "measured_copper_tracks": 1720,
+      "min_observed_trace_mm": 0.1524,
+      "problems": []
+    },
+    "gerber_profile_and_drills": {
+      "passed": true,
+      "files": [
+        "Drill_PTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "FlyingProbeTesting.json",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS",
+        "PCB下单必读.txt"
+      ],
+      "required_layers": {
+        ".gtl": "Gerber_TopLayer.GTL",
+        ".gbl": "Gerber_BottomLayer.GBL",
+        ".gts": "Gerber_TopSolderMaskLayer.GTS",
+        ".gbs": "Gerber_BottomSolderMaskLayer.GBS",
+        ".gto": "Gerber_TopSilkscreenLayer.GTO",
+        ".gko": "Gerber_BoardOutlineLayer.GKO"
+      },
+      "profile": {
+        "outside_mm": [
+          98,
+          98
+        ],
+        "cutouts": [
+          {
+            "center_mm": [
+              6.0,
+              6.0
+            ],
+            "diameter_mm": 3.2
+          },
+          {
+            "center_mm": [
+              92.0,
+              6.0
+            ],
+            "diameter_mm": 3.2
+          },
+          {
+            "center_mm": [
+              6.0,
+              92.0
+            ],
+            "diameter_mm": 3.2
+          },
+          {
+            "center_mm": [
+              92.0,
+              92.0
+            ],
+            "diameter_mm": 3.2
+          }
+        ]
+      },
+      "pth_round_count": 368,
+      "pth_component_round_count": 231,
+      "pth_via_round_count": 137,
+      "via_drill_subset_file": "Drill_PTH_Through_Via.DRL",
+      "pth_slot_count": 16,
+      "pth_slots": {
+        "M04.R01": {
+          "center_mm": [
+            38.96,
+            67.71000000000001
+          ],
+          "width_mm": 1.1,
+          "length_mm": 3.4,
+          "axis_angle_deg": 90.0
+        },
+        "M04.R02": {
+          "center_mm": [
+            41.5,
+            67.71000000000001
+          ],
+          "width_mm": 1.1,
+          "length_mm": 3.4,
+          "axis_angle_deg": 90.0
+        },
+        "M04.R03": {
+          "center_mm": [
+            44.04,
+            67.71000000000001
+          ],
+          "width_mm": 1.1,
+          "length_mm": 3.4,
+          "axis_angle_deg": 90.0
+        },
+        "M04.R04": {
+          "center_mm": [
+            46.58,
+            67.71000000000001
+          ],
+          "width_mm": 1.1,
+          "length_mm": 3.4,
+          "axis_angle_deg": 90.0
+        },
+        "M04.R05": {
+          "center_mm": [
+            49.12,
+            67.71000000000001
+          ],
+          "width_mm": 1.1,
+          "length_mm": 3.4,
+          "axis_angle_deg": 90.0
+        },
+        "M04.R06": {
+          "center_mm": [
+            51.66,
+            67.71000000000001
+          ],
+          "width_mm": 1.1,
+          "length_mm": 3.4,
+          "axis_angle_deg": 90.0
+        },
+        "M04.R07": {
+          "center_mm": [
+            54.2,
+            67.71000000000001
+          ],
+          "width_mm": 1.1,
+          "length_mm": 3.4,
+          "axis_angle_deg": 90.0
+        },
+        "M04.R08": {
+          "center_mm": [
+            56.74,
+            67.71000000000001
+          ],
+          "width_mm": 1.1,
+          "length_mm": 3.4,
+          "axis_angle_deg": 90.0
+        },
+        "M06.R01": {
+          "center_mm": [
+            21.64,
+            56.785
+          ],
+          "width_mm": 1.1,
+          "length_mm": 2.4,
+          "axis_angle_deg": 90.0
+        },
+        "M06.R02": {
+          "center_mm": [
+            19.1,
+            56.785
+          ],
+          "width_mm": 1.1,
+          "length_mm": 2.4,
+          "axis_angle_deg": 90.0
+        },
+        "M06.R03": {
+          "center_mm": [
+            16.56,
+            56.785
+          ],
+          "width_mm": 1.1,
+          "length_mm": 2.4,
+          "axis_angle_deg": 90.0
+        },
+        "M06.R04": {
+          "center_mm": [
+            14.02,
+            56.785
+          ],
+          "width_mm": 1.1,
+          "length_mm": 2.4,
+          "axis_angle_deg": 90.0
+        },
+        "M06.R05": {
+          "center_mm": [
+            11.48,
+            56.785
+          ],
+          "width_mm": 1.1,
+          "length_mm": 2.4,
+          "axis_angle_deg": 90.0
+        },
+        "M06.R06": {
+          "center_mm": [
+            8.94,
+            56.785
+          ],
+          "width_mm": 1.1,
+          "length_mm": 2.4,
+          "axis_angle_deg": 90.0
+        },
+        "M06.R07": {
+          "center_mm": [
+            6.4,
+            56.785
+          ],
+          "width_mm": 1.1,
+          "length_mm": 2.4,
+          "axis_angle_deg": 90.0
+        },
+        "M06.R08": {
+          "center_mm": [
+            3.86,
+            56.785
+          ],
+          "width_mm": 1.1,
+          "length_mm": 2.4,
+          "axis_angle_deg": 90.0
+        }
+      }
+    },
+    "native_drc": {
+      "passed": true,
+      "native_passed": true,
+      "total": 0,
+      "counts": {},
+      "violations": []
+    }
+  },
+  "native_snapshot": {
+    "project": "SmartBin_C1_98",
+    "captured_at": "2026-12-03T07:31:36.906106Z",
+    "semantic_sha256": "0bc4f5550b930922b5a499d6df5e7fa6a82c4909fae6edb573d872a99912e6e0"
+  },
+  "passed": true,
+  "native_drc_verified": true,
+  "status": "结构预检和原生 DRC 均通过",
+  "scope": [
+    "应从同一已保存的 PCB 版本获取回读、DRC 与制造导出。",
+    "核查器件与焊盘网名、回读中的走线宽度、制造文件结构和外形及钻孔。",
+    "断线、铜箔短路、各类铜间距、载流能力和实际装配需要相应检查。"
+  ]
+}

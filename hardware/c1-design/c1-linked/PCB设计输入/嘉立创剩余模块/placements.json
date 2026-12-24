@@ -1,0 +1,581 @@
+{
+  "origin_mm": [
+    18,
+    56
+  ],
+  "modules": {
+    "M03": {
+      "model": "普中 BY25Q64ES Flash",
+      "designator": "M03",
+      "chassis_anchor_mm": [
+        78.5,
+        150.5
+      ],
+      "pcb_anchor_mm": [
+        60.5,
+        94.5
+      ],
+      "pcb_anchor_mil": [
+        2381.8898,
+        3720.4724
+      ],
+      "rotation_deg": 0,
+      "pins": [
+        {
+          "number": "P01",
+          "name": "VCC",
+          "net": "3V3_EXT",
+          "chassis_mm": [
+            69.3,
+            156.85
+          ],
+          "local_mm": [
+            -9.2,
+            6.35
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P02",
+          "name": "CS",
+          "net": "PA15",
+          "chassis_mm": [
+            69.3,
+            154.31
+          ],
+          "local_mm": [
+            -9.2,
+            3.81
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P03",
+          "name": "DO",
+          "net": "PA6",
+          "chassis_mm": [
+            69.3,
+            151.77
+          ],
+          "local_mm": [
+            -9.2,
+            1.27
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P04",
+          "name": "GND",
+          "net": "GND",
+          "chassis_mm": [
+            69.3,
+            149.23
+          ],
+          "local_mm": [
+            -9.2,
+            -1.27
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P05",
+          "name": "CLK",
+          "net": "PA5",
+          "chassis_mm": [
+            69.3,
+            146.69
+          ],
+          "local_mm": [
+            -9.2,
+            -3.81
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P06",
+          "name": "DI",
+          "net": "PA7",
+          "chassis_mm": [
+            69.3,
+            144.15
+          ],
+          "local_mm": [
+            -9.2,
+            -6.35
+          ],
+          "intent": "connect"
+        }
+      ],
+      "body_bbox_chassis_mm": [
+        67,
+        141,
+        90,
+        160
+      ],
+      "socket_bbox_chassis_mm": null,
+      "module_pin_exit_direction": "-Z",
+      "socket_mating_face": "+Z",
+      "pin_pitch_mm": 2.54,
+      "pin_order_from": "+Y (VCC)",
+      "mount": "back_vertical",
+      "order_evidence": "用户实报 VCC–DI；普中套装图第6项相同。行中心到西侧裸板边 2.3 mm 是据同款图估计；2.54 mm 是配套母座标称。",
+      "retained_fit_verification": "向背面改针，断电导通与首件试插验证。",
+      "symbol_spec": "M03_母座.symbol.json",
+      "footprint_spec": "M03_母座.footprint.json"
+    },
+    "M05": {
+      "model": "1117-3.3V 三针外设稳压板",
+      "designator": "M05",
+      "chassis_anchor_mm": [
+        134.634,
+        146.5
+      ],
+      "pcb_anchor_mm": [
+        116.634,
+        90.5
+      ],
+      "pcb_anchor_mil": [
+        4591.8898,
+        3562.9921
+      ],
+      "rotation_deg": 0,
+      "pins": [
+        {
+          "number": "P01",
+          "name": "VIN",
+          "net": "5V_BUS",
+          "chassis_mm": [
+            134.634,
+            149.04
+          ],
+          "local_mm": [
+            0.0,
+            2.54
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P02",
+          "name": "OUT",
+          "net": "3V3_EXT",
+          "chassis_mm": [
+            134.634,
+            146.5
+          ],
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P03",
+          "name": "GND",
+          "net": "GND",
+          "chassis_mm": [
+            134.634,
+            143.96
+          ],
+          "local_mm": [
+            0.0,
+            -2.54
+          ],
+          "intent": "connect"
+        }
+      ],
+      "body_bbox_chassis_mm": [
+        111,
+        142,
+        124,
+        151
+      ],
+      "socket_bbox_chassis_mm": [
+        124.6,
+        142.435,
+        133.11,
+        150.565
+      ],
+      "module_pin_exit_direction": "+X",
+      "socket_mating_face": "-X",
+      "pin_pitch_mm": 2.54,
+      "pin_order_from": "+Y (VIN)",
+      "mount": "back_right_angle",
+      "order_evidence": "实物 reg_front/reg_back 成对核对，芯片面向观察者、针尖朝上时 VIN 在左；转为针尖朝 +X 后 VIN 朝 +Y。配套母座为 2.54 mm。",
+      "retained_fit_verification": "实物断电试插核对相位、插入深度、焊后高度和支撑。",
+      "symbol_spec": "M05_母座.symbol.json",
+      "footprint_spec": "M05_母座.footprint.json",
+      "mpn": "SSW-103-03-F-S-RA",
+      "mpn_source": "https://www.samtec.com/products/ssw-103-03-f-s-ra",
+      "manufacturer_drawing": "https://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf",
+      "socket_mouth_x_chassis_mm": 124.6,
+      "body_support": "按模块实际芯片面向上配作绝缘托垫；母座先与原件断电试插再固定高度。"
+    },
+    "M07": {
+      "model": "HC-05 带载板，POWER 3.6–6V / LEVEL 3.3V",
+      "designator": "M07",
+      "chassis_anchor_mm": [
+        65.634,
+        154.0
+      ],
+      "pcb_anchor_mm": [
+        47.634,
+        98.0
+      ],
+      "pcb_anchor_mil": [
+        1875.3543,
+        3858.2677
+      ],
+      "rotation_deg": 0,
+      "pins": [
+        {
+          "number": "P01",
+          "name": "STATE",
+          "net": null,
+          "chassis_mm": [
+            65.634,
+            147.65
+          ],
+          "local_mm": [
+            0.0,
+            -6.35
+          ],
+          "intent": "nc"
+        },
+        {
+          "number": "P02",
+          "name": "RXD",
+          "net": "PA2",
+          "chassis_mm": [
+            65.634,
+            150.19
+          ],
+          "local_mm": [
+            0.0,
+            -3.81
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P03",
+          "name": "TXD",
+          "net": "PA3",
+          "chassis_mm": [
+            65.634,
+            152.73
+          ],
+          "local_mm": [
+            0.0,
+            -1.27
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P04",
+          "name": "GND",
+          "net": "GND",
+          "chassis_mm": [
+            65.634,
+            155.27
+          ],
+          "local_mm": [
+            0.0,
+            1.27
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P05",
+          "name": "VCC",
+          "net": "5V_BUS",
+          "chassis_mm": [
+            65.634,
+            157.81
+          ],
+          "local_mm": [
+            0.0,
+            3.81
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P06",
+          "name": "EN",
+          "net": null,
+          "chassis_mm": [
+            65.634,
+            160.35
+          ],
+          "local_mm": [
+            0.0,
+            6.35
+          ],
+          "intent": "nc"
+        }
+      ],
+      "body_bbox_chassis_mm": [
+        16,
+        146,
+        55,
+        162
+      ],
+      "socket_bbox_chassis_mm": [
+        55.6,
+        146.125,
+        64.11,
+        161.875
+      ],
+      "module_pin_exit_direction": "+X",
+      "socket_mating_face": "-X",
+      "pin_pitch_mm": 2.54,
+      "pin_order_from": "-Y (STATE)",
+      "mount": "front_right_angle",
+      "order_evidence": "现有模块台架确认 STATE–RXD–TXD–GND–VCC–EN 和电压印字；用同印字的 ZS-040 正反面图核定前视方向，入座前读取实物 STATE/EN 校验。",
+      "retained_fit_verification": "实物断电试插核对相位、插入深度、焊后高度和支撑。",
+      "symbol_spec": "M07_母座.symbol.json",
+      "footprint_spec": "M07_母座.footprint.json",
+      "mpn": "SSW-106-03-F-S-RA",
+      "mpn_source": "https://www.samtec.com/products/ssw-106-03-f-s-ra",
+      "manufacturer_drawing": "https://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf",
+      "socket_mouth_x_chassis_mm": 55.6,
+      "body_support": "按弯针中心实际高度使用绝缘托垫；带天线的芯片面朝上，天线朝 -X，断电比对 STATE/EN 丝印后插入。",
+      "order_source": "https://protosupplies.com/product/hc-05-zs-040-bluetooth-module/",
+      "antenna_keepout_chassis_mm": [
+        18,
+        141,
+        31,
+        167
+      ],
+      "antenna_keepout_pcb_mil": [
+        0.0,
+        3346.4567,
+        511.811,
+        4370.0787
+      ],
+      "placement_change": "保持所选 −X 天线方向和 Y 坐标，模块向车尾移动 3 mm 给卧式母座留出尾部空间。"
+    },
+    "M08": {
+      "model": "普中 MPU6050 八针模块",
+      "designator": "M08",
+      "chassis_anchor_mm": [
+        121.5,
+        122.5
+      ],
+      "pcb_anchor_mm": [
+        103.5,
+        66.5
+      ],
+      "pcb_anchor_mil": [
+        4074.8031,
+        2618.1102
+      ],
+      "rotation_deg": 0,
+      "pins": [
+        {
+          "number": "P01",
+          "name": "VCC",
+          "net": "3V3_EXT",
+          "chassis_mm": [
+            111.0,
+            131.39
+          ],
+          "local_mm": [
+            -10.5,
+            8.89
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P02",
+          "name": "GND",
+          "net": "GND",
+          "chassis_mm": [
+            111.0,
+            128.85
+          ],
+          "local_mm": [
+            -10.5,
+            6.35
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P03",
+          "name": "SCL",
+          "net": "I2C_SCL",
+          "chassis_mm": [
+            111.0,
+            126.31
+          ],
+          "local_mm": [
+            -10.5,
+            3.81
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P04",
+          "name": "SDA",
+          "net": "I2C_SDA",
+          "chassis_mm": [
+            111.0,
+            123.77
+          ],
+          "local_mm": [
+            -10.5,
+            1.27
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P05",
+          "name": "XDA",
+          "net": null,
+          "chassis_mm": [
+            111.0,
+            121.23
+          ],
+          "local_mm": [
+            -10.5,
+            -1.27
+          ],
+          "intent": "nc"
+        },
+        {
+          "number": "P06",
+          "name": "XCL",
+          "net": null,
+          "chassis_mm": [
+            111.0,
+            118.69
+          ],
+          "local_mm": [
+            -10.5,
+            -3.81
+          ],
+          "intent": "nc"
+        },
+        {
+          "number": "P07",
+          "name": "AD0",
+          "net": "GND",
+          "chassis_mm": [
+            111.0,
+            116.15
+          ],
+          "local_mm": [
+            -10.5,
+            -6.35
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P08",
+          "name": "INT",
+          "net": null,
+          "chassis_mm": [
+            111.0,
+            113.61
+          ],
+          "local_mm": [
+            -10.5,
+            -8.89
+          ],
+          "intent": "nc"
+        }
+      ],
+      "body_bbox_chassis_mm": [
+        109,
+        110,
+        134,
+        135
+      ],
+      "socket_bbox_chassis_mm": null,
+      "module_pin_exit_direction": "-Z",
+      "socket_mating_face": "+Z",
+      "pin_pitch_mm": 2.54,
+      "pin_order_from": "+Y (VCC)",
+      "mount": "back_vertical",
+      "order_evidence": "实物照片报告整排 INT–VCC；安装图元件面朝上且 VCC 在排顶。西侧行中心距离板边 2.0 mm 为同款图估计，实物轴标 X 右 Y 上。",
+      "retained_fit_verification": "向背面改针，断电导通与首件试插验证。",
+      "symbol_spec": "M08_母座.symbol.json",
+      "footprint_spec": "M08_母座.footprint.json"
+    },
+    "M09": {
+      "model": "普中 3.3V 高有效三针有源蜂鸣模块",
+      "designator": "M09",
+      "chassis_anchor_mm": [
+        149.0,
+        144.5
+      ],
+      "pcb_anchor_mm": [
+        131.0,
+        88.5
+      ],
+      "pcb_anchor_mil": [
+        5157.4803,
+        3484.252
+      ],
+      "rotation_deg": 0,
+      "pins": [
+        {
+          "number": "P01",
+          "name": "BP",
+          "net": "PB9",
+          "chassis_mm": [
+            139.1,
+            147.04
+          ],
+          "local_mm": [
+            -9.9,
+            2.54
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P02",
+          "name": "GND",
+          "net": "GND",
+          "chassis_mm": [
+            139.1,
+            144.5
+          ],
+          "local_mm": [
+            -9.9,
+            0.0
+          ],
+          "intent": "connect"
+        },
+        {
+          "number": "P03",
+          "name": "VCC",
+          "net": "3V3_EXT",
+          "chassis_mm": [
+            139.1,
+            141.96
+          ],
+          "local_mm": [
+            -9.9,
+            -2.54
+          ],
+          "intent": "connect"
+        }
+      ],
+      "body_bbox_chassis_mm": [
+        137,
+        137,
+        161,
+        152
+      ],
+      "socket_bbox_chassis_mm": null,
+      "module_pin_exit_direction": "-Z",
+      "socket_mating_face": "+Z",
+      "pin_pitch_mm": 2.54,
+      "pin_order_from": "+Y (BP)",
+      "mount": "back_vertical",
+      "order_evidence": "台架实物依次 BP/GND/VCC，普中套装图第3项排在左，CN23 在排底。行中心到西侧板边 2.1 mm 为同款图估计。",
+      "retained_fit_verification": "向背面改针，断电导通与首件试插验证。",
+      "symbol_spec": "M09_母座.symbol.json",
+      "footprint_spec": "M09_母座.footprint.json"
+    }
+  }
+}

@@ -11,7 +11,8 @@ typedef struct {
     int16_t left, right;
     uint16_t servo;
     uint16_t selected, session_user, deposit_armed_user;
-    uint8_t stations, target;
+    uint8_t stations, target, line_pwm;
+    bool line_free, line_swap, line_searching;
     uint32_t max_loop_us;
     /* Read-only activity telemetry for Chinese OLED UI. */
     uint32_t session_at, deposit_armed_at, beam_pulse_at, lid_closed_event_at;
@@ -26,10 +27,14 @@ void app_stop(uint32_t fault);
 bool app_clear(void);
 bool app_arm(void);
 bool app_motion(int left, int right);
+bool app_line_manual_start(void);
+void app_line_manual_stop(void);
+uint8_t app_line_sensors(void);
 bool app_open(uint16_t id, bool convenience);
 bool app_manual_open(void);
 bool app_arm_deposit(uint16_t id);
 void app_cancel_deposit_arm(void);
+bool app_sensor_set(unsigned bit, bool enable);
 void app_command(uint8_t port, char *line);
 void app_card(const Uid *uid);
 void app_message(const char *s);

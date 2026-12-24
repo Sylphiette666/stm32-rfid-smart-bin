@@ -1,0 +1,4480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\Work\嵌入式课设\Hardware\SmartBin_Carrier_V1\design\SmartBin_Carrier.kicad_sch</source>
+    <date>2026-09-23T16:03:37</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>SmartBin STM32 Carrier V1 - Power and core</title>
+        <company>Coursework hardware design</company>
+        <rev>REF 1.0</rev>
+        <date>2026-09-23</date>
+        <source>SmartBin_Carrier.kicad_sch</source>
+        <comment number="1" value="CORE FOOTPRINT PENDING - NOT FOR FABRICATION"/>
+        <comment number="2" value="All modules external; motor and servo power kept off carrier"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/">
+      <title_block>
+        <title>SmartBin STM32 Carrier V1 - RFID and sensors</title>
+        <company>Coursework hardware design</company>
+        <rev>REF 1.0</rev>
+        <date>2026-09-23</date>
+        <source>SmartBin_Interfaces.kicad_sch</source>
+        <comment number="1" value="CORE FOOTPRINT PENDING - NOT FOR FABRICATION"/>
+        <comment number="2" value="All modules external; motor and servo power kept off carrier"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/">
+      <title_block>
+        <title>SmartBin STM32 Carrier V1 - Buffered inputs</title>
+        <company>Coursework hardware design</company>
+        <rev>REF 1.0</rev>
+        <date>2026-09-23</date>
+        <source>SmartBin_Inputs.kicad_sch</source>
+        <comment number="1" value="CORE FOOTPRINT PENDING - NOT FOR FABRICATION"/>
+        <comment number="2" value="All modules external; motor and servo power kept off carrier"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/">
+      <title_block>
+        <title>SmartBin STM32 Carrier V1 - Actuators and contacts</title>
+        <company>Coursework hardware design</company>
+        <rev>REF 1.0</rev>
+        <date>2026-09-23</date>
+        <source>SmartBin_Outputs.kicad_sch</source>
+        <comment number="1" value="CORE FOOTPRINT PENDING - NOT FOR FABRICATION"/>
+        <comment number="2" value="All modules external; motor and servo power kept off carrier"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>10uF_10V_X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C1" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>60fd3518-3f6d-55a4-ba53-5a6672b395ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C2" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd0bacd3-5102-5440-811d-cc6cccd29196</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10uF_10V_X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C3" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46cde6aa-8e6b-55a4-bcb1-0e327f3f0fb3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C4" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>487f5a09-8d18-5d85-a576-1143c4ced8a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C15" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9430dbb3-33c7-5130-ac90-ae17cc8d02ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>POWER_GREEN</value>
+      <footprint>LED_SMD:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">LED_SMD:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_D1" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26bcad24-990b-5def-b252-2c739d74842c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>750mA_FAST</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_F1" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46eca6bb-b522-5ddd-b4d2-4f2f14282a5b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>M3_NPTH</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_H1" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26a9e956-4bf6-59cb-ba9f-9c85f197acc9</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M3_NPTH</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_H2" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2fc80586-6684-53fe-83f2-458b9795d5ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>M3_NPTH</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_H3" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>98b00474-4278-5cc3-b2e2-e6bd875b888c</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M3_NPTH</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_H4" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>676d697e-b3ef-577e-8336-76659c37dd55</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>BLUEPILL_LEFT</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical</footprint>
+      <description>2.54 mm pitch; 15.24 mm row spacing; 20 pins each; SWD end at pin 1. VERIFY ACTUAL BOARD.</description>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">2.54 mm pitch; 15.24 mm row spacing; 20 pins each; SWD end at pin 1. VERIFY ACTUAL BOARD.</field>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J1" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90249141-9a54-55bc-9c17-e7551250f911</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>BLUEPILL_RIGHT</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical</footprint>
+      <description>2.54 mm pitch; 15.24 mm row spacing; 20 pins each; SWD end at pin 1. VERIFY ACTUAL BOARD.</description>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">2.54 mm pitch; 15.24 mm row spacing; 20 pins each; SWD end at pin 1. VERIFY ACTUAL BOARD.</field>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J2" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe7a0fac-8f1d-5ec1-86c8-62712b2baf31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>REGULATED_5V_IN</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J3" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f5cc7d8-b9c0-5380-a45b-c63753df0967</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>POWER_TEST</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J4" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b13d2afe-79d7-53ab-8ae1-38cb49d3f2e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J23">
+      <value>RESET_BUTTON</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J23" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5c169788-ef68-583a-a7d0-37f02a8dc7af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>CORE_PWR_SHUNT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_JP1" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4fcc3746-b6d7-58b0-a049-f0d3cccd0c72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO3401A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <description>Reverse-polarity MOSFET; body diode from input drain toward output source.</description>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description">Reverse-polarity MOSFET; body diode from input drain toward output source.</field>
+      </fields>
+      <libsource lib="SmartBin" part="SB_Q1" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>22987f43-a4b1-5a11-bfdc-e59e3544e871</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>2.2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R1" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e660a78-280b-518d-8eaa-bc91142db39c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R52">
+      <value>0R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R52" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>967c5294-21e9-5e18-98be-b23c61af66e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>TLV1117LV33DCYR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-223-3_TabPin2</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_U1" description=""/>
+      <property name="Sheetname" value="SmartBin_Carrier"/>
+      <property name="Sheetfile" value="SmartBin_Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8091b9a3-e42f-55d8-9dc3-c28986bc74c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C5" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>c3968f3c-790c-50fa-b61c-aeeac4245110</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>10uF_10V_X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C6" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>e7ed1172-7aef-5d43-9919-8e13b84680f2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C7" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>f1719fb7-5328-5009-b227-1a809caddfeb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C8" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>5009fce7-28fa-554c-87fc-402aef2f08a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>RC522_3V3</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J5" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>03df93b3-639f-5b02-9a0c-5d8fc3ba88a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>OLED_I2C</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J6" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>ee21d2b9-55ed-53e4-abd8-4e70cd633d89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>MPU6050_I2C</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J7" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>2957646a-ffd1-59ec-93eb-73f901f4b710</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>SPI_FLASH_3V3</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J8" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>5cc20237-0d14-5368-9784-46b37213d8a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>HC05_5V</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J9" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>51c17605-db25-58e8-ae49-a1203a88ace2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J12">
+      <value>HC_SR04</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J12" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>11970c43-7c9c-586c-8025-fcaf944793b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J13">
+      <value>DS18B20</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J13" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>70b185ce-3b1f-58c7-a6cc-68b4ed8fa3da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J14">
+      <value>ADC_3V3_ONLY</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J14" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>91100f36-48dd-5f1f-b51a-ebf0b521f824</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J15">
+      <value>ENCODER_OPTION</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J15" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>170c8211-6cf4-5c25-aef9-caa0687e0e0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R2" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>7dc4ba88-6254-52d2-be15-a99d82ddaf3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R3" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>fa67674b-386e-5526-a7a7-f1e65d31215e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R4" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>5aa74b34-e345-5361-b8a3-1205930a044e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R5" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>2269fe23-9812-549f-93cb-9357d97098be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R6" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>0c8f153a-08bf-57c5-a221-fd796db3dcac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R16" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>dc66f583-3129-5fd3-8bd9-c4e98d2b3ad4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>15k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R17" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>c8f1a01f-7996-585a-bb5f-44862fefe800</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R18" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>65891f91-bd3e-5956-8137-b699500057e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R19" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>dd93022e-67cf-5402-9784-844dd977524e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R20" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>9288411c-6d9b-5ac0-8663-1d1f31cf106a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R21" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>1ae3fd2c-e626-56eb-927b-47156c1a6896</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R22" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>29ef855d-ce45-5cf3-943a-d5caaa4ebf7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R23" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>3bd12c40-b1d0-5379-8858-ab5027a82920</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R24" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>25fca231-5bed-5986-b61b-ab4b9ada3b2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R53">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R53" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>ac5bc383-b393-5c45-9668-72dd651223b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>SN74AHCT1G125DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_U5" description=""/>
+      <property name="Sheetname" value="RFID and sensors"/>
+      <property name="Sheetfile" value="SmartBin_Interfaces.kicad_sch"/>
+      <sheetpath names="/RFID and sensors/" tstamps="/3c2cef97-3635-505e-9729-6a730fdb3bd3/"/>
+      <tstamps>864a7fb6-d4a0-54d8-8c43-7d62d6030298</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C9" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>06c689b1-055a-5d11-a95a-16dc354b5cd3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C10" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>44b7069f-768f-51a6-aa3c-522a32b96ab9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C11" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>849f46cb-2545-52d4-9185-7cb616454810</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J16">
+      <value>LINE_5V</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J16" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>ef04c761-7543-54b1-af09-25a2e0064a82</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J17">
+      <value>DEPOSIT_5V</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J17" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>baf7f183-9317-571b-8b0a-2420689cdca1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J18">
+      <value>PINCH_CLEAR_HIGH</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J18" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>3d0e896d-b7dc-501e-a3cb-15a3086d2132</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R25" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>9e17279c-0249-5e68-9092-086e4b36bc88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R26" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>5ce43407-3528-53d4-96a9-abce9b3b5c0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R27">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R27" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>5d70fdef-dbfa-5544-bbe3-fc4166440961</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R28">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R28" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>bf4ee3e4-80b4-5a29-b607-5e01fcadaa85</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R29">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R29" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>8ce4e857-410a-5338-ad44-80a51660ee45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R30" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>12cf7487-f62a-5cd9-8473-b9e0bb6c9c48</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R31" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>38e8edc3-114d-5a50-89d5-48d39cce249b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R32" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>ba967ae2-8916-5e4d-866d-e8565e57e65d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R33" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>0dbcf679-ee43-5f2e-9470-ad20a0631d33</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R34" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>16719981-0ce9-5a83-9985-13d81c3d8fa1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R35" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>48e8a8a8-dc74-5a2d-a5e7-eaaf9fe10727</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R36" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>f8d26179-b720-5025-bd59-934c3184f0ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R37" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>78eec7aa-7f48-59e4-ab52-d45ef4db52a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R38" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>e485baca-1300-51f0-90cc-d96663bfa739</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R39" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>a1e80f65-1192-5614-8456-2bf0ec5496be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R40" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>1364ad7f-70f7-5e0d-9788-3e61a7c3bd3a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R41" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>7bf77b32-b921-54a9-88e5-f0764ffedca2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R42" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>2feebb0a-cb02-5036-a003-be8ad622cf26</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R43" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>f31d64d5-93e6-52c0-bddf-7ab579dad10f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>PCF8574T</value>
+      <footprint>Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_U2" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>a787f5ca-eda7-5091-89fd-ac9120e2d38c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>SN74LVC14AD</value>
+      <footprint>Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_U3" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>d88ab6e8-0e70-50a1-bce9-31190a8d6428</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>SN74LVC14AD</value>
+      <footprint>Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_U4" description=""/>
+      <property name="Sheetname" value="Buffered inputs"/>
+      <property name="Sheetfile" value="SmartBin_Inputs.kicad_sch"/>
+      <sheetpath names="/Buffered inputs/" tstamps="/ac5c5c25-a8db-59c0-8da5-72a3045cd515/"/>
+      <tstamps>1d7cf0a7-f992-5290-bc47-59c8cd153865</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C12" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>738cf6f8-4ff9-528a-9eeb-e07015283fea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C13" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>72fc175b-f80d-52c2-bc23-5411b47f7a36</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_C14" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>248102c4-0cfd-5232-80b6-0118b4e5cd37</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>SERVO_SIGNAL_ONLY</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J10" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>b704a523-52e7-5b2a-a102-2b0f0bba5275</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J11">
+      <value>MOTOR_CTRL_3V3</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J11" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>7abf9b91-c754-5146-ae31-9deb7b5593f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J19">
+      <value>BUZZER_LOW_ACTIVE</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J19" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>f67a23bf-7a1f-5857-ae2f-e68deef09c2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J20">
+      <value>MODE_BUTTON</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J20" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>3a8f3935-bfed-516e-8cbc-c6c18e51a17a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J21">
+      <value>ESTOP_AUX_NC</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J21" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>4127394b-1d32-54e6-a68f-499579b1962e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J22">
+      <value>LID_CLOSED_NO</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_J22" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>d82c9812-12b9-59e2-a5fc-e590a066796c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>2N7002</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <description>Open-drain low-active module input; do not connect a bare buzzer load.</description>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description">Open-drain low-active module input; do not connect a bare buzzer load.</field>
+      </fields>
+      <libsource lib="SmartBin" part="SB_Q2" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>9edc4316-2bdc-587c-adae-9ebf8d602b71</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R7" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>c25e8cbb-9296-5d9a-b66f-b778b47ea8db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R8" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>76c0b1de-4504-58e4-9034-0f3b421116e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R9" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>6016eefb-b974-5ae3-8bca-0c47cf218f76</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R10" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>89f34291-3bd4-58be-a1bd-bdee779db2ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R11" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>b2326228-4d01-573b-a40d-1baf159bfd54</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R12" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>32584a00-0461-501f-85ff-52d6c92aedb4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R13" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>c8994bf9-dd66-564e-802e-891f59ac4286</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R14" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>db897952-6fad-5480-a578-051190d45e3a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R15" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>8e51f03d-224f-5542-886b-d54150de553c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R44">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R44" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>3547f26f-6491-51fa-a523-1dd43c5beda8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R45">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R45" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>55f4f506-151d-5ba8-bdb2-a4c222843487</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R46">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R46" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>8504baf1-75d3-5954-a509-6b8e68105e8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R47">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R47" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>0765422e-c171-58a5-9fd4-6867427e0c3d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R48">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R48" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>d7b00077-8319-59a9-a00f-b7247ad8275c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R49">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R49" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>e448c26d-06c7-598b-9409-99ac25c508ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R50">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R50" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>1e134446-e94a-545c-88e8-ccf8d056321e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R51">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SmartBin" part="SB_R51" description=""/>
+      <property name="Sheetname" value="Actuators and contacts"/>
+      <property name="Sheetfile" value="SmartBin_Outputs.kicad_sch"/>
+      <sheetpath names="/Actuators and contacts/" tstamps="/3aca2a15-bb02-59d3-9945-a6de458ec1c8/"/>
+      <tstamps>65916a62-3cf2-530c-bade-3456c4ab564d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="SmartBin" part="SB_C1">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10uF_10V_X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C10">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C11">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C12">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C13">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C14">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C15">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C2">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C3">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10uF_10V_X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C4">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C5">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C6">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10uF_10V_X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C7">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C8">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_C9">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_D1">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">POWER_GREEN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_F1">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">750mA_FAST</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_H1">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">M3_NPTH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_H2">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">M3_NPTH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_H3">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">M3_NPTH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_H4">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">M3_NPTH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">BLUEPILL_LEFT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VBAT" type="passive"/>
+        <pin num="2" name="PC13" type="passive"/>
+        <pin num="3" name="PC14" type="passive"/>
+        <pin num="4" name="PC15" type="passive"/>
+        <pin num="5" name="PA0" type="passive"/>
+        <pin num="6" name="PA1" type="passive"/>
+        <pin num="7" name="PA2" type="passive"/>
+        <pin num="8" name="PA3" type="passive"/>
+        <pin num="9" name="PA4" type="passive"/>
+        <pin num="10" name="PA5" type="passive"/>
+        <pin num="11" name="PA6" type="passive"/>
+        <pin num="12" name="PA7" type="passive"/>
+        <pin num="13" name="PB0" type="passive"/>
+        <pin num="14" name="PB1" type="passive"/>
+        <pin num="15" name="PB10" type="passive"/>
+        <pin num="16" name="PB11" type="passive"/>
+        <pin num="17" name="NRST" type="passive"/>
+        <pin num="18" name="3V3" type="passive"/>
+        <pin num="19" name="GND" type="passive"/>
+        <pin num="20" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J10">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">SERVO_SIGNAL_ONLY</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J11">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">MOTOR_CTRL_3V3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J12">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">HC_SR04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J13">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">DS18B20</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J14">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">ADC_3V3_ONLY</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J15">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">ENCODER_OPTION</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J16">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">LINE_5V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J17">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">DEPOSIT_5V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J18">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">PINCH_CLEAR_HIGH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J19">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">BUZZER_LOW_ACTIVE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">BLUEPILL_RIGHT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="5V" type="passive"/>
+        <pin num="4" name="PB9" type="passive"/>
+        <pin num="5" name="PB8" type="passive"/>
+        <pin num="6" name="PB7" type="passive"/>
+        <pin num="7" name="PB6" type="passive"/>
+        <pin num="8" name="PB5" type="passive"/>
+        <pin num="9" name="PB4" type="passive"/>
+        <pin num="10" name="PB3" type="passive"/>
+        <pin num="11" name="PA15" type="passive"/>
+        <pin num="12" name="PA12" type="passive"/>
+        <pin num="13" name="PA11" type="passive"/>
+        <pin num="14" name="PA10" type="passive"/>
+        <pin num="15" name="PA9" type="passive"/>
+        <pin num="16" name="PA8" type="passive"/>
+        <pin num="17" name="PB15" type="passive"/>
+        <pin num="18" name="PB14" type="passive"/>
+        <pin num="19" name="PB13" type="passive"/>
+        <pin num="20" name="PB12" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J20">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">MODE_BUTTON</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J21">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">ESTOP_AUX_NC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J22">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">LID_CLOSED_NO</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J23">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">RESET_BUTTON</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">REGULATED_5V_IN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">POWER_TEST</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J5">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">RC522_3V3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J6">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">OLED_I2C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J7">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">MPU6050_I2C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J8">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">SPI_FLASH_3V3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_J9">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">HC05_5V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_JP1">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">CORE_PWR_SHUNT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_Q1">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">AO3401A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_Q2">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">2N7002</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R1">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">2.2k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R10">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R11">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R12">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R13">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R14">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R15">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R16">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R17">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">15k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R18">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R19">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R2">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R20">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R21">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R22">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R23">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R24">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R25">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R26">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R27">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R28">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R29">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R3">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R30">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R31">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R32">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R33">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R34">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R35">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R36">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R37">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R38">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R39">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R4">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R40">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R41">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R42">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R43">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R44">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R45">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R46">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R47">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R48">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R49">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R5">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R50">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R51">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R52">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R53">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R6">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R7">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R8">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_R9">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV1117LV33DCYR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="OUT" type="power_out"/>
+        <pin num="3" name="IN" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_U2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PCF8574T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A0" type="input"/>
+        <pin num="2" name="A1" type="input"/>
+        <pin num="3" name="A2" type="input"/>
+        <pin num="4" name="P0" type="bidirectional"/>
+        <pin num="5" name="P1" type="bidirectional"/>
+        <pin num="6" name="P2" type="bidirectional"/>
+        <pin num="7" name="P3" type="bidirectional"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="P4" type="bidirectional"/>
+        <pin num="10" name="P5" type="bidirectional"/>
+        <pin num="11" name="P6" type="bidirectional"/>
+        <pin num="12" name="P7" type="bidirectional"/>
+        <pin num="13" name="INT_N" type="open_collector"/>
+        <pin num="14" name="SCL" type="input"/>
+        <pin num="15" name="SDA" type="bidirectional"/>
+        <pin num="16" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_U3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC14AD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1Y" type="output"/>
+        <pin num="3" name="2A" type="input"/>
+        <pin num="4" name="2Y" type="output"/>
+        <pin num="5" name="3A" type="input"/>
+        <pin num="6" name="3Y" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="4Y" type="output"/>
+        <pin num="9" name="4A" type="input"/>
+        <pin num="10" name="5Y" type="output"/>
+        <pin num="11" name="5A" type="input"/>
+        <pin num="12" name="6Y" type="output"/>
+        <pin num="13" name="6A" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_U4">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC14AD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1Y" type="output"/>
+        <pin num="3" name="2A" type="input"/>
+        <pin num="4" name="2Y" type="output"/>
+        <pin num="5" name="3A" type="input"/>
+        <pin num="6" name="3Y" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="4Y" type="output"/>
+        <pin num="9" name="4A" type="input"/>
+        <pin num="10" name="5Y" type="output"/>
+        <pin num="11" name="5A" type="input"/>
+        <pin num="12" name="6Y" type="output"/>
+        <pin num="13" name="6A" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SmartBin" part="SB_U5">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74AHCT1G125DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OE_N" type="input"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="tri_state"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="SmartBin">
+      <uri>${KIPRJMOD}/SmartBin.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="3V3_CORE" class="Default">
+      <node ref="J1" pin="18" pinfunction="3V3_18" pintype="passive"/>
+      <node ref="J15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="3V3_1" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R46" pin="2" pintype="passive"/>
+      <node ref="R48" pin="2" pintype="passive"/>
+      <node ref="R50" pin="2" pintype="passive"/>
+      <node ref="R52" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="3V3_IO" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J5" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+      <node ref="R29" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="R38" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R41" pin="2" pintype="passive"/>
+      <node ref="R53" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="OUT_2" pintype="power_out"/>
+      <node ref="U2" pin="16" pinfunction="VDD_16" pintype="power_in"/>
+      <node ref="U3" pin="14" pinfunction="VCC_14" pintype="power_in"/>
+      <node ref="U4" pin="14" pinfunction="VCC_14" pintype="power_in"/>
+    </net>
+    <net code="3" name="5V_CORE" class="Default">
+      <node ref="J2" pin="3" pinfunction="5V_3" pintype="passive"/>
+      <node ref="JP1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="4" name="5V_FUSED" class="Default">
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="5" name="5V_IN" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="6" name="5V_LOGIC" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="J12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R45" pin="2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="IN_3" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+    </net>
+    <net code="7" name="ADC_EXT" class="Default">
+      <node ref="J14" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="ADC_IN" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="J1" pin="14" pinfunction="PB1_14" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+    </net>
+    <net code="9" name="ALARM_CMD" class="Default">
+      <node ref="J2" pin="5" pinfunction="PB8_5" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R44" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="BT_RX" class="Default">
+      <node ref="J9" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+    </net>
+    <net code="11" name="BT_TX" class="Default">
+      <node ref="J9" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+    </net>
+    <net code="12" name="BUZZER_ACTIVE_LOW" class="Default">
+      <node ref="J19" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R45" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="DEPOSIT_EXT" class="Default">
+      <node ref="J17" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R40" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="DEPOSIT_FILTER" class="Default">
+      <node ref="R40" pin="2" pintype="passive"/>
+      <node ref="R41" pin="1" pintype="passive"/>
+      <node ref="U3" pin="13" pinfunction="6A_13" pintype="input"/>
+    </net>
+    <net code="15" name="DEPOSIT_N" class="Default">
+      <node ref="J2" pin="8" pinfunction="PB5_8" pintype="passive"/>
+      <node ref="U3" pin="12" pinfunction="6Y_12" pintype="output"/>
+    </net>
+    <net code="16" name="ENC_A" class="Default">
+      <node ref="J2" pin="13" pinfunction="PA11_13" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="17" name="ENC_A_EXT" class="Default">
+      <node ref="J15" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="ENC_B" class="Default">
+      <node ref="J2" pin="12" pinfunction="PA12_12" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="ENC_B_EXT" class="Default">
+      <node ref="J15" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="ENC_SW" class="Default">
+      <node ref="J15" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="U2" pin="11" pinfunction="P6_11" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="ESTOP_N" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="J2" pin="11" pinfunction="PA15_11" pintype="passive"/>
+      <node ref="R49" pin="2" pintype="passive"/>
+    </net>
+    <net code="22" name="ESTOP_N_EXT" class="Default">
+      <node ref="J21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R48" pin="1" pintype="passive"/>
+      <node ref="R49" pin="1" pintype="passive"/>
+    </net>
+    <net code="23" name="FLASH_CS" class="Default">
+      <node ref="J8" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="P5_10" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="19" pinfunction="GND_19" pintype="passive"/>
+      <node ref="J1" pin="20" pinfunction="GND_20" pintype="passive"/>
+      <node ref="J10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J12" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J20" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J23" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J5" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R43" pin="2" pintype="passive"/>
+      <node ref="R44" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="A0_1" pintype="input"/>
+      <node ref="U2" pin="2" pinfunction="A1_2" pintype="input"/>
+      <node ref="U2" pin="3" pinfunction="A2_3" pintype="input"/>
+      <node ref="U2" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U3" pin="7" pinfunction="GND_7" pintype="power_in"/>
+      <node ref="U4" pin="11" pinfunction="5A_11" pintype="input"/>
+      <node ref="U4" pin="13" pinfunction="6A_13" pintype="input"/>
+      <node ref="U4" pin="3" pinfunction="2A_3" pintype="input"/>
+      <node ref="U4" pin="5" pinfunction="3A_5" pintype="input"/>
+      <node ref="U4" pin="7" pinfunction="GND_7" pintype="power_in"/>
+      <node ref="U4" pin="9" pinfunction="4A_9" pintype="input"/>
+      <node ref="U5" pin="1" pinfunction="OE_N_1" pintype="input"/>
+      <node ref="U5" pin="3" pinfunction="GND_3" pintype="power_in"/>
+    </net>
+    <net code="25" name="I2C_SCL" class="Default">
+      <node ref="J1" pin="15" pinfunction="PB10_15" pintype="passive"/>
+      <node ref="J6" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J7" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="SCL_14" pintype="input"/>
+    </net>
+    <net code="26" name="I2C_SDA" class="Default">
+      <node ref="J1" pin="16" pinfunction="PB11_16" pintype="passive"/>
+      <node ref="J6" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U2" pin="15" pinfunction="SDA_15" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="LID_CLOSED_N" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="PB9_4" pintype="passive"/>
+      <node ref="R51" pin="2" pintype="passive"/>
+    </net>
+    <net code="28" name="LID_CLOSED_N_EXT" class="Default">
+      <node ref="J22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R50" pin="1" pintype="passive"/>
+      <node ref="R51" pin="1" pintype="passive"/>
+    </net>
+    <net code="29" name="LINE1_BUF" class="Default">
+      <node ref="R27" pin="1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="1Y_2" pintype="output"/>
+    </net>
+    <net code="30" name="LINE1_EXT" class="Default">
+      <node ref="J16" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+    </net>
+    <net code="31" name="LINE1_FILTER" class="Default">
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="32" name="LINE1_N" class="Default">
+      <node ref="R27" pin="2" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="P0_4" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="LINE2_BUF" class="Default">
+      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="2Y_4" pintype="output"/>
+    </net>
+    <net code="34" name="LINE2_EXT" class="Default">
+      <node ref="J16" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R28" pin="1" pintype="passive"/>
+    </net>
+    <net code="35" name="LINE2_FILTER" class="Default">
+      <node ref="R28" pin="2" pintype="passive"/>
+      <node ref="R29" pin="1" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="2A_3" pintype="input"/>
+    </net>
+    <net code="36" name="LINE2_N" class="Default">
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="P1_5" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="LINE3_BUF" class="Default">
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="3Y_6" pintype="output"/>
+    </net>
+    <net code="38" name="LINE3_EXT" class="Default">
+      <node ref="J16" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="R31" pin="1" pintype="passive"/>
+    </net>
+    <net code="39" name="LINE3_FILTER" class="Default">
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="3A_5" pintype="input"/>
+    </net>
+    <net code="40" name="LINE3_N" class="Default">
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="P2_6" pintype="bidirectional"/>
+    </net>
+    <net code="41" name="LINE4_BUF" class="Default">
+      <node ref="R36" pin="1" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="4Y_8" pintype="output"/>
+    </net>
+    <net code="42" name="LINE4_EXT" class="Default">
+      <node ref="J16" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+    </net>
+    <net code="43" name="LINE4_FILTER" class="Default">
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+      <node ref="U3" pin="9" pinfunction="4A_9" pintype="input"/>
+    </net>
+    <net code="44" name="LINE4_N" class="Default">
+      <node ref="R36" pin="2" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="P3_7" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="LINE5_BUF" class="Default">
+      <node ref="R39" pin="1" pintype="passive"/>
+      <node ref="U3" pin="10" pinfunction="5Y_10" pintype="output"/>
+    </net>
+    <net code="46" name="LINE5_EXT" class="Default">
+      <node ref="J16" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="R37" pin="1" pintype="passive"/>
+    </net>
+    <net code="47" name="LINE5_FILTER" class="Default">
+      <node ref="R37" pin="2" pintype="passive"/>
+      <node ref="R38" pin="1" pintype="passive"/>
+      <node ref="U3" pin="11" pinfunction="5A_11" pintype="input"/>
+    </net>
+    <net code="48" name="LINE5_N" class="Default">
+      <node ref="R39" pin="2" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="P4_9" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="MODE_N" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="J2" pin="10" pinfunction="PB3_10" pintype="passive"/>
+      <node ref="R47" pin="2" pintype="passive"/>
+    </net>
+    <net code="50" name="MODE_N_EXT" class="Default">
+      <node ref="J20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R46" pin="1" pintype="passive"/>
+      <node ref="R47" pin="1" pintype="passive"/>
+    </net>
+    <net code="51" name="MOTOR_AIN1" class="Default">
+      <node ref="J11" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J2" pin="20" pinfunction="PB12_20" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="52" name="MOTOR_AIN2" class="Default">
+      <node ref="J11" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="J2" pin="19" pinfunction="PB13_19" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="53" name="MOTOR_BIN1" class="Default">
+      <node ref="J11" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="J2" pin="18" pinfunction="PB14_18" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+    </net>
+    <net code="54" name="MOTOR_BIN2" class="Default">
+      <node ref="J11" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="J2" pin="17" pinfunction="PB15_17" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+    </net>
+    <net code="55" name="MOTOR_EN" class="Default">
+      <node ref="J1" pin="5" pinfunction="PA0_5" pintype="passive"/>
+      <node ref="J11" pin="9" pinfunction="9_9" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="56" name="MOTOR_PWMA" class="Default">
+      <node ref="J11" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J2" pin="7" pinfunction="PB6_7" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+    </net>
+    <net code="57" name="MOTOR_PWMB" class="Default">
+      <node ref="J11" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="J2" pin="6" pinfunction="PB7_6" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="58" name="NRST" class="Default">
+      <node ref="J1" pin="17" pinfunction="NRST_17" pintype="passive"/>
+      <node ref="J23" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="59" name="PINCH_EXT" class="Default">
+      <node ref="J18" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R42" pin="1" pintype="passive"/>
+    </net>
+    <net code="60" name="PINCH_FAULT" class="Default">
+      <node ref="J2" pin="9" pinfunction="PB4_9" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="1Y_2" pintype="output"/>
+    </net>
+    <net code="61" name="PINCH_FILTER" class="Default">
+      <node ref="R42" pin="2" pintype="passive"/>
+      <node ref="R43" pin="1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="62" name="PWR_LED_A" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+    <net code="63" name="RFID_CS" class="Default">
+      <node ref="J1" pin="9" pinfunction="PA4_9" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R53" pin="1" pintype="passive"/>
+    </net>
+    <net code="64" name="RFID_RST" class="Default">
+      <node ref="J1" pin="13" pinfunction="PB0_13" pintype="passive"/>
+      <node ref="J5" pin="7" pinfunction="7_7" pintype="passive"/>
+    </net>
+    <net code="65" name="SERVO_OUT" class="Default">
+      <node ref="J10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="66" name="SERVO_PWM" class="Default">
+      <node ref="J2" pin="16" pinfunction="PA8_16" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="67" name="SPI_MISO" class="Default">
+      <node ref="J1" pin="11" pinfunction="PA6_11" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J8" pin="4" pinfunction="4_4" pintype="passive"/>
+    </net>
+    <net code="68" name="SPI_MOSI" class="Default">
+      <node ref="J1" pin="12" pinfunction="PA7_12" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J8" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="69" name="SPI_SCK" class="Default">
+      <node ref="J1" pin="10" pinfunction="PA5_10" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J8" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="70" name="TEMP_DQ" class="Default">
+      <node ref="J1" pin="8" pinfunction="PA3_8" pintype="passive"/>
+      <node ref="J13" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+    </net>
+    <net code="71" name="UART_RX" class="Default">
+      <node ref="J2" pin="14" pinfunction="PA10_14" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="72" name="UART_TX" class="Default">
+      <node ref="J2" pin="15" pinfunction="PA9_15" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="73" name="US_ECHO" class="Default">
+      <node ref="J1" pin="6" pinfunction="PA1_6" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+    </net>
+    <net code="74" name="US_ECHO_5V" class="Default">
+      <node ref="J12" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+    </net>
+    <net code="75" name="US_TRIG" class="Default">
+      <node ref="J1" pin="7" pinfunction="PA2_7" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="A_2" pintype="input"/>
+    </net>
+    <net code="76" name="US_TRIG_5V" class="Default">
+      <node ref="J12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U5" pin="4" pinfunction="Y_4" pintype="tri_state"/>
+    </net>
+    <net code="77" name="VBAT_CORE" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="VBAT_1" pintype="passive"/>
+      <node ref="R52" pin="1" pintype="passive"/>
+    </net>
+    <net code="78" name="unconnected-(J1-PC13-Pad2)" class="Default">
+      <node ref="J1" pin="2" pinfunction="PC13_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(J1-PC14-Pad3)" class="Default">
+      <node ref="J1" pin="3" pinfunction="PC14_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(J1-PC15-Pad4)" class="Default">
+      <node ref="J1" pin="4" pinfunction="PC15_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(J5-Pad5)" class="Default">
+      <node ref="J5" pin="5" pinfunction="5_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U2-INT_N-Pad13)" class="Default">
+      <node ref="U2" pin="13" pinfunction="INT_N_13" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U2-P7-Pad12)" class="Default">
+      <node ref="U2" pin="12" pinfunction="P7_12" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U4-2Y-Pad4)" class="Default">
+      <node ref="U4" pin="4" pinfunction="2Y_4" pintype="output+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U4-3Y-Pad6)" class="Default">
+      <node ref="U4" pin="6" pinfunction="3Y_6" pintype="output+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U4-4Y-Pad8)" class="Default">
+      <node ref="U4" pin="8" pinfunction="4Y_8" pintype="output+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U4-5Y-Pad10)" class="Default">
+      <node ref="U4" pin="10" pinfunction="5Y_10" pintype="output+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U4-6Y-Pad12)" class="Default">
+      <node ref="U4" pin="12" pinfunction="6Y_12" pintype="output+no_connect"/>
+    </net>
+  </nets>
+</export>

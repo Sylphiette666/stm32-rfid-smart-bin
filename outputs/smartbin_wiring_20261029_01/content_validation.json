@@ -1,0 +1,20 @@
+{
+  "sourcePins": 181,
+  "breadboardHoles": 60,
+  "benchRecords": 56,
+  "moduleRecords": 202,
+  "jumpers": 8,
+  "ahctPins": 14,
+  "sourceMap": {
+    "id": "S1",
+    "path": "D:\\Work\\嵌入式课设\\stm32-rfid-smart-bin\\hardware\\current-low-cost\\pcb-a\\connector-map.csv",
+    "sha256": "1814B90CAFF5D7291BF800E3EA83DE0BF245BEDB8BA11D5E1A02479859F467DF"
+  },
+  "checklistBefore": 0,
+  "checklistAfterOneInput": 1,
+  "checklistRestored": 0,
+  "hole12dExcelRow": 20,
+  "allModuleEndRow": 208,
+  "sourcePinEndRow": 187,
+  "notes": "No hardware changes or extra probing performed while creating this workbook."
+}

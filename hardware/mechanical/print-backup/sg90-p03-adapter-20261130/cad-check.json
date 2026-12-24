@@ -1,0 +1,56 @@
+{
+  "sg90_nominal_body_mm": [
+    22.7,
+    12.2
+  ],
+  "window_mm": [
+    24.2,
+    13.6
+  ],
+  "maximum_ear_screw_centres_mm": 31.0,
+  "base_rail_pitch_mm": 30,
+  "P03_rail_bolts_mm": 3.4,
+  "holder_side_adjust_mm": [
+    -3,
+    3
+  ],
+  "holder_ear_plane_from_P03_mm": [
+    10,
+    27
+  ],
+  "checked_height_adjust_mm": [
+    -9,
+    9
+  ],
+  "parts": {
+    "A01_P03_offset_base": {
+      "size_mm": [
+        75.0,
+        31.0,
+        39.0
+      ],
+      "volume_mm3": 23041.935
+    },
+    "A02_SG90_sliding_seat": {
+      "size_mm": [
+        58.0,
+        34.0,
+        11.5
+      ],
+      "volume_mm3": 7736.048
+    }
+  },
+  "fit_checks": 162,
+  "linkage_envelope_checks": 324,
+  "sweep_deg": [
+    0,
+    70,
+    2
+  ],
+  "physical_fit_verified": false,
+  "shaft_axis_target_xz_mm": [
+    5,
+    185
+  ],
+  "linkage_ball_plane_y_mm": 179
+}

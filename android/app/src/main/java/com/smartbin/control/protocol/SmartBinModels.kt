@@ -163,6 +163,21 @@ data class StatusTelemetry(
         get() = if (vbatMv <= 0) 0 else (((vbatMv - 6600f) / (8400f - 6600f)) * 100f).toInt().coerceIn(0, 100)
 }
 
+enum class SensorId(val bit: Int, val label: String, val desc: String) {
+    RANGE(0, "满桶超声波 (HC-SR04)", "关闭后停止桶内测距，不触发满桶锁停"),
+    BEAM(1, "投递口 F3 对射 (PA12)", "关闭后忽略光束遮挡，不暂停关盖也不计分"),
+    DHT(2, "DHT11 温湿度 (PB11)", "关闭后停止单总线温湿度采样"),
+    LIGHT(3, "光敏自动控灯 (PB0)", "关闭后停用自动光控（仍可手动开关白灯）"),
+    NEAR(4, "顶部靠近红外 (GPB3)", "关闭后忽略挥手靠近感应，不自动开盖"),
+    COLL(5, "碰撞横杠微动 (PB12)", "关闭后忽略前部碰撞锁停（急停 PB13 仍强制生效）"),
+    OBS(6, "前方避障红外 (PB8)", "关闭后忽略前方避障停车（C1 默认关闭待接上拉）"),
+    MPU(7, "MPU6050 姿态倾角", "关闭后停止姿态采样与 ≥18° 倾倒锁停"),
+    RFID(8, "RC522 刷卡读卡器", "关闭后暂停刷卡轮询，重新打开立即恢复"),
+    LINE(9, "三路红外循迹探头", "关闭后停用循迹检测与自动循迹行驶");
+
+    fun isEnabled(sensorOffMask: Int): Boolean = (sensorOffMask and (1 shl bit)) == 0
+}
+
 data class ConfigTelemetry(
     val closeUs: Int = 1500,
     val openUs: Int = 1500,
@@ -189,11 +204,13 @@ data class ConfigTelemetry(
     val lineStationsPassed: Int = 0,
     val lineTargetStation: Int = 0,
     val selectedUserId: Int = 0,
+    val sensorOffMask: Int = 0,
     val firmwareVersion: String = "--",
     val updatedAtMs: Long = 0L
 ) {
     val isAdminActive: Boolean get() = adminSecondsLeft > 0
     val isPendingConfirm: Boolean get() = pendingSecondsLeft > 0
+    fun isSensorEnabled(sensor: SensorId): Boolean = sensor.isEnabled(sensorOffMask)
 }
 
 data class RawTelemetry(
@@ -222,9 +239,10 @@ data class RawTelemetry(
     val lightOutputOn: Boolean get() = (mcpA and (1 shl 5)) != 0      // GPA5
     val audioBusy: Boolean get() = (mcpA and (1 shl 6)) == 0          // GPA6, AUDIO_BUSY_HIGH=0
 
-    val lineLeft: Boolean get() = (mcpB and (1 shl 0)) == 0           // GPB0, LINE_ACTIVE_HIGH=0
-    val lineCenter: Boolean get() = (mcpB and (1 shl 1)) == 0         // GPB1
-    val lineRight: Boolean get() = (mcpB and (1 shl 2)) == 0          // GPB2
+    // C1 bench-verified 3-way tracker (LINE_ACTIVE_HIGH=1): white paper (LED ON)=0, black tape (LED OFF)=1
+    val lineLeft: Boolean get() = (mcpB and (1 shl 0)) != 0           // GPB0
+    val lineCenter: Boolean get() = (mcpB and (1 shl 1)) != 0         // GPB1
+    val lineRight: Boolean get() = (mcpB and (1 shl 2)) != 0          // GPB2
     val nearDetected: Boolean get() = (mcpB and (1 shl 3)) == 0       // GPB3, NEAR_ACTIVE_HIGH=0
     val encoderSwPressed: Boolean get() = (mcpB and (1 shl 4)) == 0   // GPB4 active-low
     val modeKeyPressed: Boolean get() = (mcpB and (1 shl 5)) != 0     // GPB5 active-high

@@ -1,0 +1,16 @@
+{
+  "migration_audit.json": "56ca596f4745506390287f9541c3918689c4e44d35e92fbec16c068efa542119",
+  "README_先读.md": "81270741d177fc0c302bc4aab2739dd831e99103be92d3c75bcc323f336f4cf8",
+  "SmartBin_Puzhong_Cable_V2.epro2": "63c65ab658ef153fa7ef6b9f6ddd58b3479fb857acc6db4873ea77b5d182d589",
+  "docs/BOM_采购参考.csv": "4ea282d2660328ebb38acc3cb7754e667e8d52d1a954dcfb45920dd03124f99f",
+  "docs/接线与嘉立创操作手册.md": "2afc2bfaafd7a291bbc4858741ac3086eebffd94537c42d02f222184dea2c139",
+  "docs/接线与嘉立创操作手册.pdf": "6f1e6bc331b44e37df919c77f0baed7407024a6e75e5371b5052199fdecb61f1",
+  "docs/核心板逐针接线.csv": "f1811e76e2d0b1b722846eacf55b012f3dfdfd2a83b4c6679f7de51ced09ba44",
+  "docs/模块接口逐针表.csv": "1e9d04c66e4a6c1c9cd0cb2ddad19b15bba34c607034778cb4397f06e0e076e2",
+  "reference/source_connectivity.json": "1f70c05041a74f83c61a13a1386bf7dfd25d354b471fe53cc291795c1446cb87",
+  "reference/source_DRC.json": "54dcef6277d16f1ec8ce2ea7f7ac478485f372993ac90ea945f977def48d632b",
+  "reference/source_ERC.json": "2c32f4ebbce62c2c72e53bcded949166baebde9c76337f84564db7714f4b4a85",
+  "reference/源设计原理图_迁移前.pdf": "cb9e2988f97902ef7efce4558d5f215c669b49422b7f38bf802455371e190a5b",
+  "reference/源设计底面_迁移前.png": "746363e71a36c8143a35f312fc467f7eb7b235986ba7a6acf0874005027df618",
+  "reference/源设计顶面_迁移前.png": "fc8578bf3c7239a55dde25f0c2ac9807f84b74d8963ce57df0e8f26550fd0ada"
+}

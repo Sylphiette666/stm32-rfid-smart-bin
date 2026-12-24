@@ -1,0 +1,47 @@
+{
+  "status": "offline_review",
+  "approved_layout_sha256": "45ef667e0992a37e599978c131ef76043bebae5bcc16c1ba7010786de7caa1c7",
+  "electrical_input_sha256": "e69dc900b3d4d348b11b9f9111866ea3b45c2dee0dee61278f8f72e4b7fc8054",
+  "geometry_input_sha256": "58e6c1d164e559991a92e0ae4e7079a4472b11de6dfe79610f3486a2efc0832e",
+  "pad_map_sha256": "4ab8f4145a5f02a5362d7a8d8e917493d5061c0a0ccea624acd47d50efaeeca0",
+  "verified": {
+    "module_bodies_in_board_and_pairwise_clear": 9,
+    "connectors_in_board_and_pairwise_clear": 24,
+    "support_centers_clear_from_envelopes": 6,
+    "mounting_washer_diameter_checked_mm": 7,
+    "updated_module_envelopes": [
+      "M01",
+      "M02",
+      "M04",
+      "M06"
+    ],
+    "nearest_updated_socket_pad_to_printed_boss_mm_conservative": 2.7,
+    "stm32_shell_envelope_front_x_mm": 85.17,
+    "stm32_body_to_debug_housing_gap_mm": 2.83,
+    "dfplayer_static_clear_sweep_to_board_edge_mm": 12.0,
+    "electrical_net_count": 90,
+    "nominal_height": {
+      "highest_module_z_mm": 35,
+      "upper_underside_z_mm": 65,
+      "static_clearance_mm": 30,
+      "study_extraction_stroke_mm": 9,
+      "clearance_remaining_after_stroke_mm": 21
+    },
+    "electrical_resistor_and_protection_invariants": "passed",
+    "electrical_calculation_only": {
+      "echo_5v_nominal_v": 3.125,
+      "echo_5p15v_1percent_max_v": 3.243,
+      "battery_adc_8p4v_nominal_v": 1.953,
+      "q2_base_min_corner_ma": 0.433,
+      "q2_sink_assumed_corner_ma": 3.332,
+      "q2_forced_beta_corner": 7.7
+    }
+  },
+  "not_covered": [
+    "as-built pin positions, slot process and fit",
+    "actual connector housings and cable bend radii",
+    "local upper-platform projections and assembly tooling",
+    "as-built insertion or vibration testing",
+    "EasyEDA schematic and PCB content, routing, ERC/DRC, Gerber"
+  ]
+}

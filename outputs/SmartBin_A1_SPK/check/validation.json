@@ -1,0 +1,96 @@
+{
+  "compiler": "arm-none-eabi-gcc (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623",
+  "flash_image_bytes": 39396,
+  "flash_limit_bytes": 65536,
+  "ram_static_bytes": 11968,
+  "stack_reserved_bytes": 4096,
+  "ram_limit_bytes": 20480,
+  "hardware_tested": false,
+  "vector_entries_checked": 59,
+  "vector_order_matches_keil": true,
+  "version": "A1-0.1.0-SPK",
+  "target": "STM32F103C8T6 A1",
+  "hex_to_binary_verified": true,
+  "verified_mp3_count": 9,
+  "tests": [
+    {
+      "test": "storage",
+      "case": "default",
+      "passed": true
+    },
+    {
+      "test": "app",
+      "case": "default",
+      "passed": true
+    },
+    {
+      "test": "app",
+      "case": "buttons",
+      "passed": true
+    },
+    {
+      "test": "app",
+      "case": "ui",
+      "passed": true
+    },
+    {
+      "test": "app",
+      "case": "volume",
+      "passed": true
+    },
+    {
+      "test": "app",
+      "case": "audio",
+      "passed": true
+    },
+    {
+      "test": "rfid",
+      "case": "default",
+      "passed": true
+    },
+    {
+      "test": "sensors",
+      "case": "default",
+      "passed": true
+    },
+    {
+      "test": "sensors",
+      "case": "startup",
+      "passed": true
+    },
+    {
+      "test": "sensors",
+      "case": "splash",
+      "passed": true
+    },
+    {
+      "test": "sensors",
+      "case": "card",
+      "passed": true
+    },
+    {
+      "test": "sensors",
+      "case": "panels",
+      "passed": true
+    },
+    {
+      "test": "sensors",
+      "case": "volume",
+      "passed": true
+    },
+    {
+      "test": "sensors",
+      "case": "range",
+      "passed": true
+    },
+    {
+      "test": "nor",
+      "case": "default",
+      "passed": true
+    }
+  ],
+  "speaker_output": [
+    "PASS speaker test commands: PC only, idle/disarmed, audible, no writes or motion\nPASS operation audio: idle fault/full/battery remain silent; deposit attempts report full/low/fault once; query/BACK do not speak alarms and stopping interlocks remain active",
+    "PASS speaker: single/double, priority STOP spacing, no BUSY timeout and recovery\nPASS audio volume: delayed startup, volume before playback, 0..100 to 0..30 mapping, preview cancellation, persisted setting changes, speaker beep routing and silent zero"
+  ]
+}

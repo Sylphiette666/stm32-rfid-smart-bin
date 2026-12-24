@@ -1,0 +1,2271 @@
+{
+  "project": "SmartBin_C1_98",
+  "captured_at": "2026-12-03T07:31:36.906106Z",
+  "capture_sha256": "0bc4f5550b930922b5a499d6df5e7fa6a82c4909fae6edb573d872a99912e6e0",
+  "capture_identity_verified": true,
+  "passed": true,
+  "scope": "same-net copper touching through component pads, tracks, arcs and vias",
+  "capture_issues": [],
+  "netless_route_primitives": [],
+  "unproven_nets": [],
+  "width_fail_nets": [],
+  "nets_with_unattached_route_primitives": [],
+  "counts": {
+    "footprinted_pads": 438,
+    "assigned_pads": 397,
+    "nets": 90,
+    "connected_nets": 90,
+    "single_pad_nets": 0,
+    "unproven_nets": 0,
+    "routed_primitives": 1857
+  },
+  "limitations": [
+    "Pours, fills, plane and polygon regions are excluded. GND passes only with physical routed copper to every pad.",
+    "Two-layer C1 stackup only. SDK vias have no from/to layers; C1 uses ordinary through vias.",
+    "Read raw mil ROUND/SLOT drill tuple. The C1 SDK capture's derived holeGeometry is ignored.",
+    "Noncircular ellipse and curved track contact areas are under-approximated. Drilled-pad pairs require a common copper witness.",
+    "This audit checks same-net connection and supplied width floors. Run native DRC and CAM checks for clearances and other manufacturing rules."
+  ],
+  "observed_pour_availability": {
+    "pours": "available",
+    "poured": "available",
+    "fills": "available",
+    "regions": "available"
+  },
+  "nets": {
+    "3V3_CORE": {
+      "status": "connected",
+      "pads": [
+        "C13.1",
+        "C14.1",
+        "D4.1",
+        "M01.L03",
+        "M01.R03",
+        "R19.1",
+        "R24.2",
+        "R27.2",
+        "R28.2",
+        "R31.2",
+        "R32.2",
+        "U6.5",
+        "U7.5"
+      ],
+      "pad_groups": [
+        [
+          "C13.1",
+          "C14.1",
+          "D4.1",
+          "M01.L03",
+          "M01.R03",
+          "R19.1",
+          "R24.2",
+          "R27.2",
+          "R28.2",
+          "R31.2",
+          "R32.2",
+          "U6.5",
+          "U7.5"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 71,
+      "arcs": 0,
+      "vias": 9,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 8.0
+    },
+    "3V3_EXT": {
+      "status": "connected",
+      "pads": [
+        "C10.1",
+        "C11.1",
+        "C12.1",
+        "C15.1",
+        "C16.1",
+        "C17.1",
+        "C9.1",
+        "D1.1",
+        "D2.1",
+        "D3.1",
+        "J10.1",
+        "J11.1",
+        "J12.1",
+        "J15.1",
+        "J16.1",
+        "J21.1",
+        "J23.1",
+        "J8.1",
+        "J9.1",
+        "M02.B01",
+        "M02.C10",
+        "M03.P01",
+        "M04.L02",
+        "M05.P02",
+        "M08.P01",
+        "M09.P03",
+        "R10.2",
+        "R11.2",
+        "R12.2",
+        "R29.2",
+        "R33.2",
+        "R45.2",
+        "R47.2",
+        "R8.2",
+        "R9.2",
+        "U10.5",
+        "U2.5",
+        "U3.5",
+        "U4.5",
+        "U5.5",
+        "U8.5",
+        "U9.5"
+      ],
+      "pad_groups": [
+        [
+          "C10.1",
+          "C11.1",
+          "C12.1",
+          "C15.1",
+          "C16.1",
+          "C17.1",
+          "C9.1",
+          "D1.1",
+          "D2.1",
+          "D3.1",
+          "J10.1",
+          "J11.1",
+          "J12.1",
+          "J15.1",
+          "J16.1",
+          "J21.1",
+          "J23.1",
+          "J8.1",
+          "J9.1",
+          "M02.B01",
+          "M02.C10",
+          "M03.P01",
+          "M04.L02",
+          "M05.P02",
+          "M08.P01",
+          "M09.P03",
+          "R10.2",
+          "R11.2",
+          "R12.2",
+          "R29.2",
+          "R33.2",
+          "R45.2",
+          "R47.2",
+          "R8.2",
+          "R9.2",
+          "U10.5",
+          "U2.5",
+          "U3.5",
+          "U4.5",
+          "U5.5",
+          "U8.5",
+          "U9.5"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 193,
+      "arcs": 0,
+      "vias": 7,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 8.0
+    },
+    "5V_BUS": {
+      "status": "connected",
+      "pads": [
+        "C1.1",
+        "C2.1",
+        "C3.1",
+        "C4.1",
+        "C5.1",
+        "C6.1",
+        "C8.1",
+        "J14.1",
+        "J17.1",
+        "J18.1",
+        "J2.3",
+        "J22.1",
+        "J5.2",
+        "M01.R02",
+        "M04.L01",
+        "M05.P01",
+        "M06.L01",
+        "M07.P05",
+        "R5.1",
+        "U1.10",
+        "U1.13",
+        "U1.14"
+      ],
+      "pad_groups": [
+        [
+          "C1.1",
+          "C2.1",
+          "C3.1",
+          "C4.1",
+          "C5.1",
+          "C6.1",
+          "C8.1",
+          "J14.1",
+          "J17.1",
+          "J18.1",
+          "J2.3",
+          "J22.1",
+          "J5.2",
+          "M01.R02",
+          "M04.L01",
+          "M05.P01",
+          "M06.L01",
+          "M07.P05",
+          "R5.1",
+          "U1.10",
+          "U1.13",
+          "U1.14"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 92,
+      "arcs": 0,
+      "vias": 6,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 118.1102
+    },
+    "BAT_ADC_DIV": {
+      "status": "connected",
+      "pads": [
+        "C7.1",
+        "JP9.1",
+        "R1.2",
+        "R2.1"
+      ],
+      "pad_groups": [
+        [
+          "C7.1",
+          "JP9.1",
+          "R1.2",
+          "R2.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 5,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "BUF_IN_0": {
+      "status": "connected",
+      "pads": [
+        "R38.2",
+        "U2.2"
+      ],
+      "pad_groups": [
+        [
+          "R38.2",
+          "U2.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 8,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 8.0
+    },
+    "BUF_IN_1": {
+      "status": "connected",
+      "pads": [
+        "R40.2",
+        "U3.2"
+      ],
+      "pad_groups": [
+        [
+          "R40.2",
+          "U3.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 9,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 8.0
+    },
+    "BUF_IN_2": {
+      "status": "connected",
+      "pads": [
+        "R42.2",
+        "U4.2"
+      ],
+      "pad_groups": [
+        [
+          "R42.2",
+          "U4.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 5,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "BUF_IN_3": {
+      "status": "connected",
+      "pads": [
+        "R44.2",
+        "U5.2"
+      ],
+      "pad_groups": [
+        [
+          "R44.2",
+          "U5.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 7,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "BUF_IN_4": {
+      "status": "connected",
+      "pads": [
+        "R46.2",
+        "U6.2"
+      ],
+      "pad_groups": [
+        [
+          "R46.2",
+          "U6.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 1,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "BUF_IN_5": {
+      "status": "connected",
+      "pads": [
+        "R48.2",
+        "U7.2"
+      ],
+      "pad_groups": [
+        [
+          "R48.2",
+          "U7.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 3,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "BUF_IN_6": {
+      "status": "connected",
+      "pads": [
+        "R50.2",
+        "U8.2"
+      ],
+      "pad_groups": [
+        [
+          "R50.2",
+          "U8.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 3,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "DF_BUSY_RAW": {
+      "status": "connected",
+      "pads": [
+        "M06.R01",
+        "R50.1",
+        "R58.1"
+      ],
+      "pad_groups": [
+        [
+          "M06.R01",
+          "R50.1",
+          "R58.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 19,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "DF_RX": {
+      "status": "connected",
+      "pads": [
+        "M06.L02",
+        "R30.2"
+      ],
+      "pad_groups": [
+        [
+          "M06.L02",
+          "R30.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 10,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 8.0
+    },
+    "ES1_BASE": {
+      "status": "connected",
+      "pads": [
+        "Q1.2",
+        "R15.2",
+        "R16.1"
+      ],
+      "pad_groups": [
+        [
+          "Q1.2",
+          "R15.2",
+          "R16.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 9,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "ES2_BASE": {
+      "status": "connected",
+      "pads": [
+        "Q3.2",
+        "R17.2",
+        "R18.1"
+      ],
+      "pad_groups": [
+        [
+          "Q3.2",
+          "R17.2",
+          "R18.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 8,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "ESTOP_NC1_RETURN": {
+      "status": "connected",
+      "pads": [
+        "J6.2",
+        "R15.1"
+      ],
+      "pad_groups": [
+        [
+          "J6.2",
+          "R15.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 2,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "ESTOP_NC2_RETURN": {
+      "status": "connected",
+      "pads": [
+        "J6.4",
+        "R17.1"
+      ],
+      "pad_groups": [
+        [
+          "J6.4",
+          "R17.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 21,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "GND": {
+      "status": "connected",
+      "pads": [
+        "C1.2",
+        "C10.2",
+        "C11.2",
+        "C12.2",
+        "C13.2",
+        "C14.2",
+        "C15.2",
+        "C16.2",
+        "C17.2",
+        "C2.2",
+        "C3.2",
+        "C4.2",
+        "C5.2",
+        "C6.2",
+        "C7.2",
+        "C8.2",
+        "C9.2",
+        "J1.2",
+        "J10.2",
+        "J11.2",
+        "J12.2",
+        "J14.2",
+        "J15.2",
+        "J16.2",
+        "J17.2",
+        "J18.2",
+        "J19.2",
+        "J2.2",
+        "J2.4",
+        "J21.2",
+        "J22.2",
+        "J23.2",
+        "J24.2",
+        "J5.1",
+        "J7.1",
+        "J8.2",
+        "J9.2",
+        "JP10.2",
+        "M01.R01",
+        "M02.A01",
+        "M02.C01",
+        "M02.C02",
+        "M02.C03",
+        "M02.C09",
+        "M03.P04",
+        "M04.L03",
+        "M04.L08",
+        "M04.R08",
+        "M05.P03",
+        "M06.L07",
+        "M06.R07",
+        "M07.P04",
+        "M08.P02",
+        "M08.P07",
+        "M09.P02",
+        "Q1.1",
+        "Q2.1",
+        "Q3.1",
+        "Q4.2",
+        "R16.2",
+        "R18.2",
+        "R2.2",
+        "R20.2",
+        "R22.2",
+        "R23.2",
+        "R26.2",
+        "R34.2",
+        "R35.2",
+        "R36.2",
+        "R4.2",
+        "R52.2",
+        "R53.2",
+        "R54.2",
+        "R55.2",
+        "R56.2",
+        "R57.2",
+        "R58.2",
+        "R59.2",
+        "R6.2",
+        "R60.2",
+        "R7.2",
+        "U1.1",
+        "U1.12",
+        "U1.4",
+        "U1.7",
+        "U1.9",
+        "U10.2",
+        "U2.3",
+        "U3.3",
+        "U4.3",
+        "U5.3",
+        "U6.3",
+        "U7.3",
+        "U8.3",
+        "U9.3"
+      ],
+      "pad_groups": [
+        [
+          "C1.2",
+          "C10.2",
+          "C11.2",
+          "C12.2",
+          "C13.2",
+          "C14.2",
+          "C15.2",
+          "C16.2",
+          "C17.2",
+          "C2.2",
+          "C3.2",
+          "C4.2",
+          "C5.2",
+          "C6.2",
+          "C7.2",
+          "C8.2",
+          "C9.2",
+          "J1.2",
+          "J10.2",
+          "J11.2",
+          "J12.2",
+          "J14.2",
+          "J15.2",
+          "J16.2",
+          "J17.2",
+          "J18.2",
+          "J19.2",
+          "J2.2",
+          "J2.4",
+          "J21.2",
+          "J22.2",
+          "J23.2",
+          "J24.2",
+          "J5.1",
+          "J7.1",
+          "J8.2",
+          "J9.2",
+          "JP10.2",
+          "M01.R01",
+          "M02.A01",
+          "M02.C01",
+          "M02.C02",
+          "M02.C03",
+          "M02.C09",
+          "M03.P04",
+          "M04.L03",
+          "M04.L08",
+          "M04.R08",
+          "M05.P03",
+          "M06.L07",
+          "M06.R07",
+          "M07.P04",
+          "M08.P02",
+          "M08.P07",
+          "M09.P02",
+          "Q1.1",
+          "Q2.1",
+          "Q3.1",
+          "Q4.2",
+          "R16.2",
+          "R18.2",
+          "R2.2",
+          "R20.2",
+          "R22.2",
+          "R23.2",
+          "R26.2",
+          "R34.2",
+          "R35.2",
+          "R36.2",
+          "R4.2",
+          "R52.2",
+          "R53.2",
+          "R54.2",
+          "R55.2",
+          "R56.2",
+          "R57.2",
+          "R58.2",
+          "R59.2",
+          "R6.2",
+          "R60.2",
+          "R7.2",
+          "U1.1",
+          "U1.12",
+          "U1.4",
+          "U1.7",
+          "U1.9",
+          "U10.2",
+          "U2.3",
+          "U3.3",
+          "U4.3",
+          "U5.3",
+          "U6.3",
+          "U7.3",
+          "U8.3",
+          "U9.3"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 373,
+      "arcs": 0,
+      "vias": 6,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 110.2362
+    },
+    "I2C_SCL": {
+      "status": "connected",
+      "pads": [
+        "J8.3",
+        "M01.R14",
+        "M02.C08",
+        "M08.P03",
+        "R8.1"
+      ],
+      "pad_groups": [
+        [
+          "J8.3",
+          "M01.R14",
+          "M02.C08",
+          "M08.P03",
+          "R8.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 17,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "I2C_SDA": {
+      "status": "connected",
+      "pads": [
+        "J8.4",
+        "M01.R13",
+        "M02.C07",
+        "M08.P04",
+        "R9.1"
+      ],
+      "pad_groups": [
+        [
+          "J8.4",
+          "M01.R13",
+          "M02.C07",
+          "M08.P04",
+          "R9.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 27,
+      "arcs": 0,
+      "vias": 3,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "INPUT_BIAS_0": {
+      "status": "connected",
+      "pads": [
+        "D1.3",
+        "R39.2"
+      ],
+      "pad_groups": [
+        [
+          "D1.3",
+          "R39.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 3,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "INPUT_BIAS_1": {
+      "status": "connected",
+      "pads": [
+        "D2.3",
+        "R41.2"
+      ],
+      "pad_groups": [
+        [
+          "D2.3",
+          "R41.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 7,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 8.0
+    },
+    "INPUT_BIAS_2": {
+      "status": "connected",
+      "pads": [
+        "D3.3",
+        "R43.2"
+      ],
+      "pad_groups": [
+        [
+          "D3.3",
+          "R43.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 2,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "INPUT_BIAS_5": {
+      "status": "connected",
+      "pads": [
+        "D4.3",
+        "R49.2"
+      ],
+      "pad_groups": [
+        [
+          "D4.3",
+          "R49.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 4,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "IR0_RAW": {
+      "status": "connected",
+      "pads": [
+        "J22.3",
+        "R38.1",
+        "R39.1",
+        "R52.1"
+      ],
+      "pad_groups": [
+        [
+          "J22.3",
+          "R38.1",
+          "R39.1",
+          "R52.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 12,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "IR1_RAW": {
+      "status": "connected",
+      "pads": [
+        "J22.4",
+        "R40.1",
+        "R41.1",
+        "R53.1"
+      ],
+      "pad_groups": [
+        [
+          "J22.4",
+          "R40.1",
+          "R41.1",
+          "R53.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 22,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "IR2_RAW": {
+      "status": "connected",
+      "pads": [
+        "J22.5",
+        "R42.1",
+        "R43.1",
+        "R54.1"
+      ],
+      "pad_groups": [
+        [
+          "J22.5",
+          "R42.1",
+          "R43.1",
+          "R54.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 25,
+      "arcs": 0,
+      "vias": 4,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 8.0
+    },
+    "IR3_RAW": {
+      "status": "connected",
+      "pads": [
+        "J21.3",
+        "R44.1",
+        "R45.1",
+        "R55.1"
+      ],
+      "pad_groups": [
+        [
+          "J21.3",
+          "R44.1",
+          "R45.1",
+          "R55.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 4,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "IR4_RAW": {
+      "status": "connected",
+      "pads": [
+        "J23.3",
+        "R46.1",
+        "R47.1",
+        "R56.1"
+      ],
+      "pad_groups": [
+        [
+          "J23.3",
+          "R46.1",
+          "R47.1",
+          "R56.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 28,
+      "arcs": 0,
+      "vias": 9,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "IR5_RAW": {
+      "status": "connected",
+      "pads": [
+        "J18.3",
+        "R48.1",
+        "R49.1",
+        "R57.1"
+      ],
+      "pad_groups": [
+        [
+          "J18.3",
+          "R48.1",
+          "R49.1",
+          "R57.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 32,
+      "arcs": 0,
+      "vias": 4,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "KILL_BASE": {
+      "status": "connected",
+      "pads": [
+        "Q1.3",
+        "Q2.2",
+        "R19.2",
+        "R20.1"
+      ],
+      "pad_groups": [
+        [
+          "Q1.3",
+          "Q2.2",
+          "R19.2",
+          "R20.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 15,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "LED_GATE": {
+      "status": "connected",
+      "pads": [
+        "Q4.1",
+        "R3.2",
+        "R4.1"
+      ],
+      "pad_groups": [
+        [
+          "Q4.1",
+          "R3.2",
+          "R4.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 7,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "LED_NEG": {
+      "status": "connected",
+      "pads": [
+        "J20.2",
+        "Q4.3"
+      ],
+      "pad_groups": [
+        [
+          "J20.2",
+          "Q4.3"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 5,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "LED_POS": {
+      "status": "connected",
+      "pads": [
+        "J20.1",
+        "R5.2"
+      ],
+      "pad_groups": [
+        [
+          "J20.1",
+          "R5.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 4,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPA0": {
+      "status": "connected",
+      "pads": [
+        "M02.A03",
+        "M04.R03"
+      ],
+      "pad_groups": [
+        [
+          "M02.A03",
+          "M04.R03"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 25,
+      "arcs": 0,
+      "vias": 6,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPA1": {
+      "status": "connected",
+      "pads": [
+        "M02.A04",
+        "M04.R02"
+      ],
+      "pad_groups": [
+        [
+          "M02.A04",
+          "M04.R02"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 21,
+      "arcs": 0,
+      "vias": 4,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPA2": {
+      "status": "connected",
+      "pads": [
+        "M02.A05",
+        "M04.R05"
+      ],
+      "pad_groups": [
+        [
+          "M02.A05",
+          "M04.R05"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 11,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPA3": {
+      "status": "connected",
+      "pads": [
+        "M02.A06",
+        "M04.R06"
+      ],
+      "pad_groups": [
+        [
+          "M02.A06",
+          "M04.R06"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 16,
+      "arcs": 0,
+      "vias": 5,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPA4": {
+      "status": "connected",
+      "pads": [
+        "J9.7",
+        "M02.A07"
+      ],
+      "pad_groups": [
+        [
+          "J9.7",
+          "M02.A07"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 24,
+      "arcs": 0,
+      "vias": 6,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPA5": {
+      "status": "connected",
+      "pads": [
+        "M02.A08",
+        "R3.1"
+      ],
+      "pad_groups": [
+        [
+          "M02.A08",
+          "R3.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 5,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPA6": {
+      "status": "connected",
+      "pads": [
+        "M02.A09",
+        "U8.4"
+      ],
+      "pad_groups": [
+        [
+          "M02.A09",
+          "U8.4"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 3,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPB0": {
+      "status": "connected",
+      "pads": [
+        "M02.B03",
+        "U2.4"
+      ],
+      "pad_groups": [
+        [
+          "M02.B03",
+          "U2.4"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 5,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPB1": {
+      "status": "connected",
+      "pads": [
+        "M02.B04",
+        "U3.4"
+      ],
+      "pad_groups": [
+        [
+          "M02.B04",
+          "U3.4"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 4,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPB2": {
+      "status": "connected",
+      "pads": [
+        "M02.B05",
+        "U4.4"
+      ],
+      "pad_groups": [
+        [
+          "M02.B05",
+          "U4.4"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 5,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPB3": {
+      "status": "connected",
+      "pads": [
+        "M02.B06",
+        "U5.4"
+      ],
+      "pad_groups": [
+        [
+          "M02.B06",
+          "U5.4"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 3,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPB4": {
+      "status": "connected",
+      "pads": [
+        "J10.5",
+        "M02.B07",
+        "R33.1"
+      ],
+      "pad_groups": [
+        [
+          "J10.5",
+          "M02.B07",
+          "R33.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 21,
+      "arcs": 0,
+      "vias": 5,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPB5": {
+      "status": "connected",
+      "pads": [
+        "J11.3",
+        "M02.B08",
+        "R34.1"
+      ],
+      "pad_groups": [
+        [
+          "J11.3",
+          "M02.B08",
+          "R34.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 20,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_GPB6": {
+      "status": "connected",
+      "pads": [
+        "J12.3",
+        "M02.B09",
+        "R35.1"
+      ],
+      "pad_groups": [
+        [
+          "J12.3",
+          "M02.B09",
+          "R35.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 15,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MCP_RESET_N": {
+      "status": "connected",
+      "pads": [
+        "JP10.1",
+        "M02.C04",
+        "R10.1"
+      ],
+      "pad_groups": [
+        [
+          "JP10.1",
+          "M02.C04",
+          "R10.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 5,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MOTOR_A1": {
+      "status": "connected",
+      "pads": [
+        "J3.1",
+        "M04.L04"
+      ],
+      "pad_groups": [
+        [
+          "J3.1",
+          "M04.L04"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 2,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 39.4,
+      "trace_width_max_mil": 39.4
+    },
+    "MOTOR_A2": {
+      "status": "connected",
+      "pads": [
+        "J3.2",
+        "M04.L05"
+      ],
+      "pad_groups": [
+        [
+          "J3.2",
+          "M04.L05"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 2,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 39.4,
+      "trace_width_max_mil": 39.4
+    },
+    "MOTOR_B1": {
+      "status": "connected",
+      "pads": [
+        "J4.1",
+        "M04.L07"
+      ],
+      "pad_groups": [
+        [
+          "J4.1",
+          "M04.L07"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 10,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 39.4,
+      "trace_width_max_mil": 39.4
+    },
+    "MOTOR_B2": {
+      "status": "connected",
+      "pads": [
+        "J4.2",
+        "M04.L06"
+      ],
+      "pad_groups": [
+        [
+          "J4.2",
+          "M04.L06"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 10,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 39.4,
+      "trace_width_max_mil": 39.4
+    },
+    "MOTOR_PWM_A": {
+      "status": "connected",
+      "pads": [
+        "M04.R01",
+        "U10.6"
+      ],
+      "pad_groups": [
+        [
+          "M04.R01",
+          "U10.6"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 11,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "MOTOR_PWM_B": {
+      "status": "connected",
+      "pads": [
+        "M04.R07",
+        "U10.4"
+      ],
+      "pad_groups": [
+        [
+          "M04.R07",
+          "U10.4"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 5,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA0": {
+      "status": "connected",
+      "pads": [
+        "M01.L05",
+        "R6.1",
+        "U1.2"
+      ],
+      "pad_groups": [
+        [
+          "M01.L05",
+          "R6.1",
+          "U1.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 9,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA1": {
+      "status": "connected",
+      "pads": [
+        "JP9.2",
+        "M01.L06"
+      ],
+      "pad_groups": [
+        [
+          "JP9.2",
+          "M01.L06"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 16,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA10": {
+      "status": "connected",
+      "pads": [
+        "J7.3",
+        "M01.L15"
+      ],
+      "pad_groups": [
+        [
+          "J7.3",
+          "M01.L15"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 35,
+      "arcs": 0,
+      "vias": 7,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA11": {
+      "status": "connected",
+      "pads": [
+        "M01.L16",
+        "R60.1",
+        "U10.3"
+      ],
+      "pad_groups": [
+        [
+          "M01.L16",
+          "R60.1",
+          "U10.3"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 10,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA12": {
+      "status": "connected",
+      "pads": [
+        "M01.L17",
+        "U7.4"
+      ],
+      "pad_groups": [
+        [
+          "M01.L17",
+          "U7.4"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 2,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA15": {
+      "status": "connected",
+      "pads": [
+        "M01.L20",
+        "M03.P02",
+        "R12.1"
+      ],
+      "pad_groups": [
+        [
+          "M01.L20",
+          "M03.P02",
+          "R12.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 18,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA2": {
+      "status": "connected",
+      "pads": [
+        "M01.L07",
+        "M07.P02"
+      ],
+      "pad_groups": [
+        [
+          "M01.L07",
+          "M07.P02"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 9,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA3": {
+      "status": "connected",
+      "pads": [
+        "M01.L08",
+        "M07.P03"
+      ],
+      "pad_groups": [
+        [
+          "M01.L08",
+          "M07.P03"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 7,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA4": {
+      "status": "connected",
+      "pads": [
+        "J9.3",
+        "M01.L09",
+        "R11.1"
+      ],
+      "pad_groups": [
+        [
+          "J9.3",
+          "M01.L09",
+          "R11.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 5,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA5": {
+      "status": "connected",
+      "pads": [
+        "J9.4",
+        "M01.L10",
+        "M03.P05"
+      ],
+      "pad_groups": [
+        [
+          "J9.4",
+          "M01.L10",
+          "M03.P05"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 11,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA6": {
+      "status": "connected",
+      "pads": [
+        "J9.6",
+        "M01.L11",
+        "M03.P03"
+      ],
+      "pad_groups": [
+        [
+          "J9.6",
+          "M01.L11",
+          "M03.P03"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 14,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA7": {
+      "status": "connected",
+      "pads": [
+        "J9.5",
+        "M01.L12",
+        "M03.P06"
+      ],
+      "pad_groups": [
+        [
+          "J9.5",
+          "M01.L12",
+          "M03.P06"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 8,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA8": {
+      "status": "connected",
+      "pads": [
+        "M01.L13",
+        "R59.1",
+        "U10.1"
+      ],
+      "pad_groups": [
+        [
+          "M01.L13",
+          "R59.1",
+          "U10.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 14,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PA9": {
+      "status": "connected",
+      "pads": [
+        "J7.2",
+        "M01.L14"
+      ],
+      "pad_groups": [
+        [
+          "J7.2",
+          "M01.L14"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 17,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB0": {
+      "status": "connected",
+      "pads": [
+        "J16.3",
+        "M01.R20"
+      ],
+      "pad_groups": [
+        [
+          "J16.3",
+          "M01.R20"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 7,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB1": {
+      "status": "connected",
+      "pads": [
+        "M01.R19",
+        "R25.2",
+        "R26.1"
+      ],
+      "pad_groups": [
+        [
+          "M01.R19",
+          "R25.2",
+          "R26.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 7,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB10": {
+      "status": "connected",
+      "pads": [
+        "M01.R10",
+        "R30.1"
+      ],
+      "pad_groups": [
+        [
+          "M01.R10",
+          "R30.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 11,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB11": {
+      "status": "connected",
+      "pads": [
+        "J15.3",
+        "M01.R09",
+        "R29.1"
+      ],
+      "pad_groups": [
+        [
+          "J15.3",
+          "M01.R09",
+          "R29.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 15,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB12": {
+      "status": "connected",
+      "pads": [
+        "J24.1",
+        "M01.R08",
+        "R31.1"
+      ],
+      "pad_groups": [
+        [
+          "J24.1",
+          "M01.R08",
+          "R31.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 20,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB13": {
+      "status": "connected",
+      "pads": [
+        "M01.R07",
+        "Q3.3",
+        "R24.1"
+      ],
+      "pad_groups": [
+        [
+          "M01.R07",
+          "Q3.3",
+          "R24.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 9,
+      "arcs": 0,
+      "vias": 2,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB14": {
+      "status": "connected",
+      "pads": [
+        "J19.1",
+        "M01.R06",
+        "R32.1"
+      ],
+      "pad_groups": [
+        [
+          "J19.1",
+          "M01.R06",
+          "R32.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 10,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB15": {
+      "status": "connected",
+      "pads": [
+        "M01.R05",
+        "R7.1",
+        "U1.5"
+      ],
+      "pad_groups": [
+        [
+          "M01.R05",
+          "R7.1",
+          "U1.5"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 6,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB3": {
+      "status": "connected",
+      "pads": [
+        "J10.3",
+        "M01.R17",
+        "R27.1"
+      ],
+      "pad_groups": [
+        [
+          "J10.3",
+          "M01.R17",
+          "R27.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 25,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB4": {
+      "status": "connected",
+      "pads": [
+        "J10.4",
+        "M01.R16",
+        "R28.1"
+      ],
+      "pad_groups": [
+        [
+          "J10.4",
+          "M01.R16",
+          "R28.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 16,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB5": {
+      "status": "connected",
+      "pads": [
+        "M01.R15",
+        "R21.1",
+        "R22.1"
+      ],
+      "pad_groups": [
+        [
+          "M01.R15",
+          "R21.1",
+          "R22.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 13,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB8": {
+      "status": "connected",
+      "pads": [
+        "M01.R12",
+        "U6.4"
+      ],
+      "pad_groups": [
+        [
+          "M01.R12",
+          "U6.4"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 3,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "PB9": {
+      "status": "connected",
+      "pads": [
+        "M01.R11",
+        "M09.P01",
+        "R36.1"
+      ],
+      "pad_groups": [
+        [
+          "M01.R11",
+          "M09.P01",
+          "R36.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 10,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "SERVO_SIG_5V": {
+      "status": "connected",
+      "pads": [
+        "J5.3",
+        "U1.3"
+      ],
+      "pad_groups": [
+        [
+          "J5.3",
+          "U1.3"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 4,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "SPK_L6": {
+      "status": "connected",
+      "pads": [
+        "J13.1",
+        "M06.L06"
+      ],
+      "pad_groups": [
+        [
+          "J13.1",
+          "M06.L06"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 11,
+      "arcs": 0,
+      "vias": 3,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "SPK_L8": {
+      "status": "connected",
+      "pads": [
+        "J13.2",
+        "M06.L08"
+      ],
+      "pad_groups": [
+        [
+          "J13.2",
+          "M06.L08"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 25,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "STBY_OUT": {
+      "status": "connected",
+      "pads": [
+        "M04.R04",
+        "R23.1",
+        "U9.4"
+      ],
+      "pad_groups": [
+        [
+          "M04.R04",
+          "R23.1",
+          "U9.4"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 9,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "STBY_PRE": {
+      "status": "connected",
+      "pads": [
+        "Q2.3",
+        "R21.2",
+        "U9.2"
+      ],
+      "pad_groups": [
+        [
+          "Q2.3",
+          "R21.2",
+          "U9.2"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 11,
+      "arcs": 0,
+      "vias": 0,
+      "trace_width_min_mil": 6.0,
+      "trace_width_max_mil": 8.0
+    },
+    "US_ECHO_RAW": {
+      "status": "connected",
+      "pads": [
+        "J14.4",
+        "R25.1"
+      ],
+      "pad_groups": [
+        [
+          "J14.4",
+          "R25.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 5,
+      "arcs": 0,
+      "vias": 1,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "US_TRIG_5V": {
+      "status": "connected",
+      "pads": [
+        "J14.3",
+        "U1.6"
+      ],
+      "pad_groups": [
+        [
+          "J14.3",
+          "U1.6"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 23,
+      "arcs": 0,
+      "vias": 3,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 8.0
+    },
+    "VBAT_SW": {
+      "status": "connected",
+      "pads": [
+        "J1.1",
+        "J2.1",
+        "J6.1",
+        "J6.3",
+        "R1.1"
+      ],
+      "pad_groups": [
+        [
+          "J1.1",
+          "J2.1",
+          "J6.1",
+          "J6.3",
+          "R1.1"
+        ]
+      ],
+      "unmodeled_pads": [],
+      "unattached_route_primitives": 0,
+      "lines": 29,
+      "arcs": 0,
+      "vias": 4,
+      "trace_width_min_mil": 8.0,
+      "trace_width_max_mil": 118.1102
+    }
+  }
+}

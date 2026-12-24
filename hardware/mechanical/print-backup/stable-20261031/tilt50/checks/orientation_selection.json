@@ -1,0 +1,16 @@
+{
+  "selected": "Whole base 50 degrees from bed, three wide-foot triangulated frames; other three parts flat",
+  "selected_estimated_seconds": 81927.41015625,
+  "selected_filament_g": 641.5137634277344,
+  "vertical_braced_two_tasks_seconds": 79925.185546875,
+  "vertical_braced_two_tasks_filament_g": 589.0199279785156,
+  "shallow30_base_only_seconds": 111067.8125,
+  "shallow30_base_only_filament_g": 988.551025390625,
+  "historical_fast_four_seconds": 83025.5,
+  "user_screenshot_original_seconds": 95520,
+  "reason": "Final thickened inclined cradle gives 175.2-mm foot length vs 75-mm normal span of the upright candidate. Accept about 33 minutes more than the upright candidate for wider support. Same whole parts; no plate joints.",
+  "all_four_parts_reprinted": true,
+  "part_split_or_splicing": false,
+  "scope": "Slicer estimates, not measured print times. Different orientations/support structures and profiles; not a controlled strength comparison.",
+  "physical_print_test": false
+}

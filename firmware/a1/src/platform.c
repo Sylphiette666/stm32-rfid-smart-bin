@@ -1,4 +1,5 @@
 #include "platform.h"
+#include "devices.h"
 #include "stm32f10x.h"
 #include <string.h>
 volatile uint32_t irq_faults;
@@ -67,10 +68,13 @@ void motor_off(void) {
     TIM1->CCR4 = 0;
     GPIOB->BRR = BIT(5);
 }
+static uint32_t stop_pin_mask(void) {
+    return BIT(13) | (((*(const volatile uint16_t *)&dev.sensor_off) & S_COLL) ? 0u : BIT(12));
+}
 bool motor_output(uint16_t l, uint16_t r) {
     uint32_t p = __get_PRIMASK();
     __disable_irq();
-    bool ok = clock_ok && !irq_faults && !(GPIOB->IDR & (BIT(12) | BIT(13)));
+    bool ok = clock_ok && !irq_faults && !(GPIOB->IDR & stop_pin_mask());
     if (ok) {
         TIM1->CCR1 = l > 100 ? 3599 : (uint32_t)l * 36;
         TIM1->CCR4 = r > 100 ? 3599 : (uint32_t)r * 36;
@@ -476,7 +480,7 @@ void SysTick_Handler(void) {
         motor_off();
         irq_faults |= F_ESTOP;
     }
-    if (GPIOB->IDR & BIT(12)) {
+    if (!(dev.sensor_off & S_COLL) && (GPIOB->IDR & BIT(12))) {
         motor_off();
         irq_faults |= F_COLLISION;
     }
@@ -491,11 +495,12 @@ void EXTI15_10_IRQHandler(void) {
     uint16_t t = micros16();
     uint32_t pending = EXTI->PR;
     EXTI->PR = pending & (BIT(11) | BIT(12) | BIT(13));
-    if (pending & (BIT(12) | BIT(13))) {
+    uint32_t stop_hit = pending & stop_pin_mask();
+    if (stop_hit) {
         motor_off();
-        if (pending & BIT(12))
+        if (stop_hit & BIT(12))
             irq_faults |= F_COLLISION;
-        if (pending & BIT(13))
+        if (stop_hit & BIT(13))
             irq_faults |= F_ESTOP;
         sensor_abort_irq();
         return;
@@ -511,11 +516,17 @@ void watchdog_feed(void) {
 bool clear_irq_faults(void) {
     uint32_t p = __get_PRIMASK();
     __disable_irq();
-    bool ok = !(GPIOB->IDR & (BIT(12) | BIT(13)));
+    bool ok = !(GPIOB->IDR & stop_pin_mask());
     if (ok)
         irq_faults = 0;
     __set_PRIMASK(p);
     return ok;
+}
+void clear_irq_bit(uint32_t bit) {
+    uint32_t p = __get_PRIMASK();
+    __disable_irq();
+    irq_faults &= ~bit;
+    __set_PRIMASK(p);
 }
 void HardFault_Handler(void) {
     motor_off();

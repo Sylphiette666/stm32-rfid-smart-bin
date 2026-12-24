@@ -1,0 +1,382 @@
+{
+  "source_project": "SmartBin_C1_98",
+  "source_semantic_sha256": "0bc4f5550b930922b5a499d6df5e7fa6a82c4909fae6edb573d872a99912e6e0",
+  "found_primitives": {
+    "pad": 438,
+    "lines": 1720,
+    "vias": 137
+  },
+  "raw_drills_by_type": {
+    "round": 231,
+    "slot": 16,
+    "via": 137
+  },
+  "jlc_reference": "https://jlcpcb.com/capabilities/Capabilities?type=1",
+  "method": "Exact convex pad/track core and sweep, native mil ROUND/SLOT, only different-net copper pairs",
+  "limitations": [
+    "Main sections cover native pads, tracks, vias and arcs. See the separately reported pour audit.",
+    "Narrow copper outer edges and drill rings are measured before fab tolerance. Check fab recommendations separately.",
+    "Via-to-PTH pairs use 0.20 mm as a screening floor; verify borderline mixed pairs with the fabricator.",
+    "Straight segment model is exact for C1 route lines. Arc and noncircular ELLIPSE shapes in helper are inscribed.",
+    "Pair searches are capped at 4.191 mm. Values above that cap are witnesses and missing pairs are above the cap."
+  ],
+  "minima": {
+    "copper_to_outline": {
+      "gap_mm": 1.01518,
+      "minimum_mm": 0.2,
+      "objects": [
+        "d42b7aeccdc1ac73"
+      ],
+      "nets": [
+        "PA15"
+      ]
+    },
+    "copper_to_npth": {
+      "gap_mm": 2.554942,
+      "minimum_mm": 0.2,
+      "objects": [
+        "a6e312ff5023835d",
+        "MH4"
+      ],
+      "nets": [
+        "PA15",
+        ""
+      ]
+    },
+    "trace_width": {
+      "gap_mm": 0.1524,
+      "minimum_mm": 0.1,
+      "objects": [
+        "a9e6271e64665a3f"
+      ],
+      "nets": [
+        "3V3_CORE"
+      ]
+    },
+    "copper_lines_pad": {
+      "gap_mm": 0.15113,
+      "minimum_mm": 0.1,
+      "objects": [
+        "C2.1",
+        "ea3c76023559e99c"
+      ],
+      "nets": [
+        "5V_BUS",
+        "PA6"
+      ]
+    },
+    "round_hole_to_track": {
+      "gap_mm": 0.45344,
+      "minimum_mm": 0.28,
+      "objects": [
+        "J19.2",
+        "3f999bec14786e80"
+      ],
+      "nets": [
+        "GND",
+        "PA7"
+      ],
+      "hole_center_mm": [
+        14.50086,
+        51.50104
+      ]
+    },
+    "copper_lines_lines": {
+      "gap_mm": 0.146352,
+      "minimum_mm": 0.1,
+      "objects": [
+        "f77b062c9779709b",
+        "136b85c27fb3c91c"
+      ],
+      "nets": [
+        "VBAT_SW",
+        "GND"
+      ]
+    },
+    "copper_pad_pad": {
+      "gap_mm": 0.59944,
+      "minimum_mm": 0.1,
+      "objects": [
+        "J12.1",
+        "J12.2"
+      ],
+      "nets": [
+        "3V3_EXT",
+        "GND"
+      ]
+    },
+    "slot_hole_to_track": {
+      "gap_mm": 0.40566,
+      "minimum_mm": 0.28,
+      "objects": [
+        "M04.R04",
+        "a8d41f11a4a875e4"
+      ],
+      "nets": [
+        "STBY_OUT",
+        "MCP_GPA0"
+      ],
+      "hole_center_mm": [
+        46.58106,
+        67.70878
+      ]
+    },
+    "copper_lines_vias": {
+      "gap_mm": 0.151219,
+      "minimum_mm": 0.1,
+      "objects": [
+        "89b98c78d839aabc",
+        "c3f448b7204952cc"
+      ],
+      "nets": [
+        "GND",
+        "I2C_SDA"
+      ]
+    },
+    "via_hole_to_track": {
+      "gap_mm": 0.303619,
+      "minimum_mm": 0.2,
+      "objects": [
+        "c3f448b7204952cc",
+        "89b98c78d839aabc"
+      ],
+      "nets": [
+        "GND",
+        "I2C_SDA"
+      ],
+      "hole_center_mm": [
+        85.88756,
+        88.81618
+      ]
+    },
+    "copper_pad_vias": {
+      "gap_mm": 0.15621,
+      "minimum_mm": 0.1,
+      "objects": [
+        "C15.2",
+        "943cca58162c7e7e"
+      ],
+      "nets": [
+        "GND",
+        "MCP_GPA3"
+      ]
+    },
+    "copper_smd_smd": {
+      "gap_mm": 0.35052,
+      "minimum_mm": 0.15,
+      "objects": [
+        "U10.1",
+        "U10.2"
+      ],
+      "nets": [
+        "PA8",
+        "GND"
+      ]
+    },
+    "copper_vias_vias": {
+      "gap_mm": 0.370043,
+      "minimum_mm": 0.1,
+      "objects": [
+        "94c74304c420d0e4",
+        "69c7174f42612d58"
+      ],
+      "nets": [
+        "INPUT_BIAS_1",
+        "IR1_RAW"
+      ]
+    },
+    "round_annular_ring": {
+      "gap_mm": 0.29977,
+      "minimum_mm": 0.18,
+      "objects": [
+        "J8.1"
+      ],
+      "hole_center_mm": [
+        92.7989,
+        37.95014
+      ]
+    },
+    "slot_annular_ring": {
+      "gap_mm": 0.24945,
+      "minimum_mm": 0.18,
+      "objects": [
+        "M04.R01"
+      ],
+      "hole_center_mm": [
+        38.96106,
+        67.70878
+      ]
+    },
+    "via_annular_ring": {
+      "gap_mm": 0.1524,
+      "minimum_mm": 0.05,
+      "objects": [
+        "1cb9a9b6d45ca2c9"
+      ],
+      "hole_center_mm": [
+        80.52308,
+        63.73876
+      ]
+    },
+    "hole_distance_round_round": {
+      "gap_mm": 1.198979,
+      "minimum_mm": 0.45,
+      "objects": [
+        "J8.1",
+        "J8.2"
+      ],
+      "centers_mm": [
+        [
+          92.7989,
+          37.95014
+        ],
+        [
+          92.7989,
+          39.94912
+        ]
+      ]
+    },
+    "hole_distance_round_via": {
+      "gap_mm": 0.712066,
+      "minimum_mm": 0.2,
+      "objects": [
+        "C8.2",
+        "9a6ffac6e1461a95"
+      ],
+      "centers_mm": [
+        [
+          55.2704,
+          14.99108
+        ],
+        [
+          56.15686,
+          15.89278
+        ]
+      ]
+    },
+    "hole_distance_slot_slot": {
+      "gap_mm": 1.44,
+      "minimum_mm": 0.45,
+      "objects": [
+        "M06.R01",
+        "M06.R02"
+      ],
+      "centers_mm": [
+        [
+          21.6408,
+          56.78424
+        ],
+        [
+          19.1008,
+          56.78424
+        ]
+      ]
+    },
+    "hole_distance_round_slot": {
+      "gap_mm": 3.708003,
+      "minimum_mm": 0.45,
+      "objects": [
+        "M06.R04",
+        "J19.2"
+      ],
+      "centers_mm": [
+        [
+          14.0208,
+          56.78424
+        ],
+        [
+          14.50086,
+          51.50104
+        ]
+      ]
+    },
+    "hole_distance_slot_via": {
+      "gap_mm": 2.151859,
+      "minimum_mm": 0.2,
+      "objects": [
+        "M04.R08",
+        "65b7f576390f5eb8"
+      ],
+      "centers_mm": [
+        [
+          56.74106,
+          67.70878
+        ],
+        [
+          56.0197,
+          63.79718
+        ]
+      ]
+    },
+    "hole_distance_via_via": {
+      "gap_mm": 0.674843,
+      "minimum_mm": 0.2,
+      "objects": [
+        "69c7174f42612d58",
+        "94c74304c420d0e4"
+      ],
+      "centers_mm": [
+        [
+          74.61758,
+          57.67324
+        ],
+        [
+          74.55916,
+          56.69534
+        ]
+      ]
+    }
+  },
+  "failure_counts": {},
+  "failures": {},
+  "pass_all_thresholds": true,
+  "pours": {
+    "method": "Native processed pour polygons, 0.01 mil sagitta, 0.001 mm comparison tolerance",
+    "by_layer": {
+      "1": {
+        "shape_kinds": {
+          "filled-complex-polygon": 36,
+          "stroked-thermal-spoke-path": 235
+        },
+        "fragments": 271,
+        "repaired_polygons": 0,
+        "net": "GND",
+        "copper_to_outline_mm": 0.4826
+      },
+      "2": {
+        "shape_kinds": {
+          "filled-complex-polygon": 47,
+          "stroked-thermal-spoke-path": 119
+        },
+        "fragments": 166,
+        "repaired_polygons": 0,
+        "net": "GND",
+        "copper_to_outline_mm": 0.4826
+      }
+    },
+    "minima": [
+      {
+        "layer": 1,
+        "gap_mm": 0.333382,
+        "object": "f0db1ea35232afa7",
+        "net": "MOTOR_B1"
+      },
+      {
+        "layer": 2,
+        "gap_mm": 0.302941,
+        "object": "345bf4d6da080297",
+        "net": "DF_RX"
+      }
+    ],
+    "violations": [],
+    "pass_0p10mm": true
+  },
+  "gerber_drill_agreement": {
+    "archive": "PCB打板/SmartBin_C1_98_Gerber.zip",
+    "archive_sha256": "753f3a8c91908c72ba2c16b9e7932c10d1ffb6253d45a152098b4ac051d6d27e",
+    "plated_rounds": 368,
+    "plated_slots": 16,
+    "all_drill_dimensions_and_centers_match": true,
+    "all_slot_directions_match": true
+  }
+}

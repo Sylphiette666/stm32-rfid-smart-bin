@@ -80,6 +80,7 @@ import com.smartbin.control.protocol.HoldReason
 import com.smartbin.control.protocol.LidState
 import com.smartbin.control.protocol.LightMode
 import com.smartbin.control.protocol.OperatingMode
+import com.smartbin.control.protocol.SensorId
 import com.smartbin.control.ui.model3d.CalloutLayoutInput
 import com.smartbin.control.ui.model3d.Camera3D
 import com.smartbin.control.ui.model3d.GutterSide
@@ -693,13 +694,25 @@ private fun buildLiveBadges(uiState: SmartBinUiState, chassisOnly: Boolean): Lis
     val connected = uiState.isConnected
 
     val lidAlert = st.lidState == LidState.HELD || (st.faultMask and (1L shl 4)) != 0L
-    val fullAlert = st.fullState == FullState.YES
-    val beamAlert = raw.beamBlocked
+    val rangeOn = cfg.isSensorEnabled(SensorId.RANGE)
+    val beamOn = cfg.isSensorEnabled(SensorId.BEAM)
+    val dhtOn = cfg.isSensorEnabled(SensorId.DHT)
+    val lightSensorOn = cfg.isSensorEnabled(SensorId.LIGHT)
+    val nearOn = cfg.isSensorEnabled(SensorId.NEAR)
+    val collOn = cfg.isSensorEnabled(SensorId.COLL)
+    val obsOn = cfg.isSensorEnabled(SensorId.OBS)
+    val mpuOn = cfg.isSensorEnabled(SensorId.MPU)
+    val rfidOn = cfg.isSensorEnabled(SensorId.RFID)
+    val lineOn = cfg.isSensorEnabled(SensorId.LINE)
+
+    val mutedGray = Color(0xFF64748B)
+    val fullAlert = rangeOn && st.fullState == FullState.YES
+    val beamAlert = beamOn && raw.beamBlocked
     val estopAlert = raw.estopActive || (st.faultMask and (1L shl 0)) != 0L
-    val collAlert = raw.collisionActive || (st.faultMask and (1L shl 1)) != 0L
-    val obsAlert = raw.obstacleDetected || (st.faultMask and (1L shl 7)) != 0L
+    val collAlert = collOn && (raw.collisionActive || (st.faultMask and (1L shl 1)) != 0L)
+    val obsAlert = obsOn && (raw.obstacleDetected || (st.faultMask and (1L shl 7)) != 0L)
     val batAlert = (st.vbatMv in 1..6999) || (st.faultMask and (1L shl 3)) != 0L
-    val tiltAlert = abs(raw.rollDeg) >= 18f || abs(raw.pitchDeg) >= 18f || (st.faultMask and (1L shl 2)) != 0L
+    val tiltAlert = mpuOn && (abs(raw.rollDeg) >= 18f || abs(raw.pitchDeg) >= 18f || (st.faultMask and (1L shl 2)) != 0L)
     val lightOn = cfg.lightOnNow || raw.lightOutputOn
     val linePattern = "${if (raw.lineLeft) 1 else 0}${if (raw.lineCenter) 1 else 0}${if (raw.lineRight) 1 else 0}"
 
@@ -712,23 +725,42 @@ private fun buildLiveBadges(uiState: SmartBinUiState, chassisOnly: Boolean): Lis
             ),
             ModuleLiveBadge(
                 SmartBinModuleId.ULTRASONIC, "满桶超声",
-                if (!connected) "HC-SR04" else if (st.rangeMm > 0) "${st.rangeMm}mm ${st.fullState.label}" else st.fullState.label,
-                if (fullAlert) DangerRed else InfoBlue, fullAlert, GutterSide.LEFT
+                when {
+                    !connected -> "HC-SR04"
+                    !rangeOn -> "已关闭"
+                    st.rangeMm > 0 -> "${st.rangeMm}mm ${st.fullState.label}"
+                    else -> st.fullState.label
+                },
+                if (!rangeOn && connected) mutedGray else if (fullAlert) DangerRed else InfoBlue, fullAlert, GutterSide.LEFT
             ),
             ModuleLiveBadge(
                 SmartBinModuleId.F3_BEAM, "F3 对射",
-                if (!connected) "投放检测" else if (beamAlert) "遮挡!" else "通光",
-                if (beamAlert) DangerRed else TealPrimary, beamAlert, GutterSide.LEFT
+                when {
+                    !connected -> "投放检测"
+                    !beamOn -> "已关闭"
+                    beamAlert -> "遮挡!"
+                    else -> "通光"
+                },
+                if (!beamOn && connected) mutedGray else if (beamAlert) DangerRed else TealPrimary, beamAlert, GutterSide.LEFT
             ),
             ModuleLiveBadge(
                 SmartBinModuleId.DHT11, "DHT11",
-                if (raw.dhtValid) "%.1f°C %.0f%%".format(raw.tempC, raw.humidityPct) else "温湿度",
-                Color(0xFF0284C7), false, GutterSide.LEFT
+                when {
+                    connected && !dhtOn -> "已关闭"
+                    raw.dhtValid -> "%.1f°C %.0f%%".format(raw.tempC, raw.humidityPct)
+                    else -> "温湿度"
+                },
+                if (connected && !dhtOn) mutedGray else Color(0xFF0284C7), false, GutterSide.LEFT
             ),
             ModuleLiveBadge(
                 SmartBinModuleId.LIGHT_LED, "光敏·照明",
-                if (!connected) "自动光控" else "${if (lightOn) "亮" else "灭"}·${raw.lightRaw}",
-                if (lightOn) WarningAmber else Color(0xFF4F46E5), false, GutterSide.LEFT
+                when {
+                    !connected -> "自动光控"
+                    !lightSensorOn -> "光敏关·${if (lightOn) "亮" else "灭"}"
+                    else -> "${if (lightOn) "亮" else "灭"}·${raw.lightRaw}"
+                },
+                if (connected && !lightSensorOn && !lightOn) mutedGray else if (lightOn) WarningAmber else Color(0xFF4F46E5),
+                false, GutterSide.LEFT
             ),
             ModuleLiveBadge(
                 SmartBinModuleId.DRIVE_BATTERY, "双驱·电池",
@@ -737,8 +769,14 @@ private fun buildLiveBadges(uiState: SmartBinUiState, chassisOnly: Boolean): Lis
             ),
             ModuleLiveBadge(
                 SmartBinModuleId.NEAR_IR, "靠近红外",
-                if (!connected) "挥手开盖" else if (raw.nearDetected) "检测到手!" else "无遮挡",
-                if (raw.nearDetected) InfoBlue else Color(0xFFD97706), false, GutterSide.RIGHT
+                when {
+                    !connected -> "挥手开盖"
+                    !nearOn -> "已关闭"
+                    raw.nearDetected -> "检测到手!"
+                    else -> "无遮挡"
+                },
+                if (connected && !nearOn) mutedGray else if (raw.nearDetected) InfoBlue else Color(0xFFD97706),
+                false, GutterSide.RIGHT
             ),
             ModuleLiveBadge(
                 SmartBinModuleId.ESTOP, "急停开关",
@@ -754,11 +792,13 @@ private fun buildLiveBadges(uiState: SmartBinUiState, chassisOnly: Boolean): Lis
                 SmartBinModuleId.RFID_RC522, "RC522刷卡",
                 when {
                     !connected -> "RFID"
+                    !rfidOn -> "已关闭"
                     !st.rfidOnline -> "离线!"
                     uiState.lastCardEvent?.userId != null -> "卡#${uiState.lastCardEvent.userId}"
                     else -> "${uiState.users.size}用户"
                 },
-                if (connected && !st.rfidOnline) DangerRed else Color(0xFF0F766E), connected && !st.rfidOnline, GutterSide.RIGHT
+                if (connected && !rfidOn) mutedGray else if (connected && !st.rfidOnline) DangerRed else Color(0xFF0F766E),
+                connected && rfidOn && !st.rfidOnline, GutterSide.RIGHT
             ),
             ModuleLiveBadge(
                 SmartBinModuleId.SPEAKER_AUDIO, "语音喇叭",
@@ -769,11 +809,15 @@ private fun buildLiveBadges(uiState: SmartBinUiState, chassisOnly: Boolean): Lis
                 SmartBinModuleId.BUMPER_TRACK, "碰撞·循迹",
                 when {
                     !connected -> "保护/循迹"
+                    !collOn && !lineOn -> "已关闭"
                     collAlert -> "碰撞!"
                     obsAlert -> "有障碍!"
+                    !lineOn -> "循迹关"
+                    !collOn -> "碰关·$linePattern"
                     else -> "循迹$linePattern"
                 },
-                if (collAlert || obsAlert) DangerRed else Color(0xFFDC2626), collAlert || obsAlert, GutterSide.RIGHT
+                if (connected && !collOn && !lineOn) mutedGray else if (collAlert || obsAlert) DangerRed else Color(0xFFDC2626),
+                collAlert || obsAlert, GutterSide.RIGHT
             )
         )
     }
@@ -796,18 +840,32 @@ private fun buildLiveBadges(uiState: SmartBinUiState, chassisOnly: Boolean): Lis
         ),
         ModuleLiveBadge(
             SmartBinModuleId.BUMPER_TRACK, "碰撞横杠",
-            if (!connected) "J24微动" else if (collAlert) "触发!" else "正常",
-            if (collAlert) DangerRed else Color(0xFFDC2626), collAlert, GutterSide.LEFT
+            when {
+                !connected -> "J24微动"
+                !collOn -> "已关闭"
+                collAlert -> "触发!"
+                else -> "正常"
+            },
+            if (connected && !collOn) mutedGray else if (collAlert) DangerRed else Color(0xFFDC2626), collAlert, GutterSide.LEFT
         ),
         ModuleLiveBadge(
             SmartBinModuleId.OBSTACLE_IR, "前方避障",
-            if (!connected) "J23 PB8" else if (obsAlert) "有障!" else "畅通",
-            if (obsAlert) DangerRed else Color(0xFFBD7955), obsAlert, GutterSide.LEFT
+            when {
+                !connected -> "J23 PB8"
+                !obsOn -> "已关闭"
+                obsAlert -> "有障!"
+                else -> "畅通"
+            },
+            if (connected && !obsOn) mutedGray else if (obsAlert) DangerRed else Color(0xFFBD7955), obsAlert, GutterSide.LEFT
         ),
         ModuleLiveBadge(
             SmartBinModuleId.STM32_MPU, "STM32·MPU",
-            if (!connected) "主控+姿态" else "%.1f°/%.1f°".format(raw.rollDeg, raw.pitchDeg),
-            if (tiltAlert) DangerRed else Color(0xFF1E40AF), tiltAlert, GutterSide.RIGHT
+            when {
+                !connected -> "主控+姿态"
+                !mpuOn -> "姿态已关"
+                else -> "%.1f°/%.1f°".format(raw.rollDeg, raw.pitchDeg)
+            },
+            if (connected && !mpuOn) mutedGray else if (tiltAlert) DangerRed else Color(0xFF1E40AF), tiltAlert, GutterSide.RIGHT
         ),
         ModuleLiveBadge(
             SmartBinModuleId.HC05_BT, "HC-05蓝牙",
@@ -821,8 +879,12 @@ private fun buildLiveBadges(uiState: SmartBinUiState, chassisOnly: Boolean): Lis
         ),
         ModuleLiveBadge(
             SmartBinModuleId.BUCK_TRACKER, "降压·循迹",
-            if (!connected) "5V+循迹" else "探头$linePattern",
-            Color(0xFF059669), false, GutterSide.RIGHT
+            when {
+                !connected -> "5V+循迹"
+                !lineOn -> "循迹已关"
+                else -> "探头$linePattern"
+            },
+            if (connected && !lineOn) mutedGray else Color(0xFF059669), false, GutterSide.RIGHT
         )
     )
 }
@@ -841,6 +903,7 @@ fun ModuleQuickControlSheet(
     onOpenLid: () -> Unit,
     onCloseLid: () -> Unit,
     onSetLightMode: (LightMode) -> Unit,
+    onSetSensorEnabled: (SensorId, Boolean) -> Unit,
     onSetVolume: (Int) -> Unit,
     onSetMute: (Boolean) -> Unit,
     onTestBeep: (Int) -> Unit,
@@ -907,8 +970,15 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.ULTRASONIC -> {
-                    InfoLine("当前桶内测距", if (st.rangeMm > 0) "${st.rangeMm} mm" else "--")
-                    InfoLine("满桶判定状态", st.fullState.label, isDanger = st.fullState == FullState.YES)
+                    val on = cfg.isSensorEnabled(SensorId.RANGE)
+                    SensorToggleCard(
+                        sensor = SensorId.RANGE,
+                        checked = on,
+                        enabled = enabled,
+                        onCheckedChange = { onSetSensorEnabled(SensorId.RANGE, it) }
+                    )
+                    InfoLine("当前桶内测距", if (!on) "传感器已主动关闭" else if (st.rangeMm > 0) "${st.rangeMm} mm" else "--")
+                    InfoLine("满桶判定状态", if (!on) "已停用" else st.fullState.label, isDanger = on && st.fullState == FullState.YES)
                     InfoLine("阈值设置", "判满 ≤ ${cfg.fullMm} mm · 解除 ≥ ${cfg.clearMm} mm")
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
                         OutlinedButton(
@@ -924,7 +994,22 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.F3_BEAM -> {
-                    InfoLine("投递口对射 (PA12)", if (raw.beamBlocked) "光束被遮挡 (0)" else "通光畅通 (1)", isDanger = raw.beamBlocked)
+                    val on = cfg.isSensorEnabled(SensorId.BEAM)
+                    SensorToggleCard(
+                        sensor = SensorId.BEAM,
+                        checked = on,
+                        enabled = enabled,
+                        onCheckedChange = { onSetSensorEnabled(SensorId.BEAM, it) }
+                    )
+                    InfoLine(
+                        "投递口对射 (PA12)",
+                        when {
+                            !on -> "传感器已主动关闭"
+                            raw.beamBlocked -> "光束被遮挡 (0)"
+                            else -> "通光畅通 (1)"
+                        },
+                        isDanger = on && raw.beamBlocked
+                    )
                     InfoLine("功能说明", "投放模式下 30~2000 ms 有效遮挡计 +1 分；关盖中遮挡触发安全暂停。")
                     if (st.lidState == LidState.HELD) {
                         Button(
@@ -937,9 +1022,16 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.DHT11 -> {
-                    InfoLine("采样有效性", if (raw.dhtValid) "有效 (DHT=1)" else "无效/等待中 (DHT=0)")
-                    InfoLine("当前温度", if (raw.dhtValid) "%.1f °C".format(raw.tempC) else "--")
-                    InfoLine("当前相对湿度", if (raw.dhtValid) "%.1f %%".format(raw.humidityPct) else "--")
+                    val on = cfg.isSensorEnabled(SensorId.DHT)
+                    SensorToggleCard(
+                        sensor = SensorId.DHT,
+                        checked = on,
+                        enabled = enabled,
+                        onCheckedChange = { onSetSensorEnabled(SensorId.DHT, it) }
+                    )
+                    InfoLine("采样状态", if (!on) "传感器已主动关闭" else if (raw.dhtValid) "有效 (DHT=1)" else "无效/等待中 (DHT=0)")
+                    InfoLine("当前温度", if (on && raw.dhtValid) "%.1f °C".format(raw.tempC) else "--")
+                    InfoLine("当前相对湿度", if (on && raw.dhtValid) "%.1f %%".format(raw.humidityPct) else "--")
                     OutlinedButton(
                         onClick = { onDismiss(); onNavigateToTab(3) },
                         modifier = Modifier.fillMaxWidth()
@@ -947,10 +1039,20 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.LIGHT_LED -> {
+                    val lightSensorOn = cfg.isSensorEnabled(SensorId.LIGHT)
+                    SensorToggleCard(
+                        sensor = SensorId.LIGHT,
+                        checked = lightSensorOn,
+                        enabled = enabled,
+                        onCheckedChange = { onSetSensorEnabled(SensorId.LIGHT, it) }
+                    )
                     val on = cfg.lightOnNow || raw.lightOutputOn
                     InfoLine("白灯状态 (GPA5)", if (on) "点亮 ON" else "熄灭 OFF")
                     InfoLine("照明模式", cfg.lightMode.label)
-                    InfoLine("光敏 ADC 原始值", "${raw.lightRaw}（开灯 ${cfg.lightOn} / 关灯 ${cfg.lightOff}）")
+                    InfoLine(
+                        "光敏 ADC 原始值",
+                        if (!lightSensorOn) "光敏采样已关闭" else "${raw.lightRaw}（开灯 ${cfg.lightOn} / 关灯 ${cfg.lightOff}）"
+                    )
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
                         LightMode.entries.forEach { lm ->
                             val active = cfg.lightMode == lm
@@ -969,7 +1071,17 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.NEAR_IR -> {
-                    InfoLine("顶部靠近传感器 (GPB3)", if (raw.nearDetected) "检测到手部靠近" else "无遮挡")
+                    val on = cfg.isSensorEnabled(SensorId.NEAR)
+                    SensorToggleCard(
+                        sensor = SensorId.NEAR,
+                        checked = on,
+                        enabled = enabled,
+                        onCheckedChange = { onSetSensorEnabled(SensorId.NEAR, it) }
+                    )
+                    InfoLine(
+                        "顶部靠近传感器 (GPB3)",
+                        if (!on) "传感器已主动关闭" else if (raw.nearDetected) "检测到手部靠近" else "无遮挡"
+                    )
                     InfoLine("当前模式", st.mode.label)
                     Button(
                         onClick = { onSwitchMode(OperatingMode.CONVENIENCE) },
@@ -980,6 +1092,7 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.ESTOP -> {
+                    InfoLine("硬件保护策略", "强制启用（不可软件关闭）")
                     InfoLine("急停反馈 PB13", if (raw.estopActive) "按下锁停 (高电平)" else "释放正常 (低电平)", isDanger = raw.estopActive)
                     InfoLine("执行器使能", if (st.armed) "已解锁" else "已锁定")
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
@@ -1021,7 +1134,18 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.RFID_RC522 -> {
-                    InfoLine("RC522 状态", if (st.rfidOnline) "在线 (0x${raw.rfidVersion})" else "离线", isDanger = !st.rfidOnline)
+                    val on = cfg.isSensorEnabled(SensorId.RFID)
+                    SensorToggleCard(
+                        sensor = SensorId.RFID,
+                        checked = on,
+                        enabled = enabled,
+                        onCheckedChange = { onSetSensorEnabled(SensorId.RFID, it) }
+                    )
+                    InfoLine(
+                        "RC522 状态",
+                        if (!on) "刷卡轮询已暂停" else if (st.rfidOnline) "在线 (0x${raw.rfidVersion})" else "离线",
+                        isDanger = on && !st.rfidOnline
+                    )
                     InfoLine("已同步用户数", "${uiState.users.size} / 64")
                     uiState.lastCardEvent?.let { c -> InfoLine("最近刷卡 UID", c.uid) }
                     Button(
@@ -1068,11 +1192,37 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.BUMPER_TRACK, SmartBinModuleId.OBSTACLE_IR, SmartBinModuleId.BUCK_TRACKER -> {
-                    InfoLine("碰撞横杠 PB12", if (raw.collisionActive) "触发碰撞!" else "未碰撞", isDanger = raw.collisionActive)
-                    InfoLine("前方避障 PB8", if (raw.obstacleDetected) "检测到障碍!" else "前方畅通", isDanger = raw.obstacleDetected)
+                    val collOn = cfg.isSensorEnabled(SensorId.COLL)
+                    val obsOn = cfg.isSensorEnabled(SensorId.OBS)
+                    val lineOn = cfg.isSensorEnabled(SensorId.LINE)
+                    if (module == SmartBinModuleId.BUMPER_TRACK) {
+                        SensorToggleCard(SensorId.COLL, collOn, enabled) { onSetSensorEnabled(SensorId.COLL, it) }
+                        SensorToggleCard(SensorId.LINE, lineOn, enabled) { onSetSensorEnabled(SensorId.LINE, it) }
+                        SensorToggleCard(SensorId.OBS, obsOn, enabled) { onSetSensorEnabled(SensorId.OBS, it) }
+                    } else if (module == SmartBinModuleId.OBSTACLE_IR) {
+                        SensorToggleCard(SensorId.OBS, obsOn, enabled) { onSetSensorEnabled(SensorId.OBS, it) }
+                    } else {
+                        SensorToggleCard(SensorId.LINE, lineOn, enabled) { onSetSensorEnabled(SensorId.LINE, it) }
+                    }
+                    InfoLine(
+                        "碰撞横杠 PB12",
+                        if (!collOn) "传感器已主动关闭" else if (raw.collisionActive) "触发碰撞!" else "未碰撞",
+                        isDanger = collOn && raw.collisionActive
+                    )
+                    InfoLine(
+                        "前方避障 PB8",
+                        if (!obsOn) "传感器已主动关闭" else if (raw.obstacleDetected) "检测到障碍!" else "前方畅通",
+                        isDanger = obsOn && raw.obstacleDetected
+                    )
                     InfoLine(
                         "三路循迹探头",
-                        "左=${if (raw.lineLeft) "黑" else "白"}  中=${if (raw.lineCenter) "黑" else "白"}  右=${if (raw.lineRight) "黑" else "白"}"
+                        if (!lineOn) {
+                            "传感器已主动关闭"
+                        } else {
+                            "左=${if (raw.lineLeft) "黑线(灭)" else "白底(亮)"}  " +
+                                "中=${if (raw.lineCenter) "黑线(灭)" else "白底(亮)"}  " +
+                                "右=${if (raw.lineRight) "黑线(灭)" else "白底(亮)"}"
+                        }
                     )
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
                         Button(
@@ -1108,8 +1258,20 @@ fun ModuleQuickControlSheet(
                 }
 
                 SmartBinModuleId.STM32_MPU, SmartBinModuleId.MCP_NOR, SmartBinModuleId.HC05_BT -> {
+                    val mpuOn = cfg.isSensorEnabled(SensorId.MPU)
+                    if (module == SmartBinModuleId.STM32_MPU) {
+                        SensorToggleCard(
+                            sensor = SensorId.MPU,
+                            checked = mpuOn,
+                            enabled = enabled,
+                            onCheckedChange = { onSetSensorEnabled(SensorId.MPU, it) }
+                        )
+                    }
                     InfoLine("固件版本", cfg.firmwareVersion)
-                    InfoLine("MPU6050 姿态", "Roll %.1f° / Pitch %.1f°".format(raw.rollDeg, raw.pitchDeg))
+                    InfoLine(
+                        "MPU6050 姿态",
+                        if (!mpuOn) "姿态采样已主动关闭" else "Roll %.1f° / Pitch %.1f°".format(raw.rollDeg, raw.pitchDeg)
+                    )
                     InfoLine("MCP23017 / NOR Flash", "${if (st.mcpOnline) "MCP在线" else "MCP离线"} · NOR ${st.norJedec} (${st.storeState.label})")
                     InfoLine("蓝牙链路", "${uiState.connectionState.label} (${uiState.connectedDeviceName ?: "未连接"})")
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
@@ -1125,6 +1287,48 @@ fun ModuleQuickControlSheet(
                     }
                 }
             }
+        }
+    }
+}
+
+@Composable
+private fun SensorToggleCard(
+    sensor: SensorId,
+    checked: Boolean,
+    enabled: Boolean,
+    onCheckedChange: (Boolean) -> Unit
+) {
+    Surface(
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(12.dp),
+        color = if (checked) TealContainer.copy(alpha = 0.55f) else Color(0xFFF1F5F9),
+        border = BorderStroke(1.dp, if (checked) TealPrimary.copy(alpha = 0.45f) else BorderSubtle)
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp, vertical = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Column(modifier = Modifier.weight(1f).padding(end = 8.dp)) {
+                Text(
+                    text = "${sensor.label} · ${if (checked) "已开启" else "已关闭"}",
+                    fontSize = 13.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = if (checked) TealPrimary else TextSecondary
+                )
+                Text(
+                    text = sensor.desc,
+                    fontSize = 11.sp,
+                    color = TextSecondary
+                )
+            }
+            Switch(
+                checked = checked,
+                enabled = enabled,
+                onCheckedChange = onCheckedChange
+            )
         }
     }
 }

@@ -1,0 +1,176 @@
+{
+  "outline": [
+    -55,
+    65,
+    55,
+    65,
+    55,
+    -60,
+    -55,
+    -60,
+    -55,
+    65
+  ],
+  "pins": [
+    {
+      "number": "L01",
+      "name": "VCC",
+      "x": -75,
+      "y": 55,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Power"
+    },
+    {
+      "number": "L02",
+      "name": "RX",
+      "x": -75,
+      "y": 40,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "L03",
+      "name": "TX",
+      "x": -75,
+      "y": 25,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "L04",
+      "name": "DAC_R",
+      "x": -75,
+      "y": 10,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "L05",
+      "name": "DAC_L",
+      "x": -75,
+      "y": -5,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "L06",
+      "name": "SPK1",
+      "x": -75,
+      "y": -20,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "L07",
+      "name": "GND",
+      "x": -75,
+      "y": -35,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Ground"
+    },
+    {
+      "number": "L08",
+      "name": "SPK2",
+      "x": -75,
+      "y": -50,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "R01",
+      "name": "BUSY",
+      "x": 75,
+      "y": 55,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "R02",
+      "name": "USB-",
+      "x": 75,
+      "y": 40,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "R03",
+      "name": "USB+",
+      "x": 75,
+      "y": 25,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "BI"
+    },
+    {
+      "number": "R04",
+      "name": "ADKEY2",
+      "x": 75,
+      "y": 10,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "R05",
+      "name": "ADKEY1",
+      "x": 75,
+      "y": -5,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "R06",
+      "name": "IO2",
+      "x": 75,
+      "y": -20,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "R07",
+      "name": "GND",
+      "x": 75,
+      "y": -35,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Ground"
+    },
+    {
+      "number": "R08",
+      "name": "IO1",
+      "x": 75,
+      "y": -50,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    }
+  ]
+}

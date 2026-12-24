@@ -153,6 +153,11 @@ void rfid_step(void) {
     uint32_t now = millis();
     if (!dev.mcp)
         return;
+    if (dev.sensor_off & S_RFID) {
+        if (state != R_IDLE)
+            finish();
+        return;
+    }
     if (!dev.rfid) {
         if (elapsed(now, next_poll, 50)) {
             dev.rfid = configure();

@@ -12,6 +12,7 @@ bool clock_ok = true;
 uint32_t reset_cause;
 static uint32_t now;
 static uint16_t pa = BIT(12), pb = BIT(8), pwm_l, pwm_r, servo;
+static uint8_t last_mcp_dir;
 static uint8_t flash[0x13000];
 static bool mcp_fail, refresh = true;
 static unsigned nor_writes, nor_erases, init_notices;
@@ -44,7 +45,8 @@ uint16_t gpio_a(void) { return pa; }
 uint16_t gpio_b(void) { return pb; }
 void motor_off(void) { pwm_l = pwm_r = 0; }
 bool motor_output(uint16_t l, uint16_t r) {
-    if (irq_faults || (pb & (BIT(12) | BIT(13)))) {
+    uint16_t mask = (uint16_t)(BIT(13) | ((dev.sensor_off & S_COLL) ? 0u : BIT(12)));
+    if (irq_faults || (pb & mask)) {
         motor_off();
         return false;
     }
@@ -54,11 +56,13 @@ bool motor_output(uint16_t l, uint16_t r) {
 }
 void servo_output(uint16_t n) { servo = n; }
 bool clear_irq_faults(void) {
-    if (pb & (BIT(12) | BIT(13)))
+    uint16_t mask = (uint16_t)(BIT(13) | ((dev.sensor_off & S_COLL) ? 0u : BIT(12)));
+    if (pb & mask)
         return false;
     irq_faults = 0;
     return true;
 }
+void clear_irq_bit(uint32_t bit) { irq_faults &= ~bit; }
 bool serial_send(uint8_t p, const char *s) {
     snprintf(response, sizeof(response), "%s", s);
     if (p == 1) {
@@ -117,12 +121,15 @@ void display_panel(const char rows[8][OLED_ROW_BYTES], uint32_t page) {
     for (unsigned i = 0; i < 8; i++) display_text((uint8_t)i, rows[i]);
 }
 bool mcp_direction(uint8_t v) {
-    (void)v;
     if (mcp_fail) {
         dev.mcp = false;
         return false;
     }
+    last_mcp_dir = v;
     return true;
+}
+static uint8_t line_raw_for(uint8_t active_mask) {
+    return (uint8_t)(LINE_ACTIVE_HIGH ? (active_mask & 7u) : ((active_mask ^ 7u) & 7u));
 }
 bool devices_light_set(uint8_t mode) {
     if (mode > LIGHT_MANUAL_OFF || !dev.mcp || mcp_fail)
@@ -272,7 +279,7 @@ static int ui_test(void) {
     assert(!strcmp(oled_rows[0], ZH_HOME_HDR_SAFE));
     dev.mcp_b ^= BIT(5); tick(60);
     dev.mcp_b ^= BIT(5); tick(250);
-    assert(strstr(oled_rows[0], "/25"));
+    assert(strstr(oled_rows[0], "/26"));
     assert(!strcmp(oled_rows[2], ZH_HINT_BLUE_HOLD) && !strcmp(oled_rows[3], ZH_HINT_RED_BACK));
     for (unsigned i = 4; i < 8; i++) assert(!oled_rows[i][0]);
     tick(8500);
@@ -471,10 +478,10 @@ static int activity_test(void) {
     assert(!strcmp(oled_rows[0], ZH_FLT_ALERT_COLL_HDR));
     pb &= ~BIT(12); command(0, "CLEAR"); tick(3600);
     /* 9. Line following & arrival. */
-    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | 5u);
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(2u));
     command(0, "LINE START 1"); tick(20);
     assert(app.mode == MODE_LINE && !strcmp(oled_rows[0], ZH_ACT_LINE_HDR));
-    dev.mcp_b &= ~7u;
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(7u));
     tick(120);
     assert(app.mode == MODE_DEPOSIT && !strcmp(oled_rows[0], ZH_ACT_ARRIVED_HDR));
     tick(6100);
@@ -511,10 +518,95 @@ static int activity_test(void) {
     assert(!dev.light && dev.light_mode == LIGHT_MANUAL_OFF);
     command(0, "LIGHT AUTO"); tick(20);
     assert(!dev.light && dev.light_mode == LIGHT_AUTO);
-    /* Physical knob CCW from home: 1 click -> 25/25 manual light, 2 clicks -> 24/25 manual open. */
+    /* Physical knob CCW from home: 1 click -> 26/26 offline line-follow, 2 -> 25/26 light, 3 -> 24/26 open. */
     pb |= BIT(3) | BIT(4); tick(30);
     knob(-1);
-    assert(strstr(oled_rows[0], "25/25") && strstr(oled_rows[1], ZH_MENU_24));
+    assert(strstr(oled_rows[0], "26/26") && strstr(oled_rows[1], ZH_MENU_25));
+    /* Enter offline manual line-following debug UI, verify live sensors, blue swap toggle,
+       PD diff-steer, zero-interrupt sharp turn, memory pivot spin + reverse sweep,
+       straight oscillating sweep, 6s safety fallback, E-stop lockout, pause and red exit. */
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(1u)); /* L only */
+    knob_press();
+    assert(!strcmp(oled_rows[0], ZH_LINE_UI_IDLE));
+    assert(app_line_sensors() == 1u && !app.line_swap && strstr(oled_rows[1], ZH_LINE_DIR_NORM));
+    /* Short blue key in standby swaps L/R sensor order (1 -> 4) and toggles back. */
+    dev.mcp_b ^= BIT(5); tick(40); dev.mcp_b ^= BIT(5); tick(40);
+    assert(app.line_swap && app_line_sensors() == 4u && strstr(oled_rows[1], ZH_LINE_DIR_SWAP));
+    dev.mcp_b ^= BIT(5); tick(40); dev.mcp_b ^= BIT(5); tick(40);
+    assert(!app.line_swap && app_line_sensors() == 1u);
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(2u));
+    uint8_t base0 = app.line_pwm;
+    knob(1);
+    assert(app.line_pwm == base0 + 5);
+    /* Start manual continuous line following even if PB8 obstacle is low on C1. */
+#if !OBSTACLE_USE_SENSOR
+    pb &= ~BIT(8);
+#endif
+    knob_press();
+    tick(250);
+    assert(app.mode == MODE_LINE && app.line_free && app.moving && !app.line_searching);
+    assert(!strcmp(oled_rows[0], ZH_LINE_UI_RUN));
+#if MOTOR_SWAP_LR && MOTOR_LEFT_INVERT && !MOTOR_RIGHT_INVERT
+    assert(last_mcp_dir == 0x09); /* Ch A (right) fwd = bit0, Ch B (left) fwd = bit3 */
+#endif
+    /* Sharp left curve (L only = 1): left wheel brakes to 0, right speeds up with NO bridge reverse. */
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(1u));
+    tick(120);
+    assert(app.mode == MODE_LINE && app.left == 0 && app.right > app.line_pwm);
+#if MOTOR_SWAP_LR && MOTOR_LEFT_INVERT && !MOTOR_RIGHT_INVERT
+    assert(last_mcp_dir == 0x09 && pwm_l > 0 && pwm_r == 0);
+#endif
+    /* Curve overshoot to all-white (000): does NOT stop! Pivots left (-spin, +spin) for >1.2s,
+       then sweeps opposite (+spin, -spin) past 1.6s. */
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(0u));
+    tick(1200);
+    assert(app.mode == MODE_LINE && app.moving && app.line_searching);
+    assert(!strcmp(oled_rows[0], ZH_LINE_UI_SEARCH) && app.left < 0 && app.right > 0);
+#if MOTOR_SWAP_LR && MOTOR_LEFT_INVERT && !MOTOR_RIGHT_INVERT
+    assert(last_mcp_dir == 0x05); /* Ch A (right) fwd = bit0, Ch B (left) rev = bit2 */
+#endif
+    tick(600); /* Now ~1800ms lost -> reverse sweep right (+spin, -spin). */
+    assert(app.mode == MODE_LINE && app.moving && app.line_searching && app.left > 0 && app.right < 0);
+    /* Re-acquire line (all-black intersection 111): exits searching cleanly without stopping. */
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(7u));
+    tick(120);
+    assert(app.mode == MODE_LINE && app.moving && !app.line_searching && app.left > 0 && app.right > 0);
+    /* Straight run >=400ms then all-white -> brief forward bridge then oscillating sweep,
+       finally stops safely after 6000ms continuous off-track. */
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(2u));
+    tick(500);
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(0u));
+    tick(50);
+    assert(app.mode == MODE_LINE && app.line_searching && app.left > 0 && app.right > 0);
+    tick(250); /* Past 120ms gap -> oscillating pivot starts. */
+    assert(app.mode == MODE_LINE && app.line_searching && app.left * app.right < 0);
+    tick(6000);
+    assert(app.mode != MODE_LINE && !app.moving && (app.faults & F_LINE));
+    assert(!strcmp(oled_rows[0], ZH_LINE_UI_IDLE) && strstr(oled_rows[2], ZH_LINE_ST_LOST));
+    /* Restart directly from lost standby with 1 knob press, then E-stop halts immediately. */
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(2u));
+    knob_press(); tick(120);
+    assert(app.mode == MODE_LINE && app.moving);
+    pb |= BIT(13); irq_faults |= F_ESTOP; tick(20);
+    assert(!app.moving && !pwm_l && !pwm_r && !strcmp(oled_rows[0], ZH_FS_ESTOP));
+    tick(1050);
+    assert(!strcmp(oled_rows[0], ZH_LINE_UI_IDLE) && strstr(oled_rows[2], ZH_LINE_ST_ESTOP));
+    /* Cannot restart while E-stop held. */
+    knob_press();
+    assert(app.mode != MODE_LINE && !app.moving);
+    /* Release E-stop -> restarts with 1 press, then knob press pauses cleanly. */
+    pb &= ~BIT(13); tick(40);
+    dev.mcp_b = (uint8_t)((dev.mcp_b & ~7u) | line_raw_for(2u));
+    knob_press(); tick(220);
+    assert(app.mode == MODE_LINE && app.moving);
+    knob_press(); tick(40);
+    assert(!app.moving && !strcmp(oled_rows[0], ZH_LINE_UI_IDLE) && strstr(oled_rows[2], ZH_LINE_ST_READY));
+    /* Red button exits manual line UI back to Home. */
+    dev.mcp_b ^= BIT(6); tick(40); dev.mcp_b ^= BIT(6); tick(40);
+    assert(!strcmp(oled_rows[0], ZH_HOME_HDR_ARM));
+    pb |= BIT(8);
+    knob(-1);
+    assert(strstr(oled_rows[0], "25/26") && strstr(oled_rows[1], ZH_MENU_24));
     knob_press();
     assert(dev.light && dev.light_mode == LIGHT_MANUAL_ON && !strcmp(oled_rows[0], ZH_FS_LIGHT));
     tick(1050);
@@ -522,7 +614,7 @@ static int activity_test(void) {
     assert(!dev.light && dev.light_mode == LIGHT_AUTO && !strcmp(oled_rows[0], ZH_NOTICE_OK_HDR));
     assert(!strcmp(oled_rows[1], ZH_MSG_LIGHT_OFF_AUTO));
     knob(-1);
-    assert(strstr(oled_rows[0], "24/25") && strstr(oled_rows[1], ZH_MENU_23));
+    assert(strstr(oled_rows[0], "24/26") && strstr(oled_rows[1], ZH_MENU_23));
     knob_press();
     assert(app.lid == LID_OPENING && app.manual_open && !strcmp(oled_rows[0], ZH_FS_OPEN));
     pb |= BIT(14); tick(1250);
@@ -850,6 +942,34 @@ int main(int argc, char **argv) {
     assert(app.lid == LID_CLOSING);
     pb &= ~BIT(14); tick(1400);
     assert(app.lid == LID_IDLE);
+    /* Runtime sensor toggle over Bluetooth (SOFF in CFG, E-stop stays enforced). */
+    bt_clear();
+    command(1, "SENSOR 4 0"); /* Disable NEAR IR */
+    command(1, "SENSOR 1 0"); /* Disable F3 BEAM */
+    command(1, "SENSOR 5 0"); /* Disable COLLISION */
+    command(1, "SENSOR 7 0"); /* Disable MPU tilt */
+    command(1, "SENSOR 9 0"); /* Disable LINE tracker */
+    command(1, "CFG");
+    assert(strstr(bt_log, "SOFF="));
+    assert((dev.sensor_off & (S_NEAR | S_BEAM | S_COLL | S_MPU | S_LINE)) ==
+           (S_NEAR | S_BEAM | S_COLL | S_MPU | S_LINE));
+    command(1, "MODE CONVENIENCE"); tick(50);
+    dev.mcp_b &= ~BIT(3); tick(400);
+    assert(app.lid == LID_IDLE); /* NEAR disabled -> no auto open */
+    dev.mcp_b |= BIT(3);
+    pa &= ~BIT(12); tick(30);
+    assert(!app.beam_active); /* BEAM disabled -> ignored */
+    pa |= BIT(12); tick(20);
+    pb |= BIT(12); dev.roll10 = 300; tick(250);
+    assert(!(app.faults & (F_COLLISION | F_TILT))); /* COLL & MPU disabled */
+    assert(!app_line_sensors());
+    command(1, "LINE START 1");
+    assert(app.mode != MODE_LINE); /* LINE disabled */
+    pb &= ~BIT(12); dev.roll10 = 0;
+    command(1, "SENSOR 4 1"); command(1, "SENSOR 1 1"); command(1, "SENSOR 5 1");
+    command(1, "SENSOR 7 1"); command(1, "SENSOR 9 1");
+    command(1, "SENSOR 10 0"); /* Out of range rejected */
+    assert((dev.sensor_off & (S_NEAR | S_BEAM | S_COLL | S_MPU | S_LINE)) == 0);
     bt_clear();
     command(1, "EXPORT"); tick(1200);
     assert(strstr(bt_log, "USER,1,") && strstr(bt_log, "LOG,") && strstr(bt_log, "END\r\n"));

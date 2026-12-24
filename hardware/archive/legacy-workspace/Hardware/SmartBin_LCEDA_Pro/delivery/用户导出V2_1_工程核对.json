@@ -1,0 +1,294 @@
+{
+  "component_count": 112,
+  "physical_pad_count": 346,
+  "component_identity_footprint_unchanged": true,
+  "max_position_rounding_mm": 1.259999993180827e-06,
+  "rotation_changes": [],
+  "pad_net_changes": [
+    {
+      "ref": "J1",
+      "pin": "18",
+      "old": "unconnected-(J1-PA13-Pad18)",
+      "new": ""
+    },
+    {
+      "ref": "J1",
+      "pin": "19",
+      "old": "unconnected-(J1-PA14-Pad19)",
+      "new": ""
+    },
+    {
+      "ref": "J5",
+      "pin": "5",
+      "old": "unconnected-(J5-Pad5)",
+      "new": ""
+    },
+    {
+      "ref": "U2",
+      "pin": "12",
+      "old": "unconnected-(U2-P7-Pad12)",
+      "new": ""
+    },
+    {
+      "ref": "U2",
+      "pin": "13",
+      "old": "unconnected-(U2-INT_N-Pad13)",
+      "new": ""
+    },
+    {
+      "ref": "U4",
+      "pin": "4",
+      "old": "unconnected-(U4-2Y-Pad4)",
+      "new": ""
+    },
+    {
+      "ref": "U4",
+      "pin": "6",
+      "old": "unconnected-(U4-3Y-Pad6)",
+      "new": ""
+    },
+    {
+      "ref": "U4",
+      "pin": "8",
+      "old": "unconnected-(U4-4Y-Pad8)",
+      "new": ""
+    },
+    {
+      "ref": "U4",
+      "pin": "10",
+      "old": "unconnected-(U4-5Y-Pad10)",
+      "new": ""
+    },
+    {
+      "ref": "U4",
+      "pin": "12",
+      "old": "unconnected-(U4-6Y-Pad12)",
+      "new": ""
+    },
+    {
+      "ref": "J2",
+      "pin": "4",
+      "old": "unconnected-(J2-NC-Pad4)",
+      "new": ""
+    },
+    {
+      "ref": "J2",
+      "pin": "7",
+      "old": "unconnected-(J2-PB2-Pad7)",
+      "new": ""
+    }
+  ],
+  "pad_geometry_changes": [],
+  "pad_net_errors_against_design": [],
+  "geometry": {
+    "LINE": {
+      "old_count": 961,
+      "new_count": 959,
+      "removed": [
+        {
+          "id": "ie1680",
+          "record": {
+            "layerId": 1,
+            "groupId": "",
+            "locked": false,
+            "zIndex": 1680,
+            "partitionId": null,
+            "netName": "3V3_CORE",
+            "startX": 5314.96062992126,
+            "startY": -3231.7913385826773,
+            "endX": 5591.098425196851,
+            "endY": -3231.7913385826773,
+            "width": 29.52755905511811
+          }
+        },
+        {
+          "id": "ie1759",
+          "record": {
+            "layerId": 1,
+            "groupId": "",
+            "locked": false,
+            "zIndex": 1759,
+            "partitionId": null,
+            "netName": "RFID_CS",
+            "startX": 1889.763779527559,
+            "startY": -2716.535433070866,
+            "endX": 1933.5984251968505,
+            "endY": -2716.535433070866,
+            "width": 11.811023622047244
+          }
+        },
+        {
+          "id": "ie1754",
+          "record": {
+            "layerId": 1,
+            "groupId": "",
+            "locked": false,
+            "zIndex": 1754,
+            "partitionId": null,
+            "netName": "RFID_CS",
+            "startX": 1933.5984251968505,
+            "startY": -2716.535433070866,
+            "endX": 2247.5393700787404,
+            "endY": -2716.535433070866,
+            "width": 11.811023622047244
+          }
+        },
+        {
+          "id": "ie1677",
+          "record": {
+            "layerId": 1,
+            "groupId": "",
+            "locked": false,
+            "zIndex": 1677,
+            "partitionId": null,
+            "netName": "3V3_CORE",
+            "startX": 5322.893700787402,
+            "startY": -3231.7913385826773,
+            "endX": 5314.96062992126,
+            "endY": -3231.7913385826773,
+            "width": 29.52755905511811
+          }
+        },
+        {
+          "id": "ie1687",
+          "record": {
+            "layerId": 1,
+            "groupId": "",
+            "locked": false,
+            "zIndex": 1687,
+            "partitionId": null,
+            "netName": "3V3_CORE",
+            "startX": 5852.01968503937,
+            "startY": -2938.228346456693,
+            "endX": 6121.933070866142,
+            "endY": -2938.228346456693,
+            "width": 29.52755905511811
+          }
+        },
+        {
+          "id": "ie1681",
+          "record": {
+            "layerId": 1,
+            "groupId": "",
+            "locked": false,
+            "zIndex": 1681,
+            "partitionId": null,
+            "netName": "3V3_CORE",
+            "startX": 5852.01968503937,
+            "startY": -2938.228346456693,
+            "endX": 5844.744094488189,
+            "endY": -2938.228346456693,
+            "width": 29.52755905511811
+          }
+        },
+        {
+          "id": "ie1683",
+          "record": {
+            "layerId": 1,
+            "groupId": "",
+            "locked": false,
+            "zIndex": 1683,
+            "partitionId": null,
+            "netName": "3V3_CORE",
+            "startX": 5852.01968503937,
+            "startY": -2938.228346456693,
+            "endX": 5493.8385826771655,
+            "endY": -2938.228346456693,
+            "width": 29.52755905511811
+          }
+        }
+      ],
+      "added": [
+        "ab224ab9383f2c9c",
+        "d318eb18f8b17ae6",
+        "1126a1118817a6f7",
+        "d3fa9e820a02cfeb",
+        "25b8a2b9f81ac0e1"
+      ],
+      "modified_count": 0,
+      "modified_examples": [],
+      "removed_lengths_mm": [
+        7.013900000000014,
+        1.1134000000000008,
+        7.974100000000003,
+        0.20150000000000326,
+        6.855799999999994,
+        0.18480000000000418,
+        9.097800000000005
+      ]
+    },
+    "VIA": {
+      "old_count": 125,
+      "new_count": 125,
+      "removed": [],
+      "added": [],
+      "modified_count": 0
+    },
+    "POUR": {
+      "old_count": 3,
+      "new_count": 3,
+      "removed": [],
+      "added": [],
+      "modified_count": 0
+    },
+    "POURED": {
+      "old_count": 3,
+      "new_count": 3,
+      "removed": [],
+      "added": [],
+      "modified_count": 0
+    },
+    "POLY": {
+      "old_count": 5,
+      "new_count": 5,
+      "removed": [],
+      "added": [],
+      "modified_count": 0
+    },
+    "STRING": {
+      "old_count": 70,
+      "new_count": 70,
+      "removed": [],
+      "added": [],
+      "modified_count": 0
+    }
+  },
+  "via_rule": {
+    "ruleState": "DEFAULT",
+    "ruleContext": {
+      "unit": "mm",
+      "minRadius": 5.9,
+      "defRadius": 6,
+      "maxRadius": 124,
+      "minInner": 5.9055,
+      "defInner": 12,
+      "maxInner": 196.85
+    }
+  },
+  "via_sizes_mm": [
+    {
+      "hole": 0.35,
+      "outer": 0.7,
+      "count": 108
+    },
+    {
+      "hole": 0.4,
+      "outer": 0.8,
+      "count": 17
+    }
+  ],
+  "source_file": "D:\\Work\\嵌入式课设\\ProPrj_SmartBin_Carrier_V2.1_2026-09-28.epro2",
+  "source_sha256": "a63ddac8ed1bf5119d77bbaae75c184a886526780e9b84c08bcf24afc8831a9a",
+  "schematic_connectivity": {
+    "pass": true,
+    "connected_pin_count": 329,
+    "no_connect_count": 12,
+    "expected_net_count": 80,
+    "pin_errors": []
+  },
+  "changed_track_union_equal": true,
+  "changed_track_comparison_rounding_mil": 0.0001,
+  "track_change_explanation": "7 horizontal segments replaced by 5 segments; their union by net, layer and width is identical after rounding coordinates to 0.0001 mil.",
+  "native_drc_evidence": "User-provided PCB screenshot shows All(0); native DRC was not rerun by this audit.",
+  "manufacturing_status": "Latest native Gerber, BOM and placement exports have not yet been generated or reviewed."
+}

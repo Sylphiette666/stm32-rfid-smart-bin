@@ -1,0 +1,24 @@
+{
+  "workbook": "D:\\Work\\嵌入式课设\\outputs\\smartbin_normal_wiring_20261029_02\\当前阶段正常接线表_截至RC522_20261029.xlsx",
+  "size_bytes": 13415,
+  "sheets": 2,
+  "stage": "normal target through RC522",
+  "records": 48,
+  "breadboard_rows": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    17,
+    20,
+    21
+  ],
+  "breadboard_holes": 40,
+  "reset_12d": "10k to17a",
+  "mpu_vcc": "14b",
+  "rc522_gnd": "13e",
+  "tables_with_filters": 3,
+  "error_cells": 0,
+  "layout": "both worksheets and critical reset/RFID sections visually reviewed"
+}

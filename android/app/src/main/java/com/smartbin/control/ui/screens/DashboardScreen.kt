@@ -49,6 +49,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.smartbin.control.protocol.LightMode
 import com.smartbin.control.protocol.OperatingMode
+import com.smartbin.control.protocol.SensorId
 import com.smartbin.control.ui.components.InteractiveCarModelCard
 import com.smartbin.control.ui.components.ModuleQuickControlSheet
 import com.smartbin.control.ui.components.SectionCard
@@ -79,6 +80,7 @@ fun DashboardScreen(
     onOpenLid: () -> Unit,
     onCloseLid: () -> Unit,
     onSetLightMode: (LightMode) -> Unit,
+    onSetSensorEnabled: (SensorId, Boolean) -> Unit,
     onSetVolume: (Int) -> Unit,
     onSetMute: (Boolean) -> Unit,
     onTestBeep: (Int) -> Unit,
@@ -374,6 +376,7 @@ fun DashboardScreen(
             onOpenLid = onOpenLid,
             onCloseLid = onCloseLid,
             onSetLightMode = onSetLightMode,
+            onSetSensorEnabled = onSetSensorEnabled,
             onSetVolume = onSetVolume,
             onSetMute = onSetMute,
             onTestBeep = onTestBeep,

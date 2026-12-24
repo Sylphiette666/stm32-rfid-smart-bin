@@ -38,7 +38,7 @@ class ProtocolParserTest {
     fun parseCfgLine_decodesSettingsAndInteractiveFlags() {
         val line = "OK CFG CLOSE=1400 OPEN=1720 FULL=65 CLEAR=85 PWM=25 LON=2700 LOFF=2000 " +
             "ADC=1012 ROLL0=-15 PITCH0=8 CAL=1 MUTE=0 VOL=80 LMODE=1 LIGHT=1 ADMIN=47 " +
-            "PEND=22 PTYPE=8 REG=0 HOLD=1 DEPARM=2 SERVO=1520 ST=1/2 SEL=3 VER=C1-0.1.0-SPK"
+            "PEND=22 PTYPE=8 REG=0 HOLD=1 DEPARM=2 SERVO=1520 ST=1/2 SEL=3 SOFF=051 VER=C1-0.1.0-SPK"
         val cfg = ProtocolParser.parseCfgLine(line, nowMs = 2000L)
         assertNotNull(cfg)
         cfg!!
@@ -68,6 +68,11 @@ class ProtocolParserTest {
         assertEquals(1, cfg.lineStationsPassed)
         assertEquals(2, cfg.lineTargetStation)
         assertEquals(3, cfg.selectedUserId)
+        assertEquals(0x051, cfg.sensorOffMask)
+        assertFalse(cfg.isSensorEnabled(SensorId.RANGE))
+        assertFalse(cfg.isSensorEnabled(SensorId.NEAR))
+        assertFalse(cfg.isSensorEnabled(SensorId.OBS))
+        assertTrue(cfg.isSensorEnabled(SensorId.LINE))
         assertEquals("C1-0.1.0-SPK", cfg.firmwareVersion)
     }
 
@@ -75,9 +80,10 @@ class ProtocolParserTest {
     fun parseRawLine_decodesGpioAndMcpPolarities() {
         // PA12=0 (beam blocked), PB8=0 (obstacle), PB12=1 (collision), PB13=1 (estop), PB14=0 (lid closed)
         // MCP_A: bit5=1 (light on), bit6=0 (audio busy) => 0x20
-        // MCP_B: bit0=0 (line L), bit1=1 (not C), bit2=0 (line R), bit3=0 (near), bit4=0 (enc pressed),
-        //        bit5=1 (MODE pressed), bit6=0 (BACK idle) => 0b0010_0010 = 0x22
-        val line = "RAW PA=0000 PB=3000 MCP_A=20 MCP_B=22 LIGHT=2950 ROLL10=-45 PITCH10=123 " +
+        // MCP_B (C1 LINE_ACTIVE_HIGH=1: black tape/LED off=1, white/LED on=0):
+        //   bit0=1 (line L black), bit1=0 (C white), bit2=1 (line R black), bit3=0 (near), bit4=0 (enc pressed),
+        //   bit5=1 (MODE pressed), bit6=0 (BACK idle) => 0b0010_0101 = 0x25
+        val line = "RAW PA=0000 PB=3000 MCP_A=20 MCP_B=25 LIGHT=2950 ROLL10=-45 PITCH10=123 " +
             "DHT=1 TEMP10=256 RH10=612 AUDIO_FAIL=0 RF_VER=92"
         val raw = ProtocolParser.parseRawLine(line, nowMs = 3000L)
         assertNotNull(raw)

@@ -1,0 +1,3 @@
+[2026-10-30 20:34:21.488722] [0x00005298] [trace]   Initializing StaticPrintConfigs
+[2026-10-30 20:34:21.498282] [0x00005298] [warning] cli mode, Current BambuStudio Version 02.08.02.61
+[2026-10-30 20:34:22.419075] [0x00005298] [warning] no filament colors found in projects

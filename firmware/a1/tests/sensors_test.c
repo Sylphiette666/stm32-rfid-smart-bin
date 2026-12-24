@@ -540,6 +540,13 @@ int main(int argc, char **argv) {
     assert(!dev.light && dev.light_mode == LIGHT_MANUAL_OFF && !(mcp[0x14] & 0x20));
     assert(devices_light_set(LIGHT_AUTO));
     assert(dev.light && dev.light_mode == LIGHT_AUTO && (mcp[0x14] & 0x20));
+    /* Disabling RANGE, DHT, LIGHT, MPU stops sampling and clears auto light. */
+    dev.sensor_off |= S_RANGE | S_DHT | S_LIGHT | S_MPU;
+    unsigned trig_before = trigger_count;
+    step(500, false);
+    assert(trigger_count == trig_before && !dev.range_valid && !dev.full && !dev.full_unknown);
+    assert(!dev.dht_valid && !dev.light && !(mcp[0x14] & 0x20) && dev.roll10 == 0 && dev.pitch10 == 0);
+    dev.sensor_off &= (uint16_t)~(S_RANGE | S_DHT | S_LIGHT | S_MPU);
     mcp[0] = 255;
     step(80, false);
     assert(!dev.mcp);

@@ -1,0 +1,31 @@
+{
+  "id": "req_8883",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1d3654b9-b6b8-4349-a1a3-fb3812452790",
+  "createdAt": "2026-12-03T10:09:46.528975Z",
+  "ok": true,
+  "result": {
+    "passed": true,
+    "violations": []
+  },
+  "context": {
+    "projectUuid": "74ffac8687361bbc501e917affbcc701095a7060caeaec4bb49fbfdb57d6d770",
+    "projectName": "SmartBin_C1_100_Dupont",
+    "documentUuid": "bfd06b7ee5e6b47f",
+    "documentType": "pcb",
+    "tabId": "bfd06b7ee5e6b47f@74ffac8687361bbc501e917affbcc701095a7060caeaec4bb49fbfdb57d6d770",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "74ffac8687361bbc501e917affbcc701095a7060caeaec4bb49fbfdb57d6d770",
+    "projectName": "SmartBin_C1_100_Dupont",
+    "documentUuid": "bfd06b7ee5e6b47f",
+    "documentType": "pcb",
+    "tabId": "bfd06b7ee5e6b47f@74ffac8687361bbc501e917affbcc701095a7060caeaec4bb49fbfdb57d6d770",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 1002,
+  "seqAbandoned": 0
+}

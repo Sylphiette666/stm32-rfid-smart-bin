@@ -22,8 +22,8 @@ static uint16_t admin_id;
 static char screen[8][OLED_ROW_BYTES], notice[127];
 static uint32_t notice_at, activity_at, splash_at;
 static bool card_view, menu_open, splash_seen;
-static bool volume_edit, volume_saving;
-static uint8_t volume_draft;
+static bool volume_edit, volume_saving, line_ui;
+static uint8_t volume_draft, prev_line_bits;
 enum {
     BANNER_NONE,
     BANNER_NEAR,
@@ -53,6 +53,8 @@ static void volume_feedback(void) {
 }
 void app_ui_init(void) {
     volume_cancel();
+    line_ui = false;
+    prev_line_bits = 0xff;
     memset(screen, 0, sizeof(screen));
     notice[0] = 0;
     card_view = menu_open = splash_seen = false;
@@ -110,11 +112,11 @@ static const char *const modes[] = {"DEPOSIT", "QUERY",       "MANUAL",
 static const char *const modes_zh[6] = {ZH_MODE_DEPOSIT,     ZH_MODE_QUERY,
                                         ZH_MODE_MANUAL,      ZH_MODE_LINE,
                                         ZH_MODE_CONVENIENCE, ZH_MODE_MAINTENANCE};
-static const char *const menus_zh[25] = {
+static const char *const menus_zh[26] = {
     ZH_MENU_0,  ZH_MENU_1,  ZH_MENU_2,  ZH_MENU_3,  ZH_MENU_4,  ZH_MENU_5,  ZH_MENU_6,
     ZH_MENU_7,  ZH_MENU_8,  ZH_MENU_9,  ZH_MENU_10, ZH_MENU_11, ZH_MENU_12, ZH_MENU_13,
     ZH_MENU_14, ZH_MENU_15, ZH_MENU_16, ZH_MENU_17, ZH_MENU_18, ZH_MENU_19, ZH_MENU_20,
-    ZH_MENU_21, ZH_MENU_22, ZH_MENU_23, ZH_MENU_24};
+    ZH_MENU_21, ZH_MENU_22, ZH_MENU_23, ZH_MENU_24, ZH_MENU_25};
 static bool uid_equal(const Uid *a, const Uid *b) {
     return a->len == b->len && !memcmp(a->b, b->b, a->len);
 }
@@ -264,6 +266,18 @@ static void prepare_redeem(int cost) {
 }
 void app_confirm(void) {
     menu_touch();
+    if (line_ui) {
+        if (app.mode == MODE_LINE && app.line_free) {
+            app_line_manual_stop();
+            beep(1);
+        } else if (app_line_manual_start()) {
+            beep(1);
+        } else {
+            beep(2);
+        }
+        ui_dirty = true;
+        return;
+    }
     if (volume_edit) {
         Transaction t = {0};
         t.type = TX_CONFIG;
@@ -450,12 +464,26 @@ void app_confirm(void) {
             }
         }
         break;
+    case 25:
+        if (app.lid != LID_IDLE || exporting || pending_valid || register_wait) {
+            app_message("ERR MODE BUSY");
+        } else {
+            line_ui = true;
+            menu_open = true;
+            view = 0;
+            notice[0] = 0;
+            banner_kind = BANNER_NONE;
+            beep(1);
+            ui_dirty = true;
+        }
+        break;
     default:
         break;
     }
 }
 void app_back(void) {
     volume_cancel();
+    line_ui = false;
     app_cancel_deposit_arm();
     card_view = menu_open = false;
     app_stop(F_STOP);
@@ -526,14 +554,14 @@ static void cfg_line(unsigned port) {
     snprintf(b, sizeof(b),
              "OK CFG CLOSE=%u OPEN=%u FULL=%u CLEAR=%u PWM=%u LON=%u LOFF=%u ADC=%u ROLL0=%d "
              "PITCH0=%d CAL=%u MUTE=%u VOL=%u LMODE=%u LIGHT=%u ADMIN=%u PEND=%u PTYPE=%u REG=%u "
-             "HOLD=%u DEPARM=%u SERVO=%u ST=%u/%u SEL=%u VER=%s\r\n",
+             "HOLD=%u DEPARM=%u SERVO=%u ST=%u/%u SEL=%u SOFF=%03X VER=%s\r\n",
              settings.close_us, settings.open_us, settings.full_mm, settings.clear_mm,
              settings.pwm_max, settings.light_on, settings.light_off, settings.adc_scale,
              settings.roll_zero, settings.pitch_zero, settings.calibrated, settings.mute,
              settings.volume, dev.light_mode, dev.light ? 1u : 0u, admin_s, pend_s,
              (confirm_wait && pending_valid) ? pending.type : 0u, register_wait ? 1u : 0u,
              app.hold_reason, app.deposit_armed ? app.deposit_armed_user : 0u, app.servo,
-             app.stations, app.target, app.selected, FW_VERSION);
+             app.stations, app.target, app.selected, (unsigned)dev.sensor_off, FW_VERSION);
     serial_send((uint8_t)port, b);
 }
 void app_command(uint8_t port, char *line) {
@@ -585,7 +613,7 @@ void app_command(uint8_t port, char *line) {
     if (!strcmp(v[0], "HELP") && n == 1) {
         reply(port, "STATUS CFG RAW STOP CLEAR MODE MOVE LINE QUERY USERS EXPORT CANCEL ARM "
                     "DISARM REGISTER LOST DELETE RESTORE REDEEM SELECT CONFIRM SET VOLUME SERVO "
-                    "OPEN CLOSE LIGHT CARD_READ CARD_WRITE ADMIN_RECOVER ROLE"
+                    "OPEN CLOSE LIGHT SENSOR CARD_READ CARD_WRITE ADMIN_RECOVER ROLE"
 #if BUZZER_USE_SPEAKER
                     " BEEP"
 #endif
@@ -631,7 +659,7 @@ void app_command(uint8_t port, char *line) {
         for (unsigned i = 0; i < 6; i++)
             if (!strcmp(v[1], modes[i]))
                 ok = change_mode(i);
-    } else if (!strcmp(v[0], "MOVE") && n == 3 && number(v[2], 0, 40, &x) && strlen(v[1]) == 1) {
+    } else if (!strcmp(v[0], "MOVE") && n == 3 && number(v[2], 0, 80, &x) && strlen(v[1]) == 1) {
         switch (v[1][0]) {
         case 'F':
             ok = app_motion((int)x, (int)x);
@@ -648,6 +676,8 @@ void app_command(uint8_t port, char *line) {
         default:
             break;
         }
+    } else if (!strcmp(v[0], "LINE") && n == 2 && !strcmp(v[1], "MANUAL")) {
+        ok = app_line_manual_start();
     } else if (!strcmp(v[0], "LINE") && n == 3 && !strcmp(v[1], "START") &&
                number(v[2], 1, 2, &x)) {
         ok = app_line_start((unsigned)x);
@@ -669,6 +699,9 @@ void app_command(uint8_t port, char *line) {
             ok = devices_light_set(LIGHT_MANUAL_OFF);
         else if (!strcmp(v[1], "AUTO"))
             ok = devices_light_set(LIGHT_AUTO);
+    } else if (!strcmp(v[0], "SENSOR") && n == 3 && number(v[1], 0, 9, &x) &&
+               (v[2][0] == '0' || v[2][0] == '1') && !v[2][1]) {
+        ok = app_sensor_set((unsigned)x, v[2][0] == '1');
     } else if (!strcmp(v[0], "VOLUME") && n == 2 && number(v[1], 0, 100, &x)) {
         if (!app.moving && !app.left && !app.right && app.lid == LID_IDLE && !exporting &&
             !pending_valid && !register_wait && !volume_edit && !volume_saving &&
@@ -922,6 +955,7 @@ static void button_step(void) {
                         app_back();
                     else {
                         volume_cancel();
+                        line_ui = false;
                         app_cancel_deposit_arm();
                         card_view = menu_open = false;
                         pending_valid = confirm_wait = register_wait = exporting = false;
@@ -929,6 +963,12 @@ static void button_step(void) {
                         notice[0] = 0;
                         ui_dirty = true;
                     }
+                }
+            } else if (!k->long_sent && !both && i == 1 && line_ui) {
+                if (!(app.mode == MODE_LINE && app.line_free)) {
+                    app.line_swap = !app.line_swap;
+                    beep(1);
+                    ui_dirty = true;
                 }
             } else if (!k->long_sent && !both && i == 1 && !volume_edit) {
                 menu = (menu + 1) % (sizeof(menus_zh) / sizeof(menus_zh[0]));
@@ -963,6 +1003,14 @@ static void encoder_step(void) {
             if (next > 100) next = 100;
             volume_draft = (uint8_t)next;
             audio_volume_preview(volume_draft);
+            menu_touch();
+            return;
+        }
+        if (line_ui) {
+            int next = (int)app.line_pwm + d * 5;
+            if (next < 30) next = 30;
+            if (next > 80) next = 80;
+            app.line_pwm = (uint8_t)next;
             menu_touch();
             return;
         }
@@ -1258,6 +1306,30 @@ static void home(void) {
     format_faults_zh(app.faults | irq_faults, screen[6], OLED_ROW_BYTES);
     strcpy(screen[7], ZH_HOME_HINT);
 }
+static void line_ui_screen(void) {
+    bool running = app.mode == MODE_LINE && app.line_free;
+    uint8_t v = app_line_sensors();
+    uint32_t flt = app.faults | irq_faults;
+    strcpy(screen[0], !running             ? ZH_LINE_UI_IDLE
+                      : app.line_searching ? ZH_LINE_UI_SEARCH
+                                           : ZH_LINE_UI_RUN);
+    snprintf(screen[1], OLED_ROW_BYTES, ZH_LINE_UI_SNS_FMT, (unsigned)(v & 1u),
+             (unsigned)((v >> 1) & 1u), (unsigned)((v >> 2) & 1u),
+             app.line_swap ? ZH_LINE_DIR_SWAP : ZH_LINE_DIR_NORM);
+    if (running) {
+        snprintf(screen[2], OLED_ROW_BYTES, ZH_LINE_UI_OUT_FMT, (unsigned)app.line_pwm,
+                 (int)app.left, (int)app.right);
+        strcpy(screen[3], ZH_LINE_UI_HINT_RUN);
+    } else {
+        const char *st = (gpio_b() & BIT(13))                             ? ZH_LINE_ST_ESTOP
+                         : ((gpio_b() & BIT(12)) || (flt & F_COLLISION))  ? ZH_LINE_ST_COLL
+                         : (flt & F_LINE)                                 ? ZH_LINE_ST_LOST
+                         : (flt & ~(F_ESTOP | F_STOP | F_LINE))           ? ZH_LINE_ST_FAULT
+                                                                          : ZH_LINE_ST_READY;
+        snprintf(screen[2], OLED_ROW_BYTES, ZH_LINE_UI_SPD_FMT, (unsigned)app.line_pwm, st);
+        strcpy(screen[3], ZH_LINE_UI_HINT_IDLE);
+    }
+}
 static void menu_screen(void) {
     if (volume_edit) {
         strcpy(screen[0], settings.mute ? ZH_VOL_HDR_MUTE : ZH_VOL_HDR);
@@ -1474,6 +1546,9 @@ static void render(void) {
     } else if (app.lid == LID_HELD) {
         render_lid_held();
         page = 0;
+    } else if (line_ui) {
+        line_ui_screen();
+        page = 0;
     } else if (app.moving || app.mode == MODE_LINE || app.left || app.right) {
         render_motion_activity();
         page = 0;
@@ -1604,6 +1679,13 @@ void app_ui_step(void) {
         prev_mode = app.mode;
         ui_dirty = true;
     }
+    if (line_ui) {
+        uint8_t lb = (uint8_t)(dev.mcp_b & 7u);
+        if (lb != prev_line_bits) {
+            prev_line_bits = lb;
+            ui_dirty = true;
+        }
+    }
     bool splash_done = splash_seen && elapsed(now, splash_at, 2000);
     bool estop_raw = (gpio_b() & BIT(13)) != 0;
     if (!splash_done) {
@@ -1630,11 +1712,13 @@ void app_ui_step(void) {
             banner_kind = BANNER_NONE;
             trigger_fs(FS_ESTOP, now);
         } else if (ui_seeded && (added & ~F_ESTOP) && app.lid == LID_IDLE) {
-            banner_kind = BANNER_FAULT;
-            banner_faults = added & ~F_ESTOP;
-            banner_at = now;
-            banner_ms = 3500;
-            menu_open = false;
+            if (!(line_ui && (added & ~F_ESTOP) == F_LINE)) {
+                banner_kind = BANNER_FAULT;
+                banner_faults = added & ~F_ESTOP;
+                banner_at = now;
+                banner_ms = 3500;
+                menu_open = false;
+            }
             ui_dirty = true;
         }
         /* 2. Trash chute F3 beam triggered -> 1s full-screen TRASH popup. */

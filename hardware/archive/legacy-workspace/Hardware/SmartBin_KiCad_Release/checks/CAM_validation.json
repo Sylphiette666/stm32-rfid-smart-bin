@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "layers": 7,
+  "board_outline_mm": [
+    135,
+    105
+  ],
+  "closed_outline": true,
+  "all_961_source_track_segments_present": true,
+  "drill_positions_and_diameters_match_source": true,
+  "maximum_drill_rounding_error_mm": 0.0005000000000023874,
+  "drill_decimal_resolution_mm": 0.001,
+  "PTH_holes": 250,
+  "NPTH_holes": 4,
+  "RS274X_without_active_X2_attributes": true,
+  "parser_warnings": [
+    "G90 header statement found after end of header",
+    "Aperture definition using macro RoundRect has more parameters than the macro uses.",
+    "bottom copper, bottom mask, bottom silk, top copper, top mask, top silk, mechanical outline"
+  ],
+  "limits": "Checks listed only; fabrication DFM and physical prototype not completed."
+}

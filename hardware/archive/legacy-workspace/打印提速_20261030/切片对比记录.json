@@ -1,0 +1,155 @@
+{
+  "current": {
+    "feature_type_times": {
+      "Bottom surface": 235.5751953125,
+      "Bridge": 172.92941284179688,
+      "Brim": 1680.9720458984375,
+      "Custom": 398.0168151855469,
+      "Flush": 26.0,
+      "Gap infill": 1988.4560546875,
+      "Inner wall": 40153.23828125,
+      "Internal solid infill": 2154.96435546875,
+      "Outer wall": 22294.5625,
+      "Overhang wall": 2.467730760574341,
+      "Sparse infill": 18998.3125,
+      "Top surface": 231.32814025878906,
+      "Travel": 7456.91748046875,
+      "Undefined": 7455.34814453125
+    },
+    "filament_change_times": 0,
+    "filaments": [
+      {
+        "filament_id": "GFL99",
+        "id": 1,
+        "main_used_g": 549.55712890625,
+        "total_used_g": 549.55712890625
+      }
+    ],
+    "generate_support_material_time": 221,
+    "id": 1,
+    "infill_time": 1335,
+    "layer_filament_change": 0,
+    "main_predication": 95388.5546875,
+    "make_perimeters_time": 1323,
+    "obj_cached_cnt": 0,
+    "sliced_time": 10603,
+    "sliced_time_with_cache": 6821,
+    "total_predication": 95837.0,
+    "triangle_count": 679524,
+    "warning_message": ""
+  },
+  "variants": {
+    "inner120": {
+      "return_code": 0,
+      "estimated_seconds": 87731.546875,
+      "filament_g": 549.55712890625,
+      "warnings": "",
+      "feature_times": {
+        "Bottom surface": 235.5751953125,
+        "Bridge": 172.92941284179688,
+        "Brim": 1680.9720458984375,
+        "Custom": 398.0168151855469,
+        "Flush": 26.0,
+        "Gap infill": 1988.4560546875,
+        "Inner wall": 32047.599609375,
+        "Internal solid infill": 2154.96435546875,
+        "Outer wall": 22294.5625,
+        "Overhang wall": 2.467730760574341,
+        "Sparse infill": 18998.3125,
+        "Top surface": 236.32814025878906,
+        "Travel": 7451.91748046875,
+        "Undefined": 7450.34814453125
+      },
+      "changes": {
+        "layer_height": "0.2",
+        "outer_wall_speed": [
+          "60",
+          "60",
+          "60"
+        ],
+        "inner_wall_speed": [
+          "120",
+          "120",
+          "120"
+        ]
+      }
+    },
+    "balanced": {
+      "return_code": 0,
+      "estimated_seconds": 83025.5,
+      "filament_g": 549.55712890625,
+      "warnings": "",
+      "feature_times": {
+        "Bottom surface": 235.5751953125,
+        "Bridge": 172.92941284179688,
+        "Brim": 1680.9720458984375,
+        "Custom": 398.0168151855469,
+        "Flush": 26.0,
+        "Gap infill": 1988.4560546875,
+        "Inner wall": 32047.599609375,
+        "Internal solid infill": 2154.96435546875,
+        "Outer wall": 17597.40234375,
+        "Overhang wall": 2.467730760574341,
+        "Sparse infill": 18998.3125,
+        "Top surface": 231.32814025878906,
+        "Travel": 7456.98779296875,
+        "Undefined": 7455.41845703125
+      },
+      "changes": {
+        "layer_height": "0.2",
+        "outer_wall_speed": [
+          "80",
+          "80",
+          "80"
+        ],
+        "inner_wall_speed": [
+          "120",
+          "120",
+          "120"
+        ]
+      }
+    },
+    "layer024": {
+      "return_code": 0,
+      "estimated_seconds": 75852.1328125,
+      "filament_g": 544.0579223632812,
+      "warnings": "",
+      "feature_times": {
+        "Bottom surface": 235.57525634765625,
+        "Bridge": 176.1682586669922,
+        "Brim": 1680.9720458984375,
+        "Custom": 398.0168151855469,
+        "Flush": 26.0,
+        "Gap infill": 2639.298095703125,
+        "Inner wall": 26775.408203125,
+        "Internal solid infill": 2076.38330078125,
+        "Outer wall": 18642.876953125,
+        "Overhang wall": 7.638280391693115,
+        "Sparse infill": 16472.716796875,
+        "Top surface": 208.51824951171875,
+        "Travel": 6481.9326171875,
+        "Undefined": 6480.36328125
+      },
+      "changes": {
+        "layer_height": "0.24",
+        "outer_wall_speed": [
+          "60",
+          "60",
+          "60"
+        ],
+        "inner_wall_speed": [
+          "120",
+          "120",
+          "120"
+        ],
+        "top_shell_layers": "7",
+        "bottom_shell_layers": "7"
+      }
+    }
+  },
+  "native_project": "D:\\Work\\嵌入式课设\\打印提速_20261030\\P2S_ALL4_PLA_0p4_FAST_0p20.3mf",
+  "sha256": "97e69ac74f1a02d7a34166224c255eb733d2079ecc4012cbed827963f880a39c",
+  "native_matches_tested_model_and_placement": true,
+  "native_contains_gcode": false,
+  "physical_print_test": false
+}

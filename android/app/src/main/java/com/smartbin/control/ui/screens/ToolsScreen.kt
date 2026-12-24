@@ -288,7 +288,7 @@ fun ToolsScreen(
                     ConfigNumberRow("满桶解除 CLEAR (mm)", clearIn, { clearIn = it }, enabled) {
                         clearIn.toIntOrNull()?.let { onSendSetConfig("CLEAR", it) }
                     }
-                    ConfigNumberRow("最大占空比 PWM (1~40%)", pwmIn, { pwmIn = it }, enabled) {
+                    ConfigNumberRow("最大占空比 PWM (1~80%)", pwmIn, { pwmIn = it }, enabled) {
                         pwmIn.toIntOrNull()?.let { onSendSetConfig("PWM", it) }
                     }
                     ConfigNumberRow("电压比例 ADC_SCALE (800~1200)", adcIn, { adcIn = it }, enabled) {

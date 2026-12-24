@@ -1,0 +1,66 @@
+{
+  "outline": [
+    -40,
+    50,
+    40,
+    50,
+    40,
+    -50,
+    -40,
+    -50,
+    -40,
+    50
+  ],
+  "pins": [
+    {
+      "number": "1",
+      "name": "P1",
+      "x": -60,
+      "y": 40,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Passive"
+    },
+    {
+      "number": "2",
+      "name": "P2",
+      "x": -60,
+      "y": 20,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Passive"
+    },
+    {
+      "number": "3",
+      "name": "P3",
+      "x": -60,
+      "y": 0,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Passive"
+    },
+    {
+      "number": "4",
+      "name": "P4",
+      "x": -60,
+      "y": -20,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Passive"
+    },
+    {
+      "number": "5",
+      "name": "P5",
+      "x": -60,
+      "y": -40,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Passive"
+    }
+  ]
+}

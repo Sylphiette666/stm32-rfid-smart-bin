@@ -1,0 +1,227 @@
+{
+  "passed": true,
+  "paths": [
+    {
+      "net": "VBAT_SW",
+      "from": "J1.1",
+      "to": "J2.1",
+      "required_min_trace_mm": 3.0,
+      "verified": true,
+      "min_trace_mm": 2.99974,
+      "vias": [],
+      "witness": [
+        "J1.1",
+        "ad4a66ae632c87dd",
+        "de5c4fe4cb2a9039",
+        "0ab098c149c9cbb7",
+        "3f8f212c6a7d1fb6",
+        "f77b062c9779709b",
+        "eff376b9c914ec0c",
+        "007991f2e53e8974",
+        "47407db80650bf9e",
+        "J2.1"
+      ]
+    },
+    {
+      "net": "5V_BUS",
+      "from": "J2.3",
+      "to": "J5.2",
+      "required_min_trace_mm": 3.0,
+      "verified": true,
+      "min_trace_mm": 2.99974,
+      "vias": [],
+      "witness": [
+        "J2.3",
+        "f759239ec1e62f72",
+        "093feb316e2717bf",
+        "c5726b4c55d579e1",
+        "J5.2"
+      ]
+    },
+    {
+      "net": "5V_BUS",
+      "from": "J2.3",
+      "to": "M04.L01",
+      "required_min_trace_mm": 1.3,
+      "verified": true,
+      "min_trace_mm": 1.3,
+      "vias": [
+        {
+          "id": "f6838bd44c799956",
+          "pad_mm": 0.7975599999999999,
+          "drill_mm": 0.40132
+        }
+      ],
+      "witness": [
+        "J2.3",
+        "a5c5de6363b9ef63",
+        "f6838bd44c799956",
+        "6bded3abf1dfea10",
+        "1beabc540d9849c9",
+        "17cac1eee7e0fc4f",
+        "1cf8505e61706634",
+        "M04.L01"
+      ]
+    },
+    {
+      "net": "GND",
+      "from": "J2.4",
+      "to": "J1.2",
+      "required_min_trace_mm": 2.8,
+      "verified": true,
+      "min_trace_mm": 2.799999,
+      "vias": [],
+      "witness": [
+        "J2.4",
+        "e9c61189e00fc33f",
+        "d42efcdb34e924be",
+        "3780f76ae548f9cf",
+        "fcb11cf317f97830",
+        "J1.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "from": "J2.4",
+      "to": "J2.2",
+      "required_min_trace_mm": 2.8,
+      "verified": true,
+      "min_trace_mm": 2.799999,
+      "vias": [],
+      "witness": [
+        "J2.4",
+        "7eddce0dcc1aa0de",
+        "a3002638061eab6e",
+        "J2.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "from": "J2.4",
+      "to": "J5.1",
+      "required_min_trace_mm": 2.8,
+      "verified": true,
+      "min_trace_mm": 2.79908,
+      "vias": [],
+      "witness": [
+        "J2.4",
+        "498fd27d651be801",
+        "f8aef785c8fbbe67",
+        "6373806ceb9da719",
+        "J5.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "from": "J2.4",
+      "to": "M04.L03",
+      "required_min_trace_mm": 2.0,
+      "verified": true,
+      "min_trace_mm": 2.000001,
+      "vias": [],
+      "witness": [
+        "J2.4",
+        "e9c61189e00fc33f",
+        "d42efcdb34e924be",
+        "M07.P04",
+        "10f68585fefd63b9",
+        "1c8fdd32c6c9bf8f",
+        "M04.L03"
+      ]
+    },
+    {
+      "net": "GND",
+      "from": "M04.L03",
+      "to": "M04.L08",
+      "required_min_trace_mm": 1.6,
+      "verified": true,
+      "min_trace_mm": 1.599999,
+      "vias": [],
+      "witness": [
+        "M04.L03",
+        "4cbab9836f1fb38a",
+        "4188df1b6c06faa7",
+        "cb42579ab302f1f0",
+        "M04.L08"
+      ]
+    },
+    {
+      "net": "MOTOR_A1",
+      "from": "M04.L04",
+      "to": "J3.1",
+      "required_min_trace_mm": 1.0,
+      "verified": true,
+      "min_trace_mm": 1.00076,
+      "vias": [],
+      "witness": [
+        "M04.L04",
+        "8a3b592dba56e537",
+        "cfbf18cc03dbb649",
+        "J3.1"
+      ]
+    },
+    {
+      "net": "MOTOR_A2",
+      "from": "M04.L05",
+      "to": "J3.2",
+      "required_min_trace_mm": 1.0,
+      "verified": true,
+      "min_trace_mm": 1.00076,
+      "vias": [],
+      "witness": [
+        "M04.L05",
+        "b6ccd2d0412a9acd",
+        "J3.2"
+      ]
+    },
+    {
+      "net": "MOTOR_B1",
+      "from": "M04.L07",
+      "to": "J4.1",
+      "required_min_trace_mm": 1.0,
+      "verified": true,
+      "min_trace_mm": 1.00076,
+      "vias": [],
+      "witness": [
+        "M04.L07",
+        "f0db1ea35232afa7",
+        "bf9e79f4cb4c03e8",
+        "6cf9df565dd484eb",
+        "804cf9aefd043713",
+        "6cb156d917333f83",
+        "2b0686c5ee972896",
+        "fb1905b95c4165be",
+        "d9bfb9ae21d6a20d",
+        "J4.1"
+      ]
+    },
+    {
+      "net": "MOTOR_B2",
+      "from": "M04.L06",
+      "to": "J4.2",
+      "required_min_trace_mm": 1.0,
+      "verified": true,
+      "min_trace_mm": 1.00076,
+      "vias": [
+        {
+          "id": "fe77117e6510b354",
+          "pad_mm": 0.80264,
+          "drill_mm": 0.40132
+        }
+      ],
+      "witness": [
+        "M04.L06",
+        "ca945a4ed2b728b5",
+        "3e4f3c5800c3c52c",
+        "fe77117e6510b354",
+        "366cd4fc402df595",
+        "02d37c7ead54bdf2",
+        "edabbd501e03f68e",
+        "7e94ee856a80b06c",
+        "a61333ffcbdb1b1a",
+        "3365ff1b9647ab38",
+        "J4.2"
+      ]
+    }
+  ]
+}

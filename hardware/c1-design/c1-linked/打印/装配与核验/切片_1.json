@@ -1,0 +1,93 @@
+{
+  "文件": "01_下平台_P2S_R3D_PETG.3mf",
+  "切片软件": "Bambu Studio 02.09.02.62",
+  "已实打": false,
+  "缩放": 1,
+  "对象数": 1,
+  "预览图": {
+    "Metadata/plate_1.png": 3909,
+    "Metadata/plate_1_small.png": 933,
+    "Metadata/plate_no_light_1.png": 1707,
+    "Metadata/top_1.png": 4094,
+    "Metadata/pick_1.png": 2366
+  },
+  "切片结果": {
+    "feature_type_times": {
+      "Bottom surface": 9.424078941345215,
+      "Bridge": 90.66633605957031,
+      "Brim": 142.7349395751953,
+      "Custom": 397.4990234375,
+      "Flush": 26.0,
+      "Gap infill": 265.4823303222656,
+      "Inner wall": 12921.0625,
+      "Internal solid infill": 864.0987548828125,
+      "Outer wall": 4775.453125,
+      "Overhang wall": 191.34019470214844,
+      "Sparse infill": 3124.089599609375,
+      "Support": 3309.89794921875,
+      "Support interface": 65.18138885498047,
+      "Support transition": 93.8336410522461,
+      "Top surface": 148.41285705566406,
+      "Travel": 2974.59765625,
+      "Undefined": 2973.028564453125
+    },
+    "filament_change_times": 0,
+    "filaments": [
+      {
+        "filament_id": "GFG99",
+        "id": 1,
+        "main_used_g": 298.9607238769531,
+        "total_used_g": 298.9607238769531
+      }
+    ],
+    "id": 1,
+    "layer_filament_change": 0,
+    "main_predication": 28949.365234375,
+    "obj_cached_cnt": 0,
+    "objects": [
+      {
+        "bbox": {
+          "depth": 201.5254364013672,
+          "height": 220.0,
+          "width": 201.5254364013672,
+          "x": 27.239999771118164,
+          "y": 27.239999771118164,
+          "z": 0.0
+        },
+        "id": 5,
+        "name": "01_Deck_C1",
+        "triangle_count": 86668
+      }
+    ],
+    "times": {
+      "conflict_check_time": 0,
+      "detect_overhangs_time": 189,
+      "export_gcode_time": 1679,
+      "flush_plan_time": 0,
+      "generate_support_material_time": 2016,
+      "infill_generate_time": 116,
+      "infill_time": 271,
+      "ironing_time": 0,
+      "make_perimeters_time": 308,
+      "multifilament_segment_2d_time": 0,
+      "other_slice_time": 1,
+      "prepare_infill_time": 155,
+      "region_split_time": 0,
+      "skirt_brim_time": 12,
+      "slice_layers_time": 159,
+      "sliced_time": 4621,
+      "sliced_time_with_cache": 1691,
+      "support_detect_time": 114,
+      "support_interface_time": 266,
+      "support_normal_generate_time": 0,
+      "support_toolpath_time": 83,
+      "support_tree_generate_time": 1548,
+      "toolpath_time": 129,
+      "wall_time": 148,
+      "wipe_tower_time": 6
+    },
+    "total_predication": 29397.294921875,
+    "triangle_count": 86668,
+    "warning_message": ""
+  }
+}

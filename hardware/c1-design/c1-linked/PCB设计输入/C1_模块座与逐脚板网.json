@@ -1,0 +1,1889 @@
+{
+  "revision": "C1 TB6612 实物针序校正 2026-12-03",
+  "status": "offline_only",
+  "counts": {
+    "nc": 27,
+    "connect": 101
+  },
+  "contract": {
+    "positions": "X向右、Y向上。建库传入的坐标、外形及孔元组尺寸使用mil。当前V4.1.117宿主的原始孔元组也是mil，已用临时Excellon输出对账。其他宿主需要实测换算。",
+    "verify_before_live_write": "选母座后校验孔径、行程、方向、钻孔格式、实际库封装；不得按未决位置接网。"
+  },
+  "modules": {
+    "M01": {
+      "module": "STM32 核心板",
+      "view": "从芯片元件面看，SWD端在上、USB-C在下；L/R按观察者左右，每列从SWD端向USB端数。",
+      "geometry_status": "candidate_pre_layout",
+      "pads": [
+        {
+          "position": "L01",
+          "physical_label": "VBAT",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -24.13,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            32.37,
+            74.38
+          ]
+        },
+        {
+          "position": "L02",
+          "physical_label": "C13",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -21.59,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            34.91,
+            74.38
+          ]
+        },
+        {
+          "position": "L03",
+          "physical_label": "3V3",
+          "contact": "3V3",
+          "net": "3V3_CORE",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -19.05,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            37.45,
+            74.38
+          ]
+        },
+        {
+          "position": "L04",
+          "physical_label": "RST",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -16.51,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            39.99,
+            74.38
+          ]
+        },
+        {
+          "position": "L05",
+          "physical_label": "A0",
+          "contact": "PA0",
+          "net": "PA0",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -13.97,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            42.53,
+            74.38
+          ]
+        },
+        {
+          "position": "L06",
+          "physical_label": "A1",
+          "contact": "PA1",
+          "net": "PA1",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -11.43,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            45.07,
+            74.38
+          ]
+        },
+        {
+          "position": "L07",
+          "physical_label": "A2",
+          "contact": "PA2",
+          "net": "PA2",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -8.89,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            47.61,
+            74.38
+          ]
+        },
+        {
+          "position": "L08",
+          "physical_label": "A3",
+          "contact": "PA3",
+          "net": "PA3",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -6.35,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            50.15,
+            74.38
+          ]
+        },
+        {
+          "position": "L09",
+          "physical_label": "A4",
+          "contact": "PA4",
+          "net": "PA4",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -3.81,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            52.69,
+            74.38
+          ]
+        },
+        {
+          "position": "L10",
+          "physical_label": "A5",
+          "contact": "PA5",
+          "net": "PA5",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -1.27,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            55.23,
+            74.38
+          ]
+        },
+        {
+          "position": "L11",
+          "physical_label": "A6",
+          "contact": "PA6",
+          "net": "PA6",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            1.27,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            57.77,
+            74.38
+          ]
+        },
+        {
+          "position": "L12",
+          "physical_label": "A7",
+          "contact": "PA7",
+          "net": "PA7",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            3.81,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            60.31,
+            74.38
+          ]
+        },
+        {
+          "position": "L13",
+          "physical_label": "A8",
+          "contact": "PA8",
+          "net": "PA8",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            6.35,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            62.85,
+            74.38
+          ]
+        },
+        {
+          "position": "L14",
+          "physical_label": "A9",
+          "contact": "PA9",
+          "net": "PA9",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            8.89,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            65.39,
+            74.38
+          ]
+        },
+        {
+          "position": "L15",
+          "physical_label": "A10",
+          "contact": "PA10",
+          "net": "PA10",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            11.43,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            67.93,
+            74.38
+          ]
+        },
+        {
+          "position": "L16",
+          "physical_label": "A11",
+          "contact": "PA11",
+          "net": "PA11",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            13.97,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            70.47,
+            74.38
+          ]
+        },
+        {
+          "position": "L17",
+          "physical_label": "A12",
+          "contact": "PA12",
+          "net": "PA12",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            16.51,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            73.01,
+            74.38
+          ]
+        },
+        {
+          "position": "L18",
+          "physical_label": "A13",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            19.05,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            75.55,
+            74.38
+          ]
+        },
+        {
+          "position": "L19",
+          "physical_label": "A14",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            21.59,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            78.09,
+            74.38
+          ]
+        },
+        {
+          "position": "L20",
+          "physical_label": "A15",
+          "contact": "PA15",
+          "net": "PA15",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            24.13,
+            -7.62
+          ],
+          "on_chassis_xy_mm": [
+            80.63,
+            74.38
+          ]
+        },
+        {
+          "position": "R01",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -24.13,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            32.37,
+            89.62
+          ]
+        },
+        {
+          "position": "R02",
+          "physical_label": "5V",
+          "contact": "5V",
+          "net": "5V_BUS",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -21.59,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            34.91,
+            89.62
+          ]
+        },
+        {
+          "position": "R03",
+          "physical_label": "3V3",
+          "contact": "3V3",
+          "net": "3V3_CORE",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -19.05,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            37.45,
+            89.62
+          ]
+        },
+        {
+          "position": "R04",
+          "physical_label": "BT0",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -16.51,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            39.99,
+            89.62
+          ]
+        },
+        {
+          "position": "R05",
+          "physical_label": "B15",
+          "contact": "PB15",
+          "net": "PB15",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -13.97,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            42.53,
+            89.62
+          ]
+        },
+        {
+          "position": "R06",
+          "physical_label": "B14",
+          "contact": "PB14",
+          "net": "PB14",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -11.43,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            45.07,
+            89.62
+          ]
+        },
+        {
+          "position": "R07",
+          "physical_label": "B13",
+          "contact": "PB13",
+          "net": "PB13",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -8.89,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            47.61,
+            89.62
+          ]
+        },
+        {
+          "position": "R08",
+          "physical_label": "B12",
+          "contact": "PB12",
+          "net": "PB12",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -6.35,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            50.15,
+            89.62
+          ]
+        },
+        {
+          "position": "R09",
+          "physical_label": "B11",
+          "contact": "PB11",
+          "net": "PB11",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -3.81,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            52.69,
+            89.62
+          ]
+        },
+        {
+          "position": "R10",
+          "physical_label": "B10",
+          "contact": "PB10",
+          "net": "PB10",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -1.27,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            55.23,
+            89.62
+          ]
+        },
+        {
+          "position": "R11",
+          "physical_label": "B9",
+          "contact": "PB9",
+          "net": "PB9",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            1.27,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            57.77,
+            89.62
+          ]
+        },
+        {
+          "position": "R12",
+          "physical_label": "B8",
+          "contact": "PB8",
+          "net": "PB8",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            3.81,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            60.31,
+            89.62
+          ]
+        },
+        {
+          "position": "R13",
+          "physical_label": "B7",
+          "contact": "PB7",
+          "net": "I2C_SDA",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            6.35,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            62.85,
+            89.62
+          ]
+        },
+        {
+          "position": "R14",
+          "physical_label": "B6",
+          "contact": "PB6",
+          "net": "I2C_SCL",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            8.89,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            65.39,
+            89.62
+          ]
+        },
+        {
+          "position": "R15",
+          "physical_label": "B5",
+          "contact": "PB5",
+          "net": "PB5",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            11.43,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            67.93,
+            89.62
+          ]
+        },
+        {
+          "position": "R16",
+          "physical_label": "B4",
+          "contact": "PB4",
+          "net": "PB4",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            13.97,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            70.47,
+            89.62
+          ]
+        },
+        {
+          "position": "R17",
+          "physical_label": "B3",
+          "contact": "PB3",
+          "net": "PB3",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            16.51,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            73.01,
+            89.62
+          ]
+        },
+        {
+          "position": "R18",
+          "physical_label": "B2",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            19.05,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            75.55,
+            89.62
+          ]
+        },
+        {
+          "position": "R19",
+          "physical_label": "B1",
+          "contact": "PB1",
+          "net": "PB1",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            21.59,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            78.09,
+            89.62
+          ]
+        },
+        {
+          "position": "R20",
+          "physical_label": "B0",
+          "contact": "PB0",
+          "net": "PB0",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            24.13,
+            7.62
+          ],
+          "on_chassis_xy_mm": [
+            80.63,
+            89.62
+          ]
+        }
+      ],
+      "anchor_on_chassis_mm": [
+        56.5,
+        82
+      ],
+      "carrier_anchor_mm": [
+        38.5,
+        26
+      ],
+      "drawing_body_mm": [
+        53.34,
+        22.86
+      ],
+      "carrier_body_envelope_mm": [
+        53.34,
+        22.86
+      ],
+      "placement": "Type-C 模块为双排向下直插。从元件面、SWD 在上、USB 在下数脚，L 落在母板 −Y 侧，R 落在 +Y 侧，SWD 朝车尾 −X。"
+    },
+    "M02": {
+      "module": "HW-839 MCP23017",
+      "view": "芯片面向上，HW-839丝印在上、MCP23017丝印在下，和Hface照片同朝向。母板从左至右为A列（最外）、B列（中间）、C列（右侧单排），各列从上至下。针名面照片的左右须镜像一次。",
+      "geometry_status": "candidate_pre_layout",
+      "pads": [
+        {
+          "position": "A01",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            11.43,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            103.43,
+            124.39
+          ]
+        },
+        {
+          "position": "A02",
+          "physical_label": "ITA",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            8.89,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            100.89,
+            124.39
+          ]
+        },
+        {
+          "position": "A03",
+          "physical_label": "A0",
+          "contact": "GPA0",
+          "net": "MCP_GPA0",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            6.35,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            98.35,
+            124.39
+          ]
+        },
+        {
+          "position": "A04",
+          "physical_label": "A1",
+          "contact": "GPA1",
+          "net": "MCP_GPA1",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            3.81,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            95.81,
+            124.39
+          ]
+        },
+        {
+          "position": "A05",
+          "physical_label": "A2",
+          "contact": "GPA2",
+          "net": "MCP_GPA2",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            1.27,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            93.27,
+            124.39
+          ]
+        },
+        {
+          "position": "A06",
+          "physical_label": "A3",
+          "contact": "GPA3",
+          "net": "MCP_GPA3",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -1.27,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            90.73,
+            124.39
+          ]
+        },
+        {
+          "position": "A07",
+          "physical_label": "A4",
+          "contact": "GPA4",
+          "net": "MCP_GPA4",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -3.81,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            88.19,
+            124.39
+          ]
+        },
+        {
+          "position": "A08",
+          "physical_label": "A5",
+          "contact": "GPA5",
+          "net": "MCP_GPA5",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -6.35,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            85.65,
+            124.39
+          ]
+        },
+        {
+          "position": "A09",
+          "physical_label": "A6",
+          "contact": "GPA6",
+          "net": "MCP_GPA6",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -8.89,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            83.11,
+            124.39
+          ]
+        },
+        {
+          "position": "A10",
+          "physical_label": "A7",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -11.43,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            80.57,
+            124.39
+          ]
+        },
+        {
+          "position": "B01",
+          "physical_label": "VCC",
+          "contact": "VDD",
+          "net": "3V3_EXT",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            11.43,
+            6.35
+          ],
+          "on_chassis_xy_mm": [
+            103.43,
+            121.85
+          ]
+        },
+        {
+          "position": "B02",
+          "physical_label": "ITB",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            8.89,
+            6.35
+          ],
+          "on_chassis_xy_mm": [
+            100.89,
+            121.85
+          ]
+        },
+        {
+          "position": "B03",
+          "physical_label": "B0",
+          "contact": "GPB0",
+          "net": "MCP_GPB0",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            6.35,
+            6.35
+          ],
+          "on_chassis_xy_mm": [
+            98.35,
+            121.85
+          ]
+        },
+        {
+          "position": "B04",
+          "physical_label": "B1",
+          "contact": "GPB1",
+          "net": "MCP_GPB1",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            3.81,
+            6.35
+          ],
+          "on_chassis_xy_mm": [
+            95.81,
+            121.85
+          ]
+        },
+        {
+          "position": "B05",
+          "physical_label": "B2",
+          "contact": "GPB2",
+          "net": "MCP_GPB2",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            1.27,
+            6.35
+          ],
+          "on_chassis_xy_mm": [
+            93.27,
+            121.85
+          ]
+        },
+        {
+          "position": "B06",
+          "physical_label": "B3",
+          "contact": "GPB3",
+          "net": "MCP_GPB3",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -1.27,
+            6.35
+          ],
+          "on_chassis_xy_mm": [
+            90.73,
+            121.85
+          ]
+        },
+        {
+          "position": "B07",
+          "physical_label": "B4",
+          "contact": "GPB4",
+          "net": "MCP_GPB4",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -3.81,
+            6.35
+          ],
+          "on_chassis_xy_mm": [
+            88.19,
+            121.85
+          ]
+        },
+        {
+          "position": "B08",
+          "physical_label": "B5",
+          "contact": "GPB5",
+          "net": "MCP_GPB5",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -6.35,
+            6.35
+          ],
+          "on_chassis_xy_mm": [
+            85.65,
+            121.85
+          ]
+        },
+        {
+          "position": "B09",
+          "physical_label": "B6",
+          "contact": "GPB6",
+          "net": "MCP_GPB6",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -8.89,
+            6.35
+          ],
+          "on_chassis_xy_mm": [
+            83.11,
+            121.85
+          ]
+        },
+        {
+          "position": "B10",
+          "physical_label": "B7",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -11.43,
+            6.35
+          ],
+          "on_chassis_xy_mm": [
+            80.57,
+            121.85
+          ]
+        },
+        {
+          "position": "C01",
+          "physical_label": "A2",
+          "contact": "A2",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            11.43,
+            -8.89
+          ],
+          "on_chassis_xy_mm": [
+            103.43,
+            106.61
+          ]
+        },
+        {
+          "position": "C02",
+          "physical_label": "A1",
+          "contact": "A1",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            8.89,
+            -8.89
+          ],
+          "on_chassis_xy_mm": [
+            100.89,
+            106.61
+          ]
+        },
+        {
+          "position": "C03",
+          "physical_label": "A0",
+          "contact": "A0",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            6.35,
+            -8.89
+          ],
+          "on_chassis_xy_mm": [
+            98.35,
+            106.61
+          ]
+        },
+        {
+          "position": "C04",
+          "physical_label": "RESET",
+          "contact": "RESET",
+          "net": "MCP_RESET_N",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            3.81,
+            -8.89
+          ],
+          "on_chassis_xy_mm": [
+            95.81,
+            106.61
+          ]
+        },
+        {
+          "position": "C05",
+          "physical_label": "NC/SO",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            1.27,
+            -8.89
+          ],
+          "on_chassis_xy_mm": [
+            93.27,
+            106.61
+          ]
+        },
+        {
+          "position": "C06",
+          "physical_label": "NC/CS",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -1.27,
+            -8.89
+          ],
+          "on_chassis_xy_mm": [
+            90.73,
+            106.61
+          ]
+        },
+        {
+          "position": "C07",
+          "physical_label": "SDA/SI",
+          "contact": "SDA",
+          "net": "I2C_SDA",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -3.81,
+            -8.89
+          ],
+          "on_chassis_xy_mm": [
+            88.19,
+            106.61
+          ]
+        },
+        {
+          "position": "C08",
+          "physical_label": "SCL/SCK",
+          "contact": "SCL",
+          "net": "I2C_SCL",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -6.35,
+            -8.89
+          ],
+          "on_chassis_xy_mm": [
+            85.65,
+            106.61
+          ]
+        },
+        {
+          "position": "C09",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -8.89,
+            -8.89
+          ],
+          "on_chassis_xy_mm": [
+            83.11,
+            106.61
+          ]
+        },
+        {
+          "position": "C10",
+          "physical_label": "VCC",
+          "contact": "VDD",
+          "net": "3V3_EXT",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -11.43,
+            -8.89
+          ],
+          "on_chassis_xy_mm": [
+            80.57,
+            106.61
+          ]
+        }
+      ],
+      "anchor_on_chassis_mm": [
+        92,
+        115.5
+      ],
+      "carrier_anchor_mm": [
+        74,
+        59.5
+      ],
+      "drawing_body_mm": [
+        26,
+        21
+      ],
+      "carrier_body_envelope_mm": [
+        26,
+        21
+      ],
+      "placement": "从元件面、HW-839 在上、MCP23017 在下定 A/B/C。装到母板时 HW-839 端朝 +X，A和B靠 +Y 一侧。A、B、C 三排各10针。"
+    },
+    "M03": {
+      "module": "SPI Flash 原模块",
+      "view": "器件面、排针在左、芯片在右，商品图CN3在左上。P01从VCC端沿列向DI。",
+      "geometry_status": "previous_envelope_no_new_native_footprint",
+      "pads": [
+        {
+          "position": "P01",
+          "physical_label": "VCC",
+          "contact": "VCC",
+          "net": "3V3_EXT",
+          "intent": "connect"
+        },
+        {
+          "position": "P02",
+          "physical_label": "CS",
+          "contact": "CS",
+          "net": "PA15",
+          "intent": "connect"
+        },
+        {
+          "position": "P03",
+          "physical_label": "DO",
+          "contact": "DO",
+          "net": "PA6",
+          "intent": "connect"
+        },
+        {
+          "position": "P04",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect"
+        },
+        {
+          "position": "P05",
+          "physical_label": "CLK",
+          "contact": "CLK",
+          "net": "PA5",
+          "intent": "connect"
+        },
+        {
+          "position": "P06",
+          "physical_label": "DI",
+          "contact": "DI",
+          "net": "PA7",
+          "intent": "connect"
+        }
+      ]
+    },
+    "M04": {
+      "module": "TB6612 模块",
+      "view": "器件面向上，商品图源左上方CN5，右上方CN6，黄色贴片电容在芯片上方。L/R各从上往下。",
+      "geometry_status": "candidate_pre_layout",
+      "pads": [
+        {
+          "position": "L01",
+          "physical_label": "VM",
+          "contact": "VM",
+          "net": "5V_BUS",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -8.89,
+            -10.16
+          ],
+          "on_chassis_xy_mm": [
+            133.61,
+            77.34
+          ]
+        },
+        {
+          "position": "L02",
+          "physical_label": "VCC",
+          "contact": "VCC",
+          "net": "3V3_EXT",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -6.35,
+            -10.16
+          ],
+          "on_chassis_xy_mm": [
+            136.15,
+            77.34
+          ]
+        },
+        {
+          "position": "L03",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -3.81,
+            -10.16
+          ],
+          "on_chassis_xy_mm": [
+            138.69,
+            77.34
+          ]
+        },
+        {
+          "position": "L04",
+          "physical_label": "AO1",
+          "contact": "AO1",
+          "net": "MOTOR_A1",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -1.27,
+            -10.16
+          ],
+          "on_chassis_xy_mm": [
+            141.23,
+            77.34
+          ]
+        },
+        {
+          "position": "L05",
+          "physical_label": "AO2",
+          "contact": "AO2",
+          "net": "MOTOR_A2",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            1.27,
+            -10.16
+          ],
+          "on_chassis_xy_mm": [
+            143.77,
+            77.34
+          ]
+        },
+        {
+          "position": "L06",
+          "physical_label": "BO2",
+          "contact": "BO2",
+          "net": "MOTOR_B2",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            3.81,
+            -10.16
+          ],
+          "on_chassis_xy_mm": [
+            146.31,
+            77.34
+          ]
+        },
+        {
+          "position": "L07",
+          "physical_label": "BO1",
+          "contact": "BO1",
+          "net": "MOTOR_B1",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            6.35,
+            -10.16
+          ],
+          "on_chassis_xy_mm": [
+            148.85,
+            77.34
+          ]
+        },
+        {
+          "position": "L08",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            8.89,
+            -10.16
+          ],
+          "on_chassis_xy_mm": [
+            151.39,
+            77.34
+          ]
+        },
+        {
+          "position": "R01",
+          "physical_label": "PWMA",
+          "contact": "PWMA",
+          "net": "MOTOR_PWM_A",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -8.89,
+            10.16
+          ],
+          "on_chassis_xy_mm": [
+            133.61,
+            97.66
+          ]
+        },
+        {
+          "position": "R02",
+          "physical_label": "AIN2",
+          "contact": "AIN2",
+          "net": "MCP_GPA1",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -6.35,
+            10.16
+          ],
+          "on_chassis_xy_mm": [
+            136.15,
+            97.66
+          ]
+        },
+        {
+          "position": "R03",
+          "physical_label": "AIN1",
+          "contact": "AIN1",
+          "net": "MCP_GPA0",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -3.81,
+            10.16
+          ],
+          "on_chassis_xy_mm": [
+            138.69,
+            97.66
+          ]
+        },
+        {
+          "position": "R04",
+          "physical_label": "STBY",
+          "contact": "STBY",
+          "net": "STBY_OUT",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -1.27,
+            10.16
+          ],
+          "on_chassis_xy_mm": [
+            141.23,
+            97.66
+          ]
+        },
+        {
+          "position": "R05",
+          "physical_label": "BIN1",
+          "contact": "BIN1",
+          "net": "MCP_GPA2",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            1.27,
+            10.16
+          ],
+          "on_chassis_xy_mm": [
+            143.77,
+            97.66
+          ]
+        },
+        {
+          "position": "R06",
+          "physical_label": "BIN2",
+          "contact": "BIN2",
+          "net": "MCP_GPA3",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            3.81,
+            10.16
+          ],
+          "on_chassis_xy_mm": [
+            146.31,
+            97.66
+          ]
+        },
+        {
+          "position": "R07",
+          "physical_label": "PWMB",
+          "contact": "PWMB",
+          "net": "MOTOR_PWM_B",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            6.35,
+            10.16
+          ],
+          "on_chassis_xy_mm": [
+            148.85,
+            97.66
+          ]
+        },
+        {
+          "position": "R08",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            8.89,
+            10.16
+          ],
+          "on_chassis_xy_mm": [
+            151.39,
+            97.66
+          ]
+        }
+      ],
+      "confirmed_hardware": {
+        "variant": "普中精灵套装②号蓝色 TB6612 电机驱动板，CN5/CN6",
+        "evidence": "2026-12-03 用户确认与套装商品参考图中②号蓝板一致，后续实物元件面照片确认全部16脚",
+        "kit_photo": "stm32-rfid-smart-bin/hardware/current-low-cost/reference-images/puzhong-sensor-module-kit.jpg",
+        "second_kit_photo": "微信图片_20260923153740_23_66.jpg（第⑧组第一排中央）",
+        "pin_photo": "复核/实物资料/M04_TB6612_元件面针序.jpg",
+        "ruler_photo": "复核/实物资料/M04_TB6612_同排尺照.jpg",
+        "row_center_distance_nominal_mm": 20.32,
+        "measured_on_this_unit": false,
+        "printed_rows": {
+          "L": [
+            "VM",
+            "VCC",
+            "GND",
+            "AO1",
+            "AO2",
+            "BO2",
+            "BO1",
+            "GND"
+          ],
+          "R": [
+            "PWMA",
+            "AIN2",
+            "AIN1",
+            "STBY",
+            "BIN1",
+            "BIN2",
+            "PWMB",
+            "GND"
+          ]
+        }
+      },
+      "anchor_on_chassis_mm": [
+        142.5,
+        87.5
+      ],
+      "carrier_anchor_mm": [
+        124.5,
+        31.5
+      ],
+      "drawing_body_mm": [
+        25,
+        25
+      ],
+      "carrier_body_envelope_mm": [
+        25,
+        25
+      ],
+      "placement": "元件面朝上，以板上字样正读、黄色电容朝上为针序视角。装到母板后电容端朝 −X，L/CN5 动力排靠 −Y，R/CN6 逻辑排靠 +Y。两只独立母座；动力排圆孔固定，逻辑排横向镀通槽微调。"
+    },
+    "M05": {
+      "module": "3.3 V 外设稳压",
+      "view": "对照Rface，功率芯片面朝观察者、三根排针伸向画面上方，P01从左至右；在Rback针名面同样针尖朝上时，次序相反。",
+      "geometry_status": "previous_envelope_no_new_native_footprint",
+      "pads": [
+        {
+          "position": "P01",
+          "physical_label": "VIN",
+          "contact": "IN",
+          "net": "5V_BUS",
+          "intent": "connect"
+        },
+        {
+          "position": "P02",
+          "physical_label": "OUT",
+          "contact": "OUT",
+          "net": "3V3_EXT",
+          "intent": "connect"
+        },
+        {
+          "position": "P03",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect"
+        }
+      ]
+    },
+    "M06": {
+      "module": "DFPlayer Mini",
+      "view": "TF金属面向上、卡口朝下，两列从图片上方向卡口数。L从VCC端、R从BUSY端开始。",
+      "geometry_status": "candidate_pre_layout",
+      "pads": [
+        {
+          "position": "L01",
+          "physical_label": "VCC",
+          "contact": "VCC",
+          "net": "5V_BUS",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            8.89,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            49.64,
+            126.14
+          ]
+        },
+        {
+          "position": "L02",
+          "physical_label": "RX",
+          "contact": "RX",
+          "net": "DF_RX",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            6.35,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            47.1,
+            126.14
+          ]
+        },
+        {
+          "position": "L03",
+          "physical_label": "TX",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            3.81,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            44.56,
+            126.14
+          ]
+        },
+        {
+          "position": "L04",
+          "physical_label": "DAC_R",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            1.27,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            42.02,
+            126.14
+          ]
+        },
+        {
+          "position": "L05",
+          "physical_label": "DAC_L",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -1.27,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            39.48,
+            126.14
+          ]
+        },
+        {
+          "position": "L06",
+          "physical_label": "SPK1",
+          "contact": "SPK_L6",
+          "net": "SPK_L6",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -3.81,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            36.94,
+            126.14
+          ]
+        },
+        {
+          "position": "L07",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -6.35,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            34.4,
+            126.14
+          ]
+        },
+        {
+          "position": "L08",
+          "physical_label": "SPK2",
+          "contact": "SPK_L8",
+          "net": "SPK_L8",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -8.89,
+            8.89
+          ],
+          "on_chassis_xy_mm": [
+            31.86,
+            126.14
+          ]
+        },
+        {
+          "position": "R01",
+          "physical_label": "BUSY",
+          "contact": "BUSY",
+          "net": "DF_BUSY_RAW",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            8.89,
+            -9.015
+          ],
+          "on_chassis_xy_mm": [
+            49.64,
+            108.235
+          ]
+        },
+        {
+          "position": "R02",
+          "physical_label": "USB-",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            6.35,
+            -9.015
+          ],
+          "on_chassis_xy_mm": [
+            47.1,
+            108.235
+          ]
+        },
+        {
+          "position": "R03",
+          "physical_label": "USB+",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            3.81,
+            -9.015
+          ],
+          "on_chassis_xy_mm": [
+            44.56,
+            108.235
+          ]
+        },
+        {
+          "position": "R04",
+          "physical_label": "ADKEY2",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            1.27,
+            -9.015
+          ],
+          "on_chassis_xy_mm": [
+            42.02,
+            108.235
+          ]
+        },
+        {
+          "position": "R05",
+          "physical_label": "ADKEY1",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -1.27,
+            -9.015
+          ],
+          "on_chassis_xy_mm": [
+            39.48,
+            108.235
+          ]
+        },
+        {
+          "position": "R06",
+          "physical_label": "IO2",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -3.81,
+            -9.015
+          ],
+          "on_chassis_xy_mm": [
+            36.94,
+            108.235
+          ]
+        },
+        {
+          "position": "R07",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect",
+          "footprint_xy_mm": [
+            -6.35,
+            -9.015
+          ],
+          "on_chassis_xy_mm": [
+            34.4,
+            108.235
+          ]
+        },
+        {
+          "position": "R08",
+          "physical_label": "IO1",
+          "contact": null,
+          "net": null,
+          "intent": "nc",
+          "footprint_xy_mm": [
+            -8.89,
+            -9.015
+          ],
+          "on_chassis_xy_mm": [
+            31.86,
+            108.235
+          ]
+        }
+      ],
+      "anchor_on_chassis_mm": [
+        40.75,
+        117.25
+      ],
+      "carrier_anchor_mm": [
+        22.75,
+        61.25
+      ],
+      "drawing_body_mm": [
+        21,
+        20
+      ],
+      "carrier_body_envelope_mm": [
+        21.5,
+        20.5
+      ],
+      "placement": "从 TF 卡面朝上、卡口向下分 L/R。装到母板时 TF 卡口朝 −X，L 位于 +Y，R 位于 −Y。两只独立 1×8 母座定位，R 侧用横向镀通槽候选。"
+    },
+    "M07": {
+      "module": "HC-05",
+      "view": "单排从实物STATE标记端向EN标记端；用户曾按物理顺序报出六个脚名；记录未将STATE端锚定到指定观察面的左或右。",
+      "geometry_status": "previous_envelope_no_new_native_footprint",
+      "pads": [
+        {
+          "position": "P01",
+          "physical_label": "STATE",
+          "contact": null,
+          "net": null,
+          "intent": "nc"
+        },
+        {
+          "position": "P02",
+          "physical_label": "RXD",
+          "contact": "RXD",
+          "net": "PA2",
+          "intent": "connect"
+        },
+        {
+          "position": "P03",
+          "physical_label": "TXD",
+          "contact": "TXD",
+          "net": "PA3",
+          "intent": "connect"
+        },
+        {
+          "position": "P04",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect"
+        },
+        {
+          "position": "P05",
+          "physical_label": "VCC",
+          "contact": "VCC",
+          "net": "5V_BUS",
+          "intent": "connect"
+        },
+        {
+          "position": "P06",
+          "physical_label": "EN",
+          "contact": null,
+          "net": null,
+          "intent": "nc"
+        }
+      ]
+    },
+    "M08": {
+      "module": "MPU6050",
+      "view": "器件面朝上、排针在左，商品图CN字在左下。由VCC端向INT端编号；与用户原照片记录INT→VCC方向相反，两端已相互对应。",
+      "geometry_status": "previous_envelope_no_new_native_footprint",
+      "pads": [
+        {
+          "position": "P01",
+          "physical_label": "VCC",
+          "contact": "VCC",
+          "net": "3V3_EXT",
+          "intent": "connect"
+        },
+        {
+          "position": "P02",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect"
+        },
+        {
+          "position": "P03",
+          "physical_label": "SCL",
+          "contact": "SCL",
+          "net": "I2C_SCL",
+          "intent": "connect"
+        },
+        {
+          "position": "P04",
+          "physical_label": "SDA",
+          "contact": "SDA",
+          "net": "I2C_SDA",
+          "intent": "connect"
+        },
+        {
+          "position": "P05",
+          "physical_label": "XDA",
+          "contact": null,
+          "net": null,
+          "intent": "nc"
+        },
+        {
+          "position": "P06",
+          "physical_label": "XCL",
+          "contact": null,
+          "net": null,
+          "intent": "nc"
+        },
+        {
+          "position": "P07",
+          "physical_label": "AD0",
+          "contact": "AD0",
+          "net": "GND",
+          "intent": "connect"
+        },
+        {
+          "position": "P08",
+          "physical_label": "INT",
+          "contact": null,
+          "net": null,
+          "intent": "nc"
+        }
+      ]
+    },
+    "M09": {
+      "module": "有源蜂鸣器",
+      "view": "蜂鸣器声孔面正视，排针在左、CN23位于其下。P01从上向下。",
+      "geometry_status": "previous_envelope_no_new_native_footprint",
+      "pads": [
+        {
+          "position": "P01",
+          "physical_label": "BP",
+          "contact": "BP",
+          "net": "PB9",
+          "intent": "connect"
+        },
+        {
+          "position": "P02",
+          "physical_label": "GND",
+          "contact": "GND",
+          "net": "GND",
+          "intent": "connect"
+        },
+        {
+          "position": "P03",
+          "physical_label": "VCC",
+          "contact": "VCC",
+          "net": "3V3_EXT",
+          "intent": "connect"
+        }
+      ]
+    }
+  }
+}

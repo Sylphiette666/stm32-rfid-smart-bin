@@ -1,0 +1,16 @@
+{
+  "compiler": "arm-none-eabi-gcc (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623",
+  "flash_image_bytes": 39396,
+  "flash_limit_bytes": 65536,
+  "ram_static_bytes": 11968,
+  "stack_reserved_bytes": 4096,
+  "ram_limit_bytes": 20480,
+  "hardware_tested": false,
+  "vector_entries_checked": 59,
+  "vector_order_matches_keil": true,
+  "files": {
+    "SmartBin_C1.bin": "dfe6b3244d6b52a1e4dfd375a90cf1690a668d5da6a33217b6e0e7042ecc352e",
+    "SmartBin_C1.elf": "9d260452ebfb49a62eeca36772dcc2c9ff967542855ac33ec10b970fab294862",
+    "SmartBin_C1.hex": "2832b4bc3aa34ae25d363cd0ef171d042a4fb95b7fd1a1f7e5d51be2016580e8"
+  }
+}

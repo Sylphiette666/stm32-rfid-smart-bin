@@ -1,0 +1,17 @@
+{
+  "wireRecords": 48,
+  "plannedHoles": 40,
+  "occupiedHoles": 33,
+  "unusedHoles": [
+    "14d",
+    "14e",
+    "17c",
+    "17d",
+    "17e",
+    "20e",
+    "21e"
+  ],
+  "resetExcelRow": 37,
+  "sourceScope": "截至RC522接入，正常目标，非已完成验收",
+  "formulaScan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "errno": 0,
+  "request_id": 397405814300787337,
+  "server_time": 1790152088,
+  "cfrom_id": 0,
+  "hitrisk": 0,
+  "appeal_status": 0,
+  "is_zombie": 0,
+  "vip_point": 0,
+  "vip_level": 1,
+  "svip10_id": "",
+  "vip_type": 0,
+  "sharetype": 0,
+  "view_visited": 0,
+  "view_limit": 0,
+  "expired_type": 0,
+  "share_id": 30455739482,
+  "uk": 908756252,
+  "is_webmaster": true,
+  "list": [
+    {
+      "category": 6,
+      "extent_int8": 0,
+      "fs_id": 976508767587617,
+      "isdir": 1,
+      "local_ctime": 1694392383,
+      "local_mtime": 1694392383,
+      "path": "/sharelink908756252-110908516832729/普中-精灵开发板资料/2--开发板原理图/1-开发板原理图",
+      "server_ctime": 1694392383,
+      "server_filename": "1-开发板原理图",
+      "server_mtime": 1780452150,
+      "size": 0
+    },
+    {
+      "category": 6,
+      "extent_int8": 0,
+      "fs_id": 988159126856065,
+      "isdir": 1,
+      "local_ctime": 1694392384,
+      "local_mtime": 1694392384,
+      "path": "/sharelink908756252-110908516832729/普中-精灵开发板资料/2--开发板原理图/2-开发板结构图",
+      "server_ctime": 1694392384,
+      "server_filename": "2-开发板结构图",
+      "server_mtime": 1780452150,
+      "size": 0
+    }
+  ],
+  "cur_total": 2,
+  "show_msg": "success"
+}

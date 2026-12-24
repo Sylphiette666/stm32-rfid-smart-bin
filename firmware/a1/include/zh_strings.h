@@ -42,6 +42,7 @@
 #define ZH_MENU_22 "\350\260\203\350\212\202\350\257\255\351\237\263\351\237\263\351\207\217" /* Menu 22: volume */
 #define ZH_MENU_23 "\346\211\213\345\212\250\345\274\200\347\233\226\345\217\226\347\211\251" /* Menu 23: manual open retrieve */
 #define ZH_MENU_24 "\346\211\213\345\212\250\345\274\200\345\205\263\347\205\247\346\230\216" /* Menu 24: manual light toggle */
+#define ZH_MENU_25 "\346\211\213\345\212\250\345\276\252\350\277\271\350\260\203\350\257\225" /* Menu 25: offline manual line follow */
 #define ZH_FLT_ESTOP "\346\200\245\345\201\234" /* Fault: E-stop */
 #define ZH_FLT_COLLISION "\347\242\260\346\222\236" /* Fault: collision */
 #define ZH_FLT_TILT "\345\200\276\345\200\222" /* Fault: tilt */
@@ -93,7 +94,7 @@
 #define ZH_HOME_FAULT_OK "\346\225\205\351\232\234:\346\227\240 \347\263\273\347\273\237\346\255\243\345\270\270" /* Home no fault line */
 #define ZH_HOME_FAULT_PREFIX "\346\225\205\351\232\234:" /* Home fault prefix */
 #define ZH_HOME_HINT "\350\223\235\351\224\256\350\217\234\345\215\225 \347\272\242\350\277\224\345\233\236" /* Home bottom hint */
-#define ZH_MENU_HDR_FMT "\001\350\217\234\345\215\225%u/25 \347\224\250\346\210\267%u" /* Menu header */
+#define ZH_MENU_HDR_FMT "\001\350\217\234\345\215\225%u/26 \347\224\250\346\210\267%u" /* Menu header */
 #define ZH_MENU_ITEM_FMT "\002> %s" /* Menu selected item */
 #define ZH_HINT_BLUE_HOLD "\002\350\223\235\351\224\256\351\225\277\346\214\2111\347\247\222\347\241\256\350\256\244" /* Hint blue hold confirm */
 #define ZH_HINT_RED_BACK "\002\347\272\242\351\224\256\350\277\224\345\233\236\344\270\273\351\241\265" /* Hint red back */
@@ -161,6 +162,21 @@
 #define ZH_ACT_LINE_HDR "\001\350\207\252\345\212\250\345\276\252\350\277\271\350\241\214\351\251\266\344\270\255" /* Activity: line following */
 #define ZH_ACT_LINE_TGT_FMT "\002\347\233\256\346\240\207\347\253\231\347\202\271:\347\254\254%u\347\253\231" /* Line target station */
 #define ZH_ACT_LINE_PRG_FMT "\002\345\267\262\350\277\207\346\240\207\350\256\260:%u/%u" /* Line station progress */
+#define ZH_LINE_UI_IDLE "\001\346\211\213\345\212\250\345\276\252\350\277\271 \345\276\205\346\234\272" /* Manual line UI standby header */
+#define ZH_LINE_UI_RUN "\001\346\211\213\345\212\250\345\276\252\350\277\271 \350\277\220\350\241\214" /* Manual line UI running header */
+#define ZH_LINE_UI_SEARCH "\001\346\211\213\345\212\250\345\276\252\350\277\271 \345\257\273\347\272\277" /* Manual line UI searching header */
+#define ZH_LINE_UI_SNS_FMT "\002\345\267\246%u \344\270\255%u \345\217\263%u %s" /* Manual line UI live sensors */
+#define ZH_LINE_UI_SPD_FMT "\002\351\200\237:%u%% %s" /* Manual line UI speed and status */
+#define ZH_LINE_UI_OUT_FMT "\002%u%% \345\267\246%+d \345\217\263%+d" /* Manual line UI live motor PWM */
+#define ZH_LINE_UI_HINT_IDLE "\002\346\214\211\345\220\257\345\201\234 \350\223\235\346\215\242\345\267\246\345\217\263" /* Manual line UI idle hint */
+#define ZH_LINE_UI_HINT_RUN "\002\346\227\213\351\222\256\350\260\203\351\200\237/\346\214\211\346\232\202\345\201\234" /* Manual line UI run hint */
+#define ZH_LINE_DIR_NORM "\346\255\243" /* Line sensors normal order */
+#define ZH_LINE_DIR_SWAP "\345\217\215" /* Line sensors swapped order */
+#define ZH_LINE_ST_READY "\345\260\261\347\273\252" /* Manual line status ready */
+#define ZH_LINE_ST_ESTOP "\346\200\245\345\201\234\344\270\255" /* Manual line status estop */
+#define ZH_LINE_ST_LOST "\345\267\262\350\204\261\347\272\277" /* Manual line status lost */
+#define ZH_LINE_ST_COLL "\346\234\211\347\242\260\346\222\236" /* Manual line status collision */
+#define ZH_LINE_ST_FAULT "\346\234\211\346\225\205\351\232\234" /* Manual line status fault */
 #define ZH_ACT_ARRIVED_HDR "\001\345\267\262\345\210\260\350\276\276\347\233\256\346\240\207\347\253\231\347\202\271" /* Activity: arrived */
 #define ZH_ACT_ARRIVED_L1 "\002\345\276\252\350\277\271\344\273\273\345\212\241\345\267\262\345\256\214\346\210\220" /* Line task complete */
 #define ZH_ACT_ARRIVED_L2 "\002\345\267\262\345\210\207\345\233\236\346\212\225\346\224\276\346\250\241\345\274\217" /* Returned to deposit mode */

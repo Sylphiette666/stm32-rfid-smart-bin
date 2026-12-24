@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-label="SmartBin C1 离线 PCB 布局">
+<style>text{font-family:system-ui,sans-serif;fill:#1a2926}.head{font-weight:700}.muted{fill:#456158}.pin{font-size:10px;font-weight:700}</style>
+<rect width="900" height="900" fill="#fbfcf9"/>
+<text x="52" y="32" font-size="24" class="head">SmartBin C1 · 100 × 100 mm 母板俯视</text>
+<rect x="52" y="53" width="600" height="600" fill="#dfece4" stroke="#1b694a" />
+<path d="M 112 653 L 112 53" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 52 593 L 652 593" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 172 653 L 172 53" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 52 533 L 652 533" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 232 653 L 232 53" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 52 473 L 652 473" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 292 653 L 292 53" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 52 413 L 652 413" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 352 653 L 352 53" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 52 353 L 652 353" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 412 653 L 412 53" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 52 293 L 652 293" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 472 653 L 472 53" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 52 233 L 652 233" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 532 653 L 532 53" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 52 173 L 652 173" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 592 653 L 592 53" stroke="#b4c8bb" stroke-width=".45"/>
+<path d="M 52 113 L 652 113" stroke="#b4c8bb" stroke-width=".45"/>
+<rect x="58" y="353" width="78" height="162" fill="#f7f4dd" stroke="#ab8b47" stroke-dasharray="4,3"/>
+<rect x="-50.0" y="203.0" width="120.0" height="102.0" fill="#f7f4dd" stroke="#ab8b47" stroke-dasharray="4,3"/>
+<rect x="202.0" y="533.0" width="48.60000000000001" height="72.0" fill="#f7f4dd" stroke="#ab8b47" stroke-dasharray="4,3"/>
+<rect x="582.52" y="533.0" width="69.47999999999999" height="72.0" fill="#f7f4dd" stroke="#ab8b47" stroke-dasharray="4,3"/>
+<rect x="86.38" y="318.26" width="21.24" height="36.54" fill="#9ab2a2" stroke="none" />
+<text x="97" y="315" class="pin" text-anchor="middle">JP9</text>
+<rect x="589.66" y="499.88" width="36.54000000000002" height="21.239999999999995" fill="#9ab2a2" stroke="none" />
+<rect x="269.79999999999995" y="534.02" width="110.46000000000002" height="63.959999999999994" fill="#9ab2a2" stroke="none" />
+<rect x="228.4" y="489.20000000000005" width="18.00000000000002" height="42.60000000000001" fill="#9ab2a2" stroke="none" />
+<rect x="512.5" y="205.09999999999997" width="42.599999999999966" height="18.0" fill="#9ab2a2" stroke="none" />
+<rect x="567.1" y="127.09999999999997" width="42.599999999999966" height="18.0" fill="#9ab2a2" stroke="none" />
+<rect x="413.8" y="193.70000000000002" width="21.599999999999966" height="25.199999999999932" fill="#9ab2a2" stroke="none" />
+<rect x="409.90000000000003" y="419.9" width="21.599999999999966" height="25.200000000000017" fill="#9ab2a2" stroke="none" />
+<rect x="538.6" y="341.9" width="21.599999999999966" height="25.200000000000017" fill="#9ab2a2" stroke="none" />
+<rect x="505.6" y="343.70000000000005" width="25.199999999999932" height="21.599999999999966" fill="#9ab2a2" stroke="none" />
+<rect x="507.40000000000003" y="314.59999999999997" width="21.599999999999966" height="25.200000000000017" fill="#9ab2a2" stroke="none" />
+<rect x="474.40000000000003" y="343.70000000000005" width="25.199999999999932" height="21.599999999999966" fill="#9ab2a2" stroke="none" />
+<rect x="427.6" y="534.8" width="25.199999999999974" height="21.60000000000001" fill="#9ab2a2" stroke="none" />
+<rect x="503.5" y="579.8" width="21.599999999999966" height="25.199999999999996" fill="#9ab2a2" stroke="none" />
+<rect x="431.50000000000006" y="343.70000000000005" width="25.199999999999974" height="21.599999999999966" fill="#9ab2a2" stroke="none" />
+<rect x="563.02" y="344.29999999999995" width="11.760000000000048" height="20.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="531.4000000000001" y="325.22" width="20.400000000000034" height="11.759999999999962" fill="#9ab2a2" stroke="none" />
+<rect x="492.82" y="320.9" width="11.760000000000048" height="20.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="469.0" y="329.12" width="20.400000000000034" height="11.759999999999962" fill="#9ab2a2" stroke="none" />
+<rect x="422.20000000000005" y="559.22" width="20.400000000000034" height="11.760000000000005" fill="#9ab2a2" stroke="none" />
+<rect x="527.92" y="582.2" width="11.760000000000048" height="20.400000000000002" fill="#9ab2a2" stroke="none" />
+<rect x="430.4200000000001" y="320.9" width="11.759999999999962" height="20.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="437.79999999999995" y="204.32" width="20.400000000000034" height="11.760000000000048" fill="#9ab2a2" stroke="none" />
+<rect x="410.5" y="403.22" width="20.400000000000034" height="11.759999999999962" fill="#9ab2a2" stroke="none" />
+<rect x="554.8" y="315.62" width="20.400000000000034" height="23.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="531.4000000000001" y="296.12" width="20.400000000000034" height="23.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="508.0" y="288.32" width="20.400000000000034" height="23.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="480.70000000000005" y="580.8199999999999" width="20.400000000000034" height="23.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="480.70000000000005" y="253.21999999999994" width="20.400000000000034" height="23.16000000000004" fill="#9ab2a2" stroke="none" />
+<rect x="262.9" y="313.21999999999997" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="247.29999999999998" y="313.21999999999997" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="566.62" y="504.79999999999995" width="20.160000000000082" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="371.62" y="625.7" width="20.159999999999997" height="11.399999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="145.42000000000002" y="99.19999999999993" width="20.159999999999997" height="11.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="562.7199999999999" y="208.39999999999995" width="20.160000000000082" height="11.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="613.9000000000001" y="126.01999999999992" width="11.400000000000034" height="20.160000000000082" fill="#9ab2a2" stroke="none" />
+<rect x="398.92" y="493.09999999999997" width="20.159999999999997" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="337.0" y="492.62" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="496.41999999999996" y="177.19999999999993" width="20.160000000000082" height="11.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="414.52" y="177.19999999999993" width="20.159999999999997" height="11.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="461.79999999999995" y="204.01999999999992" width="11.400000000000034" height="20.160000000000082" fill="#9ab2a2" stroke="none" />
+<rect x="461.79999999999995" y="227.41999999999996" width="11.400000000000034" height="20.160000000000082" fill="#9ab2a2" stroke="none" />
+<rect x="399.4" y="200.11999999999998" width="11.400000000000034" height="20.160000000000082" fill="#9ab2a2" stroke="none" />
+<rect x="397.72" y="550.4000000000001" width="20.159999999999997" height="11.400000000000002" fill="#9ab2a2" stroke="none" />
+<rect x="582.7" y="375.62" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="582.7" y="399.02" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="492.52" y="500.90000000000003" width="20.160000000000082" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="489.09999999999997" y="535.52" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="383.32" y="536.0" width="20.159999999999997" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="465.70000000000005" y="266.41999999999996" width="11.400000000000034" height="20.16000000000004" fill="#9ab2a2" stroke="none" />
+<rect x="270.7" y="352.21999999999997" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="398.79999999999995" y="580.8199999999999" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="313.12" y="500.90000000000003" width="20.159999999999997" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="465.2199999999999" y="403.4" width="20.160000000000082" height="11.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="551.5" y="266.41999999999996" width="11.400000000000034" height="20.16000000000004" fill="#9ab2a2" stroke="none" />
+<rect x="446.20000000000005" y="402.92" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="430.6" y="297.62" width="11.399999999999991" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="535.9000000000001" y="270.32" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="555.4000000000001" y="289.82" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="480.82" y="282.49999999999994" width="20.160000000000082" height="11.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="493.0" y="297.62" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="477.40000000000003" y="297.62" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="504.70000000000005" y="262.5199999999999" width="11.400000000000034" height="20.16000000000004" fill="#9ab2a2" stroke="none" />
+<rect x="461.79999999999995" y="289.82" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="488.62" y="403.4" width="20.160000000000082" height="11.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="512.02" y="403.4" width="20.160000000000082" height="11.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="457.41999999999996" y="539.9000000000001" width="20.160000000000082" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="457.41999999999996" y="555.5" width="20.160000000000082" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="496.41999999999996" y="563.3" width="20.160000000000082" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="465.70000000000005" y="570.62" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="445.12000000000006" y="262.82" width="13.559999999999945" height="27.360000000000014" fill="#9ab2a2" stroke="none" />
+<rect x="415.0" y="336.62" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="571.0" y="289.82" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="430.6" y="274.21999999999997" width="11.399999999999991" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="567.0999999999999" y="266.41999999999996" width="11.400000000000034" height="20.16000000000004" fill="#9ab2a2" stroke="none" />
+<rect x="488.62" y="418.99999999999994" width="20.160000000000082" height="11.400000000000034" fill="#9ab2a2" stroke="none" />
+<rect x="450.09999999999997" y="570.62" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="519.8199999999999" y="563.3" width="20.160000000000082" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="415.0" y="313.21999999999997" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="434.5" y="426.32" width="11.400000000000034" height="20.159999999999997" fill="#9ab2a2" stroke="none" />
+<rect x="383.8070866" y="566.23903988" width="20.159999999999997" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="422.32000000000005" y="450.19999999999993" width="20.16000000000004" height="11.400000000000013" fill="#9ab2a2" stroke="none" />
+<rect x="290.0870866" y="501.43903988" width="20.159999999999997" height="11.399999999999991" fill="#9ab2a2" stroke="none" />
+<rect x="461.79999999999995" y="453.62" width="11.400000000000034" height="20.160000000000018" fill="#9ab2a2" stroke="none" />
+<rect x="477.40000000000003" y="453.62" width="11.400000000000034" height="20.160000000000018" fill="#9ab2a2" stroke="none" />
+<rect x="70.0" y="190.70000000000002" width="129.0" height="123.0" fill="#b5d5bd" stroke="#387b55" />
+<text x="134.5" y="252.20000000000002" text-anchor="middle" font-weight="700" font-size="13">M06</text>
+<text x="134.5" y="267.20000000000005" text-anchor="middle" font-size="11">DFPlayer</text>
+<rect x="46.0" y="385.70000000000005" width="288.65999999999997" height="96.0" fill="#b5d5bd" stroke="#387b55" />
+<text x="190.32999999999998" y="433.70000000000005" text-anchor="middle" font-weight="700" font-size="13">M07</text>
+<text x="190.32999999999998" y="448.70000000000005" text-anchor="middle" font-size="11">HC-05</text>
+<rect x="250.48" y="500.41999999999996" width="332.04" height="137.16" fill="#b5d5bd" stroke="#387b55" />
+<text x="416.5" y="569.0" text-anchor="middle" font-weight="700" font-size="13">M01</text>
+<text x="416.5" y="584.0" text-anchor="middle" font-size="11">STM32</text>
+<rect x="426.70000000000005" y="366.74" width="156.0" height="126.0" fill="#b5d5bd" stroke="#387b55" />
+<text x="504.70000000000005" y="429.74" text-anchor="middle" font-weight="700" font-size="13">M02</text>
+<text x="504.70000000000005" y="444.73999999999995" text-anchor="middle" font-size="11">MCP23017</text>
+<rect x="270.1" y="67.40000000000003" width="150.0" height="150.0" fill="#b5d5bd" stroke="#387b55" />
+<text x="345.1" y="142.40000000000003" text-anchor="middle" font-weight="700" font-size="13">M08</text>
+<text x="345.1" y="157.40000000000003" text-anchor="middle" font-size="11">MPU6050</text>
+<rect x="121.30000000000001" y="69.50000000000009" width="137.99999999999997" height="114.0" fill="#b5d5bd" stroke="#387b55" />
+<text x="190.29999999999998" y="126.50000000000009" text-anchor="middle" font-weight="700" font-size="13">M03</text>
+<text x="190.29999999999998" y="141.50000000000009" text-anchor="middle" font-size="11">Flash</text>
+<rect x="276.1" y="226.70000000000002" width="150.0" height="150.0" fill="#b5d5bd" stroke="#387b55" />
+<text x="351.1" y="301.70000000000005" text-anchor="middle" font-weight="700" font-size="13">M04</text>
+<text x="351.1" y="316.70000000000005" text-anchor="middle" font-size="11">TB6612</text>
+<rect x="67.72" y="529.7" width="132.66000000000008" height="54.0" fill="#b5d5bd" stroke="#387b55" />
+<text x="134.05000000000004" y="556.7" text-anchor="middle" font-weight="700" font-size="13">M05</text>
+<text x="134.05000000000004" y="571.7" text-anchor="middle" font-size="11">3.3 V 稳压</text>
+<rect x="438.70000000000005" y="270.14" width="144.0" height="90.0" fill="#b5d5bd" stroke="#387b55" />
+<text x="510.70000000000005" y="315.14" text-anchor="middle" font-weight="700" font-size="13">M09</text>
+<text x="510.70000000000005" y="330.14" text-anchor="middle" font-size="11">蜂鸣器</text>
+<circle cx="88" cy="617" r="24" fill="#fafaf6" stroke="#6c8175" stroke-dasharray="3,3"/><circle cx="88" cy="617" r="9.6" fill="#fbfcf9" stroke="#284c42"/>
+<circle cx="616" cy="617" r="24" fill="#fafaf6" stroke="#6c8175" stroke-dasharray="3,3"/><circle cx="616" cy="617" r="9.6" fill="#fbfcf9" stroke="#284c42"/>
+<circle cx="88" cy="89" r="24" fill="#fafaf6" stroke="#6c8175" stroke-dasharray="3,3"/><circle cx="88" cy="89" r="9.6" fill="#fbfcf9" stroke="#284c42"/>
+<circle cx="616" cy="89" r="24" fill="#fafaf6" stroke="#6c8175" stroke-dasharray="3,3"/><circle cx="616" cy="89" r="9.6" fill="#fbfcf9" stroke="#284c42"/>
+<rect x="172.0" y="328.76" width="72.0" height="42.47999999999999" fill="#f9cbb6" stroke="#9d4730" />
+<circle cx="196.000" cy="357.620" r="2.2" fill="#ad502d"/>
+<circle cx="196.000" cy="342.380" r="2.2" fill="#465950"/>
+<circle cx="211.240" cy="357.620" r="2.2" fill="#e1a88d"/>
+<circle cx="211.240" cy="342.380" r="2.2" fill="#e1a88d"/>
+<text x="208.0" y="327.26" class="pin" text-anchor="middle">J1</text>
+<rect x="347.14" y="413.0" width="57.72000000000003" height="72.0" fill="#f9cbb6" stroke="#9d4730" />
+<circle cx="360.760" cy="437.000" r="2.2" fill="#ad502d"/>
+<circle cx="376.000" cy="437.000" r="2.2" fill="#465950"/>
+<circle cx="391.240" cy="437.000" r="2.2" fill="#465950"/>
+<circle cx="360.760" cy="452.240" r="2.2" fill="#465950"/>
+<circle cx="376.000" cy="452.240" r="2.2" fill="#e1a88d"/>
+<circle cx="391.240" cy="452.240" r="2.2" fill="#e1a88d"/>
+<text x="376.0" y="411.5" class="pin" text-anchor="middle">J2</text>
+<rect x="216.76" y="242.0" width="42.47999999999999" height="66.0" fill="#f9cbb6" stroke="#9d4730" />
+<circle cx="230.380" cy="266.000" r="2.2" fill="#ad502d"/>
+<circle cx="245.620" cy="266.000" r="2.2" fill="#465950"/>
+<text x="238.0" y="240.5" class="pin" text-anchor="middle">J3</text>
+<rect x="432.76" y="101.0" width="42.48000000000003" height="66.0" fill="#f9cbb6" stroke="#9d4730" />
+<circle cx="446.380" cy="125.000" r="2.2" fill="#ad502d"/>
+<circle cx="461.620" cy="125.000" r="2.2" fill="#465950"/>
+<text x="454.0" y="99.5" class="pin" text-anchor="middle">J4</text>
+<rect x="587.14" y="149.0" width="57.72000000000003" height="66.0" fill="#f9cbb6" stroke="#9d4730" />
+<circle cx="600.760" cy="173.000" r="2.2" fill="#ad502d"/>
+<circle cx="616.000" cy="173.000" r="2.2" fill="#465950"/>
+<circle cx="631.240" cy="173.000" r="2.2" fill="#465950"/>
+<text x="616.0" y="147.5" class="pin" text-anchor="middle">J5</text>
+<rect x="489.52" y="101.0" width="72.95999999999998" height="72.0" fill="#f9cbb6" stroke="#9d4730" />
+<circle cx="548.860" cy="149.000" r="2.2" fill="#ad502d"/>
+<circle cx="533.620" cy="149.000" r="2.2" fill="#465950"/>
+<circle cx="518.380" cy="149.000" r="2.2" fill="#465950"/>
+<circle cx="503.140" cy="149.000" r="2.2" fill="#465950"/>
+<circle cx="548.860" cy="133.760" r="2.2" fill="#e1a88d"/>
+<circle cx="533.620" cy="133.760" r="2.2" fill="#e1a88d"/>
+<circle cx="518.380" cy="133.760" r="2.2" fill="#e1a88d"/>
+<circle cx="503.140" cy="133.760" r="2.2" fill="#e1a88d"/>
+<text x="526.0" y="99.5" class="pin" text-anchor="middle">J6</text>
+<rect x="438.64" y="71.0" width="48.72000000000003" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="447.760" cy="80.000" r="2.2" fill="#ad502d"/>
+<circle cx="463.000" cy="80.000" r="2.2" fill="#465950"/>
+<circle cx="478.240" cy="80.000" r="2.2" fill="#465950"/>
+<text x="463.0" y="69.5" class="pin" text-anchor="middle">J7</text>
+<rect x="607.0" y="369.02" width="18.0" height="63.95999999999998" fill="#fbfcf9" stroke="#356575" />
+<circle cx="616.000" cy="423.860" r="2.2" fill="#ad502d"/>
+<circle cx="616.000" cy="408.620" r="2.2" fill="#465950"/>
+<circle cx="616.000" cy="393.380" r="2.2" fill="#465950"/>
+<circle cx="616.000" cy="378.140" r="2.2" fill="#465950"/>
+<text x="616.0" y="367.52" class="pin" text-anchor="middle">J8</text>
+<rect x="126.16" y="608.0" width="109.68" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="135.280" cy="617.000" r="2.2" fill="#ad502d"/>
+<circle cx="150.520" cy="617.000" r="2.2" fill="#465950"/>
+<circle cx="165.760" cy="617.000" r="2.2" fill="#465950"/>
+<circle cx="181.000" cy="617.000" r="2.2" fill="#465950"/>
+<circle cx="196.240" cy="617.000" r="2.2" fill="#465950"/>
+<circle cx="211.480" cy="617.000" r="2.2" fill="#465950"/>
+<circle cx="226.720" cy="617.000" r="2.2" fill="#465950"/>
+<text x="181.0" y="606.5" class="pin" text-anchor="middle">J9</text>
+<rect x="144.4" y="494.0" width="79.2" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="153.520" cy="503.000" r="2.2" fill="#ad502d"/>
+<circle cx="168.760" cy="503.000" r="2.2" fill="#465950"/>
+<circle cx="184.000" cy="503.000" r="2.2" fill="#465950"/>
+<circle cx="199.240" cy="503.000" r="2.2" fill="#465950"/>
+<circle cx="214.480" cy="503.000" r="2.2" fill="#465950"/>
+<text x="184.0" y="492.5" class="pin" text-anchor="middle">J10</text>
+<rect x="595.0" y="268.64" width="18.0" height="48.72000000000003" fill="#fbfcf9" stroke="#356575" />
+<circle cx="604.000" cy="308.240" r="2.2" fill="#ad502d"/>
+<circle cx="604.000" cy="293.000" r="2.2" fill="#465950"/>
+<circle cx="604.000" cy="277.760" r="2.2" fill="#465950"/>
+<text x="604.0" y="267.14" class="pin" text-anchor="middle">J11</text>
+<rect x="73.0" y="127.63999999999999" width="18.0" height="48.72000000000003" fill="#fbfcf9" stroke="#356575" />
+<circle cx="82.000" cy="167.240" r="2.2" fill="#ad502d"/>
+<circle cx="82.000" cy="152.000" r="2.2" fill="#465950"/>
+<circle cx="82.000" cy="136.760" r="2.2" fill="#465950"/>
+<text x="82.0" y="126.13999999999999" class="pin" text-anchor="middle">J12</text>
+<rect x="596.26" y="332.0" width="33.480000000000075" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="605.380" cy="341.000" r="2.2" fill="#ad502d"/>
+<circle cx="620.620" cy="341.000" r="2.2" fill="#465950"/>
+<text x="613.0" y="330.5" class="pin" text-anchor="middle">J13</text>
+<rect x="581.02" y="236.0" width="63.95999999999998" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="590.140" cy="245.000" r="2.2" fill="#ad502d"/>
+<circle cx="605.380" cy="245.000" r="2.2" fill="#465950"/>
+<circle cx="620.620" cy="245.000" r="2.2" fill="#465950"/>
+<circle cx="635.860" cy="245.000" r="2.2" fill="#465950"/>
+<text x="613.0" y="234.5" class="pin" text-anchor="middle">J14</text>
+<rect x="487.0" y="193.64" width="18.0" height="48.72000000000003" fill="#fbfcf9" stroke="#356575" />
+<circle cx="496.000" cy="233.240" r="2.2" fill="#ad502d"/>
+<circle cx="496.000" cy="218.000" r="2.2" fill="#465950"/>
+<circle cx="496.000" cy="202.760" r="2.2" fill="#465950"/>
+<text x="496.0" y="192.14" class="pin" text-anchor="middle">J15</text>
+<rect x="625.0" y="268.64" width="18.0" height="48.72000000000003" fill="#fbfcf9" stroke="#356575" />
+<circle cx="634.000" cy="308.240" r="2.2" fill="#ad502d"/>
+<circle cx="634.000" cy="293.000" r="2.2" fill="#465950"/>
+<circle cx="634.000" cy="277.760" r="2.2" fill="#465950"/>
+<text x="634.0" y="267.14" class="pin" text-anchor="middle">J16</text>
+<rect x="439.0" y="222.25999999999996" width="18.0" height="33.480000000000075" fill="#fbfcf9" stroke="#356575" />
+<circle cx="448.000" cy="246.620" r="2.2" fill="#ad502d"/>
+<circle cx="448.000" cy="231.380" r="2.2" fill="#465950"/>
+<text x="448.0" y="220.75999999999996" class="pin" text-anchor="middle">J17</text>
+<rect x="519.64" y="185.0" width="48.72000000000003" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="528.760" cy="194.000" r="2.2" fill="#ad502d"/>
+<circle cx="544.000" cy="194.000" r="2.2" fill="#465950"/>
+<circle cx="559.240" cy="194.000" r="2.2" fill="#465950"/>
+<text x="544.0" y="183.5" class="pin" text-anchor="middle">J18</text>
+<rect x="221.26" y="212.0" width="33.47999999999999" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="230.380" cy="221.000" r="2.2" fill="#ad502d"/>
+<circle cx="245.620" cy="221.000" r="2.2" fill="#465950"/>
+<text x="238.0" y="210.5" class="pin" text-anchor="middle">J19</text>
+<rect x="440.26" y="182.0" width="33.480000000000075" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="464.620" cy="191.000" r="2.2" fill="#ad502d"/>
+<circle cx="449.380" cy="191.000" r="2.2" fill="#465950"/>
+<text x="457.0" y="180.5" class="pin" text-anchor="middle">J20</text>
+<rect x="607.0" y="448.64" width="18.0" height="48.72000000000003" fill="#fbfcf9" stroke="#356575" />
+<circle cx="616.000" cy="488.240" r="2.2" fill="#ad502d"/>
+<circle cx="616.000" cy="473.000" r="2.2" fill="#465950"/>
+<circle cx="616.000" cy="457.760" r="2.2" fill="#465950"/>
+<text x="616.0" y="447.14" class="pin" text-anchor="middle">J21</text>
+<rect x="501.40000000000003" y="71.0" width="79.19999999999993" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="571.480" cy="80.000" r="2.2" fill="#ad502d"/>
+<circle cx="556.240" cy="80.000" r="2.2" fill="#465950"/>
+<circle cx="541.000" cy="80.000" r="2.2" fill="#465950"/>
+<circle cx="525.760" cy="80.000" r="2.2" fill="#465950"/>
+<circle cx="510.520" cy="80.000" r="2.2" fill="#465950"/>
+<text x="541.0" y="69.5" class="pin" text-anchor="middle">J22</text>
+<rect x="519.64" y="227.0" width="48.72000000000003" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="559.240" cy="236.000" r="2.2" fill="#ad502d"/>
+<circle cx="544.000" cy="236.000" r="2.2" fill="#465950"/>
+<circle cx="528.760" cy="236.000" r="2.2" fill="#465950"/>
+<text x="544.0" y="225.5" class="pin" text-anchor="middle">J23</text>
+<rect x="110.26" y="332.0" width="33.47999999999999" height="18.0" fill="#fbfcf9" stroke="#356575" />
+<circle cx="134.620" cy="341.000" r="2.2" fill="#ad502d"/>
+<circle cx="119.380" cy="341.000" r="2.2" fill="#465950"/>
+<text x="127.0" y="330.5" class="pin" text-anchor="middle">J24</text>
+<text x="674" y="90" font-size="13" class="head">布局与安装</text>
+<text x="674" y="117" font-size="13" class="muted">100 × 100 mm，中心与旧版对齐</text>
+<text x="674" y="144" font-size="13" class="muted">四孔 Ø3.2 mm，孔距 88 × 88 mm</text>
+<text x="674" y="171" font-size="13" class="muted">+X 朝车头 →</text>
+<text x="674" y="198" font-size="13" class="head">接插件</text>
+<text x="674" y="225" font-size="13" class="muted">J1–J6  动力和急停，预留键壳</text>
+<text x="674" y="252" font-size="13" class="muted">J7–J24  2.54 mm 单排针</text>
+<text x="674" y="279" font-size="13" class="muted">浅绿色为原模块</text>
+<text x="674" y="306" font-size="13" class="muted">黄色虚线为天线或检修区</text>
+<text x="674" y="333" font-size="13" class="head">离线包络复核</text>
+<text x="674" y="360" font-size="13" class="muted">插头之间最小 2.00 mm</text>
+<text x="674" y="387" font-size="13" class="muted">插头到模块最小 2.05 mm</text>
+<text x="674" y="414" font-size="13" class="muted">76 个有效端点沿用原网名</text>
+<text x="674" y="441" font-size="13" class="muted">封装和最终针序待库图复核</text>
+<text x="674" y="468" font-size="13" class="muted">本图用于位置与装配审核</text>
+<text x="52" y="700" font-size="14" class="muted">PCB 左下角对应底板 (46, 69) mm。九块直插模块保留，TB6612 向车头微调 1 mm。</text>
+<text x="52" y="728" font-size="14" class="muted">连接器形状表示规划包络。实物选型、布线及嘉立创 EDA 回读仍待完成。</text>
+</svg>

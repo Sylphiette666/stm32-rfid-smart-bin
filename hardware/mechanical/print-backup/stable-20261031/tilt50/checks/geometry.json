@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "angle_degrees_from_bed": 50,
+  "base_still_one_piece": true,
+  "upper_still_one_piece": true,
+  "source_base_volume_mm3": 262921.92989796464,
+  "source_base_missing_volume_mm3": 0.0,
+  "removable_fixture_volume_mm3": 46216.889719934305,
+  "cradle_height_mm": 205,
+  "cradle_foot_length_mm": 175.1697777844051,
+  "fin_thickness_mm": 3.2,
+  "frame_beam_mm": 4,
+  "pad_width_mm": 12,
+  "pad_and_rail_thickness_mm": 3.2,
+  "starter_edge_thickness_mm": 0.48,
+  "physical_print_test": false,
+  "rated_stability": null,
+  "parts": {
+    "P01_tilt50_braced": {
+      "bounds_mm": [
+        [
+          6.0,
+          8.0,
+          0.0
+        ],
+        [
+          189.81076049804688,
+          228.0,
+          217.7063751220703
+        ]
+      ],
+      "watertight": true,
+      "connected_solids": 1,
+      "exterior_mesh_shells": 1,
+      "closed_internal_voids": 2
+    },
+    "P03_stand_flat": {
+      "bounds_mm": [
+        [
+          192.5,
+          3.0,
+          0.0
+        ],
+        [
+          252.5,
+          193.0,
+          24.0
+        ]
+      ],
+      "watertight": true,
+      "connected_solids": 1,
+      "exterior_mesh_shells": 1,
+      "closed_internal_voids": 0
+    },
+    "P02_upper_flat": {
+      "bounds_mm": [
+        [
+          8.0,
+          8.0,
+          0.0
+        ],
+        [
+          248.0,
+          198.0,
+          5.0
+        ]
+      ],
+      "watertight": true,
+      "connected_solids": 1,
+      "exterior_mesh_shells": 1,
+      "closed_internal_voids": 0
+    },
+    "P04_tray_flat": {
+      "bounds_mm": [
+        [
+          8.0,
+          207.0,
+          0.0
+        ],
+        [
+          88.0,
+          247.0,
+          5.0
+        ]
+      ],
+      "watertight": true,
+      "connected_solids": 1,
+      "exterior_mesh_shells": 1,
+      "closed_internal_voids": 0
+    }
+  }
+}

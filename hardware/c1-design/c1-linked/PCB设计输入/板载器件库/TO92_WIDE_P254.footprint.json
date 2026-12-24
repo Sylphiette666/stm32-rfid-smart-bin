@@ -1,0 +1,242 @@
+{
+  "pads": [
+    {
+      "number": "1",
+      "layer": 12,
+      "x": -100.0,
+      "y": 0.0,
+      "shape": [
+        "RECT",
+        59.0551,
+        59.0551,
+        0
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "2",
+      "layer": 12,
+      "x": 0.0,
+      "y": 0.0,
+      "shape": [
+        "ELLIPSE",
+        59.0551,
+        59.0551
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "3",
+      "layer": 12,
+      "x": 100.0,
+      "y": 0.0,
+      "shape": [
+        "ELLIPSE",
+        59.0551,
+        59.0551
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    }
+  ],
+  "lines": [
+    {
+      "layer": 3,
+      "startX": -70.8661,
+      "startY": -72.8346,
+      "endX": 70.8661,
+      "endY": -72.8346,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -92.7717,
+      "startY": 43.2601,
+      "endX": -82.9874,
+      "endY": 59.9258,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -82.9874,
+      "startY": 59.9258,
+      "endX": -70.2452,
+      "endY": 74.4555,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -70.2452,
+      "startY": 74.4555,
+      "endX": -54.9992,
+      "endY": 86.3314,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -54.9992,
+      "startY": 86.3314,
+      "endX": -37.7927,
+      "endY": 95.13,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -37.7927,
+      "startY": 95.13,
+      "endX": -19.2393,
+      "endY": 100.5379,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -19.2393,
+      "startY": 100.5379,
+      "endX": 0.0,
+      "endY": 102.3622,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -70.8661,
+      "startY": -72.8346,
+      "endX": -75.7742,
+      "endY": -67.7139,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -75.7742,
+      "startY": -67.7139,
+      "endX": -80.3131,
+      "endY": -62.2632,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -80.3131,
+      "startY": -62.2632,
+      "endX": -84.4607,
+      "endY": -56.5091,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -84.4607,
+      "startY": -56.5091,
+      "endX": -88.1969,
+      "endY": -50.4798,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -88.1969,
+      "startY": -50.4798,
+      "endX": -91.5033,
+      "endY": -44.2045,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 0.0,
+      "startY": 102.3622,
+      "endX": 19.2393,
+      "endY": 100.5379,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 19.2393,
+      "startY": 100.5379,
+      "endX": 37.7928,
+      "endY": 95.1301,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 37.7928,
+      "startY": 95.1301,
+      "endX": 54.9992,
+      "endY": 86.3314,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 54.9992,
+      "startY": 86.3314,
+      "endX": 70.2452,
+      "endY": 74.4556,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 70.2452,
+      "startY": 74.4556,
+      "endX": 82.9874,
+      "endY": 59.9258,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 82.9874,
+      "startY": 59.9258,
+      "endX": 92.7717,
+      "endY": 43.2601,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 91.5033,
+      "startY": -44.2045,
+      "endX": 88.1969,
+      "endY": -50.4798,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 88.1969,
+      "startY": -50.4798,
+      "endX": 84.4607,
+      "endY": -56.5091,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 84.4607,
+      "startY": -56.5091,
+      "endX": 80.3131,
+      "endY": -62.2632,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 80.3131,
+      "startY": -62.2632,
+      "endX": 75.7742,
+      "endY": -67.7139,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 75.7742,
+      "startY": -67.7139,
+      "endX": 70.8661,
+      "endY": -72.8346,
+      "width": 5.9055
+    }
+  ]
+}

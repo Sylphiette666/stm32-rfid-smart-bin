@@ -34,6 +34,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.smartbin.control.protocol.SensorId
 import com.smartbin.control.ui.components.SectionCard
 import com.smartbin.control.ui.components.StatusPill
 import com.smartbin.control.ui.theme.BorderSubtle
@@ -175,16 +176,21 @@ fun SensorsScreen(
         // 3. All Digital Inputs / Outputs Decoded from PA, PB, MCP_A, MCP_B
         item {
             SectionCard(title = "全路数字传感器与接口实时电平", icon = Icons.Default.Sensors) {
+                val collOn = cfg.isSensorEnabled(SensorId.COLL)
+                val obsOn = cfg.isSensorEnabled(SensorId.OBS)
+                val beamOn = cfg.isSensorEnabled(SensorId.BEAM)
+                val nearOn = cfg.isSensorEnabled(SensorId.NEAR)
+                val lineOn = cfg.isSensorEnabled(SensorId.LINE)
                 val items = listOf(
                     Triple("急停开关 PB13", raw.estopActive, if (raw.estopActive) "按下锁停" else "释放正常"),
-                    Triple("碰撞横杠 PB12", raw.collisionActive, if (raw.collisionActive) "触发碰撞" else "未碰撞"),
-                    Triple("前方避障 PB8", raw.obstacleDetected, if (raw.obstacleDetected) "前方有障" else "前方畅通"),
-                    Triple("投递口 F3 PA12", raw.beamBlocked, if (raw.beamBlocked) "光束遮挡" else "通光正常"),
+                    Triple("碰撞横杠 PB12", collOn && raw.collisionActive, if (!collOn) "已关闭" else if (raw.collisionActive) "触发碰撞" else "未碰撞"),
+                    Triple("前方避障 PB8", obsOn && raw.obstacleDetected, if (!obsOn) "已关闭" else if (raw.obstacleDetected) "前方有障" else "前方畅通"),
+                    Triple("投递口 F3 PA12", beamOn && raw.beamBlocked, if (!beamOn) "已关闭" else if (raw.beamBlocked) "光束遮挡" else "通光正常"),
                     Triple("闭盖微动 PB14", raw.lidSwitchClosed, if (raw.lidSwitchClosed) "闭合触发" else "未触发"),
-                    Triple("顶部靠近 GPB3", raw.nearDetected, if (raw.nearDetected) "检测到手" else "无遮挡"),
-                    Triple("循迹左探头 GPB0", raw.lineLeft, if (raw.lineLeft) "检测到黑线" else "白底"),
-                    Triple("循迹中探头 GPB1", raw.lineCenter, if (raw.lineCenter) "检测到黑线" else "白底"),
-                    Triple("循迹右探头 GPB2", raw.lineRight, if (raw.lineRight) "检测到黑线" else "白底"),
+                    Triple("顶部靠近 GPB3", nearOn && raw.nearDetected, if (!nearOn) "已关闭" else if (raw.nearDetected) "检测到手" else "无遮挡"),
+                    Triple("循迹左探头 GPB0", lineOn && raw.lineLeft, if (!lineOn) "已关闭" else if (raw.lineLeft) "黑胶带(灭)" else "白底(亮)"),
+                    Triple("循迹中探头 GPB1", lineOn && raw.lineCenter, if (!lineOn) "已关闭" else if (raw.lineCenter) "黑胶带(灭)" else "白底(亮)"),
+                    Triple("循迹右探头 GPB2", lineOn && raw.lineRight, if (!lineOn) "已关闭" else if (raw.lineRight) "黑胶带(灭)" else "白底(亮)"),
                     Triple("白灯输出 GPA5", raw.lightOutputOn, if (raw.lightOutputOn) "点亮 ON" else "熄灭 OFF"),
                     Triple("语音 BUSY GPA6", raw.audioBusy, if (raw.audioBusy) "播报中" else "空闲"),
                     Triple("面板按键状态", raw.modeKeyPressed || raw.backKeyPressed || raw.encoderSwPressed,

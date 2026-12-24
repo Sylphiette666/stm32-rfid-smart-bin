@@ -1,0 +1,92 @@
+[
+  {
+    "test": "storage",
+    "case": "default",
+    "passed": true,
+    "output": "PASS volume storage: legacy snapshot/log fixtures, tagged persistence, endpoints, invalid value rejection and 64 power cuts preserve all users/calibration\nPASS storage: CRC, 4/7/10-byte UID, last-admin guard, 760 power cuts, >1008 transactions, rollover, config, capacity, lost-card, role replay/power cuts/data preservation, corrupt-media\n"
+  },
+  {
+    "test": "app",
+    "case": "default",
+    "passed": true,
+    "output": "PASS app: boot-disarmed, UART permissions, malformed commands, 300ms timeout, STOP latch, estop interlock, stale MCP, direction failure, one-credit session, obstruction hold/close, confirmed admin transaction, role authorization/confirmation/last-admin guard\n"
+  },
+  {
+    "test": "app",
+    "case": "buttons",
+    "passed": true,
+    "output": "PASS buttons: configured polarity, boot-held/stale-input setup lockout, release qualification, single-key rejection, 3-second combo and one-shot initialization\n"
+  },
+  {
+    "test": "app",
+    "case": "ui",
+    "passed": true,
+    "output": "OLED card preview:\nUSER 2\nPOINTS 999999\nCOUNT 4294967295\nSTATE ACTIVE\n\n\n\n\nPASS OLED UI: startup after late OLED readiness, full-screen card details/max counters, menu timeout, persistent registration/confirmation, commit/cancel timeout, 21-column wrapping and automatic live dashboard return\n"
+  },
+  {
+    "test": "app",
+    "case": "volume",
+    "passed": true,
+    "output": "PASS volume UI: physical encoder 0..100 limits, preview/no writes, save without admin, saved-level prompt, red cancel, timeout restore, silent zero and reboot persistence\n"
+  },
+  {
+    "test": "app",
+    "case": "audio",
+    "passed": true,
+    "output": "PASS speaker test commands: PC only, idle/disarmed, audible, no writes or motion\nPASS operation audio: idle fault/full/battery remain silent; deposit attempts report full/low/fault once; query/BACK do not speak alarms and stopping interlocks remain active\n"
+  },
+  {
+    "test": "rfid",
+    "case": "default",
+    "passed": true,
+    "output": "PASS RFID: antenna polarity preserved, 4/7/10-byte cascade, CRC, 10-second presence dedup, WUPA/HALT, block-4 authentication/write/readback, no business event during card test\n"
+  },
+  {
+    "test": "sensors",
+    "case": "default",
+    "passed": true,
+    "output": "PASS sensors: MCP output preservation/reset detection, DHT checksum/edge timing/16-bit wrap/abort, ultrasonic median/hysteresis/maintenance clear/no-echo unknown\n"
+  },
+  {
+    "test": "sensors",
+    "case": "startup",
+    "passed": true,
+    "output": "PASS sensors startup: delayed OLED/MPU power recovers without MCU reset; rate-limited retries, failed frame restarts at page zero, MCP outputs preserved\n"
+  },
+  {
+    "test": "sensors",
+    "case": "splash",
+    "passed": true,
+    "output": "PASS large splash: SMART/BIN and Chinese owner/student ID have full-panel page/data output, line gap/margins preserved, dashboard clears oversized glyphs\n"
+  },
+  {
+    "test": "sensors",
+    "case": "card",
+    "passed": true,
+    "output": "PASS large card: full-width identity/points/count and status, max-counter final digit visible, admin/unknown screens, dashboard clears large glyphs\n"
+  },
+  {
+    "test": "sensors",
+    "case": "panels",
+    "passed": true,
+    "output": "PASS full-screen panels: 1/2/3/4-line scaling, dense pagination/wrap, single-page controls, negative/decimal/percent glyphs, complete 21-column final digit\n"
+  },
+  {
+    "test": "sensors",
+    "case": "volume",
+    "passed": true,
+    "output": "PASS speaker: single/double, priority STOP spacing, no BUSY timeout and recovery\nPASS audio volume: delayed startup, volume before playback, 0..100 to 0..30 mapping, preview cancellation, persisted setting changes, speaker beep routing and silent zero\n"
+  },
+  {
+    "test": "sensors",
+    "case": "range",
+    "passed": true,
+    "output": "PASS continuous range: open/moving live distance, 100ms cadence, closed fresh-sample full interlock, maintenance clear, missing echo unknown\n"
+  },
+  {
+    "test": "nor",
+    "case": "default",
+    "passed": true,
+    "output": "PASS NOR: Winbond and exact Boya 684017 allowlist, failed-init lockout, capacity/page/sector bounds, write enable, program/readback, sector erase, BUSY and timeout\n"
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "文件": "C1_循迹垫柱_8mm_各2件_P2S_R3D_PETG.3mf",
+  "切片软件": "BambuStudio 02.09.02.65",
+  "已实打": false,
+  "缩放": 1,
+  "对象数": 2,
+  "预览图": {
+    "Metadata/plate_1.png": 3645,
+    "Metadata/plate_1_small.png": 1609,
+    "Metadata/plate_no_light_1.png": 2495,
+    "Metadata/top_1.png": 1230,
+    "Metadata/pick_1.png": 1237
+  },
+  "切片结果": {
+    "feature_type_times": {
+      "Brim": 18.07941436767578,
+      "Custom": 403.6452941894531,
+      "Flush": 26.0,
+      "Gap infill": 34.65482711791992,
+      "Inner wall": 335.5961608886719,
+      "Outer wall": 196.62701416015625,
+      "Top surface": 5.294400215148926,
+      "Travel": 57.078147888183594,
+      "Undefined": 49.51218032836914
+    },
+    "filament_change_times": 0,
+    "filaments": [
+      {
+        "filament_id": "GFG99",
+        "id": 1,
+        "main_used_g": 1.024808645248413,
+        "total_used_g": 1.024808645248413
+      }
+    ],
+    "id": 1,
+    "layer_filament_change": 0,
+    "main_predication": 621.33203125,
+    "obj_cached_cnt": 0,
+    "objects": [
+      {
+        "bbox": {
+          "depth": 8.797266960144043,
+          "height": 8.0,
+          "width": 8.800002098083496,
+          "x": 123.5999984741211,
+          "y": 113.5999984741211,
+          "z": 0.0
+        },
+        "id": 5,
+        "name": "11_Tracker_pair_8mm",
+        "triangle_count": 1008
+      },
+      {
+        "bbox": {
+          "depth": 8.797259330749512,
+          "height": 8.0,
+          "width": 8.800002098083496,
+          "x": 123.5999984741211,
+          "y": 133.60000610351562,
+          "z": 0.0
+        },
+        "id": 9,
+        "name": "11_Tracker_pair_8mm",
+        "triangle_count": 1008
+      }
+    ],
+    "times": {
+      "conflict_check_time": 2,
+      "detect_overhangs_time": 2,
+      "export_gcode_time": 187,
+      "flush_plan_time": 0,
+      "generate_support_material_time": 15,
+      "infill_generate_time": 1,
+      "infill_time": 11,
+      "ironing_time": 0,
+      "make_perimeters_time": 83,
+      "multifilament_segment_2d_time": 0,
+      "other_slice_time": 0,
+      "prepare_infill_time": 10,
+      "region_split_time": 0,
+      "skirt_brim_time": 3,
+      "slice_layers_time": 34,
+      "sliced_time": 311,
+      "sliced_time_with_cache": 190,
+      "support_detect_time": 0,
+      "support_interface_time": 0,
+      "support_normal_generate_time": 0,
+      "support_toolpath_time": 0,
+      "support_tree_generate_time": 0,
+      "toolpath_time": 4,
+      "wall_time": 49,
+      "wipe_tower_time": 1
+    },
+    "total_predication": 1069.411376953125,
+    "triangle_count": 2016,
+    "warning_message": ""
+  }
+}

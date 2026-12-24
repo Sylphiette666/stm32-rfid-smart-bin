@@ -1,0 +1,63 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.2755737304688,
+      "height": 841.8897705078125,
+      "text_chars": 1072
+    },
+    {
+      "page": 2,
+      "width": 595.2755737304688,
+      "height": 841.8897705078125,
+      "text_chars": 967
+    },
+    {
+      "page": 3,
+      "width": 595.2755737304688,
+      "height": 841.8897705078125,
+      "text_chars": 1401
+    },
+    {
+      "page": 4,
+      "width": 595.2755737304688,
+      "height": 841.8897705078125,
+      "text_chars": 1397
+    },
+    {
+      "page": 5,
+      "width": 595.2755737304688,
+      "height": 841.8897705078125,
+      "text_chars": 1333
+    },
+    {
+      "page": 6,
+      "width": 595.2755737304688,
+      "height": 841.8897705078125,
+      "text_chars": 1164
+    },
+    {
+      "page": 7,
+      "width": 595.2755737304688,
+      "height": 841.8897705078125,
+      "text_chars": 1005
+    },
+    {
+      "page": 8,
+      "width": 595.2755737304688,
+      "height": 841.8897705078125,
+      "text_chars": 944
+    }
+  ],
+  "connectors": 24,
+  "pin_rows": 124,
+  "design_sha256": "76f1badfe4a15caff65a5988f7bd7708d6a9917dde68780f6345ee2281b19126",
+  "scale_drawing": {
+    "units": "PDF points",
+    "mm_factor": 2.834645669291339,
+    "pin_pitch_mm": 2.54,
+    "row_spacing_mm": 15.24,
+    "pin1_to20_mm": 48.26,
+    "ruler_mm": 50
+  }
+}

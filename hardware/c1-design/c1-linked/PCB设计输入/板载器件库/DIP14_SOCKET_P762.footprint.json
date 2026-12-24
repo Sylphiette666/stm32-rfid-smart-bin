@@ -1,0 +1,453 @@
+{
+  "pads": [
+    {
+      "number": "1",
+      "layer": 12,
+      "x": -150.0,
+      "y": 300.0,
+      "shape": [
+        "RECT",
+        62.9921,
+        62.9921,
+        0
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "2",
+      "layer": 12,
+      "x": -150.0,
+      "y": 200.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "3",
+      "layer": 12,
+      "x": -150.0,
+      "y": 100.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "4",
+      "layer": 12,
+      "x": -150.0,
+      "y": 0.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "5",
+      "layer": 12,
+      "x": -150.0,
+      "y": -100.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "6",
+      "layer": 12,
+      "x": -150.0,
+      "y": -200.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "7",
+      "layer": 12,
+      "x": -150.0,
+      "y": -300.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "8",
+      "layer": 12,
+      "x": 150.0,
+      "y": -300.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "9",
+      "layer": 12,
+      "x": 150.0,
+      "y": -200.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "10",
+      "layer": 12,
+      "x": 150.0,
+      "y": -100.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "11",
+      "layer": 12,
+      "x": 150.0,
+      "y": 0.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "12",
+      "layer": 12,
+      "x": 150.0,
+      "y": 100.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "13",
+      "layer": 12,
+      "x": 150.0,
+      "y": 200.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    },
+    {
+      "number": "14",
+      "layer": 12,
+      "x": 150.0,
+      "y": 300.0,
+      "shape": [
+        "ELLIPSE",
+        62.9921,
+        62.9921
+      ],
+      "rotation": 0,
+      "hole": [
+        "ROUND",
+        31.4961
+      ],
+      "metallization": true
+    }
+  ],
+  "lines": [
+    {
+      "layer": 3,
+      "startX": -104.3307,
+      "startY": 352.3622,
+      "endX": -104.3307,
+      "endY": -352.3622,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -104.3307,
+      "startY": -352.3622,
+      "endX": 104.3307,
+      "endY": -352.3622,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -39.3701,
+      "startY": 352.3622,
+      "endX": -104.3307,
+      "endY": 352.3622,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 104.3307,
+      "startY": 352.3622,
+      "endX": 39.3701,
+      "endY": 352.3622,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 104.3307,
+      "startY": -352.3622,
+      "endX": 104.3307,
+      "endY": 352.3622,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -202.3622,
+      "startY": 354.7244,
+      "endX": 202.3622,
+      "endY": 354.7244,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 202.3622,
+      "startY": 354.7244,
+      "endX": 202.3622,
+      "endY": -354.7244,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 202.3622,
+      "startY": -354.7244,
+      "endX": -202.3622,
+      "endY": -354.7244,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -202.3622,
+      "startY": -354.7244,
+      "endX": -202.3622,
+      "endY": 354.7244,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 39.3701,
+      "startY": 352.3622,
+      "endX": 38.6997,
+      "endY": 345.128,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 38.6997,
+      "startY": 345.128,
+      "endX": 36.7115,
+      "endY": 338.1401,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 36.7115,
+      "startY": 338.1401,
+      "endX": 33.4731,
+      "endY": 331.6365,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 33.4731,
+      "startY": 331.6365,
+      "endX": 29.0948,
+      "endY": 325.8388,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 29.0948,
+      "startY": 325.8388,
+      "endX": 23.7258,
+      "endY": 320.9442,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 23.7258,
+      "startY": 320.9442,
+      "endX": 17.5488,
+      "endY": 317.1196,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 17.5488,
+      "startY": 317.1196,
+      "endX": 10.7741,
+      "endY": 314.4951,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 10.7741,
+      "startY": 314.4951,
+      "endX": 3.6326,
+      "endY": 313.1601,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": 3.6326,
+      "startY": 313.1601,
+      "endX": -3.6326,
+      "endY": 313.1601,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -3.6326,
+      "startY": 313.1601,
+      "endX": -10.7741,
+      "endY": 314.4951,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -10.7741,
+      "startY": 314.4951,
+      "endX": -17.5488,
+      "endY": 317.1196,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -17.5488,
+      "startY": 317.1196,
+      "endX": -23.7258,
+      "endY": 320.9442,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -23.7258,
+      "startY": 320.9442,
+      "endX": -29.0948,
+      "endY": 325.8388,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -29.0948,
+      "startY": 325.8388,
+      "endX": -33.4731,
+      "endY": 331.6365,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -33.4731,
+      "startY": 331.6365,
+      "endX": -36.7115,
+      "endY": 338.1401,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -36.7115,
+      "startY": 338.1401,
+      "endX": -38.6997,
+      "endY": 345.128,
+      "width": 5.9055
+    },
+    {
+      "layer": 3,
+      "startX": -38.6997,
+      "startY": 345.128,
+      "endX": -39.3701,
+      "endY": 352.3622,
+      "width": 5.9055
+    }
+  ]
+}

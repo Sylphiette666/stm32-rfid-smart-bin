@@ -1,0 +1,63 @@
+{
+  "xlsx": "D:\\Work\\嵌入式课设\\outputs\\smartbin_wiring_20261029_01\\垃圾桶_面包板与模块接线总表_A1_20261029.xlsx",
+  "bytes": 57211,
+  "sheets": [
+    "接线导航",
+    "面包板逐孔",
+    "台架逐线",
+    "全部模块接线",
+    "跳帽与电平",
+    "A1逐针原表"
+  ],
+  "source_pins_exactly_preserved": 181,
+  "module_records": 202,
+  "breadboard_holes": 60,
+  "tables_with_filters": 7,
+  "freeze_panes": {
+    "面包板逐孔": {
+      "xSplit": "2",
+      "ySplit": "6",
+      "topLeftCell": "C7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    "台架逐线": {
+      "xSplit": "2",
+      "ySplit": "6",
+      "topLeftCell": "C7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    "全部模块接线": {
+      "xSplit": "2",
+      "ySplit": "6",
+      "topLeftCell": "C7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    "跳帽与电平": {
+      "xSplit": "2",
+      "ySplit": "6",
+      "topLeftCell": "C7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    "A1逐针原表": {
+      "xSplit": "2",
+      "ySplit": "6",
+      "topLeftCell": "C7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    }
+  },
+  "dropdown_preserved": true,
+  "formula_cached_count": "0",
+  "formula_input_test": [
+    0,
+    1,
+    0
+  ],
+  "error_cells": 0,
+  "external_links": 0,
+  "visual_review": "All six sheets reviewed using rendered PNG ranges, including 12d, current wiring and future SPI plan."
+}

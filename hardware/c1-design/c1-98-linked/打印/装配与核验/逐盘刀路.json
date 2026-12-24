@@ -1,0 +1,167 @@
+[
+  {
+    "工程": "01_下平台_C1_98_P2S_R3D_PETG.3mf",
+    "模型支撑和裙边挤出段": 628844,
+    "各类挤出段": {
+      "Support": 58259,
+      "Brim": 1664,
+      "Outer wall": 58754,
+      "Inner wall": 157621,
+      "Bottom surface": 3,
+      "Internal solid infill": 13152,
+      "Top surface": 1305,
+      "Sparse infill": 299754,
+      "Support transition": 1244,
+      "Support interface": 1563,
+      "Floating vertical shell": 16984,
+      "Overhang wall": 548,
+      "Bridge": 978,
+      "Gap infill": 17015
+    },
+    "含圆弧极值XY及Z范围_mm": [
+      [
+        22.319,
+        22.319,
+        0.2
+      ],
+      [
+        233.687,
+        233.687,
+        220.04
+      ]
+    ],
+    "层数": 1375,
+    "首层类型": [
+      "Bottom surface",
+      "Brim",
+      "Inner wall",
+      "Outer wall",
+      "Support"
+    ],
+    "包含机器自检挤出": false,
+    "G-code_MD5": "150dfa2e592770d2ddc5ea04a033f86a",
+    "3MF_SHA256": "6b90c42999bb15fb6d0031045c3eb9e29b78d44e0bdf44a27db273239a3b83c5",
+    "材料": [
+      "R3D PETG @BBL P2S 0.4 nozzle"
+    ],
+    "喷嘴直径_mm": [
+      "0.4"
+    ],
+    "喷嘴温度_C": [
+      "250"
+    ],
+    "纹理板温度_C": [
+      "60"
+    ],
+    "P2S全层床面检查": "通过"
+  },
+  {
+    "工程": "02_安装件与H4_P2S_R3D_PETG.3mf",
+    "模型支撑和裙边挤出段": 1204858,
+    "各类挤出段": {
+      "Brim": 5251,
+      "Outer wall": 193206,
+      "Gap infill": 54020,
+      "Inner wall": 456686,
+      "Bottom surface": 3309,
+      "Support": 53516,
+      "Internal solid infill": 84657,
+      "Overhang wall": 1456,
+      "Support transition": 2229,
+      "Support interface": 2166,
+      "Sparse infill": 324976,
+      "Floating vertical shell": 13439,
+      "Bridge": 5029,
+      "Top surface": 4918
+    },
+    "含圆弧极值XY及Z范围_mm": [
+      [
+        10.387,
+        17.386,
+        0.2
+      ],
+      [
+        243.614,
+        244.114,
+        47.0
+      ]
+    ],
+    "层数": 391,
+    "首层类型": [
+      "Bottom surface",
+      "Brim",
+      "Gap infill",
+      "Inner wall",
+      "Outer wall",
+      "Support"
+    ],
+    "包含机器自检挤出": false,
+    "G-code_MD5": "473e7bf8edc72c64b8273b1f93d73ebc",
+    "3MF_SHA256": "e2d2a1b002b1bf12575fecf9561c049dc63bab72fcc1b8abc8f60835497e071c",
+    "材料": [
+      "R3D PETG @BBL P2S 0.4 nozzle"
+    ],
+    "喷嘴直径_mm": [
+      "0.4"
+    ],
+    "喷嘴温度_C": [
+      "250"
+    ],
+    "纹理板温度_C": [
+      "60"
+    ],
+    "P2S全层床面检查": "通过"
+  },
+  {
+    "工程": "03_可选调平件_P2S_R3D_PETG.3mf",
+    "模型支撑和裙边挤出段": 111627,
+    "各类挤出段": {
+      "Brim": 1573,
+      "Outer wall": 15271,
+      "Inner wall": 29158,
+      "Gap infill": 475,
+      "Bottom surface": 675,
+      "Internal solid infill": 12667,
+      "Top surface": 356,
+      "Sparse infill": 50532,
+      "Floating vertical shell": 207,
+      "Bridge": 713
+    },
+    "含圆弧极值XY及Z范围_mm": [
+      [
+        64.386,
+        96.386,
+        0.2
+      ],
+      [
+        188.407,
+        157.614,
+        5.0
+      ]
+    ],
+    "层数": 49,
+    "首层类型": [
+      "Bottom surface",
+      "Brim",
+      "Gap infill",
+      "Inner wall",
+      "Outer wall"
+    ],
+    "包含机器自检挤出": false,
+    "G-code_MD5": "503a9f2c0dc2a4198dce2128e5704cf9",
+    "3MF_SHA256": "cb3f37e145b20b87837769422abadcd84b30e0a267a904d8478b7c3155fe23c7",
+    "材料": [
+      "R3D PETG @BBL P2S 0.4 nozzle"
+    ],
+    "喷嘴直径_mm": [
+      "0.4"
+    ],
+    "喷嘴温度_C": [
+      "250"
+    ],
+    "纹理板温度_C": [
+      "60"
+    ],
+    "P2S全层床面检查": "通过"
+  }
+]

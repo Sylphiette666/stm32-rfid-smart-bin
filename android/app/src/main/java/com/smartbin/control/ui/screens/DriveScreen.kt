@@ -4,7 +4,6 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
-import androidx.compose.foundation.gestures.waitForUpOrCancellation
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -72,6 +71,7 @@ import kotlin.math.roundToInt
 @Composable
 fun DriveScreen(
     uiState: SmartBinUiState,
+    onPrepareManualDrive: () -> Unit,
     onSwitchToManual: () -> Unit,
     onArm: () -> Unit,
     onClearFaults: () -> Unit,
@@ -79,13 +79,14 @@ fun DriveScreen(
     onStartDrive: (MoveDirection) -> Unit,
     onStopDrive: () -> Unit,
     onEmergencyStop: () -> Unit,
-    onStartLineStation: (Int) -> Unit
+    onStartLineStation: (Int) -> Unit,
+    onSetMaxPwm: (Int) -> Unit
 ) {
     val st = uiState.status
     val cfg = uiState.config
     val raw = uiState.raw
     val enabled = uiState.isConnected
-    val maxPwm = cfg.pwmMax.coerceIn(1, 40)
+    val maxPwm = cfg.pwmMax.coerceIn(1, 80)
 
     val readyForManual = enabled && st.armed && cfg.calibrated && st.faultMask == 0L &&
         st.lidState == LidState.IDLE && st.mode == OperatingMode.MANUAL
@@ -112,47 +113,67 @@ fun DriveScreen(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
+                    CheckBadge("遥控模式", st.mode == OperatingMode.MANUAL, Modifier.weight(1f))
                     CheckBadge("已解锁", st.armed, Modifier.weight(1f))
-                    CheckBadge("已标定", cfg.calibrated, Modifier.weight(1f))
                     CheckBadge("无故障", st.faultMask == 0L, Modifier.weight(1f))
                     CheckBadge("盖闭合", st.lidState == LidState.IDLE, Modifier.weight(1f))
                 }
-                Spacer(Modifier.height(8.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    if (st.mode != OperatingMode.MANUAL) {
-                        Button(
-                            onClick = onSwitchToManual,
-                            enabled = enabled,
-                            shape = RoundedCornerShape(10.dp),
-                            colors = ButtonDefaults.buttonColors(containerColor = TealPrimary),
-                            modifier = Modifier.weight(1f)
-                        ) {
-                            Text("切换遥控模式", fontSize = 12.5.sp)
+                if (!readyForManual) {
+                    Spacer(Modifier.height(8.dp))
+                    Button(
+                        onClick = onPrepareManualDrive,
+                        enabled = enabled,
+                        shape = RoundedCornerShape(10.dp),
+                        colors = ButtonDefaults.buttonColors(containerColor = TealPrimary),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Text("一键遥控就绪（自动清锁 + 解锁 + 切遥控模式）", fontWeight = FontWeight.Bold, fontSize = 12.5.sp)
+                    }
+                    Spacer(Modifier.height(6.dp))
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        if (st.mode != OperatingMode.MANUAL) {
+                            OutlinedButton(
+                                onClick = onSwitchToManual,
+                                enabled = enabled,
+                                shape = RoundedCornerShape(10.dp),
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Text("切遥控模式", fontSize = 12.sp)
+                            }
+                        }
+                        if (!st.armed) {
+                            OutlinedButton(
+                                onClick = onArm,
+                                enabled = enabled,
+                                shape = RoundedCornerShape(10.dp),
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Text("解锁 ARM", fontSize = 12.sp)
+                            }
+                        }
+                        if (st.faultMask != 0L) {
+                            OutlinedButton(
+                                onClick = onClearFaults,
+                                enabled = enabled,
+                                shape = RoundedCornerShape(10.dp),
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Text("清锁 CLEAR", fontSize = 12.sp)
+                            }
                         }
                     }
-                    if (!st.armed) {
-                        OutlinedButton(
-                            onClick = onArm,
-                            enabled = enabled,
-                            shape = RoundedCornerShape(10.dp),
-                            modifier = Modifier.weight(1f)
-                        ) {
-                            Text("解锁 ARM", fontSize = 12.5.sp)
-                        }
-                    }
-                    if (st.faultMask != 0L) {
-                        OutlinedButton(
-                            onClick = onClearFaults,
-                            enabled = enabled,
-                            shape = RoundedCornerShape(10.dp),
-                            modifier = Modifier.weight(1f)
-                        ) {
-                            Text("清锁 CLEAR", fontSize = 12.5.sp)
-                        }
-                    }
+                }
+                if (st.activeFaults.isNotEmpty()) {
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        text = "当前锁停原因：${st.activeFaults.joinToString("、") { it.label }}",
+                        fontSize = 11.5.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = DangerRed
+                    )
                 }
             }
         }
@@ -203,6 +224,39 @@ fun DriveScreen(
                         fontSize = 11.5.sp,
                         color = TextSecondary
                     )
+                }
+
+                if (enabled && maxPwm < 45) {
+                    Spacer(Modifier.height(6.dp))
+                    Surface(
+                        shape = RoundedCornerShape(10.dp),
+                        color = WarningAmberContainer.copy(alpha = 0.7f),
+                        border = BorderStroke(1.dp, WarningAmber.copy(alpha = 0.5f)),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 10.dp, vertical = 6.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Text(
+                                text = "当前上限 $maxPwm% 偏低，C1 5V 电机通常需 ≥50% 起步（刷管理员卡后可提速）",
+                                fontSize = 11.sp,
+                                color = Color(0xFF92400E),
+                                modifier = Modifier.weight(1f)
+                            )
+                            Spacer(Modifier.width(6.dp))
+                            OutlinedButton(
+                                onClick = { onSetMaxPwm(60) },
+                                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp),
+                                shape = RoundedCornerShape(8.dp)
+                            ) {
+                                Text("设为60%", fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                            }
+                        }
+                    }
                 }
 
                 Spacer(Modifier.height(10.dp))
@@ -271,7 +325,7 @@ fun DriveScreen(
 
                 Spacer(Modifier.height(10.dp))
                 Text(
-                    text = "安全机制：按住方向键时每 100 ms 发送一次 MOVE 保活（STM32 超时阈值 300 ms）；松手、滑出、断连或切后台立即发送 STOP。",
+                    text = "安全机制：按住方向键每 100 ms 发送 MOVE 保活（STM32 超时 300 ms 自动停机）；松手发送 MOVE F 0 平稳停机不锁停；点中间红色 STOP 为急停锁存。",
                     fontSize = 11.5.sp,
                     color = TextSecondary
                 )
@@ -377,10 +431,17 @@ private fun HoldDriveButton(
             .pointerInput(enabled) {
                 if (!enabled) return@pointerInput
                 awaitEachGesture {
-                    awaitFirstDown(requireUnconsumed = false)
+                    val down = awaitFirstDown(requireUnconsumed = false)
+                    down.consume()
                     onPress()
                     try {
-                        waitForUpOrCancellation()
+                        // Consume drag deltas on the held finger so parent LazyColumn never cancels the hold
+                        while (true) {
+                            val event = awaitPointerEvent()
+                            val active = event.changes.firstOrNull { it.id == down.id }
+                            if (active == null || !active.pressed) break
+                            active.consume()
+                        }
                     } finally {
                         onRelease()
                     }
@@ -459,7 +520,7 @@ private fun LineProbeIndicator(label: String, onBlackLine: Boolean) {
             color = if (onBlackLine) TextPrimary else TextSecondary
         )
         Text(
-            text = if (onBlackLine) "黑线" else "白底",
+            text = if (onBlackLine) "黑线(灭)" else "白底(亮)",
             fontSize = 10.5.sp,
             color = if (onBlackLine) TealPrimary else TextSecondary
         )

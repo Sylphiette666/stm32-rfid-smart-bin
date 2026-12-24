@@ -103,7 +103,7 @@ void settings_defaults(Settings *s) {
 bool settings_valid(const Settings *s) {
     return s->close_us >= 900 && s->close_us <= 2100 && s->open_us >= 900 && s->open_us <= 2100 &&
            s->full_mm >= 20 && s->full_mm < s->clear_mm && s->clear_mm <= 1000 && s->pwm_max >= 1 &&
-           s->pwm_max <= 40 && s->adc_scale >= 800 && s->adc_scale <= 1200 && s->light_on <= 4095 &&
+           s->pwm_max <= 80 && s->adc_scale >= 800 && s->adc_scale <= 1200 && s->light_on <= 4095 &&
            s->light_off <= 4095 && s->light_on != s->light_off && s->calibrated <= 1 &&
            s->mute <= 1 && s->volume <= 100 && s->roll_zero >= -1800 && s->roll_zero <= 1800 && s->pitch_zero >= -900 &&
            s->pitch_zero <= 900;

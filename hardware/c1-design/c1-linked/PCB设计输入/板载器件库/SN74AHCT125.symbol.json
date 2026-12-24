@@ -1,0 +1,156 @@
+{
+  "outline": [
+    -55,
+    80,
+    55,
+    80,
+    55,
+    -80,
+    -55,
+    -80,
+    -55,
+    80
+  ],
+  "pins": [
+    {
+      "number": "1",
+      "name": "1OE_N",
+      "pinType": "IN",
+      "x": -75,
+      "y": 70.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "2",
+      "name": "1A",
+      "pinType": "IN",
+      "x": -75,
+      "y": 50.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "4",
+      "name": "2OE_N",
+      "pinType": "IN",
+      "x": -75,
+      "y": 30.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "5",
+      "name": "2A",
+      "pinType": "IN",
+      "x": -75,
+      "y": 10.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "10",
+      "name": "3OE_N",
+      "pinType": "IN",
+      "x": -75,
+      "y": -10.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "9",
+      "name": "3A",
+      "pinType": "IN",
+      "x": -75,
+      "y": -30.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "13",
+      "name": "4OE_N",
+      "pinType": "IN",
+      "x": -75,
+      "y": -50.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "12",
+      "name": "4A",
+      "pinType": "IN",
+      "x": -75,
+      "y": -70.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "3",
+      "name": "1Y",
+      "pinType": "OUT",
+      "x": 75,
+      "y": 50.0,
+      "length": 20,
+      "rotation": 0,
+      "shape": "None"
+    },
+    {
+      "number": "6",
+      "name": "2Y",
+      "pinType": "OUT",
+      "x": 75,
+      "y": 30.0,
+      "length": 20,
+      "rotation": 0,
+      "shape": "None"
+    },
+    {
+      "number": "8",
+      "name": "3Y",
+      "pinType": "OUT",
+      "x": 75,
+      "y": 10.0,
+      "length": 20,
+      "rotation": 0,
+      "shape": "None"
+    },
+    {
+      "number": "11",
+      "name": "4Y",
+      "pinType": "OUT",
+      "x": 75,
+      "y": -10.0,
+      "length": 20,
+      "rotation": 0,
+      "shape": "None"
+    },
+    {
+      "number": "14",
+      "name": "VCC",
+      "pinType": "Power",
+      "x": 75,
+      "y": -30.0,
+      "length": 20,
+      "rotation": 0,
+      "shape": "None"
+    },
+    {
+      "number": "7",
+      "name": "GND",
+      "pinType": "Ground",
+      "x": 75,
+      "y": -50.0,
+      "length": 20,
+      "rotation": 0,
+      "shape": "None"
+    }
+  ]
+}

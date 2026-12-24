@@ -1,0 +1,4593 @@
+{
+  "connector_map": [
+    {
+      "Ref": "J1",
+      "Name": "BAT_SW",
+      "PCB_pin": "1",
+      "Net": "VBAT_SW",
+      "External_signal_by_label": "外置总开关输出",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "电池保护板输出正极经外置保险座和总开关后进入1脚；2脚为电池负极。禁止接未经保险的裸电池。"
+    },
+    {
+      "Ref": "J1",
+      "Name": "BAT_SW",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "电池负极",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "电池保护板输出正极经外置保险座和总开关后进入1脚；2脚为电池负极。禁止接未经保险的裸电池。"
+    },
+    {
+      "Ref": "J2",
+      "Name": "BUCK_IN",
+      "PCB_pin": "1",
+      "Net": "VBAT_SW",
+      "External_signal_by_label": "降压IN+",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "外置非隔离5V降压输入；20AWG短线。"
+    },
+    {
+      "Ref": "J2",
+      "Name": "BUCK_IN",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "降压IN-",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "外置非隔离5V降压输入；20AWG短线。"
+    },
+    {
+      "Ref": "J3",
+      "Name": "BUCK_OUT",
+      "PCB_pin": "1",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "降压OUT+",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "外置降压输出，接入板上星形中心。电池满电8.4V不能接此口。"
+    },
+    {
+      "Ref": "J3",
+      "Name": "BUCK_OUT",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "降压OUT-",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "外置降压输出，接入板上星形中心。电池满电8.4V不能接此口。"
+    },
+    {
+      "Ref": "J4",
+      "Name": "MOTOR_PWR",
+      "PCB_pin": "1",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "TB6612 VM",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "电机主电流支路；22AWG短线，长线/偏大电流用20AWG。"
+    },
+    {
+      "Ref": "J4",
+      "Name": "MOTOR_PWR",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "TB6612动力GND",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "电机主电流支路；22AWG短线，长线/偏大电流用20AWG。"
+    },
+    {
+      "Ref": "J5",
+      "Name": "SERVO_PWR",
+      "PCB_pin": "1",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "SG90红线/正极",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "舵机主电流仅走本支路；原3芯舵机延长线在配电处分离电源与信号。"
+    },
+    {
+      "Ref": "J5",
+      "Name": "SERVO_PWR",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "SG90棕或黑线/负极",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "舵机主电流仅走本支路；原3芯舵机延长线在配电处分离电源与信号。"
+    },
+    {
+      "Ref": "J6",
+      "Name": "LOGIC_PWR",
+      "PCB_pin": "1",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "逻辑电源分配正极",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "逻辑5V支路；可给DFPlayer和3.3V稳压输入等可靠分线，不把多根线强塞一只端子。"
+    },
+    {
+      "Ref": "J6",
+      "Name": "LOGIC_PWR",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "逻辑电源分配地",
+      "Connector_type": "THT screw terminal 2P 5.08mm",
+      "Notes": "逻辑5V支路；可给DFPlayer和3.3V稳压输入等可靠分线，不把多根线强塞一只端子。"
+    },
+    {
+      "Ref": "J7",
+      "Name": "EXT_REG",
+      "PCB_pin": "1",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "外置稳压IN+",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "外置3.3V稳压模块低电流接口；确认额定输出及GND；本口3脚是模块输出进入本板，不是核心3V3。"
+    },
+    {
+      "Ref": "J7",
+      "Name": "EXT_REG",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "外置稳压GND/IN-/OUT-",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "外置3.3V稳压模块低电流接口；确认额定输出及GND；本口3脚是模块输出进入本板，不是核心3V3。"
+    },
+    {
+      "Ref": "J7",
+      "Name": "EXT_REG",
+      "PCB_pin": "3",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "外置稳压OUT+",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "外置3.3V稳压模块低电流接口；确认额定输出及GND；本口3脚是模块输出进入本板，不是核心3V3。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "1",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "核心5V输入",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "核心GND",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "3",
+      "Net": "3V3_CORE",
+      "External_signal_by_label": "核心3V3输出/参考",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "4",
+      "Net": "PA0",
+      "External_signal_by_label": "核心PA0",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "5",
+      "Net": "PA1",
+      "External_signal_by_label": "核心PA1",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "6",
+      "Net": "PA2",
+      "External_signal_by_label": "核心PA2",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "7",
+      "Net": "PA3",
+      "External_signal_by_label": "核心PA3",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "8",
+      "Net": "PA4",
+      "External_signal_by_label": "核心PA4",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "9",
+      "Net": "PA5",
+      "External_signal_by_label": "核心PA5",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "10",
+      "Net": "PA6",
+      "External_signal_by_label": "核心PA6",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "11",
+      "Net": "PA7",
+      "External_signal_by_label": "核心PA7",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "12",
+      "Net": "PA8",
+      "External_signal_by_label": "核心PA8",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "13",
+      "Net": "PA9",
+      "External_signal_by_label": "核心PA9",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "14",
+      "Net": "PA10",
+      "External_signal_by_label": "核心PA10",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "15",
+      "Net": "PA11",
+      "External_signal_by_label": "核心PA11",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "16",
+      "Net": "PA12",
+      "External_signal_by_label": "核心PA12",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J8",
+      "Name": "CORE_PA",
+      "PCB_pin": "17",
+      "Net": "PA15",
+      "External_signal_by_label": "核心PA15",
+      "Connector_type": "custom 1x17 2.54mm signal header",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "1",
+      "Net": "GND",
+      "External_signal_by_label": "核心GND",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "2",
+      "Net": "PB0",
+      "External_signal_by_label": "核心PB0",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "3",
+      "Net": "PB1",
+      "External_signal_by_label": "核心PB1",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "4",
+      "Net": "PB3",
+      "External_signal_by_label": "核心PB3",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "5",
+      "Net": "PB4",
+      "External_signal_by_label": "核心PB4",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "6",
+      "Net": "PB5",
+      "External_signal_by_label": "核心PB5",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "7",
+      "Net": "I2C_SCL",
+      "External_signal_by_label": "核心PB6",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "8",
+      "Net": "I2C_SDA",
+      "External_signal_by_label": "核心PB7",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "9",
+      "Net": "PB8",
+      "External_signal_by_label": "核心PB8",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "10",
+      "Net": "PB9",
+      "External_signal_by_label": "核心PB9",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "11",
+      "Net": "PB10",
+      "External_signal_by_label": "核心PB10",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "12",
+      "Net": "PB11",
+      "External_signal_by_label": "核心PB11",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "13",
+      "Net": "PB12",
+      "External_signal_by_label": "核心PB12",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "14",
+      "Net": "PB13",
+      "External_signal_by_label": "核心PB13",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "15",
+      "Net": "PB14",
+      "External_signal_by_label": "核心PB14",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J9",
+      "Name": "CORE_PB",
+      "PCB_pin": "16",
+      "Net": "PB15",
+      "External_signal_by_label": "核心PB15",
+      "Connector_type": "custom 1x16 2.54mm signal header",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Ref": "J10",
+      "Name": "MCP_BUS",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "模块VDD",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "成品MCP23017模块五线；A0/A1/A2在模块侧接地；INTA/INTB不用；RESET不接核心NRST。"
+    },
+    {
+      "Ref": "J10",
+      "Name": "MCP_BUS",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "模块GND",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "成品MCP23017模块五线；A0/A1/A2在模块侧接地；INTA/INTB不用；RESET不接核心NRST。"
+    },
+    {
+      "Ref": "J10",
+      "Name": "MCP_BUS",
+      "PCB_pin": "3",
+      "Net": "I2C_SCL",
+      "External_signal_by_label": "模块SCL",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "成品MCP23017模块五线；A0/A1/A2在模块侧接地；INTA/INTB不用；RESET不接核心NRST。"
+    },
+    {
+      "Ref": "J10",
+      "Name": "MCP_BUS",
+      "PCB_pin": "4",
+      "Net": "I2C_SDA",
+      "External_signal_by_label": "模块SDA",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "成品MCP23017模块五线；A0/A1/A2在模块侧接地；INTA/INTB不用；RESET不接核心NRST。"
+    },
+    {
+      "Ref": "J10",
+      "Name": "MCP_BUS",
+      "PCB_pin": "5",
+      "Net": "MCP_RESET_N",
+      "External_signal_by_label": "模块RESET",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "成品MCP23017模块五线；A0/A1/A2在模块侧接地；INTA/INTB不用；RESET不接核心NRST。"
+    },
+    {
+      "Ref": "J11",
+      "Name": "MCP_A",
+      "PCB_pin": "1",
+      "Net": "MCP_GPA0",
+      "External_signal_by_label": "模块GPA0",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPA0至GPA6；GPA7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J11",
+      "Name": "MCP_A",
+      "PCB_pin": "2",
+      "Net": "MCP_GPA1",
+      "External_signal_by_label": "模块GPA1",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPA0至GPA6；GPA7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J11",
+      "Name": "MCP_A",
+      "PCB_pin": "3",
+      "Net": "MCP_GPA2",
+      "External_signal_by_label": "模块GPA2",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPA0至GPA6；GPA7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J11",
+      "Name": "MCP_A",
+      "PCB_pin": "4",
+      "Net": "MCP_GPA3",
+      "External_signal_by_label": "模块GPA3",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPA0至GPA6；GPA7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J11",
+      "Name": "MCP_A",
+      "PCB_pin": "5",
+      "Net": "MCP_GPA4",
+      "External_signal_by_label": "模块GPA4",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPA0至GPA6；GPA7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J11",
+      "Name": "MCP_A",
+      "PCB_pin": "6",
+      "Net": "MCP_GPA5",
+      "External_signal_by_label": "模块GPA5",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPA0至GPA6；GPA7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J11",
+      "Name": "MCP_A",
+      "PCB_pin": "7",
+      "Net": "MCP_GPA6",
+      "External_signal_by_label": "模块GPA6",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPA0至GPA6；GPA7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J12",
+      "Name": "MCP_B",
+      "PCB_pin": "1",
+      "Net": "MCP_GPB0",
+      "External_signal_by_label": "模块GPB0",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPB0至GPB6；GPB7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J12",
+      "Name": "MCP_B",
+      "PCB_pin": "2",
+      "Net": "MCP_GPB1",
+      "External_signal_by_label": "模块GPB1",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPB0至GPB6；GPB7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J12",
+      "Name": "MCP_B",
+      "PCB_pin": "3",
+      "Net": "MCP_GPB2",
+      "External_signal_by_label": "模块GPB2",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPB0至GPB6；GPB7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J12",
+      "Name": "MCP_B",
+      "PCB_pin": "4",
+      "Net": "MCP_GPB3",
+      "External_signal_by_label": "模块GPB3",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPB0至GPB6；GPB7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J12",
+      "Name": "MCP_B",
+      "PCB_pin": "5",
+      "Net": "MCP_GPB4",
+      "External_signal_by_label": "模块GPB4",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPB0至GPB6；GPB7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J12",
+      "Name": "MCP_B",
+      "PCB_pin": "6",
+      "Net": "MCP_GPB5",
+      "External_signal_by_label": "模块GPB5",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPB0至GPB6；GPB7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J12",
+      "Name": "MCP_B",
+      "PCB_pin": "7",
+      "Net": "MCP_GPB6",
+      "External_signal_by_label": "模块GPB6",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "逐线接模块GPB0至GPB6；GPB7不外接、软件设输出0。"
+    },
+    {
+      "Ref": "J13",
+      "Name": "OLED",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "OLED VCC",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "仅用于已确认3.3V供电I2C OLED；I2C拉3V3_EXT。"
+    },
+    {
+      "Ref": "J13",
+      "Name": "OLED",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "OLED GND",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "仅用于已确认3.3V供电I2C OLED；I2C拉3V3_EXT。"
+    },
+    {
+      "Ref": "J13",
+      "Name": "OLED",
+      "PCB_pin": "3",
+      "Net": "I2C_SCL",
+      "External_signal_by_label": "OLED SCL",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "仅用于已确认3.3V供电I2C OLED；I2C拉3V3_EXT。"
+    },
+    {
+      "Ref": "J13",
+      "Name": "OLED",
+      "PCB_pin": "4",
+      "Net": "I2C_SDA",
+      "External_signal_by_label": "OLED SDA",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "仅用于已确认3.3V供电I2C OLED；I2C拉3V3_EXT。"
+    },
+    {
+      "Ref": "J14",
+      "Name": "MPU6050",
+      "PCB_pin": "1",
+      "Net": "V_MPU",
+      "External_signal_by_label": "MPU模块VIN/VCC",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "JP5选择模块实际VIN电压；不能因芯片3.3V就默认板VIN也3.3V；任何模块内5V总线上拉必须处理。"
+    },
+    {
+      "Ref": "J14",
+      "Name": "MPU6050",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "模块GND",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "JP5选择模块实际VIN电压；不能因芯片3.3V就默认板VIN也3.3V；任何模块内5V总线上拉必须处理。"
+    },
+    {
+      "Ref": "J14",
+      "Name": "MPU6050",
+      "PCB_pin": "3",
+      "Net": "I2C_SCL",
+      "External_signal_by_label": "模块SCL",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "JP5选择模块实际VIN电压；不能因芯片3.3V就默认板VIN也3.3V；任何模块内5V总线上拉必须处理。"
+    },
+    {
+      "Ref": "J14",
+      "Name": "MPU6050",
+      "PCB_pin": "4",
+      "Net": "I2C_SDA",
+      "External_signal_by_label": "模块SDA",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "JP5选择模块实际VIN电压；不能因芯片3.3V就默认板VIN也3.3V；任何模块内5V总线上拉必须处理。"
+    },
+    {
+      "Ref": "J15",
+      "Name": "RC522",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "RC522 3.3V",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "RC522仅3.3V；商品排针SDA在SPI模式为CS，不接I2C；IRQ不接。"
+    },
+    {
+      "Ref": "J15",
+      "Name": "RC522",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "RC522 GND",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "RC522仅3.3V；商品排针SDA在SPI模式为CS，不接I2C；IRQ不接。"
+    },
+    {
+      "Ref": "J15",
+      "Name": "RC522",
+      "PCB_pin": "3",
+      "Net": "PA4",
+      "External_signal_by_label": "RC522 SDA/SS/CS",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "RC522仅3.3V；商品排针SDA在SPI模式为CS，不接I2C；IRQ不接。"
+    },
+    {
+      "Ref": "J15",
+      "Name": "RC522",
+      "PCB_pin": "4",
+      "Net": "PA5",
+      "External_signal_by_label": "RC522 SCK",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "RC522仅3.3V；商品排针SDA在SPI模式为CS，不接I2C；IRQ不接。"
+    },
+    {
+      "Ref": "J15",
+      "Name": "RC522",
+      "PCB_pin": "5",
+      "Net": "PA7",
+      "External_signal_by_label": "RC522 MOSI",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "RC522仅3.3V；商品排针SDA在SPI模式为CS，不接I2C；IRQ不接。"
+    },
+    {
+      "Ref": "J15",
+      "Name": "RC522",
+      "PCB_pin": "6",
+      "Net": "PA6",
+      "External_signal_by_label": "RC522 MISO",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "RC522仅3.3V；商品排针SDA在SPI模式为CS，不接I2C；IRQ不接。"
+    },
+    {
+      "Ref": "J15",
+      "Name": "RC522",
+      "PCB_pin": "7",
+      "Net": "MCP_GPA4",
+      "External_signal_by_label": "RC522 RST",
+      "Connector_type": "custom 1x7 2.54mm signal header",
+      "Notes": "RC522仅3.3V；商品排针SDA在SPI模式为CS，不接I2C；IRQ不接。"
+    },
+    {
+      "Ref": "J16",
+      "Name": "FLASH",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "FLASH VCC",
+      "Connector_type": "custom 1x8 2.54mm signal header",
+      "Notes": "按实际3.3V SPI NOR芯片核对；不存在的WP/HOLD外露脚不接，不能套商品针序。"
+    },
+    {
+      "Ref": "J16",
+      "Name": "FLASH",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "FLASH GND",
+      "Connector_type": "custom 1x8 2.54mm signal header",
+      "Notes": "按实际3.3V SPI NOR芯片核对；不存在的WP/HOLD外露脚不接，不能套商品针序。"
+    },
+    {
+      "Ref": "J16",
+      "Name": "FLASH",
+      "PCB_pin": "3",
+      "Net": "PA15",
+      "External_signal_by_label": "FLASH CS",
+      "Connector_type": "custom 1x8 2.54mm signal header",
+      "Notes": "按实际3.3V SPI NOR芯片核对；不存在的WP/HOLD外露脚不接，不能套商品针序。"
+    },
+    {
+      "Ref": "J16",
+      "Name": "FLASH",
+      "PCB_pin": "4",
+      "Net": "PA5",
+      "External_signal_by_label": "FLASH CLK",
+      "Connector_type": "custom 1x8 2.54mm signal header",
+      "Notes": "按实际3.3V SPI NOR芯片核对；不存在的WP/HOLD外露脚不接，不能套商品针序。"
+    },
+    {
+      "Ref": "J16",
+      "Name": "FLASH",
+      "PCB_pin": "5",
+      "Net": "PA7",
+      "External_signal_by_label": "FLASH DI/MOSI",
+      "Connector_type": "custom 1x8 2.54mm signal header",
+      "Notes": "按实际3.3V SPI NOR芯片核对；不存在的WP/HOLD外露脚不接，不能套商品针序。"
+    },
+    {
+      "Ref": "J16",
+      "Name": "FLASH",
+      "PCB_pin": "6",
+      "Net": "PA6",
+      "External_signal_by_label": "FLASH DO/MISO",
+      "Connector_type": "custom 1x8 2.54mm signal header",
+      "Notes": "按实际3.3V SPI NOR芯片核对；不存在的WP/HOLD外露脚不接，不能套商品针序。"
+    },
+    {
+      "Ref": "J16",
+      "Name": "FLASH",
+      "PCB_pin": "7",
+      "Net": "FLASH_WP_N",
+      "External_signal_by_label": "FLASH /WP（若外露）",
+      "Connector_type": "custom 1x8 2.54mm signal header",
+      "Notes": "按实际3.3V SPI NOR芯片核对；不存在的WP/HOLD外露脚不接，不能套商品针序。"
+    },
+    {
+      "Ref": "J16",
+      "Name": "FLASH",
+      "PCB_pin": "8",
+      "Net": "FLASH_HOLD_N",
+      "External_signal_by_label": "FLASH /HOLD（若外露）",
+      "Connector_type": "custom 1x8 2.54mm signal header",
+      "Notes": "按实际3.3V SPI NOR芯片核对；不存在的WP/HOLD外露脚不接，不能套商品针序。"
+    },
+    {
+      "Ref": "J17",
+      "Name": "HC05",
+      "PCB_pin": "1",
+      "Net": "V_HC05",
+      "External_signal_by_label": "HC05 VCC/VIN",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "JP6供电选择按模块规格；UART输入输出均须3.3V逻辑。"
+    },
+    {
+      "Ref": "J17",
+      "Name": "HC05",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "HC05 GND",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "JP6供电选择按模块规格；UART输入输出均须3.3V逻辑。"
+    },
+    {
+      "Ref": "J17",
+      "Name": "HC05",
+      "PCB_pin": "3",
+      "Net": "PA2",
+      "External_signal_by_label": "HC05 RX",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "JP6供电选择按模块规格；UART输入输出均须3.3V逻辑。"
+    },
+    {
+      "Ref": "J17",
+      "Name": "HC05",
+      "PCB_pin": "4",
+      "Net": "PA3",
+      "External_signal_by_label": "HC05 TX",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "JP6供电选择按模块规格；UART输入输出均须3.3V逻辑。"
+    },
+    {
+      "Ref": "J18",
+      "Name": "PC_UART",
+      "PCB_pin": "1",
+      "Net": "GND",
+      "External_signal_by_label": "USB串口GND",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "3.3V逻辑USB转串口；本接口不提供电源，转换器VCC/5V/3V3脚不接。"
+    },
+    {
+      "Ref": "J18",
+      "Name": "PC_UART",
+      "PCB_pin": "2",
+      "Net": "PA9",
+      "External_signal_by_label": "USB串口RXD",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "3.3V逻辑USB转串口；本接口不提供电源，转换器VCC/5V/3V3脚不接。"
+    },
+    {
+      "Ref": "J18",
+      "Name": "PC_UART",
+      "PCB_pin": "3",
+      "Net": "PA10",
+      "External_signal_by_label": "USB串口TXD",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "3.3V逻辑USB转串口；本接口不提供电源，转换器VCC/5V/3V3脚不接。"
+    },
+    {
+      "Ref": "J19",
+      "Name": "TB6612_CTRL",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "驱动VCC",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "本口仅逻辑；VM和动力地走J4；AO1/AO2/BO1/BO2在驱动模块直接接电机粗线。"
+    },
+    {
+      "Ref": "J19",
+      "Name": "TB6612_CTRL",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "驱动信号GND",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "本口仅逻辑；VM和动力地走J4；AO1/AO2/BO1/BO2在驱动模块直接接电机粗线。"
+    },
+    {
+      "Ref": "J19",
+      "Name": "TB6612_CTRL",
+      "PCB_pin": "3",
+      "Net": "MCP_GPA0",
+      "External_signal_by_label": "AIN1",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "本口仅逻辑；VM和动力地走J4；AO1/AO2/BO1/BO2在驱动模块直接接电机粗线。"
+    },
+    {
+      "Ref": "J19",
+      "Name": "TB6612_CTRL",
+      "PCB_pin": "4",
+      "Net": "MCP_GPA1",
+      "External_signal_by_label": "AIN2",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "本口仅逻辑；VM和动力地走J4；AO1/AO2/BO1/BO2在驱动模块直接接电机粗线。"
+    },
+    {
+      "Ref": "J19",
+      "Name": "TB6612_CTRL",
+      "PCB_pin": "5",
+      "Net": "MCP_GPA2",
+      "External_signal_by_label": "BIN1",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "本口仅逻辑；VM和动力地走J4；AO1/AO2/BO1/BO2在驱动模块直接接电机粗线。"
+    },
+    {
+      "Ref": "J19",
+      "Name": "TB6612_CTRL",
+      "PCB_pin": "6",
+      "Net": "MCP_GPA3",
+      "External_signal_by_label": "BIN2",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "本口仅逻辑；VM和动力地走J4；AO1/AO2/BO1/BO2在驱动模块直接接电机粗线。"
+    },
+    {
+      "Ref": "J19",
+      "Name": "TB6612_CTRL",
+      "PCB_pin": "7",
+      "Net": "PA8",
+      "External_signal_by_label": "PWMA",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "本口仅逻辑；VM和动力地走J4；AO1/AO2/BO1/BO2在驱动模块直接接电机粗线。"
+    },
+    {
+      "Ref": "J19",
+      "Name": "TB6612_CTRL",
+      "PCB_pin": "8",
+      "Net": "PA11",
+      "External_signal_by_label": "PWMB",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "本口仅逻辑；VM和动力地走J4；AO1/AO2/BO1/BO2在驱动模块直接接电机粗线。"
+    },
+    {
+      "Ref": "J19",
+      "Name": "TB6612_CTRL",
+      "PCB_pin": "9",
+      "Net": "STBY_OUT",
+      "External_signal_by_label": "STBY",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "本口仅逻辑；VM和动力地走J4；AO1/AO2/BO1/BO2在驱动模块直接接电机粗线。"
+    },
+    {
+      "Ref": "J20",
+      "Name": "SERVO_SIG",
+      "PCB_pin": "1",
+      "Net": "SERVO_SIG_5V",
+      "External_signal_by_label": "SG90信号（确认颜色）",
+      "Connector_type": "custom 1x2 2.54mm signal header",
+      "Notes": "1脚是PWM逻辑输出，不是舵机正电源；SG90主电源走J5，主地也直接回J5。"
+    },
+    {
+      "Ref": "J20",
+      "Name": "SERVO_SIG",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "信号参考地/不得承担舵机主电流",
+      "Connector_type": "custom 1x2 2.54mm signal header",
+      "Notes": "1脚是PWM逻辑输出，不是舵机正电源；SG90主电源走J5，主地也直接回J5。"
+    },
+    {
+      "Ref": "J21",
+      "Name": "HC_SR04",
+      "PCB_pin": "1",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "HC-SR04 VCC",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "ECHO已经由板上12k/20k分压至PB1；不得从模块ECHO再另跨线到核心。"
+    },
+    {
+      "Ref": "J21",
+      "Name": "HC_SR04",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "GND",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "ECHO已经由板上12k/20k分压至PB1；不得从模块ECHO再另跨线到核心。"
+    },
+    {
+      "Ref": "J21",
+      "Name": "HC_SR04",
+      "PCB_pin": "3",
+      "Net": "US_TRIG_5V",
+      "External_signal_by_label": "TRIG",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "ECHO已经由板上12k/20k分压至PB1；不得从模块ECHO再另跨线到核心。"
+    },
+    {
+      "Ref": "J21",
+      "Name": "HC_SR04",
+      "PCB_pin": "4",
+      "Net": "US_ECHO_RAW",
+      "External_signal_by_label": "ECHO",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "ECHO已经由板上12k/20k分压至PB1；不得从模块ECHO再另跨线到核心。"
+    },
+    {
+      "Ref": "J22",
+      "Name": "DHT",
+      "PCB_pin": "1",
+      "Net": "V_DHT",
+      "External_signal_by_label": "DHT模块VCC",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "3.3V分支JP7=1-2且JP8闭合；5V分支JP7=2-3、JP8断开，外置BSS138经J23转换；严禁5V分支短接JP8。"
+    },
+    {
+      "Ref": "J22",
+      "Name": "DHT",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "DHT GND",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "3.3V分支JP7=1-2且JP8闭合；5V分支JP7=2-3、JP8断开，外置BSS138经J23转换；严禁5V分支短接JP8。"
+    },
+    {
+      "Ref": "J22",
+      "Name": "DHT",
+      "PCB_pin": "3",
+      "Net": "DHT_DATA_RAW",
+      "External_signal_by_label": "DHT DATA",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "3.3V分支JP7=1-2且JP8闭合；5V分支JP7=2-3、JP8断开，外置BSS138经J23转换；严禁5V分支短接JP8。"
+    },
+    {
+      "Ref": "J23",
+      "Name": "DHT_LEVEL",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "BSS138 LV",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "仅5V DHT分支使用外置BSS138双向开漏转换；3.3V分支保持空。转换模块GND全部共地。"
+    },
+    {
+      "Ref": "J23",
+      "Name": "DHT_LEVEL",
+      "PCB_pin": "2",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "BSS138 HV",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "仅5V DHT分支使用外置BSS138双向开漏转换；3.3V分支保持空。转换模块GND全部共地。"
+    },
+    {
+      "Ref": "J23",
+      "Name": "DHT_LEVEL",
+      "PCB_pin": "3",
+      "Net": "GND",
+      "External_signal_by_label": "BSS138 GND",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "仅5V DHT分支使用外置BSS138双向开漏转换；3.3V分支保持空。转换模块GND全部共地。"
+    },
+    {
+      "Ref": "J23",
+      "Name": "DHT_LEVEL",
+      "PCB_pin": "4",
+      "Net": "PB11",
+      "External_signal_by_label": "BSS138 LV通道",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "仅5V DHT分支使用外置BSS138双向开漏转换；3.3V分支保持空。转换模块GND全部共地。"
+    },
+    {
+      "Ref": "J23",
+      "Name": "DHT_LEVEL",
+      "PCB_pin": "5",
+      "Net": "DHT_DATA_RAW",
+      "External_signal_by_label": "BSS138对应HV通道",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "仅5V DHT分支使用外置BSS138双向开漏转换；3.3V分支保持空。转换模块GND全部共地。"
+    },
+    {
+      "Ref": "J24",
+      "Name": "ENCODER",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "编码器VCC",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "仅3.3V编码器模块；CLK/DT的CORE上拉与模块EXT上拉二选一；SW上拉同样核对。"
+    },
+    {
+      "Ref": "J24",
+      "Name": "ENCODER",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "GND",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "仅3.3V编码器模块；CLK/DT的CORE上拉与模块EXT上拉二选一；SW上拉同样核对。"
+    },
+    {
+      "Ref": "J24",
+      "Name": "ENCODER",
+      "PCB_pin": "3",
+      "Net": "PB3",
+      "External_signal_by_label": "CLK",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "仅3.3V编码器模块；CLK/DT的CORE上拉与模块EXT上拉二选一；SW上拉同样核对。"
+    },
+    {
+      "Ref": "J24",
+      "Name": "ENCODER",
+      "PCB_pin": "4",
+      "Net": "PB4",
+      "External_signal_by_label": "DT",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "仅3.3V编码器模块；CLK/DT的CORE上拉与模块EXT上拉二选一；SW上拉同样核对。"
+    },
+    {
+      "Ref": "J24",
+      "Name": "ENCODER",
+      "PCB_pin": "5",
+      "Net": "MCP_GPB4",
+      "External_signal_by_label": "SW",
+      "Connector_type": "custom 1x5 2.54mm signal header",
+      "Notes": "仅3.3V编码器模块；CLK/DT的CORE上拉与模块EXT上拉二选一；SW上拉同样核对。"
+    },
+    {
+      "Ref": "J25",
+      "Name": "KEYS_LID",
+      "PCB_pin": "1",
+      "Net": "MCP_GPB5",
+      "External_signal_by_label": "MODE接点",
+      "Connector_type": "custom 1x6 2.54mm signal header",
+      "Notes": "三组接地开关：MODE、BACK轻触NO；闭盖用NO微动。轻触4脚同组导通须实测。"
+    },
+    {
+      "Ref": "J25",
+      "Name": "KEYS_LID",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "MODE另一接点",
+      "Connector_type": "custom 1x6 2.54mm signal header",
+      "Notes": "三组接地开关：MODE、BACK轻触NO；闭盖用NO微动。轻触4脚同组导通须实测。"
+    },
+    {
+      "Ref": "J25",
+      "Name": "KEYS_LID",
+      "PCB_pin": "3",
+      "Net": "MCP_GPB6",
+      "External_signal_by_label": "BACK接点",
+      "Connector_type": "custom 1x6 2.54mm signal header",
+      "Notes": "三组接地开关：MODE、BACK轻触NO；闭盖用NO微动。轻触4脚同组导通须实测。"
+    },
+    {
+      "Ref": "J25",
+      "Name": "KEYS_LID",
+      "PCB_pin": "4",
+      "Net": "GND",
+      "External_signal_by_label": "BACK另一接点",
+      "Connector_type": "custom 1x6 2.54mm signal header",
+      "Notes": "三组接地开关：MODE、BACK轻触NO；闭盖用NO微动。轻触4脚同组导通须实测。"
+    },
+    {
+      "Ref": "J25",
+      "Name": "KEYS_LID",
+      "PCB_pin": "5",
+      "Net": "PB14",
+      "External_signal_by_label": "闭盖NO",
+      "Connector_type": "custom 1x6 2.54mm signal header",
+      "Notes": "三组接地开关：MODE、BACK轻触NO；闭盖用NO微动。轻触4脚同组导通须实测。"
+    },
+    {
+      "Ref": "J25",
+      "Name": "KEYS_LID",
+      "PCB_pin": "6",
+      "Net": "GND",
+      "External_signal_by_label": "闭盖COM",
+      "Connector_type": "custom 1x6 2.54mm signal header",
+      "Notes": "三组接地开关：MODE、BACK轻触NO；闭盖用NO微动。轻触4脚同组导通须实测。"
+    },
+    {
+      "Ref": "J26",
+      "Name": "BUMPER",
+      "PCB_pin": "1",
+      "Net": "PB12",
+      "External_signal_by_label": "右NC；右COM接左NC",
+      "Connector_type": "custom 1x2 2.54mm signal header",
+      "Notes": "外置左右微动NC串联，任一个碰撞或断线为高；不用NO端。"
+    },
+    {
+      "Ref": "J26",
+      "Name": "BUMPER",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "左COM",
+      "Connector_type": "custom 1x2 2.54mm signal header",
+      "Notes": "外置左右微动NC串联，任一个碰撞或断线为高；不用NO端。"
+    },
+    {
+      "Ref": "J27",
+      "Name": "ESTOP_2NC",
+      "PCB_pin": "1",
+      "Net": "VBAT_SW",
+      "External_signal_by_label": "NC1一端",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "急停必须两组独立NC；开关闭合正常通，按下断。此口含最高8.4V，不能插传感器/MCU；禁止插跳帽伪装急停。"
+    },
+    {
+      "Ref": "J27",
+      "Name": "ESTOP_2NC",
+      "PCB_pin": "2",
+      "Net": "ESTOP_NC1_RETURN",
+      "External_signal_by_label": "NC1另一端",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "急停必须两组独立NC；开关闭合正常通，按下断。此口含最高8.4V，不能插传感器/MCU；禁止插跳帽伪装急停。"
+    },
+    {
+      "Ref": "J27",
+      "Name": "ESTOP_2NC",
+      "PCB_pin": "3",
+      "Net": "VBAT_SW",
+      "External_signal_by_label": "NC2一端",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "急停必须两组独立NC；开关闭合正常通，按下断。此口含最高8.4V，不能插传感器/MCU；禁止插跳帽伪装急停。"
+    },
+    {
+      "Ref": "J27",
+      "Name": "ESTOP_2NC",
+      "PCB_pin": "4",
+      "Net": "ESTOP_NC2_RETURN",
+      "External_signal_by_label": "NC2另一端",
+      "Connector_type": "custom 1x4 2.54mm signal header",
+      "Notes": "急停必须两组独立NC；开关闭合正常通，按下断。此口含最高8.4V，不能插传感器/MCU；禁止插跳帽伪装急停。"
+    },
+    {
+      "Ref": "J28",
+      "Name": "AO3400_ADAPTER",
+      "PCB_pin": "1",
+      "Net": "LED_GATE",
+      "External_signal_by_label": "MOS G",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "AO3400A是已购裸管，先焊到转接板并核对G/S/D，再外接本接口；不能照商品排针顺序。"
+    },
+    {
+      "Ref": "J28",
+      "Name": "AO3400_ADAPTER",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "MOS S",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "AO3400A是已购裸管，先焊到转接板并核对G/S/D，再外接本接口；不能照商品排针顺序。"
+    },
+    {
+      "Ref": "J28",
+      "Name": "AO3400_ADAPTER",
+      "PCB_pin": "3",
+      "Net": "LED_NEG",
+      "External_signal_by_label": "MOS D",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "AO3400A是已购裸管，先焊到转接板并核对G/S/D，再外接本接口；不能照商品排针顺序。"
+    },
+    {
+      "Ref": "J29",
+      "Name": "WHITE_LED",
+      "PCB_pin": "1",
+      "Net": "LED_POS",
+      "External_signal_by_label": "LED阳极+",
+      "Connector_type": "custom 1x2 2.54mm signal header",
+      "Notes": "单颗小功率白LED正负端，板上220Ω串联限流；不能换成灯带。"
+    },
+    {
+      "Ref": "J29",
+      "Name": "WHITE_LED",
+      "PCB_pin": "2",
+      "Net": "LED_NEG",
+      "External_signal_by_label": "LED阴极-",
+      "Connector_type": "custom 1x2 2.54mm signal header",
+      "Notes": "单颗小功率白LED正负端，板上220Ω串联限流；不能换成灯带。"
+    },
+    {
+      "Ref": "J30",
+      "Name": "BUZZER",
+      "PCB_pin": "1",
+      "Net": "V_BUZZ",
+      "External_signal_by_label": "模块VCC",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "仅带驱动三线蜂鸣模块；核供电和有效电平再选JP3/4与R36/37。"
+    },
+    {
+      "Ref": "J30",
+      "Name": "BUZZER",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "模块GND",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "仅带驱动三线蜂鸣模块；核供电和有效电平再选JP3/4与R36/37。"
+    },
+    {
+      "Ref": "J30",
+      "Name": "BUZZER",
+      "PCB_pin": "3",
+      "Net": "BUZZ_IN",
+      "External_signal_by_label": "模块IN",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "仅带驱动三线蜂鸣模块；核供电和有效电平再选JP3/4与R36/37。"
+    },
+    {
+      "Ref": "J31",
+      "Name": "DFPLAYER_SIG",
+      "PCB_pin": "1",
+      "Net": "GND",
+      "External_signal_by_label": "DFPlayer信号GND",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "仅信号口。DFPlayer VCC和电源GND以独立适当线径从J6引；喇叭接模块SPK1/2而非GND；模块TX不接。BUSY必须为<=3.3V或先外置适配。"
+    },
+    {
+      "Ref": "J31",
+      "Name": "DFPLAYER_SIG",
+      "PCB_pin": "2",
+      "Net": "DF_RX",
+      "External_signal_by_label": "DFPlayer RX",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "仅信号口。DFPlayer VCC和电源GND以独立适当线径从J6引；喇叭接模块SPK1/2而非GND；模块TX不接。BUSY必须为<=3.3V或先外置适配。"
+    },
+    {
+      "Ref": "J31",
+      "Name": "DFPLAYER_SIG",
+      "PCB_pin": "3",
+      "Net": "MCP_GPA6",
+      "External_signal_by_label": "经核对/适配的BUSY",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "仅信号口。DFPlayer VCC和电源GND以独立适当线径从J6引；喇叭接模块SPK1/2而非GND；模块TX不接。BUSY必须为<=3.3V或先外置适配。"
+    },
+    {
+      "Ref": "J32",
+      "Name": "LIGHT",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "光敏模块VCC（确认支持3.3V）",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "默认3.3V光敏AO。若仅DO改软件模式；若5V模拟AO需外置分压校准，禁止用NPN代替模拟采样。热敏为台架替换，不能与光敏并接。"
+    },
+    {
+      "Ref": "J32",
+      "Name": "LIGHT",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "GND",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "默认3.3V光敏AO。若仅DO改软件模式；若5V模拟AO需外置分压校准，禁止用NPN代替模拟采样。热敏为台架替换，不能与光敏并接。"
+    },
+    {
+      "Ref": "J32",
+      "Name": "LIGHT",
+      "PCB_pin": "3",
+      "Net": "PB0",
+      "External_signal_by_label": "光敏AO（或明确选用DO）",
+      "Connector_type": "custom 1x3 2.54mm signal header",
+      "Notes": "默认3.3V光敏AO。若仅DO改软件模式；若5V模拟AO需外置分压校准，禁止用NPN代替模拟采样。热敏为台架替换，不能与光敏并接。"
+    },
+    {
+      "Ref": "J33",
+      "Name": "IR_INPUTS",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "3.3V外设电源",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "自定义供电/信号汇集口；六路输入必须经外置条件适配后<=3.3V。3V3与5V是两根可用电源，绝不能同时接模块同一VCC。"
+    },
+    {
+      "Ref": "J33",
+      "Name": "IR_INPUTS",
+      "PCB_pin": "2",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "5V外设电源",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "自定义供电/信号汇集口；六路输入必须经外置条件适配后<=3.3V。3V3与5V是两根可用电源，绝不能同时接模块同一VCC。"
+    },
+    {
+      "Ref": "J33",
+      "Name": "IR_INPUTS",
+      "PCB_pin": "3",
+      "Net": "GND",
+      "External_signal_by_label": "模块公共地",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "自定义供电/信号汇集口；六路输入必须经外置条件适配后<=3.3V。3V3与5V是两根可用电源，绝不能同时接模块同一VCC。"
+    },
+    {
+      "Ref": "J33",
+      "Name": "IR_INPUTS",
+      "PCB_pin": "4",
+      "Net": "MCP_GPB0",
+      "External_signal_by_label": "循迹左有效3.3V输入",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "自定义供电/信号汇集口；六路输入必须经外置条件适配后<=3.3V。3V3与5V是两根可用电源，绝不能同时接模块同一VCC。"
+    },
+    {
+      "Ref": "J33",
+      "Name": "IR_INPUTS",
+      "PCB_pin": "5",
+      "Net": "MCP_GPB1",
+      "External_signal_by_label": "循迹中有效3.3V输入",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "自定义供电/信号汇集口；六路输入必须经外置条件适配后<=3.3V。3V3与5V是两根可用电源，绝不能同时接模块同一VCC。"
+    },
+    {
+      "Ref": "J33",
+      "Name": "IR_INPUTS",
+      "PCB_pin": "6",
+      "Net": "MCP_GPB2",
+      "External_signal_by_label": "循迹右有效3.3V输入",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "自定义供电/信号汇集口；六路输入必须经外置条件适配后<=3.3V。3V3与5V是两根可用电源，绝不能同时接模块同一VCC。"
+    },
+    {
+      "Ref": "J33",
+      "Name": "IR_INPUTS",
+      "PCB_pin": "7",
+      "Net": "MCP_GPB3",
+      "External_signal_by_label": "靠近DO有效3.3V输入",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "自定义供电/信号汇集口；六路输入必须经外置条件适配后<=3.3V。3V3与5V是两根可用电源，绝不能同时接模块同一VCC。"
+    },
+    {
+      "Ref": "J33",
+      "Name": "IR_INPUTS",
+      "PCB_pin": "8",
+      "Net": "PB8",
+      "External_signal_by_label": "前障碍DO有效3.3V输入",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "自定义供电/信号汇集口；六路输入必须经外置条件适配后<=3.3V。3V3与5V是两根可用电源，绝不能同时接模块同一VCC。"
+    },
+    {
+      "Ref": "J33",
+      "Name": "IR_INPUTS",
+      "PCB_pin": "9",
+      "Net": "PA12",
+      "External_signal_by_label": "投放对射DO有效3.3V输入",
+      "Connector_type": "custom 1x9 2.54mm signal header",
+      "Notes": "自定义供电/信号汇集口；六路输入必须经外置条件适配后<=3.3V。3V3与5V是两根可用电源，绝不能同时接模块同一VCC。"
+    },
+    {
+      "Ref": "JP3",
+      "Name": "BUZZ_SIG_SELECT",
+      "PCB_pin": "1",
+      "Net": "PB9",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "3.3V可驱动模块选1-2；仅确需5V控制时2-3；通道3始终使能；两输出不可并接。 默认:open"
+    },
+    {
+      "Ref": "JP3",
+      "Name": "BUZZ_SIG_SELECT",
+      "PCB_pin": "2",
+      "Net": "BUZZ_IN",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "3.3V可驱动模块选1-2；仅确需5V控制时2-3；通道3始终使能；两输出不可并接。 默认:open"
+    },
+    {
+      "Ref": "JP3",
+      "Name": "BUZZ_SIG_SELECT",
+      "PCB_pin": "3",
+      "Net": "BUZZ_5V",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "3.3V可驱动模块选1-2；仅确需5V控制时2-3；通道3始终使能；两输出不可并接。 默认:open"
+    },
+    {
+      "Ref": "JP4",
+      "Name": "BUZZ_V_SELECT",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "按模块VCC选3.3V或5V，只能一帽；未确认前保持开路。 默认:open"
+    },
+    {
+      "Ref": "JP4",
+      "Name": "BUZZ_V_SELECT",
+      "PCB_pin": "2",
+      "Net": "V_BUZZ",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "按模块VCC选3.3V或5V，只能一帽；未确认前保持开路。 默认:open"
+    },
+    {
+      "Ref": "JP4",
+      "Name": "BUZZ_V_SELECT",
+      "PCB_pin": "3",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "按模块VCC选3.3V或5V，只能一帽；未确认前保持开路。 默认:open"
+    },
+    {
+      "Ref": "JP5",
+      "Name": "MPU_V_SELECT",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "核模块VIN/稳压压差后选择；无论VIN如何SCL/SDA均只拉EXT3.3V。 默认:open"
+    },
+    {
+      "Ref": "JP5",
+      "Name": "MPU_V_SELECT",
+      "PCB_pin": "2",
+      "Net": "V_MPU",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "核模块VIN/稳压压差后选择；无论VIN如何SCL/SDA均只拉EXT3.3V。 默认:open"
+    },
+    {
+      "Ref": "JP5",
+      "Name": "MPU_V_SELECT",
+      "PCB_pin": "3",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "核模块VIN/稳压压差后选择；无论VIN如何SCL/SDA均只拉EXT3.3V。 默认:open"
+    },
+    {
+      "Ref": "JP6",
+      "Name": "HC05_V_SELECT",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "带稳压底板通常VIN5V，裸核心通常3.3V；必须核对实物。 默认:open"
+    },
+    {
+      "Ref": "JP6",
+      "Name": "HC05_V_SELECT",
+      "PCB_pin": "2",
+      "Net": "V_HC05",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "带稳压底板通常VIN5V，裸核心通常3.3V；必须核对实物。 默认:open"
+    },
+    {
+      "Ref": "JP6",
+      "Name": "HC05_V_SELECT",
+      "PCB_pin": "3",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "带稳压底板通常VIN5V，裸核心通常3.3V；必须核对实物。 默认:open"
+    },
+    {
+      "Ref": "JP7",
+      "Name": "DHT_V_SELECT",
+      "PCB_pin": "1",
+      "Net": "3V3_EXT",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "3.3V模块1-2；5V模块2-3，同时JP8必须开路并装外置BSS138。 默认:open"
+    },
+    {
+      "Ref": "JP7",
+      "Name": "DHT_V_SELECT",
+      "PCB_pin": "2",
+      "Net": "V_DHT",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "3.3V模块1-2；5V模块2-3，同时JP8必须开路并装外置BSS138。 默认:open"
+    },
+    {
+      "Ref": "JP7",
+      "Name": "DHT_V_SELECT",
+      "PCB_pin": "3",
+      "Net": "5V_BUS",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "3.3V模块1-2；5V模块2-3，同时JP8必须开路并装外置BSS138。 默认:open"
+    },
+    {
+      "Ref": "JP8",
+      "Name": "DHT_DIRECT",
+      "PCB_pin": "1",
+      "Net": "PB11",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "仅3.3V供电且已确认DATA安全时闭合；与5V DHT分支互斥。 默认:open"
+    },
+    {
+      "Ref": "JP8",
+      "Name": "DHT_DIRECT",
+      "PCB_pin": "2",
+      "Net": "DHT_DATA_RAW",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "仅3.3V供电且已确认DATA安全时闭合；与5V DHT分支互斥。 默认:open"
+    },
+    {
+      "Ref": "JP9",
+      "Name": "ADC_LINK",
+      "PCB_pin": "1",
+      "Net": "BAT_ADC_DIV",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "正常装帽；电池仍接通而单独关闭/拔掉核心电源前拔帽，防ADC向掉电核心注入。 默认:1-2"
+    },
+    {
+      "Ref": "JP9",
+      "Name": "ADC_LINK",
+      "PCB_pin": "2",
+      "Net": "PA1",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "正常装帽；电池仍接通而单独关闭/拔掉核心电源前拔帽，防ADC向掉电核心注入。 默认:1-2"
+    },
+    {
+      "Ref": "JP10",
+      "Name": "MCP_RESET_TEST",
+      "PCB_pin": "1",
+      "Net": "MCP_RESET_N",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "复位测试短接点，正常禁止长期留帽；不是核心NRST。 默认:open"
+    },
+    {
+      "Ref": "JP10",
+      "Name": "MCP_RESET_TEST",
+      "PCB_pin": "2",
+      "Net": "GND",
+      "External_signal_by_label": "跳帽选择端",
+      "Connector_type": "custom2.54mm",
+      "Notes": "复位测试短接点，正常禁止长期留帽；不是核心NRST。 默认:open"
+    }
+  ],
+  "bom": [
+    {
+      "Designator": "C1",
+      "Quantity": "1",
+      "Value": "470uF/16V",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:CP1",
+      "Notes": "靠近J4；若驱动距板较远，驱动VM端仍补就地电容。 安装包络D12.5mm、P5.00mm；1正2负；已有件小于包络可整形，超出需重新确认。"
+    },
+    {
+      "Designator": "C2",
+      "Quantity": "1",
+      "Value": "1000uF/16V",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:CP2",
+      "Notes": "靠近J5；尺寸暂按直径12.5mm、脚距5mm预留，实物不匹配时短绝缘飞线并机械固定。 安装包络D12.5mm、P5.00mm；1正2负；已有件小于包络可整形，超出需重新确认。"
+    },
+    {
+      "Designator": "C3",
+      "Quantity": "1",
+      "Value": "100uF/16V",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:CP3",
+      "Notes": "靠近J6逻辑支路；DFPlayer模块附近仍需其本地100uF。 安装包络D12.5mm、P5.00mm；1正2负；已有件小于包络可整形，超出需重新确认。"
+    },
+    {
+      "Designator": "C4",
+      "Quantity": "1",
+      "Value": "100nF",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:CP4",
+      "Notes": "对应J4支路去耦；实物瓷片脚距按实测核对。 复用100nF瓷片，耐压至少16V，核5mm脚距及本体尺寸。"
+    },
+    {
+      "Designator": "C5",
+      "Quantity": "1",
+      "Value": "100nF",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:CP5",
+      "Notes": "对应J5支路去耦；实物瓷片脚距按实测核对。 复用100nF瓷片，耐压至少16V，核5mm脚距及本体尺寸。"
+    },
+    {
+      "Designator": "C6",
+      "Quantity": "1",
+      "Value": "100nF",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:CP6",
+      "Notes": "对应J6支路去耦；实物瓷片脚距按实测核对。 复用100nF瓷片，耐压至少16V，核5mm脚距及本体尺寸。"
+    },
+    {
+      "Designator": "C7",
+      "Quantity": "1",
+      "Value": "100nF",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:CP7",
+      "Notes": "靠近R1/R2与JP9；ADC慢信号滤波。 复用100nF瓷片，耐压至少16V，核5mm脚距及本体尺寸。"
+    },
+    {
+      "Designator": "C8",
+      "Quantity": "1",
+      "Value": "100nF",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:C1",
+      "Notes": "紧邻U1第14/7脚，尽量短回路。 复用100nF瓷片，耐压至少16V，核5mm脚距及本体尺寸。"
+    },
+    {
+      "Designator": "H1",
+      "Quantity": "1",
+      "Value": "M3 NPTH",
+      "DNP": "YES",
+      "Assembly": "机械孔，无电子元件",
+      "ItemType": "mechanical",
+      "Footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "0",
+      "Original_ref": "",
+      "Notes": "3.2mm非金属化安装孔，不采购孔件；M3绝缘立柱、螺钉和垫圈另按结构备齐。"
+    },
+    {
+      "Designator": "H2",
+      "Quantity": "1",
+      "Value": "M3 NPTH",
+      "DNP": "YES",
+      "Assembly": "机械孔，无电子元件",
+      "ItemType": "mechanical",
+      "Footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "0",
+      "Original_ref": "",
+      "Notes": "3.2mm非金属化安装孔，不采购孔件；M3绝缘立柱、螺钉和垫圈另按结构备齐。"
+    },
+    {
+      "Designator": "H3",
+      "Quantity": "1",
+      "Value": "M3 NPTH",
+      "DNP": "YES",
+      "Assembly": "机械孔，无电子元件",
+      "ItemType": "mechanical",
+      "Footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "0",
+      "Original_ref": "",
+      "Notes": "3.2mm非金属化安装孔，不采购孔件；M3绝缘立柱、螺钉和垫圈另按结构备齐。"
+    },
+    {
+      "Designator": "H4",
+      "Quantity": "1",
+      "Value": "M3 NPTH",
+      "DNP": "YES",
+      "Assembly": "机械孔，无电子元件",
+      "ItemType": "mechanical",
+      "Footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "0",
+      "Original_ref": "",
+      "Notes": "3.2mm非金属化安装孔，不采购孔件；M3绝缘立柱、螺钉和垫圈另按结构备齐。"
+    },
+    {
+      "Designator": "J1",
+      "Quantity": "1",
+      "Value": "BAT_SW",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "电池保护板输出正极经外置保险座和总开关后进入1脚；2脚为电池负极。禁止接未经保险的裸电池。 板孔距5.08mm、钻孔1.3mm；Phoenix库几何包络约11.22×11.125mm。已有KF301必须另核外壳、脚形、进线朝向，不能仅凭名称认定兼容。"
+    },
+    {
+      "Designator": "J2",
+      "Quantity": "1",
+      "Value": "BUCK_IN",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "外置非隔离5V降压输入；20AWG短线。 板孔距5.08mm、钻孔1.3mm；Phoenix库几何包络约11.22×11.125mm。已有KF301必须另核外壳、脚形、进线朝向，不能仅凭名称认定兼容。"
+    },
+    {
+      "Designator": "J3",
+      "Quantity": "1",
+      "Value": "BUCK_OUT",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "外置降压输出，接入板上星形中心。电池满电8.4V不能接此口。 板孔距5.08mm、钻孔1.3mm；Phoenix库几何包络约11.22×11.125mm。已有KF301必须另核外壳、脚形、进线朝向，不能仅凭名称认定兼容。"
+    },
+    {
+      "Designator": "J4",
+      "Quantity": "1",
+      "Value": "MOTOR_PWR",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "电机主电流支路；22AWG短线，长线/偏大电流用20AWG。 板孔距5.08mm、钻孔1.3mm；Phoenix库几何包络约11.22×11.125mm。已有KF301必须另核外壳、脚形、进线朝向，不能仅凭名称认定兼容。"
+    },
+    {
+      "Designator": "J5",
+      "Quantity": "1",
+      "Value": "SERVO_PWR",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "舵机主电流仅走本支路；原3芯舵机延长线在配电处分离电源与信号。 板孔距5.08mm、钻孔1.3mm；Phoenix库几何包络约11.22×11.125mm。已有KF301必须另核外壳、脚形、进线朝向，不能仅凭名称认定兼容。"
+    },
+    {
+      "Designator": "J6",
+      "Quantity": "1",
+      "Value": "LOGIC_PWR",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "逻辑5V支路；可给DFPlayer和3.3V稳压输入等可靠分线，不把多根线强塞一只端子。 板孔距5.08mm、钻孔1.3mm；Phoenix库几何包络约11.22×11.125mm。已有KF301必须另核外壳、脚形、进线朝向，不能仅凭名称认定兼容。"
+    },
+    {
+      "Designator": "J7",
+      "Quantity": "1",
+      "Value": "EXT_REG",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "外置3.3V稳压模块低电流接口；确认额定输出及GND；本口3脚是模块输出进入本板，不是核心3V3。"
+    },
+    {
+      "Designator": "J8",
+      "Quantity": "1",
+      "Value": "CORE_PA",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x17_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "自定义17针线束；按核心丝印逐线连接，不能整排直插；正常系统核心由本板1脚供5V，禁止同时插核心USB；若做独立USB台架，先断本板电源并拔下与核心相连的全部线束，再另行测试。"
+    },
+    {
+      "Designator": "J9",
+      "Quantity": "1",
+      "Value": "CORE_PB",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "自定义16针线束；PB2/BOOT1不接；PA13/PA14在核心直接接SWD并始终保留。"
+    },
+    {
+      "Designator": "J10",
+      "Quantity": "1",
+      "Value": "MCP_BUS",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "成品MCP23017模块五线；A0/A1/A2在模块侧接地；INTA/INTB不用；RESET不接核心NRST。"
+    },
+    {
+      "Designator": "J11",
+      "Quantity": "1",
+      "Value": "MCP_A",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "逐线接模块GPA0至GPA6；GPA7不外接、软件设输出0。"
+    },
+    {
+      "Designator": "J12",
+      "Quantity": "1",
+      "Value": "MCP_B",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "逐线接模块GPB0至GPB6；GPB7不外接、软件设输出0。"
+    },
+    {
+      "Designator": "J13",
+      "Quantity": "1",
+      "Value": "OLED",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "仅用于已确认3.3V供电I2C OLED；I2C拉3V3_EXT。"
+    },
+    {
+      "Designator": "J14",
+      "Quantity": "1",
+      "Value": "MPU6050",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "JP5选择模块实际VIN电压；不能因芯片3.3V就默认板VIN也3.3V；任何模块内5V总线上拉必须处理。"
+    },
+    {
+      "Designator": "J15",
+      "Quantity": "1",
+      "Value": "RC522",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "RC522仅3.3V；商品排针SDA在SPI模式为CS，不接I2C；IRQ不接。"
+    },
+    {
+      "Designator": "J16",
+      "Quantity": "1",
+      "Value": "FLASH",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "按实际3.3V SPI NOR芯片核对；不存在的WP/HOLD外露脚不接，不能套商品针序。"
+    },
+    {
+      "Designator": "J17",
+      "Quantity": "1",
+      "Value": "HC05",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "JP6供电选择按模块规格；UART输入输出均须3.3V逻辑。"
+    },
+    {
+      "Designator": "J18",
+      "Quantity": "1",
+      "Value": "PC_UART",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "3.3V逻辑USB转串口；本接口不提供电源，转换器VCC/5V/3V3脚不接。"
+    },
+    {
+      "Designator": "J19",
+      "Quantity": "1",
+      "Value": "TB6612_CTRL",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "本口仅逻辑；VM和动力地走J4；AO1/AO2/BO1/BO2在驱动模块直接接电机粗线。"
+    },
+    {
+      "Designator": "J20",
+      "Quantity": "1",
+      "Value": "SERVO_SIG",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "1脚是PWM逻辑输出，不是舵机正电源；SG90主电源走J5，主地也直接回J5。"
+    },
+    {
+      "Designator": "J21",
+      "Quantity": "1",
+      "Value": "HC_SR04",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "ECHO已经由板上12k/20k分压至PB1；不得从模块ECHO再另跨线到核心。"
+    },
+    {
+      "Designator": "J22",
+      "Quantity": "1",
+      "Value": "DHT",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "3.3V分支JP7=1-2且JP8闭合；5V分支JP7=2-3、JP8断开，外置BSS138经J23转换；严禁5V分支短接JP8。"
+    },
+    {
+      "Designator": "J23",
+      "Quantity": "1",
+      "Value": "DHT_LEVEL",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "仅5V DHT分支使用外置BSS138双向开漏转换；3.3V分支保持空。转换模块GND全部共地。"
+    },
+    {
+      "Designator": "J24",
+      "Quantity": "1",
+      "Value": "ENCODER",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "仅3.3V编码器模块；CLK/DT的CORE上拉与模块EXT上拉二选一；SW上拉同样核对。"
+    },
+    {
+      "Designator": "J25",
+      "Quantity": "1",
+      "Value": "KEYS_LID",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "三组接地开关：MODE、BACK轻触NO；闭盖用NO微动。轻触4脚同组导通须实测。"
+    },
+    {
+      "Designator": "J26",
+      "Quantity": "1",
+      "Value": "BUMPER",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "外置左右微动NC串联，任一个碰撞或断线为高；不用NO端。"
+    },
+    {
+      "Designator": "J27",
+      "Quantity": "1",
+      "Value": "ESTOP_2NC",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "急停必须两组独立NC；开关闭合正常通，按下断。此口含最高8.4V，不能插传感器/MCU；禁止插跳帽伪装急停。"
+    },
+    {
+      "Designator": "J28",
+      "Quantity": "1",
+      "Value": "AO3400_ADAPTER",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "AO3400A是已购裸管，先焊到转接板并核对G/S/D，再外接本接口；不能照商品排针顺序。"
+    },
+    {
+      "Designator": "J29",
+      "Quantity": "1",
+      "Value": "WHITE_LED",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "单颗小功率白LED正负端，板上220Ω串联限流；不能换成灯带。"
+    },
+    {
+      "Designator": "J30",
+      "Quantity": "1",
+      "Value": "BUZZER",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "仅带驱动三线蜂鸣模块；核供电和有效电平再选JP3/4与R36/37。"
+    },
+    {
+      "Designator": "J31",
+      "Quantity": "1",
+      "Value": "DFPLAYER_SIG",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "仅信号口。DFPlayer VCC和电源GND以独立适当线径从J6引；喇叭接模块SPK1/2而非GND；模块TX不接。BUSY必须为<=3.3V或先外置适配。"
+    },
+    {
+      "Designator": "J32",
+      "Quantity": "1",
+      "Value": "LIGHT",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "默认3.3V光敏AO。若仅DO改软件模式；若5V模拟AO需外置分压校准，禁止用NPN代替模拟采样。热敏为台架替换，不能与光敏并接。"
+    },
+    {
+      "Designator": "J33",
+      "Quantity": "1",
+      "Value": "IR_INPUTS",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "自定义供电/信号汇集口；六路输入必须经外置条件适配后<=3.3V。3V3与5V是两根可用电源，绝不能同时接模块同一VCC。"
+    },
+    {
+      "Designator": "JP3",
+      "Quantity": "1",
+      "Value": "BUZZ_SIG_SELECT",
+      "DNP": "NO",
+      "Assembly": "焊排针；跳帽另按配置",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "3.3V可驱动模块选1-2；仅确需5V控制时2-3；通道3始终使能；两输出不可并接。 排针应焊接；DNP不表示跳帽状态。JP3—JP8默认不加帽，JP9加帽，JP10不加帽。"
+    },
+    {
+      "Designator": "JP4",
+      "Quantity": "1",
+      "Value": "BUZZ_V_SELECT",
+      "DNP": "NO",
+      "Assembly": "焊排针；跳帽另按配置",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "按模块VCC选3.3V或5V，只能一帽；未确认前保持开路。 排针应焊接；DNP不表示跳帽状态。JP3—JP8默认不加帽，JP9加帽，JP10不加帽。"
+    },
+    {
+      "Designator": "JP5",
+      "Quantity": "1",
+      "Value": "MPU_V_SELECT",
+      "DNP": "NO",
+      "Assembly": "焊排针；跳帽另按配置",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "核模块VIN/稳压压差后选择；无论VIN如何SCL/SDA均只拉EXT3.3V。 排针应焊接；DNP不表示跳帽状态。JP3—JP8默认不加帽，JP9加帽，JP10不加帽。"
+    },
+    {
+      "Designator": "JP6",
+      "Quantity": "1",
+      "Value": "HC05_V_SELECT",
+      "DNP": "NO",
+      "Assembly": "焊排针；跳帽另按配置",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "带稳压底板通常VIN5V，裸核心通常3.3V；必须核对实物。 排针应焊接；DNP不表示跳帽状态。JP3—JP8默认不加帽，JP9加帽，JP10不加帽。"
+    },
+    {
+      "Designator": "JP7",
+      "Quantity": "1",
+      "Value": "DHT_V_SELECT",
+      "DNP": "NO",
+      "Assembly": "焊排针；跳帽另按配置",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "3.3V模块1-2；5V模块2-3，同时JP8必须开路并装外置BSS138。 排针应焊接；DNP不表示跳帽状态。JP3—JP8默认不加帽，JP9加帽，JP10不加帽。"
+    },
+    {
+      "Designator": "JP8",
+      "Quantity": "1",
+      "Value": "DHT_DIRECT",
+      "DNP": "NO",
+      "Assembly": "焊排针；跳帽另按配置",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "仅3.3V供电且已确认DATA安全时闭合；与5V DHT分支互斥。 排针应焊接；DNP不表示跳帽状态。JP3—JP8默认不加帽，JP9加帽，JP10不加帽。"
+    },
+    {
+      "Designator": "JP9",
+      "Quantity": "1",
+      "Value": "ADC_LINK",
+      "DNP": "NO",
+      "Assembly": "焊排针；跳帽另按配置",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "正常装帽；电池仍接通而单独关闭/拔掉核心电源前拔帽，防ADC向掉电核心注入。 排针应焊接；DNP不表示跳帽状态。JP3—JP8默认不加帽，JP9加帽，JP10不加帽。"
+    },
+    {
+      "Designator": "JP10",
+      "Quantity": "1",
+      "Value": "MCP_RESET_TEST",
+      "DNP": "NO",
+      "Assembly": "焊排针；跳帽另按配置",
+      "ItemType": "pcb",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "复位测试短接点，正常禁止长期留帽；不是核心NRST。 排针应焊接；DNP不表示跳帽状态。JP3—JP8默认不加帽，JP9加帽，JP10不加帽。"
+    },
+    {
+      "Designator": "Q1",
+      "Quantity": "1",
+      "Value": "2N3904",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
+      "MPN": "2N3904",
+      "Manufacturer": "脚序依据onsemi；已有品牌待核",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:Q1",
+      "Notes": "按onsemi 2N3904 Rev3 TO-92资料定义1=E,2=B,3=C；已购其它品牌必须核数据手册/实测，不按外壳平面猜脚。"
+    },
+    {
+      "Designator": "Q2",
+      "Quantity": "1",
+      "Value": "2N3904",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
+      "MPN": "2N3904",
+      "Manufacturer": "脚序依据onsemi；已有品牌待核",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:Q2",
+      "Notes": "按onsemi 2N3904 Rev3 TO-92资料定义1=E,2=B,3=C；已购其它品牌必须核数据手册/实测，不按外壳平面猜脚。"
+    },
+    {
+      "Designator": "Q3",
+      "Quantity": "1",
+      "Value": "2N3904",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
+      "MPN": "2N3904",
+      "Manufacturer": "脚序依据onsemi；已有品牌待核",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:Q3",
+      "Notes": "按onsemi 2N3904 Rev3 TO-92资料定义1=E,2=B,3=C；已购其它品牌必须核数据手册/实测，不按外壳平面猜脚。"
+    },
+    {
+      "Designator": "R1",
+      "Quantity": "1",
+      "Value": "33k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:RP1",
+      "Notes": "1%；与R2构成分压，8.4V约1.953V。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R2",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:RP2",
+      "Notes": "1%；ADC分压下臂。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R3",
+      "Quantity": "1",
+      "Value": "100",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:RP3",
+      "Notes": "栅极串联，不可拿来作为LED限流。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R4",
+      "Quantity": "1",
+      "Value": "100k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:RP4",
+      "Notes": "G-S默认下拉，复位关灯。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R5",
+      "Quantity": "1",
+      "Value": "220",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "PWR:RP5",
+      "Notes": "仅适用本方案单颗小功率白LED，目标几mA至约10mA。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R6",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R1",
+      "Notes": "上电PWM输入下拉。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R7",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R2",
+      "Notes": "上电TRIG输入下拉。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R8",
+      "Quantity": "1",
+      "Value": "4.7k",
+      "DNP": "YES",
+      "Assembly": "条件位，默认不装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R3",
+      "Notes": "条件上拉：只保留合适的等效上拉；模块已带上拉时核算并可DNP。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R9",
+      "Quantity": "1",
+      "Value": "4.7k",
+      "DNP": "YES",
+      "Assembly": "条件位，默认不装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R4",
+      "Notes": "条件上拉：两总线空闲电压只能为3V3_EXT，不允许5V上拉。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R10",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装，可按条件变更",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R5",
+      "Notes": "模块已有复位上拉时可以DNP；不可连接核心NRST。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R11",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装，可按条件变更",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R6",
+      "Notes": "RC522 CS默认高；同轨已有适宜上拉时可以DNP。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R12",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装，可按条件变更",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R7",
+      "Notes": "FLASH CS默认高；同轨已有适宜上拉时可以DNP。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R13",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "YES",
+      "Assembly": "条件位，默认不装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R8",
+      "Notes": "仅FLASH有对应外露脚且模块没有同轨上拉时安装；4/6针模块可以不接该引脚。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R14",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "YES",
+      "Assembly": "条件位，默认不装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R9",
+      "Notes": "仅FLASH有对应外露脚且模块没有同轨上拉时安装；具体/WP、/HOLD或IO2/IO3按芯片资料。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R15",
+      "Quantity": "1",
+      "Value": "4.7k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R10",
+      "Notes": "原3管急停；6.0V时接点电流约1.13mA。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R16",
+      "Quantity": "1",
+      "Value": "100k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R11",
+      "Notes": " 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R17",
+      "Quantity": "1",
+      "Value": "4.7k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R12",
+      "Notes": "双NC彼此独立，一路门控，一路状态。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R18",
+      "Quantity": "1",
+      "Value": "100k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R13",
+      "Notes": " 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R19",
+      "Quantity": "1",
+      "Value": "4.7k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R14",
+      "Notes": "EXT有效且NC1断开时使Q2导通；EXT掉电时不能声称仍有完整硬件急停保证。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R20",
+      "Quantity": "1",
+      "Value": "100k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R15",
+      "Notes": " 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R21",
+      "Quantity": "1",
+      "Value": "1k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R16",
+      "Notes": "限制PB5高而Q2钳低时电流；不得再以导线跨过该电阻。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R22",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R17",
+      "Notes": " 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R23",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R18",
+      "Notes": " 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R24",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R19",
+      "Notes": "急停反馈上拉只用CORE；正常0，按下或NC2断线1。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R25",
+      "Quantity": "1",
+      "Value": "12k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R20",
+      "Notes": "ECHO分压上臂，建议1%；不是12k到地。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R26",
+      "Quantity": "1",
+      "Value": "20k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R21",
+      "Notes": "ECHO分压下臂，建议1%；5.0V输入约3.125V。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R27",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "YES",
+      "Assembly": "条件位，默认不装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R22",
+      "Notes": "与模块已有EXT上拉二选一；若保留EXT上拉，本电阻DNP，避免两稳压轨经两上拉相连。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R28",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "YES",
+      "Assembly": "条件位，默认不装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R23",
+      "Notes": "与R27相同；不能只改其中一根编码相。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R29",
+      "Quantity": "1",
+      "Value": "4.7k",
+      "DNP": "YES",
+      "Assembly": "条件位，默认不装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R24",
+      "Notes": "DHT低压侧开漏上拉；模块/BSS138已有合适同轨上拉时DNP。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R30",
+      "Quantity": "1",
+      "Value": "1k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R25",
+      "Notes": "仅USART3 TX，模块TX不接PB11。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R31",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R26",
+      "Notes": "碰撞两NC串联接地；任一个断开为高。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R32",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:R27",
+      "Notes": "闭盖NO接地，闭盖=0；未闭合/断线=1。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R33",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "YES",
+      "Assembly": "条件位，默认不装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "编码器SW外部上拉；模块已有同轨上拉或已验证MCP内部上拉时DNP。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R34",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装，可按条件变更",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "MODE低有效；推荐安装，已验证内部上拉时可DNP。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R35",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装，可按条件变更",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "BACK低有效；推荐安装，已验证内部上拉时可DNP。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R36",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "NO",
+      "Assembly": "默认安装，可按条件变更",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "默认安装使AHCT输入确定；高有效蜂鸣保留。低有效模块先拆R36再装R37，不能两者均不装后运行。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "R37",
+      "Quantity": "1",
+      "Value": "10k",
+      "DNP": "YES",
+      "Assembly": "条件位，默认不装",
+      "ItemType": "pcb",
+      "Footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "低有效蜂鸣模块选择本上拉，R36必须DNP；绝不可上拉5V。 复用1/4W轴向件；R1/R2/R25/R26采用1%，其余按原清单。"
+    },
+    {
+      "Designator": "U1",
+      "Quantity": "1",
+      "Value": "SN74AHCT125N",
+      "DNP": "NO",
+      "Assembly": "默认安装",
+      "ItemType": "pcb",
+      "Footprint": "Package_DIP:DIP-14_W7.62mm_Socket",
+      "MPN": "SN74AHCT125N",
+      "Manufacturer": "Texas Instruments（核实物）",
+      "Supplier": "复用已购器件",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "IO:U1",
+      "Notes": "DIP14+7.62mm芯片座；N为PDIP。第3通道永久使能，输入PB9有默认偏置，输出通过JP3选择；第4通道固定禁用，11脚不接。不得替换成74HC125。 本行只计1颗芯片。先焊下列U1_SOCKET插座，再插本芯片，不能把座与芯片作为两颗AHCT。"
+    },
+    {
+      "Designator": "U1_SOCKET",
+      "Quantity": "1",
+      "Value": "DIP14插座 7.62mm",
+      "DNP": "NO",
+      "Assembly": "先焊插座，再插U1",
+      "ItemType": "accessory",
+      "Footprint": "与U1共用14孔；本项不是独立PCB位号",
+      "MPN": "",
+      "Manufacturer": "",
+      "Supplier": "复用已购插座",
+      "Supplier_PN": "",
+      "Procure_if_missing": "1",
+      "Original_ref": "",
+      "Notes": "采购补充项：只需1只DIP14座，行距7.62mm、针距2.54mm。U1芯片另在U1行计1颗。不要生成第二个芯片贴装位。"
+    }
+  ],
+  "inventory": {
+    "project": "SmartBin_A A1",
+    "as_of": "2026-10-29",
+    "scope": "一台样机；到货与补购核对，不是电气验收",
+    "current_task": "RC522回退后MCP/MPU仍0，定位到SDA/PB7低；已指导断电重接第21排SDA四线，待用户执行后再读状态；12d按实物为空，不擅自加电阻",
+    "constraints": [
+      "按手册原清单名字称呼元件",
+      "未知物品不直接判为缺少",
+      "万用表已到货并已用于电阻初测；型号、量程及精度尚未确认",
+      "用户没有示波器，后续避免使用；不列为必备或补购工具，以万用表和分模块测试推进，瞬态性能未验证须明确",
+      "用户要求不再追查本次电阻精度问题；保留初测读数，按标称值推进，不据此补购或反复要求复测；测量误差原因未验证",
+      "2026-10-28用户要求暂时跳过电池0V排查；转做不依赖供电的机械步骤，未经排查的双节电池盒不用于系统上电",
+      "用户明确说明现阶段不能预组装电机/轮子；应先将D06固定片安装到底板槽，再装电机及轮子。暂停要求桌面夹紧电机和轮子的前置试装，不把此前下一步当组装通过。",
+      "2026-10-28用户说明手锯明天到，预计2026-10-29；木板尚未锯切，不能把全部工具到货的旧总述当切割工具已可用。",
+      "2026-10-29用户要求暂时不完成内桶制作、先做其他；暂停要求桶体/内胆试拼反馈作为下一步前置条件，转做不依赖内桶的零件。",
+      "用户明确核心板和电子元器件不需要逐项检查；后续跳过独立元件检测，转实际接线装配和烧录。用户随后说正常、下一步，按反馈继续，不强索取电压读数。",
+      "2026-10-29用户明确MCP排针未焊、现在可以焊接；撤销此前暂不焊接安排，当前先焊HW-839模块排针。不能把授权焊接当作已完成焊接。"
+    ],
+    "items": [
+      {
+        "name": "2N3904 NPN三极管 TO92",
+        "status": "已到货，Q1/Q2/Q3试插成功，未焊接未通电",
+        "suggested_quantity": 10,
+        "unit": "只",
+        "notes": "商家资料脚序1=E、2=B、3=C与PCB一致。当前确认的是试插完成及机械适配；未焊接、未通电、电气复核未做。万用表预计2026-10-22到货。",
+        "evidence": "用户明确纠正我说的是试插没问题：确认前文3只2N3904在Q1/Q2/Q3的断电试插已完成且无机械问题，不再作为未完成步骤重复要求。",
+        "reported_marking": "2N3904 H 331",
+        "merchant_pinout": {
+          "pin1": "E",
+          "pin2": "B",
+          "pin3": "C",
+          "source": "D:\\Work\\嵌入式课设\\微信图片_20261021201244_90_66.png"
+        },
+        "assembly_state": {
+          "references": [
+            "Q1",
+            "Q2",
+            "Q3"
+          ],
+          "trial_fit": "已成功",
+          "soldered": false,
+          "powered": false,
+          "electrical_verification": "未完成",
+          "source": "用户明确表示试插没问题"
+        }
+      },
+      {
+        "name": "DC-DC降压模块 可调输出5V 持续3A",
+        "status": "已到货，整机供电能力未验证",
+        "required_quantity": 1,
+        "unit": "块",
+        "notes": "实物为HW-411通用可调降压小板，PCB印LM2596，芯片表面可读LM2596S-ADJ；不是之前候选好盈UBEC5A。TI的LM2596是3A等级芯片，不能据丝印认定此板持续3A与至少4A短峰值均合格。电池低压端、带载稳压、温升及电感/二极管能力未测，暂不用于电机和舵机整机供电。",
+        "evidence": "2026-10-21用户照片88/89，已检查原图裁剪；TI LM2596数据手册Rev.G https://www.ti.com/lit/ds/symlink/lm2596.pdf",
+        "observed_model": "HW-411 / LM2596S-ADJ",
+        "terminals": {
+          "positive_input": "IN+",
+          "negative_input": "IN-",
+          "positive_output": "OUT+",
+          "negative_output": "OUT-"
+        }
+      },
+      {
+        "name": "AO3400A SOT23 N沟道MOS管",
+        "status": "已有",
+        "stock_quantity": null,
+        "evidence": "用户对AO3400A与转接板组合项答有",
+        "notes": "尚未确认焊至转接板及G/S/D电气检查"
+      },
+      {
+        "name": "SOT23-3 转DIP 2.54mm 转接板",
+        "status": "已有",
+        "stock_quantity": null,
+        "evidence": "用户对AO3400A与转接板组合项答有"
+      },
+      {
+        "name": "2.54mm跳帽",
+        "status": "已有",
+        "stock_quantity": null,
+        "evidence": "用户本轮答有",
+        "notes": "具体数量未报；不再重复询问是否拥有"
+      },
+      {
+        "name": "5×20mm 3A保险丝",
+        "original_bom_code": "F14",
+        "original_bom_name": "主保险丝",
+        "status": "已有，断电通断检查通过",
+        "stock_quantity": null,
+        "evidence": "2026-10-28用户对保险管及保险丝座检查回复没有问题；不代表额定电流动作测试已完成",
+        "notes": "尺寸与3A额定已由用户确认；数量和动作特性未报"
+      },
+      {
+        "name": "5×20mm 带盖保险丝座 带线",
+        "original_bom_code": "F15",
+        "original_bom_name": "保险丝座",
+        "status": "已有，断电通断检查通过",
+        "required_quantity": 1,
+        "unit": "个",
+        "evidence": "2026-10-28用户对保险管及保险丝座检查回复没有问题；不代表额定电流动作测试已完成",
+        "notes": "持有已确认；线规与直流额定尚未单独核验"
+      },
+      {
+        "name": "CP2102 USB转TTL串口 3.3V逻辑 已焊排针",
+        "status": "已有",
+        "stock_quantity": null,
+        "evidence": "用户本轮答有",
+        "notes": "逻辑电平和具体针序尚未实测"
+      },
+      {
+        "name": "金属膜电阻 1/4W 1% 12kΩ",
+        "status": "已到货，用户报告换表复测在误差范围内",
+        "stock_quantity": null,
+        "evidence": "2026-10-28用户换用更好的万用表并报告电阻都在误差范围内；未提供新读数"
+      },
+      {
+        "name": "金属膜电阻 1/4W 1% 33kΩ",
+        "status": "已到货，用户报告换表复测在误差范围内",
+        "stock_quantity": null,
+        "evidence": "2026-10-28用户换用更好的万用表并报告电阻都在误差范围内；未提供新读数"
+      },
+      {
+        "name": "数字万用表",
+        "status": "已到货并更换更好的万用表，已用于电阻复测",
+        "evidence": "2026-10-28用户报告换表后电阻均在误差范围内；型号及具体复测读数未提供",
+        "expected_arrival": "2026-10-22"
+      },
+      {
+        "name": "直流电源总开关 带端子",
+        "original_bom_code": "F16",
+        "original_bom_name": "总电源开关",
+        "original_bom_spec": "DC 10A以上",
+        "preferred_chat_name": "F16 总电源开关",
+        "status": "已有，规格待核",
+        "required_quantity": 1,
+        "unit": "个",
+        "evidence": "用户说如果总电源开关说的是船型开关，则有；持有船型开关已确认，直流额定尚未核验"
+      },
+      {
+        "name": "急停按钮 22mm 自锁旋转复位 2NC 红蘑菇头",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "个",
+        "evidence": "用户本轮⑧答有；触点功能尚未实测"
+      },
+      {
+        "name": "18650 2S带保护成品电池组 7.4V 2600mAh",
+        "status": "实物为两节可取出18650加双节电池盒；总输出0V待排查，用户要求暂时跳过",
+        "required_quantity": 1,
+        "unit": "组",
+        "evidence": "用户报告单节3.63V，并明确选择B：两节可单独取出的18650和双节盒；不能再按已确认的2S带保护成品包处理。双节串并联、保护功能及额定能力未核实。",
+        "actual_structure": "两节可取出18650＋双节电池盒；串并联待确认",
+        "voltage_report": {
+          "single_cell_V": 3.63,
+          "total_output_V": 0,
+          "cause": "未确定",
+          "followup": "用户要求暂时跳过，不拆包、不改接线，不据此给系统供电"
+        }
+      },
+      {
+        "name": "8.4V 1A 两串锂电池充电器",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "个",
+        "evidence": "用户本轮⑩答有；未核验插头极性和电池匹配"
+      },
+      {
+        "name": "XT30U 公母对插 带线 18AWG或20AWG",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "对",
+        "evidence": "用户本轮⑪答有",
+        "notes": "不重复购买；最终极性留待实测"
+      },
+      {
+        "name": "软硅胶线 20AWG 红黑",
+        "status": "已有",
+        "quantity_guidance": "红黑各2m参考；18AWG可复用",
+        "evidence": "用户对⑫两种线的组合项答有，具体剩余长度未报"
+      },
+      {
+        "name": "软硅胶线 22AWG 红黑",
+        "status": "已有",
+        "quantity_guidance": "红黑各1m参考；按实际路径核长度",
+        "evidence": "用户对⑫两种线的组合项答有，具体剩余长度未报"
+      },
+      {
+        "name": "RC522 RFID模块 13.56MHz SPI 配S50卡",
+        "original_bom_code": "B02",
+        "original_bom_name": "RFID读卡器",
+        "status": "已有",
+        "current_question": "⑬",
+        "required_quantity": 1,
+        "unit": "块",
+        "notes": "原表2块含备用；本次一台装机用1块，不强制补备用",
+        "evidence": "用户本轮⑬～⑲逐项均答有；持有确认不等于电气验收"
+      },
+      {
+        "name": "M1/S50卡",
+        "original_bom_codes": [
+          "B03",
+          "B04"
+        ],
+        "original_bom_names": [
+          "管理员卡",
+          "用户卡"
+        ],
+        "status": "已有",
+        "current_question": "⑭",
+        "required_quantity": 3,
+        "unit": "张",
+        "notes": "现手册至少3张，分别作管理员、普通用户及专用读写实验；不重复套用旧表备件数量",
+        "evidence": "用户本轮⑬～⑲逐项均答有；持有确认不等于电气验收"
+      },
+      {
+        "name": "HC-05 蓝牙串口模块 带稳压底板",
+        "original_bom_code": "B05",
+        "original_bom_name": "蓝牙模块",
+        "status": "已有",
+        "current_question": "⑮",
+        "required_quantity": 1,
+        "unit": "块",
+        "notes": "原表2块含备用；当前装机用1块",
+        "evidence": "用户本轮⑬～⑲逐项均答有；持有确认不等于电气验收"
+      },
+      {
+        "name": "DFPlayer Mini MP3模块",
+        "name_source": "现版实施手册第05章；已查原采购清单无独立条目，不编造原表编号",
+        "status": "已有",
+        "current_question": "⑯",
+        "required_quantity": 1,
+        "unit": "块",
+        "evidence": "用户本轮⑬～⑲逐项均答有；持有确认不等于电气验收"
+      },
+      {
+        "name": "小喇叭 8欧 1瓦",
+        "name_source": "现版实施手册第05章；已查原采购清单无独立条目",
+        "status": "已有",
+        "current_question": "⑰",
+        "required_quantity": 1,
+        "unit": "只",
+        "evidence": "用户本轮⑬～⑲逐项均答有；持有确认不等于电气验收"
+      },
+      {
+        "name": "MicroSD TF卡 8GB 或16GB",
+        "name_source": "现版实施手册第05章；已查原采购清单无独立条目",
+        "status": "已有",
+        "current_question": "⑱",
+        "required_quantity": 1,
+        "unit": "张",
+        "evidence": "用户本轮⑬～⑲逐项均答有；持有确认不等于电气验收"
+      },
+      {
+        "name": "电脑读取TF卡的读卡器或可用卡槽",
+        "name_source": "由手册复制语音文件步骤推导的配套条件，不是原表已有编号",
+        "status": "已有",
+        "current_question": "⑲",
+        "notes": "已有可用读取方式即可，无须为此重复购读卡器",
+        "evidence": "用户本轮⑬～⑲逐项均答有；持有确认不等于电气验收"
+      },
+      {
+        "name": "OLED液晶模块",
+        "original_bom_code": "B01",
+        "original_bom_name": "OLED显示屏",
+        "manual_code": "H02",
+        "current_question": "20",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "块",
+        "notes": "当前手册按I2C四线显示模块核对，旧表备用数量不作为缺口",
+        "evidence": "用户对20～26答这些都有；具体芯片、封装及电气参数仍待实物核验"
+      },
+      {
+        "name": "MPU6050模块",
+        "manual_code": "H03",
+        "current_question": "21",
+        "status": "已有，2026-10-29用户本轮明确确认",
+        "required_quantity": 1,
+        "unit": "块",
+        "evidence": "用户对20～26答这些都有；具体芯片、封装及电气参数仍待实物核验",
+        "latest_evidence": "用户明确MPU6050也有，已找到；撤销本轮缺件判断"
+      },
+      {
+        "name": "FLASH模块",
+        "manual_code": "H08",
+        "current_question": "22",
+        "status": "已有，2026-10-29用户本轮明确确认",
+        "required_quantity": 1,
+        "unit": "块",
+        "notes": "独立SPI NOR，用于账户日志，TF卡不能抵扣此项",
+        "evidence": "用户对20～26答这些都有；具体芯片、封装及电气参数仍待实物核验",
+        "latest_evidence": "用户本轮再次确认FLASH、光敏、旋转编码器和DHT11都有"
+      },
+      {
+        "name": "光敏模块",
+        "manual_code": "H09",
+        "current_question": "23",
+        "status": "已有，2026-10-29用户本轮明确确认",
+        "required_quantity": 1,
+        "unit": "块",
+        "evidence": "用户对20～26答这些都有；具体芯片、封装及电气参数仍待实物核验",
+        "latest_evidence": "用户本轮再次确认FLASH、光敏、旋转编码器和DHT11都有"
+      },
+      {
+        "name": "旋转编码器",
+        "manual_code": "H11",
+        "current_question": "24",
+        "status": "已有，2026-10-29用户本轮明确确认",
+        "required_quantity": 1,
+        "unit": "块",
+        "evidence": "用户对20～26答这些都有；具体芯片、封装及电气参数仍待实物核验",
+        "latest_evidence": "用户本轮再次确认FLASH、光敏、旋转编码器和DHT11都有"
+      },
+      {
+        "name": "DHT11",
+        "manual_code": "H13",
+        "current_question": "25",
+        "status": "已有，2026-10-29用户本轮明确确认",
+        "required_quantity": 1,
+        "unit": "只",
+        "notes": "热敏模块不是同一项；裸四脚或三脚模块需后续辨认",
+        "evidence": "用户对20～26答这些都有；具体芯片、封装及电气参数仍待实物核验",
+        "latest_evidence": "用户本轮再次确认FLASH、光敏、旋转编码器和DHT11都有"
+      },
+      {
+        "name": "蜂鸣器模块",
+        "manual_code": "H05",
+        "current_question": "26",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "块",
+        "notes": "原表E06有源蜂鸣器与手册H05模块不能无条件当同一封装；两脚裸蜂鸣器需单独核驱动",
+        "evidence": "用户对20～26答这些都有；具体芯片、封装及电气参数仍待实物核验"
+      },
+      {
+        "name": "电机驱动模块",
+        "original_bom_code": "D03",
+        "original_bom_name": "电机驱动板",
+        "manual_code": "H04",
+        "current_question": "27",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "块",
+        "notes": "需识别TB6612FNG，不把单向驱动或其他型号直接视为兼容",
+        "evidence": "用户对27～34答都有；按所问持有及数量登记，不代表型号参数和性能已实测"
+      },
+      {
+        "name": "6V微型直流减速电机",
+        "original_bom_code": "D01",
+        "original_bom_name": "直流减速电机",
+        "current_question": "28",
+        "status": "已有",
+        "required_quantity": 2,
+        "unit": "个",
+        "notes": "同型号2个；现版5V使用，50至100rpm及堵转电流条件后续核验，不强制复刻旧100至200rpm",
+        "evidence": "用户对27～34答都有；按所问持有及数量登记，不代表型号参数和性能已实测"
+      },
+      {
+        "name": "65mm主驱动轮",
+        "original_bom_code": "D04",
+        "original_bom_name": "主驱动轮",
+        "current_question": "29",
+        "status": "已有",
+        "required_quantity": 2,
+        "unit": "个",
+        "notes": "与实际电机轴匹配；若非65mm则先登记尺寸，不直接判缺",
+        "evidence": "用户对27～34答都有；按所问持有及数量登记，不代表型号参数和性能已实测"
+      },
+      {
+        "name": "电机固定架",
+        "original_bom_code": "D06",
+        "original_bom_name": "电机固定架",
+        "current_question": "30",
+        "status": "已有",
+        "required_quantity": 2,
+        "unit": "套",
+        "notes": "电机套餐已带的不重复买",
+        "evidence": "用户对27～34答都有；按所问持有及数量登记，不代表型号参数和性能已实测"
+      },
+      {
+        "name": "SG90位置舵机",
+        "manual_code": "H12",
+        "related_original_bom_code": "E01",
+        "related_original_bom_name": "轻型桶盖舵机",
+        "current_question": "31",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "个",
+        "notes": "当前SG90，旧E01型号MG90S只作名称对应，不能默认两者完全等同；需保留匹配舵盘及中心螺钉",
+        "evidence": "用户对27～34答都有；按所问持有及数量登记，不代表型号参数和性能已实测"
+      },
+      {
+        "name": "万向球轮 球直径15mm",
+        "related_original_bom_code": "D05",
+        "related_original_bom_name": "万向轮",
+        "current_question": "32",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "个",
+        "notes": "若已有普通万向轮则先记录尺寸并评估替代，不与双前轮方案叠加购买",
+        "evidence": "用户对27～34答都有；按所问持有及数量登记，不代表型号参数和性能已实测"
+      },
+      {
+        "name": "三路红外循迹传感器 数字输出 3.3V",
+        "related_original_bom_code": "C05",
+        "related_original_bom_name": "五路循迹模块",
+        "current_question": "33",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "块",
+        "notes": "当前三路；若用户有旧五路先核实兼容，不直接要求另买",
+        "evidence": "用户对27～34答都有；按所问持有及数量登记，不代表型号参数和性能已实测"
+      },
+      {
+        "name": "红外避障模块",
+        "manual_code": "H07",
+        "current_question": "34",
+        "status": "已有",
+        "required_quantity": 2,
+        "unit": "块",
+        "notes": "前方障碍与靠近开盖分别1块，两个独立模块；已查旧表无对应独立原编号",
+        "evidence": "用户对27～34答都有；按所问持有及数量登记，不代表型号参数和性能已实测"
+      },
+      {
+        "name": "红外对射传感器 发射接收一对 开集电极输出",
+        "original_bom_code": "C04",
+        "original_bom_name": "投放检测",
+        "current_question": "35",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "对",
+        "notes": "发射1个加接收1个，反射避障模块不能无条件抵扣",
+        "evidence": "用户对35～41逐项答都有；持有与所问数量登记，不是电气或芯片型号验收"
+      },
+      {
+        "name": "HC-SR04 超声波测距模块",
+        "original_bom_code": "C01",
+        "original_bom_name": "超声波模块",
+        "current_question": "36",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "块",
+        "evidence": "用户对35～41逐项答都有；持有与所问数量登记，不是电气或芯片型号验收"
+      },
+      {
+        "name": "微动开关 带滚轮或长柄 COM NO NC",
+        "original_bom_code": "C07",
+        "original_bom_name": "碰撞微动开关",
+        "current_question": "37",
+        "status": "已有",
+        "required_quantity": 3,
+        "unit": "个",
+        "notes": "当前左右碰撞各1、盖闭合1，旧表只有2个，须核数量",
+        "evidence": "用户对35～41逐项答都有；持有与所问数量登记，不是电气或芯片型号验收"
+      },
+      {
+        "name": "轻触按键 6×6×5mm 四脚 插件",
+        "original_bom_code": "E10",
+        "original_bom_name": "轻触按键",
+        "current_question": "38",
+        "status": "已有",
+        "required_quantity": 2,
+        "unit": "个",
+        "notes": "MODE和BACK各1个",
+        "evidence": "用户对35～41逐项答都有；持有与所问数量登记，不是电气或芯片型号验收"
+      },
+      {
+        "name": "白色LED 5mm 直插",
+        "name_source": "现版手册新增；原表E07红色、E08绿色，不编造白色LED旧编号",
+        "current_question": "39",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "只",
+        "evidence": "用户对35～41逐项答都有；持有与所问数量登记，不是电气或芯片型号验收"
+      },
+      {
+        "name": "SG90 舵机延长线 JR 3P 公对母 30cm 22AWG",
+        "name_source": "现版手册第05章；原采购表无独立项",
+        "current_question": "40",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "根",
+        "notes": "实际所需长度及支路分线条件后续按布局核定",
+        "evidence": "用户对35～41逐项答都有；持有与所问数量登记，不是电气或芯片型号验收"
+      },
+      {
+        "name": "BSS138双向开漏电平转换板",
+        "original_bom_code": "G11",
+        "original_bom_name": "双向电平转换",
+        "current_question": "41",
+        "status": "已有",
+        "conditional": true,
+        "quantity_guidance": "仅DHT必须5V时需要1块；当前DHT供电规格未确认，没有也不立即判必购",
+        "notes": "旧表G11只写4路3.3V/5V，不能据名称认定芯片就是BSS138",
+        "evidence": "用户对35～41逐项答都有；持有与所问数量登记，不是电气或芯片型号验收"
+      },
+      {
+        "name": "胶合板 木板 300×300×5mm",
+        "name_source": "现版手册结构件清单",
+        "current_question": "42",
+        "status": "已有",
+        "required_quantity": 2,
+        "unit": "片",
+        "notes": "余料用于舵机架及支撑",
+        "evidence": "用户对42～49答都有；登记持有及所问数量，装配尺寸和重量尚未实测"
+      },
+      {
+        "name": "PVC发泡板 雪弗板 白色 500×500×3mm",
+        "name_source": "现版手册结构件清单",
+        "current_question": "43",
+        "status": "已有",
+        "required_quantity": 2,
+        "unit": "片",
+        "notes": "总量2片，已有的不重复买",
+        "evidence": "用户对42～49答都有；登记持有及所问数量，装配尺寸和重量尚未实测"
+      },
+      {
+        "name": "PVC发泡板 雪弗板 白色 200×200×2mm",
+        "name_source": "现版手册结构件清单",
+        "current_question": "44",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "片",
+        "notes": "用于轻型活动盖，厚度与固定桶壳不同",
+        "evidence": "用户对42～49答都有；登记持有及所问数量，装配尺寸和重量尚未实测"
+      },
+      {
+        "name": "PP塑料板 500×500×1mm",
+        "name_source": "现版手册结构件清单",
+        "current_question": "45",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "片",
+        "notes": "五片内胆；旧0.5mm折叠方案不适用",
+        "evidence": "用户对42～49答都有；登记持有及所问数量，装配尺寸和重量尚未实测"
+      },
+      {
+        "name": "M3双通尼龙六角隔离柱 60mm",
+        "name_source": "现版手册结构件清单",
+        "current_question": "46",
+        "status": "已有",
+        "required_quantity": 4,
+        "unit": "根",
+        "notes": "整根双内螺纹，用于上平台",
+        "evidence": "用户对42～49答都有；登记持有及所问数量，装配尺寸和重量尚未实测"
+      },
+      {
+        "name": "M3双通尼龙六角隔离柱 10mm",
+        "name_source": "现版手册结构件清单",
+        "current_question": "47",
+        "status": "已有",
+        "required_quantity": 12,
+        "unit": "根",
+        "notes": "三块托板共12根，不代表每个模块各4根",
+        "evidence": "用户对42～49答都有；登记持有及所问数量，装配尺寸和重量尚未实测"
+      },
+      {
+        "name": "小合页 铰链 约20mm",
+        "original_bom_code": "E05",
+        "original_bom_name": "桶盖合页",
+        "name_source": "名称对应原E05；尺寸按现版轻型手册",
+        "current_question": "48",
+        "status": "已有",
+        "required_quantity": 2,
+        "unit": "个",
+        "notes": "原表30至50mm，当前约20mm；已有其他尺寸先报尺寸，不直接判缺",
+        "evidence": "用户对42～49答都有；登记持有及所问数量，装配尺寸和重量尚未实测"
+      },
+      {
+        "name": "航模M2双球头可调拉杆 孔中心距50mm",
+        "original_bom_code": "E04",
+        "original_bom_name": "舵机连杆",
+        "name_source": "名称对应原E04，规格按现版手册",
+        "current_question": "49",
+        "status": "已有",
+        "required_quantity": 1,
+        "unit": "套",
+        "notes": "一根杆加两个球头，可调范围覆盖装配孔心距50mm",
+        "evidence": "用户对42～49答都有；登记持有及所问数量，装配尺寸和重量尚未实测"
+      },
+      {
+        "name": "M3机牙螺丝",
+        "original_bom_code": "I12",
+        "original_bom_name": "M3螺钉螺母",
+        "current_question": "50",
+        "status": "已有",
+        "quantity_guidance": "M3×6约20只、×10约30只、×12和×16各约20只为手册备料建议",
+        "notes": "手册估计×6约12只、×10约24只用于立柱；长螺丝按实物夹持厚度选，不强制为达到推荐库存补购",
+        "evidence": "用户对50～58答都有；具体散装余量未逐颗测数，不以未满建议库存强制补购"
+      },
+      {
+        "name": "M3螺母",
+        "original_bom_code": "I12",
+        "original_bom_name": "M3螺钉螺母",
+        "current_question": "51",
+        "status": "已有",
+        "quantity_guidance": "手册备料40只，实际数量按连接点核计",
+        "evidence": "用户对50～58答都有；具体散装余量未逐颗测数，不以未满建议库存强制补购"
+      },
+      {
+        "name": "M3平垫片",
+        "original_bom_code": "I14",
+        "original_bom_name": "平垫/弹垫",
+        "current_question": "52",
+        "status": "已有",
+        "quantity_guidance": "手册备料100只，未满100只不自动判缺",
+        "evidence": "用户对50～58答都有；具体散装余量未逐颗测数，不以未满建议库存强制补购"
+      },
+      {
+        "name": "M2十字盘头螺丝 304不锈钢",
+        "original_bom_code": "I13",
+        "original_bom_name": "M2螺钉螺母",
+        "current_question": "53",
+        "status": "已有",
+        "quantity_guidance": "M2×8、M2×10各10只为备料建议，按实物选择长度",
+        "evidence": "用户对50～58答都有；具体散装余量未逐颗测数，不以未满建议库存强制补购"
+      },
+      {
+        "name": "M2尼龙圈防松螺母 DIN985",
+        "related_original_bom_code": "I13",
+        "related_original_bom_name": "M2螺钉螺母",
+        "current_question": "54",
+        "status": "已有",
+        "quantity_guidance": "手册建议备20只",
+        "notes": "金属螺母内带尼龙圈，不是全塑料螺母；具体用量后续按安装点",
+        "evidence": "用户对50～58答都有；具体散装余量未逐颗测数，不以未满建议库存强制补购"
+      },
+      {
+        "name": "M2平垫片 内径2.2 外径5 厚0.3mm",
+        "original_bom_code": "I14",
+        "original_bom_name": "平垫/弹垫",
+        "current_question": "55",
+        "status": "已有",
+        "quantity_guidance": "手册建议备40只，按软板实际连接点判断是否不足",
+        "evidence": "用户对50～58答都有；具体散装余量未逐颗测数，不以未满建议库存强制补购"
+      },
+      {
+        "name": "小直角角码 20×20mm",
+        "name_source": "现版手册结构件清单",
+        "current_question": "56",
+        "status": "已有",
+        "quantity_guidance": "约10个参考，按实际连接方式确定",
+        "evidence": "用户对50～58答都有；具体散装余量未逐颗测数，不以未满建议库存强制补购"
+      },
+      {
+        "name": "魔术贴绑带 带塑料扣环 20×300mm 无背胶",
+        "name_source": "现版手册结构件清单",
+        "current_question": "57",
+        "status": "已有",
+        "required_quantity": 2,
+        "unit": "条",
+        "notes": "电池机械固定，不能只用泡棉胶替代",
+        "evidence": "用户对50～58答都有；具体散装余量未逐颗测数，不以未满建议库存强制补购"
+      },
+      {
+        "name": "尼龙扎带 宽2.5长100mm",
+        "original_bom_code": "H08",
+        "original_bom_name": "尼龙扎带",
+        "current_question": "58",
+        "status": "已有",
+        "quantity_guidance": "约50条参考；内胆接缝约16条另加线束整理余量",
+        "evidence": "用户对50～58答都有；具体散装余量未逐颗测数，不以未满建议库存强制补购"
+      },
+      {
+        "name": "EVA泡棉胶条 单面背胶 宽10厚2mm",
+        "name_source": "现版手册结构件与耗材清单",
+        "current_question": "59",
+        "status": "已有",
+        "quantity_guidance": "约1m参考，用于盖前缘与碰撞条局部缓冲",
+        "evidence": "用户对59～67答都有；组合项按全部持有登记，剩余长度和数量未逐一实测"
+      },
+      {
+        "name": "PE双面泡棉胶带 宽20厚1mm",
+        "name_source": "现版手册结构件与耗材清单",
+        "current_question": "60",
+        "status": "已有",
+        "quantity_guidance": "1卷约5m备料；已有可用余量先复用",
+        "evidence": "用户对59～67答都有；组合项按全部持有登记，剩余长度和数量未逐一实测"
+      },
+      {
+        "name": "橡胶护线圈 穿线内径8mm",
+        "original_bom_code": "H16",
+        "original_bom_name": "橡胶护线圈",
+        "current_question": "61",
+        "status": "已有",
+        "quantity_guidance": "按实际孔备2至4个；适配3mm PVC和5mm木板卡槽厚度",
+        "evidence": "用户对59～67答都有；组合项按全部持有登记，剩余长度和数量未逐一实测"
+      },
+      {
+        "name": "PE垃圾袋 平口 宽30×长40cm",
+        "original_bom_code": "I18",
+        "original_bom_name": "垃圾袋",
+        "current_question": "62",
+        "status": "已有",
+        "quantity_guidance": "1小包；尺寸为平铺宽30cm、长40cm",
+        "evidence": "用户对59～67答都有；组合项按全部持有登记，剩余长度和数量未逐一实测"
+      },
+      {
+        "name": "哑光白色海报纸 90×120cm",
+        "related_original_bom_code": "D10",
+        "related_original_bom_name": "循迹白色底板",
+        "current_question": "63",
+        "status": "已有",
+        "quantity_guidance": "现手册5张备料；初调可用2张，同等平整哑光白底可先评估复用",
+        "evidence": "用户对59～67答都有；组合项按全部持有登记，剩余长度和数量未逐一实测"
+      },
+      {
+        "name": "黑色电工胶带 宽18mm",
+        "original_bom_code": "D09",
+        "original_bom_name": "循迹路线胶带",
+        "current_question": "64",
+        "status": "已有",
+        "quantity_guidance": "1卷；黑色哑光，减少循迹反光",
+        "evidence": "用户对59～67答都有；组合项按全部持有登记，剩余长度和数量未逐一实测"
+      },
+      {
+        "name": "标签纸 热缩管 布基胶带",
+        "original_bom_codes": [
+          "H14",
+          "H07"
+        ],
+        "original_bom_names": [
+          "线缆标签",
+          "热缩管"
+        ],
+        "current_question": "65",
+        "status": "已有",
+        "quantity_guidance": "各1份；缺其中一项需分别登记",
+        "components": [
+          "标签纸",
+          "热缩管",
+          "布基胶带"
+        ],
+        "evidence": "用户对59～67答都有；组合项按全部持有登记，剩余长度和数量未逐一实测"
+      },
+      {
+        "name": "方木条 5×5mm",
+        "name_source": "现版手册结构件与耗材清单",
+        "current_question": "66",
+        "status": "已有",
+        "quantity_guidance": "约1m或复用合适边角料；不强制另买整根",
+        "evidence": "用户对59～67答都有；组合项按全部持有登记，剩余长度和数量未逐一实测"
+      },
+      {
+        "name": "焊锡和助焊剂、吸锡带",
+        "original_bom_codes": [
+          "H10",
+          "H11",
+          "J04"
+        ],
+        "original_bom_names": [
+          "焊锡丝",
+          "助焊剂",
+          "吸锡器/吸锡带"
+        ],
+        "current_question": "67",
+        "status": "已有",
+        "quantity_guidance": "各1份；已有吸锡器也可先登记，缺项分别说明",
+        "components": [
+          "细焊锡",
+          "电子用助焊剂",
+          "吸锡带或已有吸锡器"
+        ],
+        "evidence": "用户对59～67答都有；组合项按全部持有登记，剩余长度和数量未逐一实测"
+      }
+    ],
+    "procurement_summary": {
+      "confirmed_missing": [],
+      "previously_ordered_waiting": [],
+      "ordered_status_unknown_for_missing": "用户现已确认两项补购均已到货；不再询问是否已买。具体型号、封装和针序仍待实物核对。",
+      "followup": "2026-10-29逐项对照原采购BOM、现版手册04—06章和A1装配BOM；用户重新明确MPU6050、FLASH、光敏、编码器、DHT11都有。当前确认缺件0；电池保护/输出与LM2596整机带载能力待后续解决，未知规格不直接判缺或要求重复购买。",
+      "replenished_received": [
+        "2N3904 NPN三极管 TO92",
+        "DC-DC降压模块 可调输出5V 持续3A"
+      ],
+      "all_arrivals_confirmed_on": "2026-10-26",
+      "latest_audit_date": "2026-10-29"
+    },
+    "mechanical_progress": {
+      "current_step": "步骤050 M40/62.5：单独裁P06活动盖并称裸板",
+      "action": "取清单PVC发泡板 雪弗板 白色200×200×2mm，标160×150mm，裁切修边轻微去锐角，标160为车头车尾方向；称裸盖目标≤30g，暂不钻合页和侧臂孔。",
+      "state": "用户在P06活动盖裁切称重指导后要求下一步，尚未提供实际尺寸或质量；不标记盖板质量通过。机械制作暂保留现状，转独立核心供电检查。",
+      "next": "根据活动盖实际尺寸、质量反馈推进其它独立机械或电气准备；合页及杆件孔位等壳体实物确定后定位。",
+      "source": "现版手册manual_text.txt段落[181]～[184]、[193]～[196]",
+      "wheel_measurement": {
+        "tested_assemblies": 1,
+        "outer_diameter_mm": 65,
+        "tire_width_mm": 26,
+        "fit": "用户报告不晃动，很紧",
+        "evidence": "用户实测反馈",
+        "second_assembly": "待独立核对，不能把第一组结果当两组都已测",
+        "powered": false,
+        "mounting_hole_spacing": "尚未实测",
+        "axle_to_mounting_face_distance": "尚未实测"
+      },
+      "caster_measurement": {
+        "mounting_height_Hc_mm": 20,
+        "mounting_hole_count": 2,
+        "mounting_hole_center_spacing_mm": 40,
+        "evidence": "用户回复20MM，随后确认两个孔、孔距40MM；高度按前文桌面到安装面问题记录",
+        "base_clearance_Hb": "未实测，不能据参考45mm直接决定垫块厚度",
+        "mounted": false
+      },
+      "linkage_measurement": {
+        "original_bom_code": "E04",
+        "name": "舵机连杆，M2双球头可调拉杆",
+        "target_hole_center_spacing_mm": 50,
+        "adjustable_to_target": true,
+        "evidence": "用户对能调到50mm回复可以、下一步",
+        "installed": false,
+        "powered": false
+      },
+      "servo_arm_check": {
+        "original_bom_code": "E03",
+        "target_effective_radius_mm": 20,
+        "user_reply": "可以，下一步",
+        "interpretation": "按能满足20mm有效半径继续；未提供单独数值或照片",
+        "installed": "未确认",
+        "powered": false
+      },
+      "motor_bracket_measurement": {
+        "original_bom_code": "D06",
+        "name": "D06电机固定架，商品图为TT电机两侧T形金属夹片",
+        "hole_count": 2,
+        "hole_types": [
+          "圆孔",
+          "长圆孔"
+        ],
+        "geometric_center_spacing_mm": 18,
+        "evidence": "用户读数18MM；商品图仅标总长32/台阶以下28/宽16和12，没有标孔距",
+        "mounting_relation_to_motor": "商家图为TT电机两侧T形夹片，横向螺栓固定；用户进一步明确夹片与底板采用长方形穿槽连接。",
+        "fixed_round_hole_pattern": "未确定，长圆孔实际螺钉位置可调",
+        "image_evidence": "用户第二张商家安装截图codex-clipboard-22297abe-7023-4521-ad6f-4eaedc8f48cf.png；不是用户实物装配成功照片",
+        "chassis_slot": {
+          "reported_slot_length_mm": 11,
+          "reported_slot_width_mm": 2,
+          "source": "用户明确说开11MM*2MM长方形槽",
+          "verified_fit": false,
+          "drawing_neck_width_mm": 12,
+          "fit_followup": "商品图窄身12mm与用户槽长11mm不一致，先同厚5mm余料试配，检查窄身通过、T头止挡及螺栓孔不被板厚遮挡，正式位置由实际装配转印"
+        },
+        "assembly_sequence": "用户要求先将固定片安装到底板槽，再安装电机、轮子；当前尚不能进行轮组装配"
+      },
+      "saw_availability": {
+        "status": "待到货",
+        "expected_date": "2026-10-29",
+        "source": "用户2026-10-28说手锯得明天才到"
+      },
+      "pvc_layout_plan": {
+        "material": "PVC发泡板 雪弗板 白色500×500×3mm",
+        "origin": "原板左上角，右为x，下为y，单位mm",
+        "panels": [
+          {
+            "part": "P03左侧壁",
+            "x": 5,
+            "y": 5,
+            "w": 160,
+            "h": 180
+          },
+          {
+            "part": "P03右侧壁",
+            "x": 5,
+            "y": 190,
+            "w": 160,
+            "h": 180
+          },
+          {
+            "part": "P04前壁",
+            "x": 175,
+            "y": 5,
+            "w": 144,
+            "h": 180
+          },
+          {
+            "part": "P04后壁",
+            "x": 175,
+            "y": 190,
+            "w": 144,
+            "h": 180
+          },
+          {
+            "part": "P05壳底",
+            "x": 325,
+            "y": 5,
+            "w": 154,
+            "h": 144
+          },
+          {
+            "part": "P07操作板",
+            "x": 325,
+            "y": 155,
+            "w": 120,
+            "h": 190
+          },
+          {
+            "part": "P08超声横梁",
+            "x": 325,
+            "y": 350,
+            "w": 150,
+            "h": 35
+          },
+          {
+            "part": "P10触边横杠",
+            "x": 5,
+            "y": 390,
+            "w": 180,
+            "h": 25
+          },
+          {
+            "part": "固定后压条",
+            "x": 195,
+            "y": 390,
+            "w": 150,
+            "h": 12
+          }
+        ],
+        "state": "已指导五主板及四辅助件排料；坐标检查未超界不重叠；用户实际划线和切割均待确认",
+        "cut": false,
+        "initial_cut_plan": {
+          "applicability": "仅适用此前原板左上角坐标排料；实际位置不同须重新确认",
+          "cuts": [
+            {
+              "direction": "horizontal",
+              "position": 388,
+              "start": 0,
+              "end": 500
+            },
+            {
+              "direction": "vertical",
+              "position": 170,
+              "start": 0,
+              "end": 388
+            },
+            {
+              "direction": "horizontal",
+              "position": 188,
+              "start": 0,
+              "end": 170
+            }
+          ],
+          "check": "三条分割线均未穿过九个零件外框",
+          "method": "3mm发泡PVC，美工刀配夹紧金属直尺、切割垫，多次浅划切透，保留成品线后细修",
+          "target": "先分离并修出P03两块160×180mm侧壁",
+          "state": "待用户实际切割反馈"
+        },
+        "front_back_cut_plan": {
+          "cuts": [
+            {
+              "direction": "vertical",
+              "position": 322,
+              "start": 0,
+              "end": 388,
+              "physical_reference": "剩余上方大块的原板右边向左178mm"
+            },
+            {
+              "direction": "horizontal",
+              "position": 188,
+              "start": 170,
+              "end": 322,
+              "physical_reference": "分出的前后壁条料，原板上边向下188mm"
+            }
+          ],
+          "applicability": "仅适用此前500×500原板九件坐标和上一步分料；当前剩余大块仍保留原板上边和右边",
+          "check": "两条线未穿过零件矩形",
+          "target": "P04前后壁各144×180mm",
+          "after_cut": "与P03两侧壁外侧胶带临时围合；P04夹在P03之间，外160×150×180、上口约154×144；不永久粘接"
+        }
+      },
+      "temporary_wall_join": {
+        "tape": "原采购清单H12 绝缘胶带，阻燃PVC；用于外侧临时围合",
+        "cloth_tape_mapping": "原采购BOM无布基胶带独立条目；现实施手册补充项标签纸 热缩管 布基胶带，不得把布基误称为原H12",
+        "assembly": "P04前后壁144×180夹在P03左右侧壁160×180之间，前后板两竖直窄端面接左右板内侧宽面，四板底缘齐平",
+        "expected_outer_mm": "160×150×180",
+        "evidence": "2026-10-29重新读取原BOM表行及手册步骤037/62.4",
+        "state": "用户正在核对胶带名称及拼接方向，试拼结果尚未反馈"
+      },
+      "inner_bin_deferral": {
+        "requested_on": "2026-10-29",
+        "user_words": "暂时不完成内桶的制作,先完成其他的",
+        "scope": "内桶制作暂缓；当前PVC桶壁拼装也先保留现状，未假定其切割、试拼和尺寸验收通过",
+        "resume": "用户恢复或其它部件准备完成后再接续"
+      }
+    },
+    "laboratory_plan": {
+      "availability": "本周可申请，尚未确认已获批或可立即使用",
+      "request_equipment": [
+        "可调限流直流电源，覆盖6.6/7.4/8.4V输入测试",
+        "电子负载，支持恒流和负载阶跃，实际加载不超过被测模块规定条件"
+      ],
+      "first_power_test": "降压模块离板、输出不接任何负载；按手册先7.4V输入、0.2A限流，测量并调到5.00V，再断电改8.4V和6.6V复核",
+      "buck_limitation": "已购物为HW-411 / LM2596S-ADJ，小板供电能力仍未通过整机持续3A/峰值4A要求；不直接把4A作为可强制加载的测试值"
+    },
+    "next_measurement": {
+      "scope": "单只离板电阻，全部断电",
+      "references": [
+        "R1=33kΩ",
+        "R2=10kΩ",
+        "R25=12kΩ",
+        "R26=20kΩ"
+      ],
+      "meter_setup": "黑COM，红VΩ，电阻Ω模式；手动表选能覆盖33kΩ的量程如200kΩ，自动表自动量程",
+      "state": "四种电阻用户换表后报告均在误差范围内，电阻检查完成；新读数未提供，不编造测量值",
+      "meter_model": "尚未提供，档位不确定时请用户给型号或表盘照片",
+      "initial_readings": [
+        {
+          "reference": "R26",
+          "nominal_kohm": 20,
+          "reported": "19.4-19.6",
+          "assumed_unit": "kΩ"
+        },
+        {
+          "reference": "R1",
+          "nominal_kohm": 33,
+          "reported": "31.9-32.1",
+          "assumed_unit": "kΩ"
+        },
+        {
+          "reference": "R2",
+          "nominal_kohm": 10,
+          "reported": "9.8-10.2",
+          "assumed_unit": "kΩ"
+        },
+        {
+          "reference": "R25",
+          "nominal_kohm": 12,
+          "reported": "11-8-11.9",
+          "interpretation": "暂按11.8-11.9kΩ理解，未独立确认"
+        }
+      ]
+    },
+    "core_standalone_check": {
+      "original_bom_code": "A01",
+      "original_bom_name": "STM32主控板",
+      "manual_code": "H01",
+      "observed_board": "普中PRECHIN STM32F103C8T6，Type-C口",
+      "isolation": "从PCB/教学底板分离，拔全部线束、ST-Link及外设，只保留单独USB供电",
+      "meter": "COM/VΩ，直流电压，手动20V档或自动直流",
+      "measurements": [
+        "核心5V对GND，预期约5V",
+        "核心3V3对GND，预期约3.3V"
+      ],
+      "state": "用户反馈正常，继续；没有提交5V和3V3具体读数，不编造电压数值或独立测量认证",
+      "manual_basis": "手册核心独立USB台架须断板电源、拔全部核心线束；正常整机不同时接核心USB"
+    },
+    "swd_connection_progress": {
+      "step": "105 E015连接SWD下载器",
+      "original_bom": "A03 下载器 ST-Link V2",
+      "target": "A01 STM32核心板，普中Type-C小板",
+      "signals": [
+        "SWDIO→核心DIO/PA13",
+        "SWCLK→核心CLK/PA14",
+        "GND→核心GND"
+      ],
+      "state": "当前已恢复连接；原程序64KB备份成功，A1-0.1.0写入并Verify成功，复位运行；SWD编程通道完成",
+      "power": "已选独立核心USB供电，下载器供电脚全部空；ST-Link自身USB接电脑。当前不要求电阻或电压复测。",
+      "needed_info": "下载器型号、针脚、驱动、SWD可连接性已确认，不重复询问",
+      "manual_basis": "已读步骤105/108：保留SWD，独立USB时拔全部系统线束",
+      "observed_probe": {
+        "label": "USB棒式ST-LINK V2，外壳STM8 & STM32",
+        "case_pin_labels": {
+          "pin1": "RST",
+          "pin2": "SWCLK",
+          "pin3": "SWIM",
+          "pin4": "SWDIO",
+          "pin5": "GND",
+          "pin6": "GND",
+          "pin7": "3.3V",
+          "pin8": "3.3V",
+          "pin9": "5.0V",
+          "pin10": "5.0V"
+        },
+        "evidence": "D:\\Work\\嵌入式课设\\codex_readback\\arrival_20261019\\stlink_v2_photo_20261029.jpg",
+        "authenticity": "未据外壳判断原厂真伪或内部实现",
+        "power_strategy": "核心板完全离系统，用自身Type-C由电脑USB供电；下载器仅接2 SWCLK、4 SWDIO、6 GND，7/8/9/10均不接；只在断电时改线",
+        "photo_limit": "看见四芯线束，不能追踪各色完整连接，不判定已接对"
+      },
+      "successful_connection": {
+        "date": "2026-10-29",
+        "stlink_firmware": "V2J37S7",
+        "swd_frequency_khz": 1800,
+        "mode": "Normal",
+        "reset": "Software reset",
+        "device_id": "0x410",
+        "device_family": "STM32F101/F102/F103 Medium-density",
+        "nvm_kbytes": 64,
+        "cpu": "Cortex-M3",
+        "voltage_display": "CLI显示3.24V，未当作独立万用表实测或校准值",
+        "flash_written": false,
+        "erased": false,
+        "option_bytes_modified": false,
+        "unique_identity": "器件ID是系列标识，不单独证明具体F103型号或真伪"
+      }
+    },
+    "programming_software_discovery": {
+      "found": "Keil μVision4及相关旧驱动安装记录",
+      "cubeprogrammer": "用户手动安装完成；已实际运行D:\\STM32CubeProgrammer\\bin\\STM32_Programmer_CLI.exe，版本2.23.0",
+      "chosen_tool": "STM32CubeProgrammer 2.23.0，安装在D:\\STM32CubeProgrammer",
+      "official_product": "https://www.st.com/en/development-tools/stm32cubeprog.html",
+      "official_guide": "https://dev.st.com/stm32cube-docs/prog/2.23.0/en/docs/markup/CubeProg_How_To_Start/CubeProg_Installation.html",
+      "connection_plan": "ST-LINK / SWD / Normal / Software system reset，连接频率先400kHz（若版本可选）；先建立连接，不擦除或改选项字节",
+      "install_result": {
+        "installed_by": "用户手动安装",
+        "target_root": "D:\\STM32CubeProgrammer",
+        "verified_cli": "D:\\STM32CubeProgrammer\\bin\\STM32_Programmer_CLI.exe",
+        "version": "2.23.0",
+        "driver": "Win32_PnPEntity已识别STM32 STLink，CLI能枚举下载器",
+        "agent_download": "之前未下载成功安装包，仅创建目标目录；用户手动完成后停止下载尝试"
+      }
+    },
+    "uart_connection_progress": {
+      "original_bom_code": "A06",
+      "name": "USB转串口，已有CP2102 USB转TTL 3.3V逻辑模块",
+      "purpose": "基础程序运行日志，115200/8N1，无流控",
+      "signals": [
+        "CP2102 TXD→核心PA10/A10",
+        "CP2102 RXD→核心PA9/A9",
+        "CP2102 GND→核心GND"
+      ],
+      "power": "USB串口自身接电脑USB，VCC/5V/3V3不接核心；核心继续完全离系统独立USB供电，接线先断开各USB",
+      "state": "用户承认之前接线错误并已改正；COM6 115200/8N1发送STATUS后实际收到OK STATUS，双向串口通信已完成",
+      "observed_status": {
+        "date": "2026-10-29",
+        "port": "COM6",
+        "windows_device_name": "USB-SERIAL CH340 (COM6)",
+        "log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\status_rewired_20261029_124400.log",
+        "response": "OK STATUS MODE=DEPOSIT FAULT=0000040B ARM=0 LID=0 VBAT=8292 SEQ=0 STORE=5 MCP=0 MPU=0 RFID=0 NOR=FFFFFF FULL=UNKNOWN RANGE=0 LOOP_MAX_MS=1",
+        "armed": 0,
+        "bidirectional_ok": true,
+        "limits": "MCP/MPU/RFID/NOR未接时状态不代表元件损坏；未接分压的VBAT不能当电池实测值。没有发送ARM、CLEAR、运动或舵机命令。"
+      }
+    },
+    "firmware_flashing": {
+      "prepared_on": "2026-10-29",
+      "firmware_version": "A1-0.1.0",
+      "source": "D:\\Work\\嵌入式课设\\stm32-rfid-smart-bin\\firmware\\a1",
+      "hex": "D:\\STM32CubeProgrammer\\SmartBin_A1\\SmartBin_A1.hex",
+      "bin": "D:\\STM32CubeProgrammer\\SmartBin_A1\\SmartBin_A1.bin",
+      "image_bytes": 29328,
+      "flash_limit_bytes": 65536,
+      "sha256": {
+        "SmartBin_A1.axf": "6f21ecdc24b119cb64c9c2b16d5c6c44c8d61910473db14dd141fd4631c57d27",
+        "SmartBin_A1.bin": "3ccb173e4a1fccf2311a58a16884d1d8ec46656cbef5bf303d26d61bde162b27",
+        "SmartBin_A1.hex": "46f2af327810e4eca6fb5178c5e2b831f59128fcbed571f4872315f1a3a5e062"
+      },
+      "rebuild": "Arm Compiler 6.24，0 Errors；旧armasm弃用提示1条；生成文件哈希与release完全一致",
+      "boot_state": "DISARMED，电机PWM为0，PB5低，舵机无脉冲",
+      "backup_directory": "D:\\STM32CubeProgrammer\\SmartBin_A1\\backups",
+      "backup_completed": true,
+      "flash_written": true,
+      "status": "A1-0.1.0烧录Verify、72MHz启动、DISARMED状态和串口STATUS双向通信均已实际完成",
+      "last_attempt": "下载器可枚举，备份连接在显示下载器电压后退出，未生成64KB备份；未执行下载命令",
+      "serial": "系统识别USB-SERIAL CH340 (COM6)，115200/8N1；收到BOOT和CLOCK 72MHz；尚未收到STATUS回复；不能直接确定COM6属于外接模块还是核心板自带桥",
+      "next": "用户接好独立核心板和ST-Link供电及SWD三线后，先备份0x08000000起64KB，再写入HEX、Verify并运行，随后串口115200/8N1读取启动信息",
+      "original_backup": {
+        "path": "D:\\STM32CubeProgrammer\\SmartBin_A1\\backups\\original_flash_20261029_123343.bin",
+        "length": 65536,
+        "sha256": "e3d18ebbefc974c8d88312497605ce2640ad20b09599d32ece58f1defe1a651c",
+        "log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\backups\\original_flash_20261029_123343.log"
+      },
+      "flash_attempt": {
+        "exit_code": 0,
+        "log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\flash_20261029_123525.log",
+        "serial_log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\serial_20261029_123525.log",
+        "serial_port": "COM6",
+        "baudrate": 115200
+      },
+      "flash_verified": true,
+      "boot_observed": {
+        "banner": "BOOT A1 A1-0.1.0 / DISARMED",
+        "clock": "RESET_FLAGS 1C000000 CLOCK 72MHz",
+        "serial_port": "COM6",
+        "baudrate": 115200,
+        "source_log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\serial_20261029_123525.log",
+        "status_response_received": true,
+        "actuators_enabled": false
+      },
+      "uart_diagnostic": {
+        "fault_registers": "CFSR=0，HFSR=0",
+        "cpu_pc": "0x08001EBE，app_step范围内",
+        "primask": "0",
+        "uart1_cr1": "0x202C",
+        "uart1_brr": "0x271，72MHz下115200",
+        "rx_ring": "接收环rh=rt=53，后续发送STATUS没有观察到rh增加；早期缓冲中含部分启动输出及一段STATUS，未收到命令回复",
+        "cause": "用户明确报告原接线错误，重新接线后STATUS成功；不再作为未解问题重复排查",
+        "last_debug_action": "所有短暂停核操作均随后执行Core run；未修改RAM、GPIO配置或固件",
+        "next": "串口问题已解决，后续按部件装配阶段继续，不重复要求串口照片或元件检测"
+      }
+    },
+    "peripheral_bench_power": {
+      "original_bom_code": "F09",
+      "name": "3.3V稳压模块，已有1117-3.3V三针模块",
+      "parts": [
+        "G12 面包板830孔",
+        "H01 杜邦线，母母1根、公母3根"
+      ],
+      "scope": "独立低功耗台架，不连A1 PCB和电池；核心由自身USB供电，从核心5V针脚给外置1117输入，供后续OLED/MCP；不是整机电机舵机供电方案",
+      "connections": [
+        "核心5V→1117 VIN",
+        "核心GND→面包板同一五孔组a",
+        "USB串口模块GND→同组b",
+        "1117 GND→同组c"
+      ],
+      "breadboard_reference": "例如10排a-e，同侧同排五孔内部连通；该五孔组只作GND，不接正电源",
+      "output": "1117 OUT暂留空，后续作为3V3_EXT给外设；绝不接核心3V3",
+      "preserve": "ST-Link三根下载线及串口TX/RX保持原连接，仅将串口GND改接公共点",
+      "power_sequence": "改线前所有USB都拔掉；本步骤接完保持断电，待OLED接完再统一供电",
+      "state": "用户在F09输入和公共地接线指导后要求下一步，按接线推进；未收到电压读数，遵用户要求不逐件测量，不记电源已验收"
+    },
+    "oled_connection_progress": {
+      "original_bom_code": "B01",
+      "original_bom_name": "OLED显示屏",
+      "manual_code": "H02",
+      "expected_type": "4针I2C，GND/VCC/SCL/SDA，128×64；实际丝印不同则先说明，不能按针脚物理顺序猜",
+      "wire_types": "母母3根、公母1根",
+      "connections": [
+        "OLED GND→面包板10排d孔，与10排a/b/c公共地同组",
+        "OLED VCC→F09 1117 OUT，即3V3_EXT",
+        "OLED SCL→核心B6/PB6",
+        "OLED SDA→核心B7/PB7"
+      ],
+      "power": "改线时所有USB断开；接完后核心、下载器、串口模块各自恢复USB；1117由核心USB的5V供输入，输出不接核心3V3",
+      "firmware": "现有A1-0.1.0默认SSD1306/0x3C；上电初始化显示，暂不改配置",
+      "state": "用户确认有文字了；远程复位后OLED基本通信与文字显示恢复，此步完成",
+      "limits": "OLED针脚必须按丝印；有DIN/CS/DC等SPI针脚不能照此四线直接接。当前未装MCP/MPU/RFID等提示不当元件故障。",
+      "recovery": {
+        "date": "2026-10-29",
+        "initial_user_report": "完全不亮",
+        "before_reset_oled_flag": 0,
+        "after_reset_oled_flag": 1,
+        "evidence": "按当前AXF/map从dev结构0x20000284+2读取oled布尔字段；复位前0、复位后1；用户随后确认有文字了",
+        "action": "核心板SWD软件复位并Core run，未重新烧录或改线",
+        "boot_log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\oled_restart_20261029.log",
+        "user_confirmation": "有文字了",
+        "cause": "首次初始化未成功，复位后识别恢复；具体电源时序/接线时机原因未独立证明",
+        "controller": "实际型号未提供；当前默认SSD1306/0x3C驱动能显示文字，不据此唯一判定控制器型号",
+        "next_power_on": "外设断电接好后统一上电；必要时按核心RST重新初始化，不要求重烧固件"
+      }
+    },
+    "i2c_bench_bus": {
+      "purpose": "将已工作的OLED直接信号线转为面包板公共点，供后续MCP23017接入",
+      "materials": "H01公对母杜邦线4根，优先现有短线；G12面包板",
+      "scl_group": "第20排a-e，同侧五孔内部连通",
+      "sda_group": "第21排a-e，同侧五孔内部连通",
+      "connections": [
+        "核心B6/PB6→20排a",
+        "OLED SCL→20排b",
+        "核心B7/PB7→21排a",
+        "OLED SDA→21排b"
+      ],
+      "reserved": "20排c、21排c以后分别接MCP SCL/SDA",
+      "existing_power": "F09 OUT→OLED VCC、公共GND10排及其它既有连线保留；本步骤仅替换两根直连信号线",
+      "sequence": "拔掉全部USB后改线；改完统一恢复USB，OLED应继续显示，必要时按核心RST初始化",
+      "state": "MCP接入后STATUS MCP=1；I2C通信已可用，具体各面包板孔位以用户实际连接为准；本轮未独立确认OLED显示"
+    },
+    "mcp_header_readiness": {
+      "previous_evidence": "此前HW-839模块实物照片排针未焊，用户此前暂不焊接；当前不能仅凭下一步假定已焊",
+      "question": "本轮异步询问排针已焊好/未焊继续暂缓/未焊现在可焊",
+      "state": "用户明确排针未焊、现在可以焊接；焊接已获授权，待实际执行",
+      "dependent_action": "先将模块30个排针焊牢并目视排除焊桥，随后再用杜邦线接入；不重复询问是否允许焊接"
+    },
+    "mcp_header_solder_plan": {
+      "module": "MCP23017 I2C IO扩展模块 HW-839",
+      "header_count": "单排10P三条，或单排10P一条+双排2×10P一条，共30针",
+      "orientation": "本次统一让黑色塑料和长针位于无大芯片、印A2/A1/RESET等针名的一面；短针从孔穿到大芯片面，在大芯片面焊接。此为方便接线读标识的装配选择，不声称模块只有这一种电气有效朝向。",
+      "jig": "可用现有面包板未接线空区仅作定位，全部USB断开，焊完取下模块，不将带GPIO双排的整模块插面包板后通电",
+      "method": "每排先焊一端一针校直，再焊另一端及其余针；烙铁同时热焊盘和针脚，送锡到接合处，先撤锡丝后撤烙铁",
+      "temperature": "可调温烙铁350°C起步，焊料明确说明优先；依据HAKKO 330–350°C常见起步范围，不把设定温度当实测焊点温度",
+      "quality": "焊盘与针脚完整润湿、无锡桥、排针贴平竖直；长针保留供杜邦插接，不按普通元件脚剪短",
+      "state": "待用户焊接完成反馈",
+      "evidence_images": [
+        "D:\\Work\\嵌入式课设\\codex_readback\\arrival_20261019\\mcp_pin_side.png",
+        "D:\\Work\\嵌入式课设\\codex_readback\\arrival_20261019\\mcp_chip_side.png"
+      ]
+    },
+    "mcp_bench_connection": {
+      "module": "HW-839 MCP23017 I2C IO扩展模块",
+      "precondition": "排针焊完冷却后连接；用户回复下一步，未独立提供焊点验收结果",
+      "use_side": "只有针名面左侧单排10针；A2/A1/A0/RESET为地址与复位，右侧B0/A0等GPIO不作为地址线",
+      "materials": "公对母杜邦线约10根、公对公1根、10kΩ电阻1只",
+      "ground": [
+        "现有GND10排e→11排a，公对公跨接",
+        "MCP GND→11排b",
+        "模块单排地址A0→11排c",
+        "地址A1→11排d",
+        "地址A2→11排e"
+      ],
+      "power": [
+        "取下F09 OUT直连OLED VCC的母母线",
+        "F09 OUT→12排a",
+        "OLED VCC→12排b",
+        "MCP VCC→12排c"
+      ],
+      "reset": [
+        "10kΩ电阻一端→12排d，另一端→17排a",
+        "MCP RESET→17排b，与电阻17排端共组；不接核心NRST"
+      ],
+      "i2c": [
+        "MCP SCL/SCK→20排c，共核心PB6/OLED SCL",
+        "MCP SDA/SI→21排c，共核心PB7/OLED SDA"
+      ],
+      "address": "A0/A1/A2全接地，7位地址0x20",
+      "unused": "NC/SO、NC/CS和右侧GPIO双排本步均不接",
+      "sequence": "全部USB先拔掉再改线，模块放在绝缘表面用杜邦线接入，不把整个双排模块插入面包板；接完统一上电并按核心RST初始化",
+      "state": "实际串口STATUS已读到MCP=1，模块初始化识别成功；ARM=0，尚未做GPIO外部输入输出验证",
+      "verification": {
+        "date": "2026-10-29",
+        "command": "STATUS",
+        "response": "OK STATUS MODE=DEPOSIT FAULT=0000000B ARM=0 LID=0 VBAT=8271 SEQ=0 STORE=5 MCP=1 MPU=0 RFID=0 NOR=FFFFFF FULL=UNKNOWN RANGE=0 LOOP_MAX_MS=3",
+        "log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\mcp_status_20261029_145822.log"
+      }
+    },
+    "mpu_missing_update": {
+      "date": "2026-10-29",
+      "user_report": "没有怎么办，当前无MPU6050模块",
+      "status": "已找到；此前缺件判断已撤销，不补购",
+      "name": "现版手册H03 MPU6050模块，原采购BOM无单列",
+      "quantity": 1,
+      "next": "用户明确MPU6050也有已找到；继续现有模块装配"
+    },
+    "mpu_photo_identification": {
+      "date": "2026-10-29",
+      "photo": "C:\\Users\\35462\\AppData\\Local\\Temp\\codex-clipboard-40c2f550-35ea-48d7-945d-3b7633c5d8ec.jpg",
+      "name": "手册H03 MPU6050模块",
+      "visible_labels_left_to_right": "INT, AD0, XCL, XDA, SDA, SCL, GND, VCC",
+      "header": "已装排针；不据照片确认所有焊点合格",
+      "power": "照片未显示VCC额定输入电压，U1小芯片型号不可读；不同厂商GY-521或其它MPU板的资料不能直接当此板资料",
+      "next": "请补模块背面或此商品供电标注；准备H01公对母杜邦线5根，保持全部USB断开，不猜接5V",
+      "wiring_not_executed": true
+    },
+    "mpu_bench_connection": {
+      "state": "用户已接好并上电；串口STATUS实测MPU=1、MCP=1、ARM=0，首次3.3V接入识别成功；未完成姿态方向/标定验收",
+      "power_basis": "用户背面无字；无法从照片核实U1型号。本次仅用现有3V3_EXT进行低压接入尝试，不声称已确认模块完整输入范围，禁止据其它模块资料默认改接5V",
+      "materials": "原BOM H01公对母5根、公对公1根；复用原MCP A2线",
+      "ground_expansion": [
+        "断开全部USB",
+        "把MCP左侧地址A2线的面包板端从11e移至13b，模块端不变",
+        "公对公11e→13a；13a-e成为扩展GND组"
+      ],
+      "connections": [
+        "MPU VCC→12e，F09 OUT同组3V3_EXT",
+        "MPU GND→13c",
+        "MPU AD0→13d",
+        "MPU SCL→20d，共PB6/OLED/MCP SCL",
+        "MPU SDA→21d，共PB7/OLED/MCP SDA"
+      ],
+      "unused": "INT、XCL、XDA留空",
+      "power_sequence": "模块置绝缘表面，所有改线断电；恢复USB并按核心RST一次，之后只读STATUS看MPU=1，不重烧不ARM",
+      "failure_next": "若MPU=0，先复核接线及实际模块片上稳压电压/型号，不直接升5V；用户不希望逐项检查元件，限于当前集成问题定位",
+      "verification": {
+        "date": "2026-10-29",
+        "command": "STATUS",
+        "response": "OK STATUS MODE=DEPOSIT FAULT=0000000F ARM=0 LID=0 VBAT=8285 SEQ=0 STORE=5 MCP=1 MPU=1 RFID=0 NOR=FFFFFF FULL=UNKNOWN RANGE=0 LOOP_MAX_MS=3",
+        "log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\mpu_status_20261029_152251.log",
+        "limits": "仅确认当前接法能初始化识别，不证明VCC全部输入范围、5V耐受或姿态已标定"
+      }
+    },
+    "rfid_bench_connection": {
+      "state": "用户已接好并上电；实际STATUS MCP=0、MPU=0、RFID=0；SWD软件复位后仍同样，尚未识别，不能判定任何模块损坏",
+      "name": "原采购BOM B02 RFID读卡器 RC522",
+      "evidence": "connector-map.csv J15及firmware/a1/src/platform.c和devices.c；已核PA4片选、PA5时钟、PA7发送、PA6接收、MCP GPA4复位",
+      "materials": "H01母对母5根、公对母2根、公对公1根；复用MPU VCC原线",
+      "header": "若模块排针未焊牢，先焊后接；不凭已拿出或下一步认定焊接通过",
+      "power_expansion": [
+        "全USB断开",
+        "MPU VCC线的面包板端12e移到14b，模块端不动",
+        "公对公12e→14a，14a-e成为3V3_EXT"
+      ],
+      "connections": [
+        "RC522 3.3V/VCC→14c，公母，最后接",
+        "RC522 GND→13e，公母",
+        "RC522 SDA/SS→核心A4/PA4，母母",
+        "RC522 SCK→核心A5/PA5，母母",
+        "RC522 MOSI→核心A7/PA7，母母",
+        "RC522 MISO→核心A6/PA6，母母",
+        "RC522 RST→MCP右侧GPIO A4/GPA4，母母，标签B4/A4行对应A4针"
+      ],
+      "unused": "IRQ留空；RC522的SDA为SPI片选，不接现有I2C 21排",
+      "sequence": "接完置绝缘表面，恢复全部USB，按核心RST一次；不重烧不ARM；先读取STATUS确认RFID初始化，再刷卡",
+      "power": "仅3V3_EXT，不接5V，不并核心3V3",
+      "first_attempt": {
+        "date": "2026-10-29",
+        "before_reset": "OK STATUS MODE=DEPOSIT FAULT=0000000B ARM=0 LID=0 VBAT=8299 SEQ=0 STORE=5 MCP=0 MPU=0 RFID=0 NOR=FFFFFF FULL=UNKNOWN RANGE=0 LOOP_MAX_MS=1",
+        "status_log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\rfid_status_20261029_153141.log",
+        "reset": "SWD HOTPLUG软件复位并Core run，exit0；72MHz BOOT DISARMED",
+        "after_reset": "OK STATUS MODE=DEPOSIT FAULT=0000000B ARM=0 LID=0 VBAT=8236 SEQ=0 STORE=5 MCP=0 MPU=0 RFID=0 NOR=FFFFFF FULL=UNKNOWN RANGE=0 LOOP_MAX_MS=1",
+        "reset_log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\rfid_restart_20261029_153212.log"
+      },
+      "rollback_plan": {
+        "state": "用户已恢复；实际串口仍MCP=0、MPU=0、RFID=0",
+        "steps": [
+          "全部USB断开",
+          "仅拔掉RC522模块上的7根新线，隔离读卡器",
+          "移除12e→14a的公对公扩展线",
+          "把MPU VCC面包板端由14b移回12e",
+          "其它原接线保留，恢复USB并按核心RST一次",
+          "只读STATUS看MCP与MPU能否恢复，再定位电源扩展或RC接线"
+        ],
+        "rationale": "新增RC后两个原成功I2C模块同时未识别；先恢复最近成功拓扑，不猜坏件、不盲目升电压、不重复刷固件",
+        "preserve_12d": "保留用户实物12d空着状态，回退只撤RC522和12e→14a、MPU VCC移回12e，不在本步补电阻；此前计划上拉不当作已完成"
+      },
+      "rollback_diagnostic": {
+        "date": "2026-10-29",
+        "status_log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\rfid_rollback_status_20261029_155004.log",
+        "status": "OK STATUS MODE=DEPOSIT FAULT=0000000B ARM=0 LID=0 VBAT=8309 SEQ=0 STORE=5 MCP=0 MPU=0 RFID=0 NOR=FFFFFF FULL=UNKNOWN RANGE=0 LOOP_MAX_MS=1",
+        "oled_user_report": "能看到文字；软件dev.oled读取为0，不能由有字判定持续通信成功",
+        "gpio_first": "GPIOB IDR=0x7D5A，ODR=0x79DA；PB6实际高，PB7实际低，输出已释放两线",
+        "device_flags": "0x20000284:00 00 00 00 00 01 00 00，mcp/mpu/oled均0",
+        "gpio_log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\i2c_gpio_diagnostic_20261029_155052.log",
+        "flags_log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\i2c_device_flags_20261029_155147.log",
+        "repeat_gpio_log": "D:\\STM32CubeProgrammer\\SmartBin_A1\\i2c_idle_confirm_20261029_155246.log",
+        "next": "保持RC522断开、12d原样；断开全USB，逐根重接21排SDA四线：核心B7→21a、OLED SDA→21b、MCP SDA/SI→21c、MPU SDA→21d，21e留空，再上电RST后读状态",
+        "limitations": "采样提示SDA低，不判定某模块损坏或低电平来源；不写RAM，不重烧，所有停核均已Core run"
+      }
+    },
+    "breadboard_12d_correction": {
+      "date": "2026-10-29",
+      "user_report": "按照上面的步骤，12D是没接的",
+      "actual": "用户明确12d当前为空孔；优先于此前指导中的计划孔位",
+      "previous_error": "助手曾把计划12d接10k电阻说成实物已有，未获得实物确认",
+      "reset_pullup_actual": "10k电阻是否在其它孔位、RESET实际连接位置未确认，不能由12d空着推断RESET必然悬空或本次故障原因",
+      "next": "先保留12d现状，执行上条RC522隔离与MPU VCC恢复12e的回退；不同时增加新电阻改变基线；待STATUS看原MCP/MPU能否恢复再定位"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "path": "D:\\Work\\嵌入式课设\\stm32-rfid-smart-bin\\hardware\\current-low-cost\\pcb-a\\connector-map.csv",
+      "sha256": "1814B90CAFF5D7291BF800E3EA83DE0BF245BEDB8BA11D5E1A02479859F467DF"
+    },
+    {
+      "id": "S2",
+      "path": "D:\\Work\\嵌入式课设\\codex_readback\\arrival_20261019\\inventory_status_20261019.json",
+      "sha256": "94D6FD67163AD722E1616479CF283F7394BB41DEDC514A472753588C28DB819D"
+    },
+    {
+      "id": "S3",
+      "path": "D:\\Work\\嵌入式课设\\STM32与RFID智能移动垃圾桶_逐步组装与调试实施手册_图解增强版.docx",
+      "sha256": "6B477D3F874B7F3675B447E0FAD18E68799A8B121DE0B868B2508A0831C7D520"
+    }
+  ]
+}

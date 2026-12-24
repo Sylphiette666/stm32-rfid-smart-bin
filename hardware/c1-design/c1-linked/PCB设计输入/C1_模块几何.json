@@ -1,0 +1,109 @@
+{
+  "revision": "C1 TB6612 实物针序校正 2026-12-03",
+  "unit": "mm",
+  "carrier_origin_on_chassis": [18, 56],
+  "source": {
+    "archive": "模块资料.zip",
+    "stm32_dimension": "1-STM32F103C8T6核心板/PCB工程文件/STM32F103C8T6核心板尺寸.PcbDoc（Pads6）及同级尺寸 PDF",
+    "stm32_commercial_image": "codex-clipboard-bb01f4f9-0f21-44d9-9625-e60b72245025.jpg",
+    "mcp_commercial_image": "codex-clipboard-831b59db-f28d-4d91-baa9-b9804470c326.jpg",
+    "dfplayer_commercial_image": "codex-clipboard-71956f1a-cf8e-4f31-bc96-ee22b0122f63.jpg",
+    "board_library_process": "https://jlcpcb.com/capabilities/Capab",
+    "easyeda_pad_create": "https://prodocs.easyeda.com/en/api/reference/pro-api.pcb_primitivepad.create.html",
+    "easyeda_hole_tuple": "https://prodocs.lceda.cn/en/api/reference/pro-api.tpcb_primitivepadhole.html"
+  },
+  "modules": {
+    "M01": {
+      "assembly_layout_key": "STM32",
+      "anchor_on_chassis": [56.5, 82],
+      "drawing_body": [53.34, 22.86],
+      "envelope_margin_per_side": [0, 0],
+      "positive_x_shell_reserve": 2,
+      "documented_actual_body": [53, 22],
+      "array_pitch": 2.54,
+      "row_gaps": [15.24],
+      "rows_local": {
+        "L": [-24.13, -7.62, 2.54, 0],
+        "R": [-24.13, 7.62, 2.54, 0]
+      },
+      "confidence": "原尺寸CAD与本轮商品绘图同为 Micro-USB 版，焊盘阵列数字可确证。普中 Type-C 实物姿态及丝印不同。采用相同中心距为 C1 布局名义值，针序采用实物40脚，实配尚需验。",
+      "placement": "Type-C 模块为双排向下直插。从元件面、SWD 在上、USB 在下数脚，L 落在母板 −Y 侧，R 落在 +Y 侧，SWD 朝车尾 −X。"
+    },
+    "M02": {
+      "assembly_layout_key": "MCP23017",
+      "anchor_on_chassis": [92, 115.5],
+      "drawing_body": [26, 21],
+      "envelope_margin_per_side": [0, 0],
+      "documented_actual_body": [26, 21],
+      "array_pitch": 2.54,
+      "row_gaps": [2.54, 15.24],
+      "estimated_from_image": [2.535, 15.335],
+      "rows_local": {
+        "A": [11.43, 8.89, -2.54, 0],
+        "B": [11.43, 6.35, -2.54, 0],
+        "C": [11.43, -8.89, -2.54, 0]
+      },
+      "confidence": "同款 HW-839 正视商品图明确26×21且实物丝印匹配。图中30孔拟合与2.54/15.24标准栅格一致，间距未标公差。",
+      "placement": "从元件面、HW-839 在上、MCP23017 在下定 A/B/C。装到母板时 HW-839 端朝 +X，A和B靠 +Y 一侧。A、B、C 三排各10针。"
+    },
+    "M04": {
+      "assembly_layout_key": "TB6612",
+      "anchor_on_chassis": [142.5, 87.5],
+      "drawing_body": [25, 25],
+      "envelope_margin_per_side": [0, 0],
+      "array_pitch": 2.54,
+      "row_gaps": [20.32],
+      "row_gap_estimates_from_kit_photos_mm": [19.8, 20.0],
+      "possible_row_gaps": [19.72, 20.92],
+      "rows_local": {
+        "L": [-8.89, -10.16, 2.54, 0],
+        "R": [-8.89, 10.16, 2.54, 0]
+      },
+      "adjustable_row": "R",
+      "socket_slot_mm": [1.1, 3.4],
+      "confidence": "两张用户实物照片确认全部16脚丝印，并支持同排2.54 mm栅格和约25 mm板边包络。尺子沿一排；跨排没有直接标尺，20.32 mm为摄影校核支持的装配名义值。possible_row_gaps 是候选槽形的适配校验区间。",
+      "placement": "元件面朝上，以板上字样正读、黄色电容朝上为针序视角。装到母板后电容端朝 −X，L/CN5 动力排靠 −Y，R/CN6 逻辑排靠 +Y。两只独立母座；动力排圆孔固定，逻辑排横向镀通槽微调。"
+    },
+    "M06": {
+      "assembly_layout_key": "DFPlayer",
+      "anchor_on_chassis": [40.75, 117.25],
+      "drawing_body": [21, 20],
+      "envelope_margin_per_side": [0.25, 0.25],
+      "documented_actual_body": [20, 20],
+      "array_pitch": 2.54,
+      "row_gaps": [17.905],
+      "possible_row_gaps": [17.78, 18.03],
+      "estimated_from_image": [17.76, 18.29],
+      "rows_local": {
+        "L": [8.89, 8.89, -2.54, 0],
+        "R": [8.89, -9.015, -2.54, 0]
+      },
+      "adjustable_row": "R",
+      "socket_slot_mm": [1.1, 2.4],
+      "confidence": "同款 MP3-TF-16P V3.0 的板体规格 21×20。斜图只支持跨排约18，使用17.905作为两候选的设计中值，不能替代试插。",
+      "placement": "从 TF 卡面朝上、卡口向下分 L/R。装到母板时 TF 卡口朝 −X，L 位于 +Y，R 位于 −Y。两只独立 1×8 母座定位，R 侧用横向镀通槽候选。"
+    }
+  },
+  "confirmed_hardware": {
+    "M04": {
+      "variant": "普中精灵套装②号蓝色 TB6612 电机驱动板，CN5/CN6",
+      "evidence": "2026-12-03 用户确认与套装商品参考图中②号蓝板一致，后续实物元件面照片确认全部16脚",
+      "kit_photo": "stm32-rfid-smart-bin/hardware/current-low-cost/reference-images/puzhong-sensor-module-kit.jpg",
+      "second_kit_photo": "微信图片_20260923153740_23_66.jpg（第⑧组第一排中央）",
+      "pin_photo": "复核/实物资料/M04_TB6612_元件面针序.jpg",
+      "ruler_photo": "复核/实物资料/M04_TB6612_同排尺照.jpg",
+      "row_center_distance_nominal_mm": 20.32,
+      "measured_on_this_unit": false,
+      "printed_rows": {
+        "L": ["VM", "VCC", "GND", "AO1", "AO2", "BO2", "BO1", "GND"],
+        "R": ["PWMA", "AIN2", "AIN1", "STBY", "BIN1", "BIN2", "PWMB", "GND"]
+      }
+    }
+  },
+  "cross_variant": {
+    "M03": "归档 W25Qxx 板为14.3002×15.44339，同六针功能。C1实物为23×19的BY25Q64ES模块，沿用实物包络及已核针序。",
+    "M04": "用户确认采用普中套装②号 CN5/CN6 蓝板，实物照片确认两排全部丝印。跨排按20.32 mm名义留调整余量，装配时以手头模块试插确认。",
+    "M08": "归档MPU V1为带孔的15.56012×20.26185版，实物记录25×25。保持实物包络、已验证3.3V接法与I²C上拉留空条件。",
+    "M09": "归档MH-FMD为低有效且物理针序不同。C1采用已响测试的高有效BP/GND/VCC实物。"
+  }
+}

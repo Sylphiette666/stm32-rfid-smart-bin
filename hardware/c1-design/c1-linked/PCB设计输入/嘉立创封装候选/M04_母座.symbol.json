@@ -1,0 +1,176 @@
+{
+  "outline": [
+    -65,
+    65,
+    65,
+    65,
+    65,
+    -60,
+    -65,
+    -60,
+    -65,
+    65
+  ],
+  "pins": [
+    {
+      "number": "L01",
+      "name": "VM",
+      "x": -85,
+      "y": 55,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Power"
+    },
+    {
+      "number": "L02",
+      "name": "VCC",
+      "x": -85,
+      "y": 40,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Power"
+    },
+    {
+      "number": "L03",
+      "name": "GND",
+      "x": -85,
+      "y": 25,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Ground"
+    },
+    {
+      "number": "L04",
+      "name": "AO1",
+      "x": -85,
+      "y": 10,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "L05",
+      "name": "AO2",
+      "x": -85,
+      "y": -5,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "L06",
+      "name": "BO2",
+      "x": -85,
+      "y": -20,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "L07",
+      "name": "BO1",
+      "x": -85,
+      "y": -35,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "OUT"
+    },
+    {
+      "number": "L08",
+      "name": "GND",
+      "x": -85,
+      "y": -50,
+      "rotation": 180,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Ground"
+    },
+    {
+      "number": "R01",
+      "name": "PWMA",
+      "x": 85,
+      "y": 55,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "R02",
+      "name": "AIN2",
+      "x": 85,
+      "y": 40,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "R03",
+      "name": "AIN1",
+      "x": 85,
+      "y": 25,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "R04",
+      "name": "STBY",
+      "x": 85,
+      "y": 10,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "R05",
+      "name": "BIN1",
+      "x": 85,
+      "y": -5,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "R06",
+      "name": "BIN2",
+      "x": 85,
+      "y": -20,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "R07",
+      "name": "PWMB",
+      "x": 85,
+      "y": -35,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "IN"
+    },
+    {
+      "number": "R08",
+      "name": "GND",
+      "x": 85,
+      "y": -50,
+      "rotation": 0,
+      "length": 20,
+      "shape": "None",
+      "pinType": "Ground"
+    }
+  ]
+}

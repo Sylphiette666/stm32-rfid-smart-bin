@@ -1,0 +1,36 @@
+{
+  "outline": [
+    -20,
+    10,
+    20,
+    10,
+    20,
+    -10,
+    -20,
+    -10,
+    -20,
+    10
+  ],
+  "pins": [
+    {
+      "number": "1",
+      "name": "1",
+      "pinType": "Passive",
+      "x": -40,
+      "y": 0.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "2",
+      "name": "2",
+      "pinType": "Passive",
+      "x": 40,
+      "y": 0.0,
+      "length": 20,
+      "rotation": 0,
+      "shape": "None"
+    }
+  ]
+}

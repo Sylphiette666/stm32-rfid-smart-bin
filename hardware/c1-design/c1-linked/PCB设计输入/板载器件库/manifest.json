@@ -1,0 +1,2592 @@
+{
+  "symbols": {
+    "RESISTOR": "RESISTOR.symbol.json",
+    "CAPACITOR": "CAPACITOR.symbol.json",
+    "CAPACITOR_POLAR": "CAPACITOR_POLAR.symbol.json",
+    "JUMPER_2": "JUMPER_2.symbol.json",
+    "2N3904": "2N3904.symbol.json",
+    "AO3400A": "AO3400A.symbol.json",
+    "BAS70": "BAS70.symbol.json",
+    "SN74LVC1G17": "SN74LVC1G17.symbol.json",
+    "SN74LVC2G17": "SN74LVC2G17.symbol.json",
+    "SN74AHCT125": "SN74AHCT125.symbol.json"
+  },
+  "footprints": {
+    "R0805": "R0805.footprint.json",
+    "C0805": "C0805.footprint.json",
+    "C_DISC_P5": "C_DISC_P5.footprint.json",
+    "CP_D12H_P5": "CP_D12H_P5.footprint.json",
+    "DIP14_SOCKET_P762": "DIP14_SOCKET_P762.footprint.json",
+    "TO92_WIDE_P254": "TO92_WIDE_P254.footprint.json",
+    "JP_1X2_P254": "JP_1X2_P254.footprint.json",
+    "SOT23_3": "SOT23_3.footprint.json",
+    "TI_DBV5": "TI_DBV5.footprint.json",
+    "TI_DBV6": "TI_DBV6.footprint.json",
+    "R1206": "R1206.footprint.json"
+  },
+  "devices": {
+    "CP_D12H_P5_470uF_16V": {
+      "name": "C1_CP_D12H_P5_470uF_16V",
+      "symbol": "CAPACITOR_POLAR",
+      "footprint": "CP_D12H_P5",
+      "ref_prefix": "C",
+      "value": "470uF/16V",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": null,
+      "properties": {
+        "Value": "470uF/16V",
+        "Voltage Rating": "16V min"
+      }
+    },
+    "CP_D12H_P5_1000uF_16V": {
+      "name": "C1_CP_D12H_P5_1000uF_16V",
+      "symbol": "CAPACITOR_POLAR",
+      "footprint": "CP_D12H_P5",
+      "ref_prefix": "C",
+      "value": "1000uF/16V",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": null,
+      "properties": {
+        "Value": "1000uF/16V",
+        "Voltage Rating": "16V min"
+      }
+    },
+    "CP_D12H_P5_100uF_16V": {
+      "name": "C1_CP_D12H_P5_100uF_16V",
+      "symbol": "CAPACITOR_POLAR",
+      "footprint": "CP_D12H_P5",
+      "ref_prefix": "C",
+      "value": "100uF/16V",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": null,
+      "properties": {
+        "Value": "100uF/16V",
+        "Voltage Rating": "16V min"
+      }
+    },
+    "C_DISC_P5_100nF": {
+      "name": "C1_C_DISC_P5_100nF",
+      "symbol": "CAPACITOR",
+      "footprint": "C_DISC_P5",
+      "ref_prefix": "C",
+      "value": "100nF",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": null,
+      "properties": {
+        "Value": "100nF",
+        "Voltage Rating": "25V min",
+        "Dielectric": "X7R or equal"
+      }
+    },
+    "R0805_33k": {
+      "name": "C1_R0805_33k",
+      "symbol": "RESISTOR",
+      "footprint": "R0805",
+      "ref_prefix": "R",
+      "value": "33k",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/ast-ind-171281.pdf#page=20",
+      "properties": {
+        "Value": "33k",
+        "Tolerance": "1%",
+        "Power Rating": "0.25W min"
+      }
+    },
+    "R0805_10k": {
+      "name": "C1_R0805_10k",
+      "symbol": "RESISTOR",
+      "footprint": "R0805",
+      "ref_prefix": "R",
+      "value": "10k",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/ast-ind-171281.pdf#page=20",
+      "properties": {
+        "Value": "10k",
+        "Tolerance": "1%",
+        "Power Rating": "0.25W min"
+      }
+    },
+    "R0805_100": {
+      "name": "C1_R0805_100",
+      "symbol": "RESISTOR",
+      "footprint": "R0805",
+      "ref_prefix": "R",
+      "value": "100",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/ast-ind-171281.pdf#page=20",
+      "properties": {
+        "Value": "100",
+        "Tolerance": "1%",
+        "Power Rating": "0.25W min"
+      }
+    },
+    "R0805_100k": {
+      "name": "C1_R0805_100k",
+      "symbol": "RESISTOR",
+      "footprint": "R0805",
+      "ref_prefix": "R",
+      "value": "100k",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/ast-ind-171281.pdf#page=20",
+      "properties": {
+        "Value": "100k",
+        "Tolerance": "1%",
+        "Power Rating": "0.25W min"
+      }
+    },
+    "R1206_220": {
+      "name": "C1_R1206_220",
+      "symbol": "RESISTOR",
+      "footprint": "R1206",
+      "ref_prefix": "R",
+      "value": "220",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": null,
+      "properties": {
+        "Value": "220",
+        "Tolerance": "1%",
+        "Power Rating": "0.25W min"
+      }
+    },
+    "DIP14_SOCKET_P762_SN74AHCT125N": {
+      "name": "C1_DIP14_SOCKET_P762_SN74AHCT125N",
+      "symbol": "SN74AHCT125",
+      "footprint": "DIP14_SOCKET_P762",
+      "ref_prefix": "U",
+      "value": "SN74AHCT125N",
+      "mpn": "SN74AHCT125N",
+      "manufacturer": "Texas Instruments",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf",
+      "properties": {
+        "Value": "SN74AHCT125N"
+      }
+    },
+    "R0805_4_7k": {
+      "name": "C1_R0805_4_7k",
+      "symbol": "RESISTOR",
+      "footprint": "R0805",
+      "ref_prefix": "R",
+      "value": "4.7k",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/ast-ind-171281.pdf#page=20",
+      "properties": {
+        "Value": "4.7k",
+        "Tolerance": "1%",
+        "Power Rating": "0.25W min"
+      }
+    },
+    "R0805_1k": {
+      "name": "C1_R0805_1k",
+      "symbol": "RESISTOR",
+      "footprint": "R0805",
+      "ref_prefix": "R",
+      "value": "1k",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/ast-ind-171281.pdf#page=20",
+      "properties": {
+        "Value": "1k",
+        "Tolerance": "1%",
+        "Power Rating": "0.25W min"
+      }
+    },
+    "R0805_12k": {
+      "name": "C1_R0805_12k",
+      "symbol": "RESISTOR",
+      "footprint": "R0805",
+      "ref_prefix": "R",
+      "value": "12k",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/ast-ind-171281.pdf#page=20",
+      "properties": {
+        "Value": "12k",
+        "Tolerance": "1%",
+        "Power Rating": "0.25W min"
+      }
+    },
+    "R0805_20k": {
+      "name": "C1_R0805_20k",
+      "symbol": "RESISTOR",
+      "footprint": "R0805",
+      "ref_prefix": "R",
+      "value": "20k",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/ast-ind-171281.pdf#page=20",
+      "properties": {
+        "Value": "20k",
+        "Tolerance": "1%",
+        "Power Rating": "0.25W min"
+      }
+    },
+    "TO92_WIDE_P254_2N3904": {
+      "name": "C1_TO92_WIDE_P254_2N3904",
+      "symbol": "2N3904",
+      "footprint": "TO92_WIDE_P254",
+      "ref_prefix": "Q",
+      "value": "2N3904",
+      "mpn": "2N3904BU",
+      "manufacturer": "onsemi",
+      "datasheet": "https://www.onsemi.com/pdf/datasheet/2n3904-d.pdf",
+      "properties": {
+        "Value": "2N3904"
+      }
+    },
+    "JP_1X2_P254_ADC_LINK": {
+      "name": "C1_JP_1X2_P254_ADC_LINK",
+      "symbol": "JUMPER_2",
+      "footprint": "JP_1X2_P254",
+      "ref_prefix": "JP",
+      "value": "ADC_LINK",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": null,
+      "properties": {
+        "Value": "ADC_LINK",
+        "Pitch": "2.54mm"
+      }
+    },
+    "JP_1X2_P254_MCP_RESET_TEST": {
+      "name": "C1_JP_1X2_P254_MCP_RESET_TEST",
+      "symbol": "JUMPER_2",
+      "footprint": "JP_1X2_P254",
+      "ref_prefix": "JP",
+      "value": "MCP_RESET_TEST",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": null,
+      "properties": {
+        "Value": "MCP_RESET_TEST",
+        "Pitch": "2.54mm"
+      }
+    },
+    "TI_DBV5_SN74LVC1G17DBVR": {
+      "name": "C1_TI_DBV5_SN74LVC1G17DBVR",
+      "symbol": "SN74LVC1G17",
+      "footprint": "TI_DBV5",
+      "ref_prefix": "U",
+      "value": "SN74LVC1G17DBVR",
+      "mpn": "SN74LVC1G17DBVR",
+      "manufacturer": "Texas Instruments",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+      "properties": {
+        "Value": "SN74LVC1G17DBVR"
+      }
+    },
+    "C0805_100nF": {
+      "name": "C1_C0805_100nF",
+      "symbol": "CAPACITOR",
+      "footprint": "C0805",
+      "ref_prefix": "C",
+      "value": "100nF",
+      "mpn": null,
+      "manufacturer": null,
+      "datasheet": null,
+      "properties": {
+        "Value": "100nF",
+        "Voltage Rating": "25V min",
+        "Dielectric": "X7R or equal"
+      }
+    },
+    "SOT23_3_AO3400A": {
+      "name": "C1_SOT23_3_AO3400A",
+      "symbol": "AO3400A",
+      "footprint": "SOT23_3",
+      "ref_prefix": "Q",
+      "value": "AO3400A",
+      "mpn": "AO3400A",
+      "manufacturer": "Alpha & Omega Semiconductor",
+      "datasheet": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf",
+      "properties": {
+        "Value": "AO3400A"
+      }
+    },
+    "TI_DBV6_SN74LVC2G17DBVR": {
+      "name": "C1_TI_DBV6_SN74LVC2G17DBVR",
+      "symbol": "SN74LVC2G17",
+      "footprint": "TI_DBV6",
+      "ref_prefix": "U",
+      "value": "SN74LVC2G17DBVR",
+      "mpn": "SN74LVC2G17DBVR",
+      "manufacturer": "Texas Instruments",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf",
+      "properties": {
+        "Value": "SN74LVC2G17DBVR"
+      }
+    },
+    "SOT23_3_BAS70_215": {
+      "name": "C1_SOT23_3_BAS70_215",
+      "symbol": "BAS70",
+      "footprint": "SOT23_3",
+      "ref_prefix": "D",
+      "value": "BAS70,215",
+      "mpn": "BAS70,215",
+      "manufacturer": "Nexperia",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/BAS70.pdf",
+      "properties": {
+        "Value": "BAS70,215"
+      }
+    }
+  },
+  "instances": [
+    {
+      "ref": "C1",
+      "device": "CP_D12H_P5_470uF_16V",
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "+",
+        "2": "-"
+      },
+      "dnp": false,
+      "group": "power",
+      "value": "470uF/16V",
+      "original_ref": "PWR:CP1",
+      "source_footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+      "notes": "靠近J4；若驱动距板较远，驱动VM端仍补就地电容。",
+      "courtyard_mm": [
+        -6.5,
+        -6.5,
+        6.5,
+        6.5
+      ]
+    },
+    {
+      "ref": "C2",
+      "device": "CP_D12H_P5_1000uF_16V",
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "+",
+        "2": "-"
+      },
+      "dnp": false,
+      "group": "power",
+      "value": "1000uF/16V",
+      "original_ref": "PWR:CP2",
+      "source_footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+      "notes": "靠近J5；尺寸暂按直径12.5mm、脚距5mm预留，实物不匹配时短绝缘飞线并机械固定。",
+      "courtyard_mm": [
+        -6.5,
+        -6.5,
+        6.5,
+        6.5
+      ]
+    },
+    {
+      "ref": "C3",
+      "device": "CP_D12H_P5_100uF_16V",
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "+",
+        "2": "-"
+      },
+      "dnp": false,
+      "group": "power",
+      "value": "100uF/16V",
+      "original_ref": "PWR:CP3",
+      "source_footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+      "notes": "靠近J6逻辑支路；DFPlayer模块附近仍需其本地100uF。",
+      "courtyard_mm": [
+        -6.5,
+        -6.5,
+        6.5,
+        6.5
+      ]
+    },
+    {
+      "ref": "C4",
+      "device": "C_DISC_P5_100nF",
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "dnp": false,
+      "group": "power",
+      "value": "100nF",
+      "original_ref": "PWR:CP4",
+      "source_footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
+      "notes": "对应J4支路去耦；实物瓷片脚距按实测核对。",
+      "courtyard_mm": [
+        -3.55,
+        -1.5,
+        3.55,
+        1.5
+      ]
+    },
+    {
+      "ref": "C5",
+      "device": "C_DISC_P5_100nF",
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "dnp": false,
+      "group": "power",
+      "value": "100nF",
+      "original_ref": "PWR:CP5",
+      "source_footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
+      "notes": "对应J5支路去耦；实物瓷片脚距按实测核对。",
+      "courtyard_mm": [
+        -3.55,
+        -1.5,
+        3.55,
+        1.5
+      ]
+    },
+    {
+      "ref": "C6",
+      "device": "C_DISC_P5_100nF",
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "dnp": false,
+      "group": "power",
+      "value": "100nF",
+      "original_ref": "PWR:CP6",
+      "source_footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
+      "notes": "对应J6支路去耦；实物瓷片脚距按实测核对。",
+      "courtyard_mm": [
+        -3.55,
+        -1.5,
+        3.55,
+        1.5
+      ]
+    },
+    {
+      "ref": "R1",
+      "device": "R0805_33k",
+      "pins": {
+        "1": "VBAT_SW",
+        "2": "BAT_ADC_DIV"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "adc",
+      "value": "33k",
+      "original_ref": "PWR:RP1",
+      "source_footprint": "R_0805",
+      "notes": "1%；与R2构成分压，8.4V约1.953V。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R2",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "BAT_ADC_DIV",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "adc",
+      "value": "10k",
+      "original_ref": "PWR:RP2",
+      "source_footprint": "R_0805",
+      "notes": "1%；ADC分压下臂。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "C7",
+      "device": "C_DISC_P5_100nF",
+      "pins": {
+        "1": "BAT_ADC_DIV",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "dnp": false,
+      "group": "adc",
+      "value": "100nF",
+      "original_ref": "PWR:CP7",
+      "source_footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
+      "notes": "靠近R1/R2与JP9；ADC慢信号滤波。",
+      "courtyard_mm": [
+        -3.55,
+        -1.5,
+        3.55,
+        1.5
+      ]
+    },
+    {
+      "ref": "R3",
+      "device": "R0805_100",
+      "pins": {
+        "1": "MCP_GPA5",
+        "2": "LED_GATE"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "led",
+      "value": "100",
+      "original_ref": "PWR:RP3",
+      "source_footprint": "R_0805",
+      "notes": "栅极串联，不可拿来作为LED限流。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R4",
+      "device": "R0805_100k",
+      "pins": {
+        "1": "LED_GATE",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "led",
+      "value": "100k",
+      "original_ref": "PWR:RP4",
+      "source_footprint": "R_0805",
+      "notes": "G-S默认下拉，复位关灯。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R5",
+      "device": "R1206_220",
+      "pins": {
+        "1": "5V_BUS",
+        "2": "LED_POS"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "led",
+      "value": "220",
+      "original_ref": "PWR:RP5",
+      "source_footprint": "R_1206",
+      "notes": "220 Ω LED限流，选额定0.25 W以覆盖意外短接的耗散",
+      "courtyard_mm": [
+        -2.28,
+        -1.13,
+        2.28,
+        1.13
+      ]
+    },
+    {
+      "ref": "U1",
+      "device": "DIP14_SOCKET_P762_SN74AHCT125N",
+      "pins": {
+        "1": "GND",
+        "2": "PA0",
+        "3": "SERVO_SIG_5V",
+        "4": "GND",
+        "5": "PB15",
+        "6": "US_TRIG_5V",
+        "7": "GND",
+        "8": null,
+        "9": "GND",
+        "10": "5V_BUS",
+        "11": null,
+        "12": "GND",
+        "13": "5V_BUS",
+        "14": "5V_BUS"
+      },
+      "pin_names": {
+        "1": "/OE1",
+        "2": "A1",
+        "3": "Y1",
+        "4": "/OE2",
+        "5": "A2",
+        "6": "Y2",
+        "7": "GND",
+        "8": "Y3",
+        "9": "A3",
+        "10": "/OE3",
+        "11": "Y4_NC",
+        "12": "A4",
+        "13": "/OE4",
+        "14": "VCC"
+      },
+      "dnp": false,
+      "group": "ahct",
+      "value": "SN74AHCT125N",
+      "original_ref": "IO:U1",
+      "source_footprint": "Package_DIP:DIP-14_W7.62mm_Socket",
+      "notes": "通道1/2用于舵机和TRIG；其余 /OE=5V、输入 GND、输出 NC",
+      "courtyard_mm": [
+        -5.33,
+        -9.2,
+        5.33,
+        9.21
+      ]
+    },
+    {
+      "ref": "C8",
+      "device": "C_DISC_P5_100nF",
+      "pins": {
+        "1": "5V_BUS",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "dnp": false,
+      "group": "ahct",
+      "value": "100nF",
+      "original_ref": "IO:C1",
+      "source_footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
+      "notes": "紧邻U1第14/7脚，尽量短回路。",
+      "courtyard_mm": [
+        -3.55,
+        -1.5,
+        3.55,
+        1.5
+      ]
+    },
+    {
+      "ref": "R6",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PA0",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "ahct",
+      "value": "10k",
+      "original_ref": "IO:R1",
+      "source_footprint": "R_0805",
+      "notes": "上电PWM输入下拉。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R7",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PB15",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "ahct",
+      "value": "10k",
+      "original_ref": "IO:R2",
+      "source_footprint": "R_0805",
+      "notes": "上电TRIG输入下拉。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R8",
+      "device": "R0805_4_7k",
+      "pins": {
+        "1": "I2C_SCL",
+        "2": "3V3_EXT"
+      },
+      "pin_names": {},
+      "dnp": true,
+      "group": "i2c",
+      "value": "4.7k",
+      "original_ref": "IO:R3",
+      "source_footprint": "R_0805",
+      "notes": "条件上拉：只保留合适的等效上拉；模块已带上拉时核算并可DNP。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R9",
+      "device": "R0805_4_7k",
+      "pins": {
+        "1": "I2C_SDA",
+        "2": "3V3_EXT"
+      },
+      "pin_names": {},
+      "dnp": true,
+      "group": "i2c",
+      "value": "4.7k",
+      "original_ref": "IO:R4",
+      "source_footprint": "R_0805",
+      "notes": "条件上拉：两总线空闲电压只能为3V3_EXT，不允许5V上拉。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R10",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "MCP_RESET_N",
+        "2": "3V3_EXT"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "i2c",
+      "value": "10k",
+      "original_ref": "IO:R5",
+      "source_footprint": "R_0805",
+      "notes": "模块已有复位上拉时可以DNP；不可连接核心NRST。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R11",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PA4",
+        "2": "3V3_EXT"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "spi",
+      "value": "10k",
+      "original_ref": "IO:R6",
+      "source_footprint": "R_0805",
+      "notes": "RC522 CS默认高；同轨已有适宜上拉时可以DNP。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R12",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PA15",
+        "2": "3V3_EXT"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "spi",
+      "value": "10k",
+      "original_ref": "IO:R7",
+      "source_footprint": "R_0805",
+      "notes": "FLASH CS默认高；同轨已有适宜上拉时可以DNP。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R15",
+      "device": "R0805_4_7k",
+      "pins": {
+        "1": "ESTOP_NC1_RETURN",
+        "2": "ES1_BASE"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "estop",
+      "value": "4.7k",
+      "original_ref": "IO:R10",
+      "source_footprint": "R_0805",
+      "notes": "原3管急停；6.0V时接点电流约1.13mA。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R16",
+      "device": "R0805_100k",
+      "pins": {
+        "1": "ES1_BASE",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "estop",
+      "value": "100k",
+      "original_ref": "IO:R11",
+      "source_footprint": "R_0805",
+      "notes": "",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R17",
+      "device": "R0805_4_7k",
+      "pins": {
+        "1": "ESTOP_NC2_RETURN",
+        "2": "ES2_BASE"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "estop",
+      "value": "4.7k",
+      "original_ref": "IO:R12",
+      "source_footprint": "R_0805",
+      "notes": "双NC彼此独立，一路门控，一路状态。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R18",
+      "device": "R0805_100k",
+      "pins": {
+        "1": "ES2_BASE",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "estop",
+      "value": "100k",
+      "original_ref": "IO:R13",
+      "source_footprint": "R_0805",
+      "notes": "",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R19",
+      "device": "R0805_4_7k",
+      "pins": {
+        "1": "3V3_CORE",
+        "2": "KILL_BASE"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "estop",
+      "value": "4.7k",
+      "original_ref": "IO:R14",
+      "source_footprint": "R_0805",
+      "notes": "STBY 前级硬钳与 PB5 同 CORE 域",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R20",
+      "device": "R0805_100k",
+      "pins": {
+        "1": "KILL_BASE",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "estop",
+      "value": "100k",
+      "original_ref": "IO:R15",
+      "source_footprint": "R_0805",
+      "notes": "",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R21",
+      "device": "R0805_1k",
+      "pins": {
+        "1": "PB5",
+        "2": "STBY_PRE"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "estop",
+      "value": "1k",
+      "original_ref": "IO:R16",
+      "source_footprint": "R_0805",
+      "notes": "限制 MCU 被硬钳时的电流",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R22",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PB5",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "estop",
+      "value": "10k",
+      "original_ref": "IO:R17",
+      "source_footprint": "R_0805",
+      "notes": "",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R23",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "STBY_OUT",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "estop",
+      "value": "10k",
+      "original_ref": "IO:R18",
+      "source_footprint": "R_0805",
+      "notes": "实际驱动模块 STBY 的下拉；与 U9 接收隔离",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R24",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PB13",
+        "2": "3V3_CORE"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "estop",
+      "value": "10k",
+      "original_ref": "IO:R19",
+      "source_footprint": "R_0805",
+      "notes": "急停反馈上拉只用CORE；正常0，按下或NC2断线1。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R25",
+      "device": "R0805_12k",
+      "pins": {
+        "1": "US_ECHO_RAW",
+        "2": "PB1"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "ultrasonic",
+      "value": "12k",
+      "original_ref": "IO:R20",
+      "source_footprint": "R_0805",
+      "notes": "ECHO分压上臂，建议1%；不是12k到地。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R26",
+      "device": "R0805_20k",
+      "pins": {
+        "1": "PB1",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "ultrasonic",
+      "value": "20k",
+      "original_ref": "IO:R21",
+      "source_footprint": "R_0805",
+      "notes": "ECHO分压下臂，建议1%；5.0V输入约3.125V。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R27",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PB3",
+        "2": "3V3_CORE"
+      },
+      "pin_names": {},
+      "dnp": true,
+      "group": "encoder",
+      "value": "10k",
+      "original_ref": "IO:R22",
+      "source_footprint": "R_0805",
+      "notes": "与模块已有EXT上拉二选一；若保留EXT上拉，本电阻DNP，避免两稳压轨经两上拉相连。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R28",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PB4",
+        "2": "3V3_CORE"
+      },
+      "pin_names": {},
+      "dnp": true,
+      "group": "encoder",
+      "value": "10k",
+      "original_ref": "IO:R23",
+      "source_footprint": "R_0805",
+      "notes": "与R27相同；不能只改其中一根编码相。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R29",
+      "device": "R0805_4_7k",
+      "pins": {
+        "1": "PB11",
+        "2": "3V3_EXT"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "dht",
+      "value": "4.7k",
+      "original_ref": "IO:R24",
+      "source_footprint": "R_0805",
+      "notes": "裸 DHT11 默认单只 4.7k，实物若已有同轨上拉需复核",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R30",
+      "device": "R0805_1k",
+      "pins": {
+        "1": "PB10",
+        "2": "DF_RX"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "voice",
+      "value": "1k",
+      "original_ref": "IO:R25",
+      "source_footprint": "R_0805",
+      "notes": "仅USART3 TX，模块TX不接PB11。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R31",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PB12",
+        "2": "3V3_CORE"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "switches",
+      "value": "10k",
+      "original_ref": "IO:R26",
+      "source_footprint": "R_0805",
+      "notes": "碰撞两NC串联接地；任一个断开为高。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R32",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PB14",
+        "2": "3V3_CORE"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "switches",
+      "value": "10k",
+      "original_ref": "IO:R27",
+      "source_footprint": "R_0805",
+      "notes": "闭盖NO接地，闭盖=0；未闭合/断线=1。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "Q1",
+      "device": "TO92_WIDE_P254_2N3904",
+      "pins": {
+        "1": "GND",
+        "2": "ES1_BASE",
+        "3": "KILL_BASE"
+      },
+      "pin_names": {
+        "1": "E",
+        "2": "B",
+        "3": "C"
+      },
+      "dnp": false,
+      "group": "estop",
+      "value": "2N3904",
+      "original_ref": "IO:Q1",
+      "source_footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
+      "notes": "按onsemi 2N3904 Rev3 TO-92资料定义1=E,2=B,3=C；已购其它品牌必须核数据手册/实测，不按外壳平面猜脚。",
+      "courtyard_mm": [
+        -3.55,
+        -2.01,
+        3.55,
+        2.73
+      ]
+    },
+    {
+      "ref": "Q2",
+      "device": "TO92_WIDE_P254_2N3904",
+      "pins": {
+        "1": "GND",
+        "2": "KILL_BASE",
+        "3": "STBY_PRE"
+      },
+      "pin_names": {
+        "1": "E",
+        "2": "B",
+        "3": "C"
+      },
+      "dnp": false,
+      "group": "estop",
+      "value": "2N3904",
+      "original_ref": "IO:Q2",
+      "source_footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
+      "notes": "按onsemi 2N3904 Rev3 TO-92资料定义1=E,2=B,3=C；已购其它品牌必须核数据手册/实测，不按外壳平面猜脚。",
+      "courtyard_mm": [
+        -3.55,
+        -2.01,
+        3.55,
+        2.73
+      ]
+    },
+    {
+      "ref": "Q3",
+      "device": "TO92_WIDE_P254_2N3904",
+      "pins": {
+        "1": "GND",
+        "2": "ES2_BASE",
+        "3": "PB13"
+      },
+      "pin_names": {
+        "1": "E",
+        "2": "B",
+        "3": "C"
+      },
+      "dnp": false,
+      "group": "estop",
+      "value": "2N3904",
+      "original_ref": "IO:Q3",
+      "source_footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
+      "notes": "按onsemi 2N3904 Rev3 TO-92资料定义1=E,2=B,3=C；已购其它品牌必须核数据手册/实测，不按外壳平面猜脚。",
+      "courtyard_mm": [
+        -3.55,
+        -2.01,
+        3.55,
+        2.73
+      ]
+    },
+    {
+      "ref": "R33",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "MCP_GPB4",
+        "2": "3V3_EXT"
+      },
+      "pin_names": {},
+      "dnp": true,
+      "group": "encoder",
+      "value": "10k",
+      "original_ref": "",
+      "source_footprint": "R_0805",
+      "notes": "编码器SW外部上拉；模块已有同轨上拉或已验证MCP内部上拉时DNP。",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R34",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "MCP_GPB5",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "switches",
+      "value": "10k",
+      "original_ref": "",
+      "source_footprint": "R_0805",
+      "notes": "高有效三针实物按钮的断线默认态",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R35",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "MCP_GPB6",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "switches",
+      "value": "10k",
+      "original_ref": "",
+      "source_footprint": "R_0805",
+      "notes": "高有效三针实物按钮的断线默认态",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R36",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PB9",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "buzzer",
+      "value": "10k",
+      "original_ref": "",
+      "source_footprint": "R_0805",
+      "notes": "已验证有源蜂鸣器 3.3V，高有效；PB9 复位低",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "JP9",
+      "device": "JP_1X2_P254_ADC_LINK",
+      "pins": {
+        "1": "BAT_ADC_DIV",
+        "2": "PA1"
+      },
+      "pin_names": {
+        "1": "BAT_ADC_DIV",
+        "2": "PA1"
+      },
+      "dnp": false,
+      "group": "adc",
+      "value": "ADC_LINK",
+      "original_ref": null,
+      "source_footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "notes": "正常装帽；电池仍接通而单独关闭/拔掉核心电源前拔帽，防ADC向掉电核心注入。",
+      "courtyard_mm": [
+        -1.77,
+        -3.0500000000000003,
+        1.77,
+        3.04
+      ]
+    },
+    {
+      "ref": "JP10",
+      "device": "JP_1X2_P254_MCP_RESET_TEST",
+      "pins": {
+        "1": "MCP_RESET_N",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "MCP_RESET_N",
+        "2": "GND"
+      },
+      "dnp": false,
+      "group": "i2c",
+      "value": "MCP_RESET_TEST",
+      "original_ref": null,
+      "source_footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "notes": "复位测试短接点，正常禁止长期留帽；不是核心NRST。",
+      "courtyard_mm": [
+        -1.77,
+        -3.0500000000000003,
+        1.77,
+        3.04
+      ]
+    },
+    {
+      "ref": "U2",
+      "device": "TI_DBV5_SN74LVC1G17DBVR",
+      "pins": {
+        "1": null,
+        "2": "BUF_IN_0",
+        "3": "GND",
+        "4": "MCP_GPB0",
+        "5": "3V3_EXT"
+      },
+      "pin_names": {
+        "1": "NC",
+        "2": "A",
+        "3": "GND",
+        "4": "Y",
+        "5": "VCC"
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "SN74LVC1G17DBVR",
+      "original_ref": null,
+      "source_footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "notes": "IR0_RAW to MCP_GPB0; non-inverting Schmitt 5.5V tolerant input. Supply follows receiving logic domain.",
+      "courtyard_mm": [
+        -2.1,
+        -1.8,
+        2.1,
+        1.8
+      ]
+    },
+    {
+      "ref": "R38",
+      "device": "R0805_1k",
+      "pins": {
+        "1": "IR0_RAW",
+        "2": "BUF_IN_0"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "1k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "Input series resistor / defined idle-high bias; 1%, 0.125W",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R39",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR0_RAW",
+        "2": "INPUT_BIAS_0"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "循迹左，5V 台架高态 3.75–3.76V；偏置不向模块输出施加5V。与 R52 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "C9",
+      "device": "C0805_100nF",
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "100nF",
+      "original_ref": null,
+      "source_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "notes": "Local buffer bypass, X7R 25V",
+      "courtyard_mm": [
+        -1.7,
+        -0.98,
+        1.7,
+        0.98
+      ]
+    },
+    {
+      "ref": "U3",
+      "device": "TI_DBV5_SN74LVC1G17DBVR",
+      "pins": {
+        "1": null,
+        "2": "BUF_IN_1",
+        "3": "GND",
+        "4": "MCP_GPB1",
+        "5": "3V3_EXT"
+      },
+      "pin_names": {
+        "1": "NC",
+        "2": "A",
+        "3": "GND",
+        "4": "Y",
+        "5": "VCC"
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "SN74LVC1G17DBVR",
+      "original_ref": null,
+      "source_footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "notes": "IR1_RAW to MCP_GPB1; non-inverting Schmitt 5.5V tolerant input. Supply follows receiving logic domain.",
+      "courtyard_mm": [
+        -2.1,
+        -1.8,
+        2.1,
+        1.8
+      ]
+    },
+    {
+      "ref": "R40",
+      "device": "R0805_1k",
+      "pins": {
+        "1": "IR1_RAW",
+        "2": "BUF_IN_1"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "1k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "Input series resistor / defined idle-high bias; 1%, 0.125W",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R41",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR1_RAW",
+        "2": "INPUT_BIAS_1"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "循迹中，低有效；脱落不报检测到线。与 R53 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "C10",
+      "device": "C0805_100nF",
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "100nF",
+      "original_ref": null,
+      "source_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "notes": "Local buffer bypass, X7R 25V",
+      "courtyard_mm": [
+        -1.7,
+        -0.98,
+        1.7,
+        0.98
+      ]
+    },
+    {
+      "ref": "U4",
+      "device": "TI_DBV5_SN74LVC1G17DBVR",
+      "pins": {
+        "1": null,
+        "2": "BUF_IN_2",
+        "3": "GND",
+        "4": "MCP_GPB2",
+        "5": "3V3_EXT"
+      },
+      "pin_names": {
+        "1": "NC",
+        "2": "A",
+        "3": "GND",
+        "4": "Y",
+        "5": "VCC"
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "SN74LVC1G17DBVR",
+      "original_ref": null,
+      "source_footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "notes": "IR2_RAW to MCP_GPB2; non-inverting Schmitt 5.5V tolerant input. Supply follows receiving logic domain.",
+      "courtyard_mm": [
+        -2.1,
+        -1.8,
+        2.1,
+        1.8
+      ]
+    },
+    {
+      "ref": "R42",
+      "device": "R0805_1k",
+      "pins": {
+        "1": "IR2_RAW",
+        "2": "BUF_IN_2"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "1k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "Input series resistor / defined idle-high bias; 1%, 0.125W",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R43",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR2_RAW",
+        "2": "INPUT_BIAS_2"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "循迹右，低有效；脱落不报检测到线。与 R54 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "C11",
+      "device": "C0805_100nF",
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "100nF",
+      "original_ref": null,
+      "source_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "notes": "Local buffer bypass, X7R 25V",
+      "courtyard_mm": [
+        -1.7,
+        -0.98,
+        1.7,
+        0.98
+      ]
+    },
+    {
+      "ref": "U5",
+      "device": "TI_DBV5_SN74LVC1G17DBVR",
+      "pins": {
+        "1": null,
+        "2": "BUF_IN_3",
+        "3": "GND",
+        "4": "MCP_GPB3",
+        "5": "3V3_EXT"
+      },
+      "pin_names": {
+        "1": "NC",
+        "2": "A",
+        "3": "GND",
+        "4": "Y",
+        "5": "VCC"
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "SN74LVC1G17DBVR",
+      "original_ref": null,
+      "source_footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "notes": "IR3_RAW to MCP_GPB3; non-inverting Schmitt 5.5V tolerant input. Supply follows receiving logic domain.",
+      "courtyard_mm": [
+        -2.1,
+        -1.8,
+        2.1,
+        1.8
+      ]
+    },
+    {
+      "ref": "R44",
+      "device": "R0805_1k",
+      "pins": {
+        "1": "IR3_RAW",
+        "2": "BUF_IN_3"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "1k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "Input series resistor / defined idle-high bias; 1%, 0.125W",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R45",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR3_RAW",
+        "2": "3V3_EXT"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "靠近低有效；脱落不触发开盖。与 R55 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "C12",
+      "device": "C0805_100nF",
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "100nF",
+      "original_ref": null,
+      "source_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "notes": "Local buffer bypass, X7R 25V",
+      "courtyard_mm": [
+        -1.7,
+        -0.98,
+        1.7,
+        0.98
+      ]
+    },
+    {
+      "ref": "U6",
+      "device": "TI_DBV5_SN74LVC1G17DBVR",
+      "pins": {
+        "1": null,
+        "2": "BUF_IN_4",
+        "3": "GND",
+        "4": "PB8",
+        "5": "3V3_CORE"
+      },
+      "pin_names": {
+        "1": "NC",
+        "2": "A",
+        "3": "GND",
+        "4": "Y",
+        "5": "VCC"
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "SN74LVC1G17DBVR",
+      "original_ref": null,
+      "source_footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "notes": "IR4_RAW to PB8; non-inverting Schmitt 5.5V tolerant input. Supply follows receiving logic domain.",
+      "courtyard_mm": [
+        -2.1,
+        -1.8,
+        2.1,
+        1.8
+      ]
+    },
+    {
+      "ref": "R46",
+      "device": "R0805_1k",
+      "pins": {
+        "1": "IR4_RAW",
+        "2": "BUF_IN_4"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "1k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "Input series resistor / defined idle-high bias; 1%, 0.125W",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R47",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR4_RAW",
+        "2": "3V3_EXT"
+      },
+      "pin_names": {},
+      "dnp": true,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "前避障低有效；默认下拉仅用于确认过的推挽输出，脱落进入停止。开集输出须重判。与 R56 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "C13",
+      "device": "C0805_100nF",
+      "pins": {
+        "1": "3V3_CORE",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "100nF",
+      "original_ref": null,
+      "source_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "notes": "Local buffer bypass, X7R 25V",
+      "courtyard_mm": [
+        -1.7,
+        -0.98,
+        1.7,
+        0.98
+      ]
+    },
+    {
+      "ref": "U7",
+      "device": "TI_DBV5_SN74LVC1G17DBVR",
+      "pins": {
+        "1": null,
+        "2": "BUF_IN_5",
+        "3": "GND",
+        "4": "PA12",
+        "5": "3V3_CORE"
+      },
+      "pin_names": {
+        "1": "NC",
+        "2": "A",
+        "3": "GND",
+        "4": "Y",
+        "5": "VCC"
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "SN74LVC1G17DBVR",
+      "original_ref": null,
+      "source_footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "notes": "IR5_RAW to PA12; non-inverting Schmitt 5.5V tolerant input. Supply follows receiving logic domain.",
+      "courtyard_mm": [
+        -2.1,
+        -1.8,
+        2.1,
+        1.8
+      ]
+    },
+    {
+      "ref": "R48",
+      "device": "R0805_1k",
+      "pins": {
+        "1": "IR5_RAW",
+        "2": "BUF_IN_5"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "1k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "Input series resistor / defined idle-high bias; 1%, 0.125W",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R49",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR5_RAW",
+        "2": "INPUT_BIAS_5"
+      },
+      "pin_names": {},
+      "dnp": true,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "F3 白线台架默认低。实际输出及极性测清后选唯一偏置。与 R57 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "C14",
+      "device": "C0805_100nF",
+      "pins": {
+        "1": "3V3_CORE",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "100nF",
+      "original_ref": null,
+      "source_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "notes": "Local buffer bypass, X7R 25V",
+      "courtyard_mm": [
+        -1.7,
+        -0.98,
+        1.7,
+        0.98
+      ]
+    },
+    {
+      "ref": "U8",
+      "device": "TI_DBV5_SN74LVC1G17DBVR",
+      "pins": {
+        "1": null,
+        "2": "BUF_IN_6",
+        "3": "GND",
+        "4": "MCP_GPA6",
+        "5": "3V3_EXT"
+      },
+      "pin_names": {
+        "1": "NC",
+        "2": "A",
+        "3": "GND",
+        "4": "Y",
+        "5": "VCC"
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "SN74LVC1G17DBVR",
+      "original_ref": null,
+      "source_footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "notes": "DF_BUSY_RAW to MCP_GPA6; non-inverting Schmitt 5.5V tolerant input. Supply follows receiving logic domain.",
+      "courtyard_mm": [
+        -2.1,
+        -1.8,
+        2.1,
+        1.8
+      ]
+    },
+    {
+      "ref": "R50",
+      "device": "R0805_1k",
+      "pins": {
+        "1": "DF_BUSY_RAW",
+        "2": "BUF_IN_6"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "1k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "Input series resistor / defined idle-high bias; 1%, 0.125W",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "C15",
+      "device": "C0805_100nF",
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND"
+      },
+      "pin_names": {},
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "100nF",
+      "original_ref": null,
+      "source_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "notes": "Local buffer bypass, X7R 25V",
+      "courtyard_mm": [
+        -1.7,
+        -0.98,
+        1.7,
+        0.98
+      ]
+    },
+    {
+      "ref": "Q4",
+      "device": "SOT23_3_AO3400A",
+      "pins": {
+        "1": "LED_GATE",
+        "2": "GND",
+        "3": "LED_NEG"
+      },
+      "pin_names": {
+        "1": "G",
+        "2": "S",
+        "3": "D"
+      },
+      "dnp": false,
+      "group": "led",
+      "value": "AO3400A",
+      "original_ref": null,
+      "source_footprint": "SOT-23",
+      "notes": null,
+      "courtyard_mm": [
+        -1.93,
+        -1.7,
+        1.93,
+        1.7
+      ]
+    },
+    {
+      "ref": "U9",
+      "device": "TI_DBV5_SN74LVC1G17DBVR",
+      "pins": {
+        "1": null,
+        "2": "STBY_PRE",
+        "3": "GND",
+        "4": "STBY_OUT",
+        "5": "3V3_EXT"
+      },
+      "pin_names": {
+        "1": "NC",
+        "2": "A",
+        "3": "GND",
+        "4": "Y",
+        "5": "VCC"
+      },
+      "dnp": false,
+      "group": "estop",
+      "value": "SN74LVC1G17DBVR",
+      "original_ref": null,
+      "source_footprint": "SOT-23-5",
+      "notes": null,
+      "courtyard_mm": [
+        -2.1,
+        -1.8,
+        2.1,
+        1.8
+      ]
+    },
+    {
+      "ref": "U10",
+      "device": "TI_DBV6_SN74LVC2G17DBVR",
+      "pins": {
+        "1": "PA8",
+        "2": "GND",
+        "3": "PA11",
+        "4": "MOTOR_PWM_B",
+        "5": "3V3_EXT",
+        "6": "MOTOR_PWM_A"
+      },
+      "pin_names": {
+        "1": "1A",
+        "2": "GND",
+        "3": "2A",
+        "4": "2Y",
+        "5": "VCC",
+        "6": "1Y"
+      },
+      "dnp": false,
+      "group": "motor",
+      "value": "SN74LVC2G17DBVR",
+      "original_ref": null,
+      "source_footprint": "SOT-23-6",
+      "notes": null,
+      "courtyard_mm": [
+        -2.1,
+        -1.8,
+        2.1,
+        1.8
+      ]
+    },
+    {
+      "ref": "C16",
+      "device": "C0805_100nF",
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": false,
+      "group": "estop",
+      "value": "100nF",
+      "original_ref": null,
+      "source_footprint": "C_0805",
+      "notes": "紧贴对应缓冲器供电脚",
+      "courtyard_mm": [
+        -1.7,
+        -0.98,
+        1.7,
+        0.98
+      ]
+    },
+    {
+      "ref": "C17",
+      "device": "C0805_100nF",
+      "pins": {
+        "1": "3V3_EXT",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": false,
+      "group": "motor",
+      "value": "100nF",
+      "original_ref": null,
+      "source_footprint": "C_0805",
+      "notes": "紧贴对应缓冲器供电脚",
+      "courtyard_mm": [
+        -1.7,
+        -0.98,
+        1.7,
+        0.98
+      ]
+    },
+    {
+      "ref": "R59",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PA8",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": false,
+      "group": "motor",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "上电复位期间保持 PWM 输入低",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R60",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "PA11",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": false,
+      "group": "motor",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "上电复位期间保持 PWM 输入低",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "D1",
+      "device": "SOT23_3_BAS70_215",
+      "pins": {
+        "1": "3V3_EXT",
+        "2": null,
+        "3": "INPUT_BIAS_0"
+      },
+      "pin_names": {
+        "1": "A",
+        "2": "NC",
+        "3": "K"
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "BAS70,215",
+      "original_ref": null,
+      "source_footprint": "SOT-23",
+      "notes": null,
+      "courtyard_mm": [
+        -1.93,
+        -1.7,
+        1.93,
+        1.7
+      ]
+    },
+    {
+      "ref": "R52",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR0_RAW",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": true,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "循迹左，5V 台架高态 3.75–3.76V；偏置不向模块输出施加5V。与 R39 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "D2",
+      "device": "SOT23_3_BAS70_215",
+      "pins": {
+        "1": "3V3_EXT",
+        "2": null,
+        "3": "INPUT_BIAS_1"
+      },
+      "pin_names": {
+        "1": "A",
+        "2": "NC",
+        "3": "K"
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "BAS70,215",
+      "original_ref": null,
+      "source_footprint": "SOT-23",
+      "notes": null,
+      "courtyard_mm": [
+        -1.93,
+        -1.7,
+        1.93,
+        1.7
+      ]
+    },
+    {
+      "ref": "R53",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR1_RAW",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": true,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "循迹中，低有效；脱落不报检测到线。与 R41 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "D3",
+      "device": "SOT23_3_BAS70_215",
+      "pins": {
+        "1": "3V3_EXT",
+        "2": null,
+        "3": "INPUT_BIAS_2"
+      },
+      "pin_names": {
+        "1": "A",
+        "2": "NC",
+        "3": "K"
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "BAS70,215",
+      "original_ref": null,
+      "source_footprint": "SOT-23",
+      "notes": null,
+      "courtyard_mm": [
+        -1.93,
+        -1.7,
+        1.93,
+        1.7
+      ]
+    },
+    {
+      "ref": "R54",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR2_RAW",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": true,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "循迹右，低有效；脱落不报检测到线。与 R43 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R55",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR3_RAW",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": true,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "靠近低有效；脱落不触发开盖。与 R45 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R56",
+      "device": "R0805_10k",
+      "pins": {
+        "1": "IR4_RAW",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "10k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "前避障低有效；默认下拉仅用于确认过的推挽输出，脱落进入停止。开集输出须重判。与 R47 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "D4",
+      "device": "SOT23_3_BAS70_215",
+      "pins": {
+        "1": "3V3_CORE",
+        "2": null,
+        "3": "INPUT_BIAS_5"
+      },
+      "pin_names": {
+        "1": "A",
+        "2": "NC",
+        "3": "K"
+      },
+      "dnp": true,
+      "group": "input_buffers",
+      "value": "BAS70,215",
+      "original_ref": null,
+      "source_footprint": "SOT-23",
+      "notes": "仅当实测表明 F3 需外部上拉时，与 R49 成套装配",
+      "courtyard_mm": [
+        -1.93,
+        -1.7,
+        1.93,
+        1.7
+      ]
+    },
+    {
+      "ref": "R57",
+      "device": "R0805_100k",
+      "pins": {
+        "1": "IR5_RAW",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "100k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "F3 白线台架默认低。实际输出及极性测清后选唯一偏置。与 R49 互斥",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    },
+    {
+      "ref": "R58",
+      "device": "R0805_100k",
+      "pins": {
+        "1": "DF_BUSY_RAW",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": 1,
+        "2": 2
+      },
+      "dnp": false,
+      "group": "input_buffers",
+      "value": "100k",
+      "original_ref": null,
+      "source_footprint": "R_0805",
+      "notes": "BUSY 经非反相缓冲；取消A1外部20k/100k，脱落默认忙",
+      "courtyard_mm": [
+        -1.68,
+        -0.95,
+        1.68,
+        0.95
+      ]
+    }
+  ],
+  "courtyards_mm": {
+    "R0805": [
+      -1.68,
+      -0.95,
+      1.68,
+      0.95
+    ],
+    "C0805": [
+      -1.7,
+      -0.98,
+      1.7,
+      0.98
+    ],
+    "C_DISC_P5": [
+      -3.55,
+      -1.5,
+      3.55,
+      1.5
+    ],
+    "CP_D12H_P5": [
+      -6.5,
+      -6.5,
+      6.5,
+      6.5
+    ],
+    "DIP14_SOCKET_P762": [
+      -5.33,
+      -9.2,
+      5.33,
+      9.21
+    ],
+    "TO92_WIDE_P254": [
+      -3.55,
+      -2.01,
+      3.55,
+      2.73
+    ],
+    "JP_1X2_P254": [
+      -1.77,
+      -3.0500000000000003,
+      1.77,
+      3.04
+    ],
+    "SOT23_3": [
+      -1.93,
+      -1.7,
+      1.93,
+      1.7
+    ],
+    "TI_DBV5": [
+      -2.1,
+      -1.8,
+      2.1,
+      1.8
+    ],
+    "TI_DBV6": [
+      -2.1,
+      -1.8,
+      2.1,
+      1.8
+    ],
+    "R1206": [
+      -2.28,
+      -1.13,
+      2.28,
+      1.13
+    ]
+  },
+  "footprint_sources": {
+    "R0805": "SmartBin_B1_PCB_设计与打板资料_20261103/SmartBin_B1/kicad/footprints/Resistor_SMD.pretty/R_0805_2012Metric.kicad_mod",
+    "C0805": "SmartBin_B1_PCB_设计与打板资料_20261103/SmartBin_B1/kicad/footprints/Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+    "C_DISC_P5": "SmartBin_B1_PCB_设计与打板资料_20261103/SmartBin_B1/kicad/footprints/Capacitor_THT.pretty/C_Disc_D5.0mm_W2.5mm_P5.00mm.kicad_mod",
+    "CP_D12H_P5": "SmartBin_B1_PCB_设计与打板资料_20261103/SmartBin_B1/kicad/footprints/Capacitor_THT.pretty/CP_Radial_D12.5mm_P5.00mm.kicad_mod",
+    "DIP14_SOCKET_P762": "SmartBin_B1_PCB_设计与打板资料_20261103/SmartBin_B1/kicad/footprints/Package_DIP.pretty/DIP-14_W7.62mm_Socket.kicad_mod",
+    "TO92_WIDE_P254": "SmartBin_B1_PCB_设计与打板资料_20261103/SmartBin_B1/kicad/footprints/Package_TO_SOT_THT.pretty/TO-92_Inline_Wide.kicad_mod",
+    "JP_1X2_P254": "SmartBin_B1_PCB_设计与打板资料_20261103/SmartBin_B1/kicad/footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+    "SOT23_3": "Hardware/SmartBin_KiCad_Release/delivery/KiCad10工程/footprints/Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod",
+    "TI_DBV5": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf#page=24",
+    "TI_DBV6": "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf#page=36",
+    "R1206": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/9.0.0/Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod"
+  },
+  "geometry_contract": "CAD mil for PCB and raw for schematic. All PCB origins are at the centre of the land pattern; Y points up."
+}

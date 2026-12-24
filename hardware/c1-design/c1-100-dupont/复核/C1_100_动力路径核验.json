@@ -1,0 +1,275 @@
+{
+  "project": "SmartBin_C1_100_Dupont",
+  "capture_sha256": "45a8215d291c478200443e3dc8a7f38603632c16b27fd23079ea538e19a136d0",
+  "passed": true,
+  "paths": [
+    {
+      "net": "VBAT_SW",
+      "from": "J1.1",
+      "to": "J2.1",
+      "target_width_mm": 2.4,
+      "via_parallel_floor": 4,
+      "verified": true,
+      "minimum_track_width_mm": 2.4003,
+      "via_arrays": {},
+      "witness": [
+        "J1.1",
+        "53c12f5ea7c86b02",
+        "da23f62cfcb4e568",
+        "161e7471e63e3f92",
+        "a656fd1857e2514a",
+        "7b5712d34557e9b5",
+        "J2.1"
+      ]
+    },
+    {
+      "net": "5V_BUS",
+      "from": "J2.3",
+      "to": "J5.2",
+      "target_width_mm": 2.4,
+      "via_parallel_floor": 4,
+      "verified": true,
+      "minimum_track_width_mm": 2.4003,
+      "via_arrays": {
+        "e43d1b9cde5ec232": [
+          "e43d1b9cde5ec232",
+          "d097dd725dafe038",
+          "55e19f8bd4a74b00",
+          "e5c5a34cea245c73"
+        ],
+        "6eadc5259d9fd3f0": [
+          "6eadc5259d9fd3f0",
+          "4be8157371b6fb99",
+          "48bc31e16d7dac14",
+          "cf7d441fcff88d85"
+        ]
+      },
+      "witness": [
+        "J2.3",
+        "38c9ee4a9b30f0a0",
+        "926e1adb19faacd8",
+        "6eadc5259d9fd3f0",
+        "330e360662916b01",
+        "9c051d0de9a7b5a9",
+        "487544c05d6eb45d",
+        "e43d1b9cde5ec232",
+        "0b9748431ca4a863",
+        "a0ebf3859718431d",
+        "fc08d4901794f1c2",
+        "0abb01cec9125641",
+        "J5.2"
+      ]
+    },
+    {
+      "net": "5V_BUS",
+      "from": "J2.3",
+      "to": "M04.L01",
+      "target_width_mm": 1.3,
+      "via_parallel_floor": 2,
+      "verified": true,
+      "minimum_track_width_mm": 1.30048,
+      "via_arrays": {
+        "fb4b944012d51067": [
+          "fb4b944012d51067",
+          "6aff0a71622c55fe"
+        ]
+      },
+      "witness": [
+        "J2.3",
+        "f4a919fc8fbc52c2",
+        "931e4aa3db2c71da",
+        "962b210807efd38b",
+        "e84ac7616b6851d4",
+        "c36f1a505b134da9",
+        "bbb9665a381a051c",
+        "fb4b944012d51067",
+        "9f8813b1424c1fd2",
+        "M04.L01"
+      ]
+    },
+    {
+      "net": "GND",
+      "from": "J2.4",
+      "to": "J1.2",
+      "target_width_mm": 2.4,
+      "via_parallel_floor": 4,
+      "verified": true,
+      "minimum_track_width_mm": 2.4003,
+      "via_arrays": {},
+      "witness": [
+        "J2.4",
+        "8b158c8209fdc89c",
+        "b3abce3e2982592c",
+        "5db6de866da74e52",
+        "1c232f0de1183cb5",
+        "98b8297ce9631243",
+        "c319bc51a84d3cc7",
+        "238edc5a0282bd5c",
+        "4b42c775ebc41e11",
+        "J1.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "from": "J2.4",
+      "to": "J2.2",
+      "target_width_mm": 2.0,
+      "via_parallel_floor": 4,
+      "verified": true,
+      "minimum_track_width_mm": 1.99898,
+      "via_arrays": {},
+      "witness": [
+        "J2.4",
+        "321088f78e3def14",
+        "d57235a191d0a24e",
+        "8c4efdfc850dbadf",
+        "d43ae605144fcbdb",
+        "2292017e5e694b7a",
+        "J2.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "from": "J2.4",
+      "to": "J5.1",
+      "target_width_mm": 2.4,
+      "via_parallel_floor": 4,
+      "verified": true,
+      "minimum_track_width_mm": 2.4003,
+      "via_arrays": {},
+      "witness": [
+        "J2.4",
+        "321088f78e3def14",
+        "ce11ae75bb47aeb4",
+        "8c4efdfc850dbadf",
+        "76394c44bf9ca99d",
+        "de16b11aa92e8a86",
+        "7cf4383fb6beb0d6",
+        "e109164f74f600d0",
+        "4d361aae6c5ccf40",
+        "b2a5dc20cf15542e",
+        "ff19f2e0141b8a78",
+        "ab7f06d20f07aaf4",
+        "d53ddb9ec35fd58d",
+        "J5.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "from": "J2.4",
+      "to": "M04.L03",
+      "target_width_mm": 2.0,
+      "via_parallel_floor": 2,
+      "verified": true,
+      "minimum_track_width_mm": 1.99898,
+      "via_arrays": {},
+      "witness": [
+        "J2.4",
+        "8b158c8209fdc89c",
+        "b3abce3e2982592c",
+        "5db6de866da74e52",
+        "1c232f0de1183cb5",
+        "20f99067b0209b95",
+        "bb9750c7636baefc",
+        "c4d4cadaa35c0460",
+        "fa494510ed160278",
+        "cf82595de4022243",
+        "M04.L03"
+      ]
+    },
+    {
+      "net": "GND",
+      "from": "M04.L03",
+      "to": "M04.L08",
+      "target_width_mm": 1.6,
+      "via_parallel_floor": 1,
+      "verified": true,
+      "minimum_track_width_mm": 1.6001999999999998,
+      "via_arrays": {},
+      "witness": [
+        "M04.L03",
+        "53ff7340b4afb920",
+        "f15c568f87d4bad8",
+        "5d8ccea884383a9a",
+        "1f448a4870cb2013",
+        "6024302f7c16bd4a",
+        "M04.L08"
+      ]
+    },
+    {
+      "net": "MOTOR_A1",
+      "from": "M04.L04",
+      "to": "J3.1",
+      "target_width_mm": 1.0,
+      "via_parallel_floor": 1,
+      "verified": true,
+      "minimum_track_width_mm": 1.0007599999999999,
+      "via_arrays": {},
+      "witness": [
+        "M04.L04",
+        "cb590954001a3d3e",
+        "726c434bc48bfc34",
+        "a9cbc5e5eb65167b",
+        "7839b9b47985bf29",
+        "J3.1"
+      ]
+    },
+    {
+      "net": "MOTOR_A2",
+      "from": "M04.L05",
+      "to": "J3.2",
+      "target_width_mm": 1.0,
+      "via_parallel_floor": 1,
+      "verified": true,
+      "minimum_track_width_mm": 1.0007599999999999,
+      "via_arrays": {},
+      "witness": [
+        "M04.L05",
+        "ef64b26b139ec112",
+        "e0a5aac5519830a7",
+        "f2b9e1dd0209f9fc",
+        "d3bf951024487c08",
+        "J3.2"
+      ]
+    },
+    {
+      "net": "MOTOR_B1",
+      "from": "M04.L07",
+      "to": "J4.1",
+      "target_width_mm": 1.0,
+      "via_parallel_floor": 1,
+      "verified": true,
+      "minimum_track_width_mm": 1.0007599999999999,
+      "via_arrays": {},
+      "witness": [
+        "M04.L07",
+        "987899d34bc130dc",
+        "a04c19d8d84052d3",
+        "9a58ef6cdee13c72",
+        "c2ab62fd8d93a3ac",
+        "6a4c1c4a2ee0da2a",
+        "22e5b2e5dc50905b",
+        "e44e428eecde07d1",
+        "J4.1"
+      ]
+    },
+    {
+      "net": "MOTOR_B2",
+      "from": "M04.L06",
+      "to": "J4.2",
+      "target_width_mm": 1.0,
+      "via_parallel_floor": 1,
+      "verified": true,
+      "minimum_track_width_mm": 1.0007599999999999,
+      "via_arrays": {},
+      "witness": [
+        "M04.L06",
+        "f8cc081862c0a2ab",
+        "b1026a9ec5caf04f",
+        "cce64b048efa2e8d",
+        "f2b66f3e05912ae7",
+        "J4.2"
+      ]
+    }
+  ]
+}

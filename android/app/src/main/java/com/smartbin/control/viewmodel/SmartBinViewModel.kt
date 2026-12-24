@@ -20,6 +20,7 @@ import com.smartbin.control.protocol.MoveDirection
 import com.smartbin.control.protocol.OperatingMode
 import com.smartbin.control.protocol.ProtocolParser
 import com.smartbin.control.protocol.RawTelemetry
+import com.smartbin.control.protocol.SensorId
 import com.smartbin.control.protocol.SmartBinUser
 import com.smartbin.control.protocol.StatusTelemetry
 import com.smartbin.control.protocol.TerminalDirection
@@ -56,7 +57,7 @@ data class SmartBinUiState(
     val raw: RawTelemetry = RawTelemetry(),
 
     val activeDriveDirection: MoveDirection? = null,
-    val driveSpeedPercent: Int = 20,
+    val driveSpeedPercent: Int = 55,
     val driveHeartbeatsSent: Int = 0,
 
     val users: List<SmartBinUser> = emptyList(),
@@ -420,6 +421,26 @@ class SmartBinViewModel(application: Application) : AndroidViewModel(application
         }
     }
 
+    fun setSensorEnabled(sensor: SensorId, enabled: Boolean) {
+        viewModelScope.launch {
+            if (sendRawCommand("SENSOR ${sensor.bit} ${if (enabled) 1 else 0}", silentPoll = false)) {
+                // Optimistically mirror toggle immediately so the UI switch responds crisply,
+                // then confirm with live CFG/STATUS/RAW from STM32.
+                _uiState.update { state ->
+                    val bitMask = 1 shl sensor.bit
+                    val nextOff = if (enabled) {
+                        state.config.sensorOffMask and bitMask.inv()
+                    } else {
+                        state.config.sensorOffMask or bitMask
+                    }
+                    state.copy(config = state.config.copy(sensorOffMask = nextOff))
+                }
+                delay(180)
+                refreshNow()
+            }
+        }
+    }
+
     fun toggleLight() {
         viewModelScope.launch {
             sendRawCommand("LIGHT", silentPoll = false)
@@ -452,17 +473,65 @@ class SmartBinViewModel(application: Application) : AndroidViewModel(application
     // ---- Manual Driving (strict 100 ms keepalive for STM32 300 ms watchdog) & Line Following ----
 
     fun setDriveSpeedPercent(speed: Int) {
-        val maxAllowed = _uiState.value.config.pwmMax.coerceIn(1, 40)
+        val maxAllowed = _uiState.value.config.pwmMax.coerceIn(1, 80)
         _uiState.update { it.copy(driveSpeedPercent = speed.coerceIn(1, maxAllowed)) }
     }
 
-    fun startDriving(direction: MoveDirection) {
+    fun prepareForManualDrive() {
         if (!_uiState.value.isConnected) {
+            showBanner("请先连接 HC-05 蓝牙或开启仿真模式", isError = true)
+            return
+        }
+        stopDriving(sendStopCommand = false)
+        viewModelScope.launch {
+            val st = _uiState.value.status
+            if (st.faultMask != 0L) {
+                sendRawCommand("CLEAR", silentPoll = false)
+                delay(220)
+            }
+            if (!st.armed) {
+                sendRawCommand("ARM CONFIRM", silentPoll = false)
+                delay(220)
+            }
+            if (st.mode != OperatingMode.MANUAL) {
+                sendRawCommand("MODE MANUAL", silentPoll = false)
+                delay(220)
+            }
+            refreshNow()
+        }
+    }
+
+    fun startDriving(direction: MoveDirection) {
+        val state = _uiState.value
+        if (!state.isConnected) {
             showBanner("未连接设备，无法遥控", isError = true)
             return
         }
-        val maxAllowed = _uiState.value.config.pwmMax.coerceIn(1, 40)
-        val speed = _uiState.value.driveSpeedPercent.coerceIn(1, maxAllowed)
+        val st = state.status
+        val cfg = state.config
+        if (st.faultMask != 0L) {
+            showBanner("存在故障锁存（${st.activeFaults.joinToString("、") { it.label }}），请先点「一键遥控就绪」或「清锁」", isError = true)
+            return
+        }
+        if (!st.armed) {
+            showBanner("执行器未解锁，请先点「一键遥控就绪」或「解锁」", isError = true)
+            return
+        }
+        if (st.mode != OperatingMode.MANUAL) {
+            showBanner("当前为「${st.mode.label}」，请先点「一键遥控就绪」切至遥控模式", isError = true)
+            return
+        }
+        if (!cfg.calibrated) {
+            showBanner("设备未标记标定 (CAL=0)，无法遥控行驶", isError = true)
+            return
+        }
+        if (st.lidState != com.smartbin.control.protocol.LidState.IDLE) {
+            showBanner("桶盖未完全闭合，请先关闭桶盖后再行驶", isError = true)
+            return
+        }
+
+        val maxAllowed = cfg.pwmMax.coerceIn(1, 80)
+        val speed = state.driveSpeedPercent.coerceIn(1, maxAllowed)
         driveJob?.cancel()
         _uiState.update { it.copy(activeDriveDirection = direction, driveHeartbeatsSent = 0) }
         driveJob = viewModelScope.launch {
@@ -478,14 +547,21 @@ class SmartBinViewModel(application: Application) : AndroidViewModel(application
         }
     }
 
+    /**
+     * Release stop sends "MOVE F 0" (never "STOP") so STM32 immediately cuts PWM to 0
+     * without latching F_STOP (0x0200). Hard emergency stop still uses emergencyStop() -> "STOP".
+     */
     fun stopDriving(sendStopCommand: Boolean = true) {
         val wasDriving = _uiState.value.activeDriveDirection != null
+        val sentAny = _uiState.value.driveHeartbeatsSent > 0
         driveJob?.cancel()
         driveJob = null
         _uiState.update { it.copy(activeDriveDirection = null) }
-        if (sendStopCommand && wasDriving && _uiState.value.isConnected) {
+        if (sendStopCommand && wasDriving && sentAny &&
+            _uiState.value.isConnected && _uiState.value.status.mode == OperatingMode.MANUAL
+        ) {
             viewModelScope.launch {
-                sendRawCommand("STOP", silentPoll = false)
+                sendRawCommand("MOVE F 0", silentPoll = false)
                 scheduleQuickRefresh()
             }
         }
@@ -705,7 +781,7 @@ class SmartBinViewModel(application: Application) : AndroidViewModel(application
         ProtocolParser.parseCfgLine(line)?.let { cfg ->
             if (_uiState.value.showPollInTerminal) addTerminal(TerminalDirection.RX, line)
             _uiState.update { state ->
-                val clampedSpeed = state.driveSpeedPercent.coerceIn(1, cfg.pwmMax.coerceIn(1, 40))
+                val clampedSpeed = state.driveSpeedPercent.coerceIn(1, cfg.pwmMax.coerceIn(1, 80))
                 state.copy(config = cfg, driveSpeedPercent = clampedSpeed)
             }
             return

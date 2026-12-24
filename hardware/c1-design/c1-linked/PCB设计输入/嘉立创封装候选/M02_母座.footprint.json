@@ -1,0 +1,549 @@
+{
+  "pads": [
+    {
+      "number": "A01",
+      "layer": 12,
+      "x": 450.0,
+      "y": 350.0,
+      "rotation": 0,
+      "shape": [
+        "RECT",
+        72.8346,
+        72.8346,
+        0
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "A02",
+      "layer": 12,
+      "x": 350.0,
+      "y": 350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "A03",
+      "layer": 12,
+      "x": 250.0,
+      "y": 350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "A04",
+      "layer": 12,
+      "x": 150.0,
+      "y": 350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "A05",
+      "layer": 12,
+      "x": 50.0,
+      "y": 350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "A06",
+      "layer": 12,
+      "x": -50.0,
+      "y": 350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "A07",
+      "layer": 12,
+      "x": -150.0,
+      "y": 350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "A08",
+      "layer": 12,
+      "x": -250.0,
+      "y": 350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "A09",
+      "layer": 12,
+      "x": -350.0,
+      "y": 350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "A10",
+      "layer": 12,
+      "x": -450.0,
+      "y": 350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "B01",
+      "layer": 12,
+      "x": 450.0,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "B02",
+      "layer": 12,
+      "x": 350.0,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "B03",
+      "layer": 12,
+      "x": 250.0,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "B04",
+      "layer": 12,
+      "x": 150.0,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "B05",
+      "layer": 12,
+      "x": 50.0,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "B06",
+      "layer": 12,
+      "x": -50.0,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "B07",
+      "layer": 12,
+      "x": -150.0,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "B08",
+      "layer": 12,
+      "x": -250.0,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "B09",
+      "layer": 12,
+      "x": -350.0,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "B10",
+      "layer": 12,
+      "x": -450.0,
+      "y": 250.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "C01",
+      "layer": 12,
+      "x": 450.0,
+      "y": -350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "C02",
+      "layer": 12,
+      "x": 350.0,
+      "y": -350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "C03",
+      "layer": 12,
+      "x": 250.0,
+      "y": -350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "C04",
+      "layer": 12,
+      "x": 150.0,
+      "y": -350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "C05",
+      "layer": 12,
+      "x": 50.0,
+      "y": -350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "C06",
+      "layer": 12,
+      "x": -50.0,
+      "y": -350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "C07",
+      "layer": 12,
+      "x": -150.0,
+      "y": -350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "C08",
+      "layer": 12,
+      "x": -250.0,
+      "y": -350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "C09",
+      "layer": 12,
+      "x": -350.0,
+      "y": -350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "C10",
+      "layer": 12,
+      "x": -450.0,
+      "y": -350.0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    }
+  ],
+  "lines": [
+    {
+      "layer": 3,
+      "startX": -547.2441,
+      "startY": -448.8189,
+      "endX": 547.2441,
+      "endY": -448.8189,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": 547.2441,
+      "startY": -448.8189,
+      "endX": 547.2441,
+      "endY": 448.8189,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": 547.2441,
+      "startY": 448.8189,
+      "endX": -547.2441,
+      "endY": 448.8189,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": -547.2441,
+      "startY": 448.8189,
+      "endX": -547.2441,
+      "endY": -448.8189,
+      "width": 6
+    }
+  ]
+}

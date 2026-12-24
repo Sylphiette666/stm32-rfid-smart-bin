@@ -1,0 +1,66 @@
+{
+  "outline": [
+    -35,
+    30,
+    35,
+    30,
+    35,
+    -30,
+    -35,
+    -30,
+    -35,
+    30
+  ],
+  "pins": [
+    {
+      "number": "2",
+      "name": "A",
+      "pinType": "IN",
+      "x": -55,
+      "y": 20.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "5",
+      "name": "VCC",
+      "pinType": "Power",
+      "x": -55,
+      "y": 0.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "3",
+      "name": "GND",
+      "pinType": "Ground",
+      "x": -55,
+      "y": -20.0,
+      "length": 20,
+      "rotation": 180,
+      "shape": "None"
+    },
+    {
+      "number": "4",
+      "name": "Y",
+      "pinType": "OUT",
+      "x": 55,
+      "y": 10.0,
+      "length": 20,
+      "rotation": 0,
+      "shape": "None"
+    },
+    {
+      "number": "1",
+      "name": "NC",
+      "pinType": "Undefined",
+      "x": 55,
+      "y": -10.0,
+      "length": 20,
+      "rotation": 0,
+      "shape": "None"
+    }
+  ]
+}

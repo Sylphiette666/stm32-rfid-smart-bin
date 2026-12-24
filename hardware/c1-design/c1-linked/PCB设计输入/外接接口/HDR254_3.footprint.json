@@ -1,0 +1,98 @@
+{
+  "pads": [
+    {
+      "number": "1",
+      "layer": 12,
+      "x": -100.0,
+      "y": 0,
+      "rotation": 0,
+      "shape": [
+        "RECT",
+        72.8346,
+        72.8346,
+        0
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "2",
+      "layer": 12,
+      "x": 0.0,
+      "y": 0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    },
+    {
+      "number": "3",
+      "layer": 12,
+      "x": 100.0,
+      "y": 0,
+      "rotation": 0,
+      "shape": [
+        "ELLIPSE",
+        72.8346,
+        72.8346
+      ],
+      "hole": [
+        "ROUND",
+        43.3071
+      ],
+      "metallization": true
+    }
+  ],
+  "lines": [
+    {
+      "layer": 3,
+      "startX": -156.2992,
+      "startY": -56.2992,
+      "endX": 156.2992,
+      "endY": -56.2992,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": 156.2992,
+      "startY": -56.2992,
+      "endX": 156.2992,
+      "endY": 56.2992,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": 156.2992,
+      "startY": 56.2992,
+      "endX": -156.2992,
+      "endY": 56.2992,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": -156.2992,
+      "startY": 56.2992,
+      "endX": -156.2992,
+      "endY": -56.2992,
+      "width": 6
+    },
+    {
+      "layer": 3,
+      "startX": -142.5197,
+      "startY": 66.5354,
+      "endX": -120.8661,
+      "endY": 66.5354,
+      "width": 6
+    }
+  ]
+}

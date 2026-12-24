@@ -1,0 +1,46 @@
+{
+  "outline": [
+    -35,
+    -40,
+    35,
+    -40,
+    35,
+    40,
+    -35,
+    40,
+    -35,
+    -40
+  ],
+  "pins": [
+    {
+      "number": "P01",
+      "name": "VIN",
+      "x": -55,
+      "y": 20,
+      "rotation": 180,
+      "length": 20,
+      "pinType": "Power",
+      "shape": "None"
+    },
+    {
+      "number": "P02",
+      "name": "OUT",
+      "x": -55,
+      "y": 0,
+      "rotation": 180,
+      "length": 20,
+      "pinType": "OUT",
+      "shape": "None"
+    },
+    {
+      "number": "P03",
+      "name": "GND",
+      "x": -55,
+      "y": -20,
+      "rotation": 180,
+      "length": 20,
+      "pinType": "Ground",
+      "shape": "None"
+    }
+  ]
+}

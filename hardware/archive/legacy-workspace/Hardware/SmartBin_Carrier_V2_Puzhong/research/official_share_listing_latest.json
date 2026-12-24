@@ -1,0 +1,68 @@
+{
+  "errno": 0,
+  "request_id": 397362579501885999,
+  "server_time": 1790151927,
+  "cfrom_id": 0,
+  "hitrisk": 0,
+  "appeal_status": 0,
+  "is_zombie": 0,
+  "vip_point": 0,
+  "vip_level": 1,
+  "svip10_id": "",
+  "vip_type": 0,
+  "sharetype": 0,
+  "view_visited": 0,
+  "view_limit": 0,
+  "expired_type": 0,
+  "share_id": 30455739482,
+  "uk": 908756252,
+  "is_webmaster": true,
+  "list": [
+    {
+      "category": 4,
+      "extent_int8": 0,
+      "fs_id": 688102747652997,
+      "isdir": 0,
+      "local_ctime": 1718240831,
+      "local_mtime": 1718240820,
+      "md5": "73fa37858gdafa23920317be0ab8147b",
+      "path": "/sharelink908756252-110908516832729/普中-精灵开发板资料/2--开发板原理图/1-开发板原理图/精灵1底板.pdf",
+      "server_ctime": 1718241036,
+      "server_filename": "精灵1底板.pdf",
+      "server_mtime": 1780452150,
+      "size": 124318,
+      "thumbs": {
+        "url1": "https://thumbnail0.baidupcs.com/thumbnail/73fa37858gdafa23920317be0ab8147b?fid=908756252-250528-688102747652997&time=1790150400&rt=sh&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-mR3X80xIkz5OceP3730q4W%2FUEsM%3D&expires=8h&chkv=0&chkbd=0&chkpc=&dp-logid=397362579501885999&dp-callid=0&file_type=0&size=c140_u90&quality=100&vuk=-&ft=video",
+        "url3": "https://thumbnail0.baidupcs.com/thumbnail/73fa37858gdafa23920317be0ab8147b?fid=908756252-250528-688102747652997&time=1790150400&rt=sh&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-mR3X80xIkz5OceP3730q4W%2FUEsM%3D&expires=8h&chkv=0&chkbd=0&chkpc=&dp-logid=397362579501885999&dp-callid=0&file_type=0&size=c850_u580&quality=100&vuk=-&ft=video"
+      },
+      "docpreview": "https://pcsdata.baidu.com/doc/73fa37858gdafa23920317be0ab8147b?fid=908756252-250528-688102747652997&time=1790151927&rt=sh&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-4tsFU5n0Vgbda6PoUzqDx8mB3PY%3D&expires=8h&chkv=0&chkbd=0&chkpc=&dp-logid=397362579501885999&dp-callid=0&file_type=0",
+      "newdocpreview": "",
+      "picdocpreview": "https://pcsdata.baidu.com/rest/2.0/docview/doc?method=info&object=73fa37858gdafa23920317be0ab8147b&fid=908756252-250528-688102747652997&sign=FOTRE-DCb740ccc5511e5e8fedcff06b081203-wW6xHQr7EoY0yfRzFairxpHTT%252FY%253D&timestamp=1790151927&rt=sh&expires=24h&dp_logid=397362579501885999&file_type=pdf&client_type=web&file_size=124318",
+      "hitpreview": 0
+    },
+    {
+      "category": 4,
+      "extent_int8": 0,
+      "fs_id": 57276420837678,
+      "isdir": 0,
+      "local_ctime": 1685325651,
+      "local_mtime": 1685325652,
+      "md5": "2a22f97ccme523c3eab2436ab06a297f",
+      "path": "/sharelink908756252-110908516832729/普中-精灵开发板资料/2--开发板原理图/1-开发板原理图/精灵1核心板.pdf",
+      "server_ctime": 1694392383,
+      "server_filename": "精灵1核心板.pdf",
+      "server_mtime": 1780452150,
+      "size": 63105,
+      "thumbs": {
+        "url1": "https://thumbnail0.baidupcs.com/thumbnail/2a22f97ccme523c3eab2436ab06a297f?fid=908756252-250528-57276420837678&time=1790150400&rt=sh&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-Z1s%2Bn3Vwy2%2FNXah4ZB4FwDomUwk%3D&expires=8h&chkv=0&chkbd=0&chkpc=&dp-logid=397362579501885999&dp-callid=0&file_type=0&size=c140_u90&quality=100&vuk=-&ft=video",
+        "url3": "https://thumbnail0.baidupcs.com/thumbnail/2a22f97ccme523c3eab2436ab06a297f?fid=908756252-250528-57276420837678&time=1790150400&rt=sh&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-Z1s%2Bn3Vwy2%2FNXah4ZB4FwDomUwk%3D&expires=8h&chkv=0&chkbd=0&chkpc=&dp-logid=397362579501885999&dp-callid=0&file_type=0&size=c850_u580&quality=100&vuk=-&ft=video"
+      },
+      "docpreview": "https://pcsdata.baidu.com/doc/2a22f97ccme523c3eab2436ab06a297f?fid=908756252-250528-57276420837678&time=1790151927&rt=sh&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-%2FW%2FVHEiHq5fUAuZjo3rpYJze%2FDI%3D&expires=8h&chkv=0&chkbd=0&chkpc=&dp-logid=397362579501885999&dp-callid=0&file_type=0",
+      "newdocpreview": "",
+      "picdocpreview": "https://pcsdata.baidu.com/rest/2.0/docview/doc?method=info&object=2a22f97ccme523c3eab2436ab06a297f&fid=908756252-250528-57276420837678&sign=FOTRE-DCb740ccc5511e5e8fedcff06b081203-sBH4p4rognEQ9tf5%252BNxgzH9gfX8%253D&timestamp=1790151927&rt=sh&expires=24h&dp_logid=397362579501885999&file_type=pdf&client_type=web&file_size=63105",
+      "hitpreview": 0
+    }
+  ],
+  "cur_total": 2,
+  "show_msg": "success"
+}

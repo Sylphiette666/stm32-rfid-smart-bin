@@ -15,7 +15,10 @@ static bool tilt_pending, low_pending, obstacle_pending, closed_prev, marker_loc
     marker_pending, marker_clear, boot_submitted, boot_complete, near_pending, near_notified,
     idle_beam_was_blocked;
 static uint8_t motor_dir = 255;
-static uint32_t direction_at;
+static int8_t line_mem_dir;
+static int16_t line_prev_err, line_d_filt;
+static uint32_t direction_at, line_center_at;
+static bool line_was_straight;
 static uint16_t ramp_l, ramp_r, servo_start, servo_target, session_user;
 static bool convenience_session, beam_ready, transaction_sent;
 static uint32_t session_at;
@@ -32,6 +35,9 @@ static bool lid_closed(void) {
     return app.lid == LID_IDLE;
 #endif
 }
+static bool near_active(void) {
+    return !(dev.sensor_off & S_NEAR) && level(dev.mcp_b, 3, NEAR_ACTIVE_HIGH);
+}
 void safety_tick_irq(void) {
     uint32_t now = millis();
     if (app.moving && elapsed(now, heartbeat, 10)) {
@@ -42,7 +48,7 @@ void safety_tick_irq(void) {
         motor_off();
         irq_faults |= F_COMMAND;
     }
-    bool b = level(gpio_a(), 12, BEAM_ACTIVE_HIGH);
+    bool b = !(dev.sensor_off & S_BEAM) && level(gpio_a(), 12, BEAM_ACTIVE_HIGH);
     if (b != beam_blocked) {
         if (!b) {
             beam_duration = now - beam_change;
@@ -62,9 +68,14 @@ void app_stop(uint32_t fault) {
     app.left = app.right = 0;
     ramp_l = ramp_r = 0;
     motor_dir = 255;
+    line_mem_dir = 0;
+    line_prev_err = line_d_filt = 0;
+    line_was_straight = false;
     if (app.moving)
         stopped_at = millis();
     app.moving = false;
+    app.line_free = false;
+    app.line_searching = false;
     app.faults |= fault;
     if (app.mode == MODE_LINE)
         app.mode = MODE_DEPOSIT;
@@ -72,24 +83,26 @@ void app_stop(uint32_t fault) {
 static uint32_t conditions(void) {
     uint32_t f = 0;
     uint32_t now = millis();
-    uint16_t b = gpio_b();
+    uint16_t b = gpio_b(), off = dev.sensor_off;
     if (b & BIT(13))
         f |= F_ESTOP;
-    if (b & BIT(12))
+    if (!(off & S_COLL) && (b & BIT(12)))
         f |= F_COLLISION;
     if (!clock_ok)
         f |= F_CLOCK;
     if (!dev.mcp || elapsed(now, dev.mcp_at, 50))
         f |= F_MCP;
-    if (!dev.mpu || elapsed(now, dev.mpu_at, 200))
-        f |= F_MPU;
+    if (!(off & S_MPU)) {
+        if (!dev.mpu || elapsed(now, dev.mpu_at, 200))
+            f |= F_MPU;
+        if (abs_i(dev.roll10) > 100 || abs_i(dev.pitch10) > 100)
+            f |= F_TILT;
+    }
     if (!dev.adc_valid || elapsed(now, dev.adc_at, 300))
         f |= F_ADC;
     if (dev.vbat_mv < 7000)
         f |= F_BATTERY;
-    if (abs_i(dev.roll10) > 100 || abs_i(dev.pitch10) > 100)
-        f |= F_TILT;
-    if (level(b, 8, OBSTACLE_ACTIVE_HIGH))
+    if (!(off & S_OBS) && level(b, 8, OBSTACLE_ACTIVE_HIGH))
         f |= F_OBSTACLE;
     if (!lid_closed() || !elapsed(now, closed_at, 100))
         f |= F_LID;
@@ -110,7 +123,8 @@ bool app_arm(void) {
     /* E-stop and STOP latch lock out wheel motion (can_move/motor_output),
        while allowing lid operation to be armed when no hardware fault is active. */
     uint32_t non_stop = (app.faults | irq_faults) & ~(F_ESTOP | F_STOP);
-    if (!clock_ok || !dev.mcp || !dev.adc_valid || dev.vbat_mv < 7000 || (gpio_b() & BIT(12)) ||
+    if (!clock_ok || !dev.mcp || !dev.adc_valid || dev.vbat_mv < 7000 ||
+        (!(dev.sensor_off & S_COLL) && (gpio_b() & BIT(12))) ||
         non_stop || app.moving || app.left || app.right)
         return false;
     app.armed = true;
@@ -122,8 +136,9 @@ static bool can_move(void) {
        independently timed 18-degree / 6.6 V stop policies in safety_step. */
     if (app.moving)
         current &= F_ESTOP | F_COLLISION | F_CLOCK | F_MCP | F_MPU | F_ADC | F_LID;
-    return app.armed && settings.calibrated && boot_complete && !app.faults && !irq_faults &&
-           !current && app.lid == LID_IDLE && app.mode != MODE_MAINTENANCE && !dev.full_unknown &&
+    bool ready = app.line_free ? true : (settings.calibrated && !dev.full_unknown);
+    return app.armed && ready && boot_complete && !app.faults && !irq_faults &&
+           !current && app.lid == LID_IDLE && app.mode != MODE_MAINTENANCE &&
            store_state == STORE_READY;
 }
 bool app_motion(int l, int r) {
@@ -136,7 +151,7 @@ bool app_motion(int l, int r) {
     return true;
 }
 static void safety_step(uint32_t now) {
-    uint16_t b = gpio_b();
+    uint16_t b = gpio_b(), off = dev.sensor_off;
     bool closed = lid_closed();
     if (closed && !closed_prev)
         closed_at = now;
@@ -144,7 +159,7 @@ static void safety_step(uint32_t now) {
     app.faults |= irq_faults;
     if (!clock_ok)
         app.faults |= F_CLOCK;
-    bool tilt = abs_i(dev.roll10) >= 180 || abs_i(dev.pitch10) >= 180;
+    bool tilt = !(off & S_MPU) && (abs_i(dev.roll10) >= 180 || abs_i(dev.pitch10) >= 180);
     if (tilt && !tilt_pending)
         tilt_at = now;
     tilt_pending = tilt;
@@ -156,7 +171,7 @@ static void safety_step(uint32_t now) {
     low_pending = low;
     if (low && (dev.vbat_mv <= 6000 || elapsed(now, low_at, 1000)))
         app.faults |= F_BATTERY;
-    bool obstacle = level(b, 8, OBSTACLE_ACTIVE_HIGH);
+    bool obstacle = !(off & S_OBS) && level(b, 8, OBSTACLE_ACTIVE_HIGH);
     if (obstacle && !obstacle_pending)
         obstacle_at = now;
     obstacle_pending = obstacle;
@@ -165,7 +180,7 @@ static void safety_step(uint32_t now) {
     if (app.moving) {
         if (!dev.mcp || elapsed(now, dev.mcp_at, 50))
             app.faults |= F_MCP;
-        if (!dev.mpu || elapsed(now, dev.mpu_at, 200))
+        if (!(off & S_MPU) && (!dev.mpu || elapsed(now, dev.mpu_at, 200)))
             app.faults |= F_MPU;
         if (!dev.adc_valid || elapsed(now, dev.adc_at, 300))
             app.faults |= F_ADC;
@@ -205,8 +220,15 @@ static void safety_step(uint32_t now) {
     }
     full_announced = dev.full;
 }
-static uint16_t ramp(uint16_t v, uint16_t target) {
-    return v < target ? (uint16_t)(v + 1) : v > target ? (uint16_t)(v - 1) : v;
+static uint16_t ramp(uint16_t v, uint16_t target, uint16_t step) {
+    if (v < target)
+        return (uint16_t)(v + step > target ? target : v + step);
+    if (v > target)
+        return (uint16_t)(v < target + step ? target : v - step);
+    return v;
+}
+static int clamp_i(int v, int lo, int hi) {
+    return v < lo ? lo : v > hi ? hi : v;
 }
 static void motion_step(uint32_t now) {
     if (app.mode == MODE_MANUAL && (app.left || app.right) && elapsed(now, command_at, 300)) {
@@ -224,7 +246,22 @@ static void motion_step(uint32_t now) {
     }
     int l = MOTOR_LEFT_INVERT ? -app.left : app.left,
         r = MOTOR_RIGHT_INVERT ? -app.right : app.right;
-    uint8_t d = (uint8_t)((l > 0 ? 1 : l < 0 ? 2 : 0) | (r > 0 ? 4 : r < 0 ? 8 : 0));
+#if MOTOR_SWAP_LR
+    int ch_a = r, ch_b = l;
+#else
+    int ch_a = l, ch_b = r;
+#endif
+    uint8_t da = (uint8_t)(ch_a > 0 ? 1 : ch_a < 0 ? 2 : 0);
+    uint8_t db = (uint8_t)(ch_b > 0 ? 4 : ch_b < 0 ? 8 : 0);
+    /* During line following, keep the idle wheel's bridge direction latched so
+       zero-speed inner-wheel braking never interrupts the outer wheel. */
+    if (app.mode == MODE_LINE && motor_dir != 255) {
+        if (!da && (motor_dir & 3u))
+            da = motor_dir & 3u;
+        if (!db && (motor_dir & 12u))
+            db = motor_dir & 12u;
+    }
+    uint8_t d = (uint8_t)(da | db);
     if (d != motor_dir) {
         motor_off();
         ramp_l = ramp_r = 0;
@@ -235,16 +272,29 @@ static void motion_step(uint32_t now) {
         motor_dir = d;
         direction_at = now;
     }
-    if (!elapsed(now, direction_at, 100))
+    uint32_t dead_ms = app.mode == MODE_LINE ? 20u : 100u;
+    if (!elapsed(now, direction_at, dead_ms))
         return;
-    ramp_l = ramp(ramp_l, (uint16_t)abs_i(l));
-    ramp_r = ramp(ramp_r, (uint16_t)abs_i(r));
+    uint16_t step = app.mode == MODE_LINE ? 15u : 1u;
+    ramp_l = ramp(ramp_l, (uint16_t)abs_i(ch_a), step);
+    ramp_r = ramp(ramp_r, (uint16_t)abs_i(ch_b), step);
     if (!motor_output(ramp_l, ramp_r)) {
         app_stop(irq_faults ? irq_faults : F_COMMAND);
         return;
     }
     app.moving = true;
 }
+uint8_t app_line_sensors(void) {
+    if (dev.sensor_off & S_LINE)
+        return 0;
+    uint8_t raw = dev.mcp_b & 7;
+    uint8_t v = (uint8_t)(LINE_ACTIVE_HIGH ? raw : (raw ^ 7)); /* bit0=L, bit1=C, bit2=R */
+    if (app.line_swap)
+        v = (uint8_t)(((v & 1) << 2) | (v & 2) | ((v & 4) >> 2));
+    return v;
+}
+/* 3-sensor discrete PD + last-direction pivot spin & sweep recovery
+   (patterns from Robotron_Line_Follower / Line_follower_V2 / 3-IR memory recovery). */
 static void line_step(uint32_t now) {
     if (app.mode != MODE_LINE)
         return;
@@ -252,22 +302,56 @@ static void line_step(uint32_t now) {
         app_stop(F_LINE);
         return;
     }
-    uint8_t raw = dev.mcp_b & 7;
-    uint8_t v = LINE_ACTIVE_HIGH ? raw : (raw ^ 7); /* bit0=L, bit1=C, bit2=R */
+    uint8_t v = app_line_sensors();
+#ifdef BOARD_C1_100
+    int base = (int)app.line_pwm;
+#else
+    int base = app.line_free ? (int)app.line_pwm : (settings.pwm_max > 25 ? 25 : settings.pwm_max);
+#endif
+    int spin = clamp_i(base + 5, 48, 68);
     if (v == 0) {
-        if (!line_lost)
+        if (!line_lost) {
+            line_lost = true;
             line_lost_at = now;
-        line_lost = true;
-        if (elapsed(now, line_lost_at, 50))
+        }
+        app.line_searching = true;
+        uint32_t lost_ms = now - line_lost_at;
+        uint32_t max_ms = app.line_free ? 6000u : 2500u;
+        if (lost_ms >= max_ms) {
             app_stop(F_LINE);
+            return;
+        }
+        int8_t pref = line_mem_dir ? line_mem_dir : -1;
+        int8_t dir;
+        if (!line_was_straight && line_mem_dir != 0) {
+            /* Curve overshoot: pivot immediately in remembered direction, then sweep opposite. */
+            dir = (lost_ms < 1600u || lost_ms >= 4000u) ? pref : (int8_t)(-pref);
+        } else {
+            /* Straight gap or unaligned start: cross brief gap, then oscillating sweep search. */
+            if (lost_ms < 120u) {
+                app.left = (int16_t)base;
+                app.right = (int16_t)base;
+                return;
+            }
+            dir = (lost_ms < 750u || (lost_ms >= 2100u && lost_ms < 4000u)) ? pref
+                                                                           : (int8_t)(-pref);
+        }
+        if (dir < 0) {
+            app.left = (int16_t)(-spin);
+            app.right = (int16_t)spin;
+        } else {
+            app.left = (int16_t)spin;
+            app.right = (int16_t)(-spin);
+        }
         return;
     }
     line_lost = false;
-    if (v == 5) {
+    app.line_searching = false;
+    if (v == 5 && !app.line_free) {
         app_stop(F_LINE);
         return;
     }
-    if (v == 7) {
+    if (v == 7 && !app.line_free) {
         if (!marker_pending)
             marker_at = now;
         marker_pending = true;
@@ -290,13 +374,62 @@ static void line_step(uint32_t now) {
             marker_clear = true;
             if (elapsed(now, marker_clear_at, 300))
                 marker_locked = false;
-        } else
+        } else {
             marker_clear = false;
+        }
     }
-    int base = settings.pwm_max > 25 ? 25 : settings.pwm_max;
-    int slow = base > 10 ? base - 10 : 0;
-    app.left = (int16_t)((v == 1 || v == 3) ? slow : base);
-    app.right = (int16_t)((v == 4 || v == 6) ? slow : base);
+    int16_t err = line_prev_err;
+    if (v == 2) {
+        if (line_prev_err != 0)
+            line_center_at = now;
+        else if (elapsed(now, line_center_at, 400))
+            line_was_straight = true;
+        err = 0;
+    } else if (v == 3) {
+        err = -10;
+        line_mem_dir = -1;
+        line_was_straight = false;
+    } else if (v == 1) {
+        err = -22;
+        line_mem_dir = -1;
+        line_was_straight = false;
+    } else if (v == 6) {
+        err = 10;
+        line_mem_dir = 1;
+        line_was_straight = false;
+    } else if (v == 4) {
+        err = 22;
+        line_mem_dir = 1;
+        line_was_straight = false;
+    } else if (v == 7) {
+        err = 0;
+    }
+    if (err != line_prev_err)
+        line_d_filt = (int16_t)((err - line_prev_err) * 10);
+    else
+        line_d_filt = (int16_t)((line_d_filt * 7) / 10);
+    line_prev_err = err;
+    if (v == 2 || v == 7) {
+        int d_corr = clamp_i(line_d_filt / 25, -12, 12);
+        app.left = (int16_t)clamp_i(base + d_corr, 30, 80);
+        app.right = (int16_t)clamp_i(base - d_corr, 30, 80);
+    } else if (v == 3 || v == 6) {
+        int corr = (base * 28) / 100 + abs_i(line_d_filt) / 25;
+        int outer = clamp_i(base + corr / 2, 35, 80);
+        int inner = base - corr;
+        if (inner < 25)
+            inner = 0;
+        app.left = (int16_t)(err < 0 ? inner : outer);
+        app.right = (int16_t)(err < 0 ? outer : inner);
+    } else if (v == 1 || v == 4) {
+        int outer = clamp_i(base + 18, 45, 80);
+        app.left = (int16_t)(err < 0 ? 0 : outer);
+        app.right = (int16_t)(err < 0 ? outer : 0);
+    } else {
+        /* v == 5 (L+R simultaneous): glide straight at base without faulting in manual debug. */
+        app.left = (int16_t)base;
+        app.right = (int16_t)base;
+    }
 }
 static void lid_begin(uint16_t target, uint8_t state) {
     servo_start = app.servo ? app.servo : settings.close_us;
@@ -310,8 +443,9 @@ static bool can_open_lid(uint16_t id, bool convenience) {
     if (!app.armed || !settings.calibrated || !boot_complete || app.moving || app.left ||
         app.right || !elapsed(millis(), stopped_at, 500) || lid_faults || !dev.mcp ||
         !dev.adc_valid || dev.vbat_mv < 7000 ||
-        (!maintenance && (dev.full || dev.full_unknown || !dev.range_valid ||
-                          elapsed(millis(), dev.range_at, 2000))) ||
+        (!(dev.sensor_off & S_RANGE) && !maintenance &&
+         (dev.full || dev.full_unknown || !dev.range_valid ||
+          elapsed(millis(), dev.range_at, 2000))) ||
         store_state != STORE_READY || app.lid != LID_IDLE || !lid_closed())
         return false;
     if (!convenience) {
@@ -393,7 +527,7 @@ static void lid_step(uint32_t now) {
              (int32_t)(now - app.deposit_armed_at) >= 15000)) {
             app_cancel_deposit_arm();
         }
-        bool near = level(dev.mcp_b, 3, NEAR_ACTIVE_HIGH);
+        bool near = near_active();
         if (near && !near_pending) {
             near_at = now;
             near_notified = false;
@@ -472,7 +606,7 @@ static void lid_step(uint32_t now) {
                     app.beam_pulse_at = now;
                 }
             }
-            if (level(dev.mcp_b, 3, NEAR_ACTIVE_HIGH) || beam_blocked)
+            if (near_active() || beam_blocked)
                 lid_clear_at = now;
             else if (elapsed(now, lid_clear_at, 2000)) {
                 lid_begin(settings.close_us, LID_CLOSING);
@@ -530,7 +664,7 @@ static void lid_step(uint32_t now) {
     case LID_COMMIT:
         break;
     case LID_DELAY:
-        if (beam_blocked || level(dev.mcp_b, 3, NEAR_ACTIVE_HIGH))
+        if (beam_blocked || near_active())
             lid_at = now;
         else if (elapsed(now, lid_at, 2000))
             lid_begin(settings.close_us, LID_CLOSING);
@@ -543,6 +677,12 @@ static void lid_step(uint32_t now) {
 }
 void app_init(void) {
     memset(&app, 0, sizeof(app));
+    dev.sensor_off = SENSOR_OFF_DEFAULT;
+    app.line_pwm = LINE_DEFAULT_PWM;
+    app.line_swap = LINE_SWAP_LR != 0;
+    line_mem_dir = 0;
+    line_prev_err = line_d_filt = 0;
+    line_was_straight = false;
     app_ui_init();
     app.mode = MODE_DEPOSIT;
     app.servo = 0;
@@ -638,18 +778,76 @@ void app_step(void) {
         if (serial_line((uint8_t)port, line, sizeof(line)))
             app_command((uint8_t)port, line);
     if (!app.moving || (!irq_faults && elapsed(now, dev.mcp_at, 50) == false &&
-                        elapsed(now, dev.mpu_at, 200) == false))
+                        ((dev.sensor_off & S_MPU) || elapsed(now, dev.mpu_at, 200) == false)))
         watchdog_feed();
+}
+bool app_sensor_set(unsigned bit, bool enable) {
+    if (bit > 9)
+        return false;
+    uint16_t mask = (uint16_t)BIT(bit);
+    if (enable) {
+        dev.sensor_off &= (uint16_t)~mask;
+        if (mask == S_RANGE)
+            dev.full_unknown = true;
+        if (mask == S_MPU)
+            dev.mpu_at = millis();
+    } else {
+        dev.sensor_off |= mask;
+        if (mask == S_COLL) {
+            app.faults &= ~F_COLLISION;
+            clear_irq_bit(F_COLLISION);
+        } else if (mask == S_OBS) {
+            app.faults &= ~F_OBSTACLE;
+        } else if (mask == S_MPU) {
+            app.faults &= ~(F_MPU | F_TILT);
+            dev.roll10 = dev.pitch10 = 0;
+        } else if (mask == S_LINE && app.mode == MODE_LINE) {
+            app_stop(0);
+        }
+    }
+    return true;
 }
 /* Explicit bench-only operations are called by the authenticated console. */
 bool app_line_start(unsigned target) {
-    if (target < 1 || target > 2 || app.moving || !can_move())
+    if ((dev.sensor_off & S_LINE) || target < 1 || target > 2 || app.moving || !can_move())
         return false;
     app.mode = MODE_LINE;
+    app.line_free = false;
+    app.line_searching = false;
     app.stations = 0;
     app.target = (uint8_t)target;
     marker_locked = marker_pending = marker_clear = line_lost = false;
+    line_mem_dir = 0;
+    line_prev_err = line_d_filt = 0;
+    line_center_at = millis();
+    line_was_straight = false;
     return true;
+}
+bool app_line_manual_start(void) {
+    if ((dev.sensor_off & S_LINE) || app.moving || app.lid != LID_IDLE || !boot_complete ||
+        store_state != STORE_READY)
+        return false;
+    if (conditions() || !clear_irq_faults())
+        return false;
+    app_stop(0);
+    app.faults = 0;
+    app.armed = true;
+    app.mode = MODE_LINE;
+    app.line_free = true;
+    app.line_searching = false;
+    app.stations = 0;
+    app.target = 0;
+    if (app.line_pwm < 30 || app.line_pwm > 80)
+        app.line_pwm = LINE_DEFAULT_PWM;
+    marker_locked = marker_pending = marker_clear = line_lost = false;
+    line_mem_dir = 0;
+    line_prev_err = line_d_filt = 0;
+    line_center_at = millis();
+    line_was_straight = false;
+    return true;
+}
+void app_line_manual_stop(void) {
+    app_stop(0);
 }
 bool app_close(void) {
     uint32_t other_faults = (app.faults | irq_faults) & ~(F_LID | F_ESTOP | F_STOP);

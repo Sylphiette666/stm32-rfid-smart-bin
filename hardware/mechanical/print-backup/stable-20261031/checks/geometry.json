@@ -1,0 +1,102 @@
+{
+  "digital_geometry_status": "PASS",
+  "original_whole_parts_preserved": true,
+  "base_height_mm": 220,
+  "cradle_height_mm": 185,
+  "footprint_normal_span_mm": 75,
+  "fin_thickness_mm": 2.4,
+  "frame_beam_in_plane_mm": 3,
+  "tab_section_mm": [
+    1.6,
+    3.6
+  ],
+  "tab_bridge_mm": 2,
+  "foot_rail_thickness_mm": 2.4,
+  "foot_pad_width_mm": 12,
+  "fin_stations_mm": {
+    "front": [
+      10,
+      138,
+      270
+    ],
+    "back": [
+      52,
+      138,
+      208
+    ]
+  },
+  "added_cradle_volume_mm3": 27439.63730231437,
+  "parts": {
+    "P01_braced_base": {
+      "bounds_mm": [
+        [
+          19.594642639160156,
+          19.323575973510742,
+          0.0
+        ],
+        [
+          236.67642211914062,
+          232.1627197265625,
+          220.0
+        ]
+      ],
+      "watertight": true,
+      "single_connected_solid": true,
+      "volume_mm3": 290361.567202964
+    },
+    "P03_stand_flat": {
+      "bounds_mm": [
+        [
+          75.61164855957031,
+          3.611652374267578,
+          0.0
+        ],
+        [
+          252.3883514404297,
+          180.3883514404297,
+          24.0
+        ]
+      ],
+      "watertight": true,
+      "single_connected_solid": true,
+      "volume_mm3": 64890.41594462299
+    },
+    "P04_tray_flat": {
+      "bounds_mm": [
+        [
+          8.0,
+          198.0,
+          0.0
+        ],
+        [
+          88.0,
+          238.0,
+          5.0
+        ]
+      ],
+      "watertight": true,
+      "single_connected_solid": true,
+      "volume_mm3": 14895.672605799304
+    },
+    "P02_upper_flat": {
+      "bounds_mm": [
+        [
+          8.0,
+          8.0,
+          0.0
+        ],
+        [
+          248.0,
+          198.0,
+          5.0
+        ]
+      ],
+      "watertight": true,
+      "single_connected_solid": true,
+      "volume_mm3": 195565.345311274
+    }
+  },
+  "physical_print_test": false,
+  "rated_stability": null,
+  "rated_load_kg": null
+}

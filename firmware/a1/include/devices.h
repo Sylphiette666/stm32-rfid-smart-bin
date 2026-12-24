@@ -13,6 +13,7 @@ typedef struct {
     uint32_t mcp_at, mpu_at, adc_at, dht_at, range_at;
     uint32_t jedec;
     uint8_t rfid_version;
+    uint16_t sensor_off;
 } Devices;
 extern Devices dev;
 void devices_init(void);

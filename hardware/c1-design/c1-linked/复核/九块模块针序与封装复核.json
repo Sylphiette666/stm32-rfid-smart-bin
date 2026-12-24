@@ -1,0 +1,1983 @@
+{
+  "revision": "C1 / 2026-12-03",
+  "scope": "九个商品模块的插座物理针位、电气对应与装配方向。数字代表各自参考视图中的排/位，非旧A1/B1端子编号，非芯片封装引脚号。",
+  "cross_spacing_readme": "保留旧照片、实物针序来源。新资料中的名义封装及未决项见 dimension_update；设计值与实物试插分开。",
+  "sources": {
+    "M": {
+      "path": "stm32-rfid-smart-bin/hardware/mechanical/print-backup/source/module_measurements_20261031.json",
+      "type": "用户实测与商品尺寸图汇总，板长宽和排针朝向因项注明；未给全部孔中心尺寸。"
+    },
+    "I": {
+      "path": "codex_readback/arrival_20261019/inventory_status_20261019.json",
+      "type": "实物识别、用户口述针序和阶段验证；分项的来源、是否实际照片另行注明。"
+    },
+    "K": {
+      "path": "stm32-rfid-smart-bin/hardware/current-low-cost/reference-images/puzhong-sensor-module-kit.jpg",
+      "type": "项目随附普中精灵套装商品图，正视器件面，模块1、2、3、6可辨针序；不能证明手头电机板版本或孔中心尺寸。"
+    },
+    "A": {
+      "path": "新对话交接_智能垃圾桶_20261117.txt",
+      "type": "实物已接功能和供电；Jxx的顺序是底板线束侧。"
+    },
+    "PCB": {
+      "path": "SmartBin_C1_联动设计/PCB设计输入/C1_电气设计输入.json",
+      "type": "本地C1逻辑接点与网络，几何未冻结。"
+    },
+    "DF": {
+      "url": "https://dfimg.dfrobot.com/wiki/20532/DFR0299_mp3-player-module_dimension_v1.1.jpg",
+      "type": "DFRobot DFR0299原厂尺寸图；手头卖家型号为MP3-TF-16P V3.0，作为尺寸候选。图上SPK_1、SPK_2顺序与手头商品截图描述相反。"
+    },
+    "TO": {
+      "url": "https://toshiba.semicon-storage.com/info/datasheet_en_20141001.pdf?did=10660#page=2",
+      "type": "东芝 TB6612FNG 芯片引脚，用于断电通断核对。它不定义普中模块排针。"
+    },
+    "Ctop": {
+      "path": "codex_readback/arrival_20261019/inspect_core_top.png",
+      "type": "用户实物照片裁剪；保留原朝向。"
+    },
+    "Cbot": {
+      "path": "codex_readback/arrival_20261019/core_front.png",
+      "type": "用户实物照片裁剪；保留原朝向。"
+    },
+    "Cback": {
+      "path": "codex_readback/arrival_20261019/core_back.png",
+      "type": "用户实物照片裁剪；保留原朝向。"
+    },
+    "Hback": {
+      "path": "codex_readback/arrival_20261019/mcp_pin_side.png",
+      "type": "用户实物照片裁剪；保留原朝向。"
+    },
+    "Hface": {
+      "path": "codex_readback/arrival_20261019/mcp_chip_side.png",
+      "type": "用户实物照片裁剪；保留原朝向。"
+    },
+    "Rback": {
+      "path": "codex_readback/arrival_20261019/reg_back.png",
+      "type": "用户实物照片裁剪；保留原朝向。"
+    },
+    "Rface": {
+      "path": "codex_readback/arrival_20261019/reg_front.png",
+      "type": "用户实物照片裁剪；保留原朝向。"
+    },
+    "C1_geometry_update": {
+      "path": "SmartBin_C1_联动设计/PCB设计输入/C1_模块几何.json",
+      "type": "新商品截图、归档尺寸图与版型差异的核对"
+    }
+  },
+  "modules": {
+    "M01": {
+      "id": "M01",
+      "name": "STM32 核心板",
+      "product": "普中 PRECHIN STM32F103C8T6 Type-C 核心板",
+      "evidence": [
+        "M",
+        "Ctop",
+        "Cbot",
+        "Cback",
+        "I",
+        "PCB"
+      ],
+      "reference_view": "从芯片元件面看，SWD端在上、USB-C在下；L/R按观察者左右，每列从SWD端向USB端数。",
+      "existing_header": "背面两列垂直针，长针约9 mm",
+      "c1_assembly": "背针直插；SWD朝车尾，USB朝板内；BOOT和SWD可接近。",
+      "outline_record": {
+        "id": "MCU",
+        "name": "STM32F103C8T6 core",
+        "board_xy": [
+          53,
+          22
+        ],
+        "board_thickness": 2,
+        "reported_component_face_height": 9,
+        "header_face": "back",
+        "header_projection": 9,
+        "usb_edge": "right",
+        "swd_edge": "left",
+        "holes": false
+      },
+      "header_pitch_mm": {
+        "candidate": 2.54,
+        "confidence": "名义",
+        "measured_on_this_unit": false
+      },
+      "row_centres": {
+        "candidate_mm": [
+          15.24
+        ],
+        "basis": "实际照片量纲比约6个沿列节距；15.24为按2.54名义节距换算，未经卡尺或已知尺寸图确认。",
+        "verified_on_this_unit": false
+      },
+      "pin_order_confidence": "高，实物照片丝印互补",
+      "rows": [
+        {
+          "row": "L",
+          "pads": [
+            {
+              "position": "L01",
+              "printed_label": "VBAT",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L02",
+              "printed_label": "C13",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L03",
+              "printed_label": "3V3",
+              "c1_logical_contact": "3V3",
+              "c1_net": "3V3_CORE",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L04",
+              "printed_label": "RST",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L05",
+              "printed_label": "A0",
+              "c1_logical_contact": "PA0",
+              "c1_net": "PA0",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L06",
+              "printed_label": "A1",
+              "c1_logical_contact": "PA1",
+              "c1_net": "PA1",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L07",
+              "printed_label": "A2",
+              "c1_logical_contact": "PA2",
+              "c1_net": "PA2",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L08",
+              "printed_label": "A3",
+              "c1_logical_contact": "PA3",
+              "c1_net": "PA3",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L09",
+              "printed_label": "A4",
+              "c1_logical_contact": "PA4",
+              "c1_net": "PA4",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L10",
+              "printed_label": "A5",
+              "c1_logical_contact": "PA5",
+              "c1_net": "PA5",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L11",
+              "printed_label": "A6",
+              "c1_logical_contact": "PA6",
+              "c1_net": "PA6",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L12",
+              "printed_label": "A7",
+              "c1_logical_contact": "PA7",
+              "c1_net": "PA7",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L13",
+              "printed_label": "A8",
+              "c1_logical_contact": "PA8",
+              "c1_net": "PA8",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L14",
+              "printed_label": "A9",
+              "c1_logical_contact": "PA9",
+              "c1_net": "PA9",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L15",
+              "printed_label": "A10",
+              "c1_logical_contact": "PA10",
+              "c1_net": "PA10",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L16",
+              "printed_label": "A11",
+              "c1_logical_contact": "PA11",
+              "c1_net": "PA11",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L17",
+              "printed_label": "A12",
+              "c1_logical_contact": "PA12",
+              "c1_net": "PA12",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L18",
+              "printed_label": "A13",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L19",
+              "printed_label": "A14",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "L20",
+              "printed_label": "A15",
+              "c1_logical_contact": "PA15",
+              "c1_net": "PA15",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            }
+          ]
+        },
+        {
+          "row": "R",
+          "pads": [
+            {
+              "position": "R01",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R02",
+              "printed_label": "5V",
+              "c1_logical_contact": "5V",
+              "c1_net": "5V_BUS",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R03",
+              "printed_label": "3V3",
+              "c1_logical_contact": "3V3",
+              "c1_net": "3V3_CORE",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R04",
+              "printed_label": "BT0",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R05",
+              "printed_label": "B15",
+              "c1_logical_contact": "PB15",
+              "c1_net": "PB15",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R06",
+              "printed_label": "B14",
+              "c1_logical_contact": "PB14",
+              "c1_net": "PB14",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R07",
+              "printed_label": "B13",
+              "c1_logical_contact": "PB13",
+              "c1_net": "PB13",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R08",
+              "printed_label": "B12",
+              "c1_logical_contact": "PB12",
+              "c1_net": "PB12",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R09",
+              "printed_label": "B11",
+              "c1_logical_contact": "PB11",
+              "c1_net": "PB11",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R10",
+              "printed_label": "B10",
+              "c1_logical_contact": "PB10",
+              "c1_net": "PB10",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R11",
+              "printed_label": "B9",
+              "c1_logical_contact": "PB9",
+              "c1_net": "PB9",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R12",
+              "printed_label": "B8",
+              "c1_logical_contact": "PB8",
+              "c1_net": "PB8",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R13",
+              "printed_label": "B7",
+              "c1_logical_contact": "PB7",
+              "c1_net": "I2C_SDA",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R14",
+              "printed_label": "B6",
+              "c1_logical_contact": "PB6",
+              "c1_net": "I2C_SCL",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R15",
+              "printed_label": "B5",
+              "c1_logical_contact": "PB5",
+              "c1_net": "PB5",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R16",
+              "printed_label": "B4",
+              "c1_logical_contact": "PB4",
+              "c1_net": "PB4",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R17",
+              "printed_label": "B3",
+              "c1_logical_contact": "PB3",
+              "c1_net": "PB3",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R18",
+              "printed_label": "B2",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R19",
+              "printed_label": "B1",
+              "c1_logical_contact": "PB1",
+              "c1_net": "PB1",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            },
+            {
+              "position": "R20",
+              "printed_label": "B0",
+              "c1_logical_contact": "PB0",
+              "c1_net": "PB0",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片丝印互补"
+            }
+          ]
+        }
+      ],
+      "remaining_checks": [
+        "测两排中心距或用六栅距 2.54 mm 孔阵试插。数19个间距的端针中心距，应约48.26 mm。",
+        "确认SWD一端两列端针与外壳/卡扣的相对位置。"
+      ],
+      "notes": "丝印BT0保留原字；VBAT/BT0/PC13/NRST/PA13/PA14/PB2不接C1母板普通网。调试沿用核心独立SWD。两个3V3脚同属核心电源，建议测通后决定接一或两处，不能桥接外设3V3。",
+      "footprint_manufacture_released": false,
+      "dimension_update": {
+        "assembly_layout_key": "STM32",
+        "anchor_on_chassis": [
+          56.5,
+          82
+        ],
+        "drawing_body": [
+          53.34,
+          22.86
+        ],
+        "envelope_margin_per_side": [
+          0,
+          0
+        ],
+        "positive_x_shell_reserve": 2,
+        "documented_actual_body": [
+          53,
+          22
+        ],
+        "array_pitch": 2.54,
+        "row_gaps": [
+          15.24
+        ],
+        "rows_local": {
+          "L": [
+            -24.13,
+            -7.62,
+            2.54,
+            0
+          ],
+          "R": [
+            -24.13,
+            7.62,
+            2.54,
+            0
+          ]
+        },
+        "confidence": "原尺寸CAD与本轮商品绘图同为 Micro-USB 版，焊盘阵列数字可确证。普中 Type-C 实物姿态及丝印不同。采用相同中心距为 C1 布局名义值，针序采用实物40脚，实配尚需验。",
+        "placement": "Type-C 模块为双排向下直插。从元件面、SWD 在上、USB 在下数脚，L 落在母板 −Y 侧，R 落在 +Y 侧，SWD 朝车尾 −X。"
+      }
+    },
+    "M02": {
+      "id": "M02",
+      "name": "HW-839 MCP23017",
+      "product": "HW-839 MCP23017（三列×10）",
+      "evidence": [
+        "M",
+        "Hback",
+        "Hface",
+        "I",
+        "A",
+        "PCB"
+      ],
+      "reference_view": "芯片面向上，HW-839丝印在上、MCP23017丝印在下，和Hface照片同朝向。母板从左至右为A列（最外）、B列（中间）、C列（右侧单排），各列从上至下。针名面照片的左右须镜像一次。",
+      "existing_header": "针名面（无大芯片）向下，共30根背针",
+      "c1_assembly": "大芯片朝上，VCC/GND写在板端轮廓；将模块地址A0/A1/A2固定接地。",
+      "outline_record": {
+        "id": "MCP",
+        "name": "MCP23017",
+        "reported_length_width": [
+          21,
+          26
+        ],
+        "drawing_xy": [
+          26,
+          21
+        ],
+        "board_thickness": 2,
+        "reported_component_face_height": 5,
+        "header_face": "back",
+        "header_projection": 9,
+        "holes": false
+      },
+      "header_pitch_mm": {
+        "candidate": 2.54,
+        "confidence": "名义",
+        "measured_on_this_unit": false
+      },
+      "row_centres": {
+        "candidate_mm": [
+          2.54,
+          15.24
+        ],
+        "basis": "A–B邻排、B–C宽间距照片比值约1:6；按2.54名义节距拟定。A–C外排约17.78。",
+        "verified_on_this_unit": false
+      },
+      "pin_order_confidence": "高，实物双面照片与三排焊接记录",
+      "rows": [
+        {
+          "row": "A",
+          "pads": [
+            {
+              "position": "A01",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "A02",
+              "printed_label": "ITA",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "A03",
+              "printed_label": "A0",
+              "c1_logical_contact": "GPA0",
+              "c1_net": "MCP_GPA0",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "A04",
+              "printed_label": "A1",
+              "c1_logical_contact": "GPA1",
+              "c1_net": "MCP_GPA1",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "A05",
+              "printed_label": "A2",
+              "c1_logical_contact": "GPA2",
+              "c1_net": "MCP_GPA2",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "A06",
+              "printed_label": "A3",
+              "c1_logical_contact": "GPA3",
+              "c1_net": "MCP_GPA3",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "A07",
+              "printed_label": "A4",
+              "c1_logical_contact": "GPA4",
+              "c1_net": "MCP_GPA4",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "A08",
+              "printed_label": "A5",
+              "c1_logical_contact": "GPA5",
+              "c1_net": "MCP_GPA5",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "A09",
+              "printed_label": "A6",
+              "c1_logical_contact": "GPA6",
+              "c1_net": "MCP_GPA6",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "A10",
+              "printed_label": "A7",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            }
+          ]
+        },
+        {
+          "row": "B",
+          "pads": [
+            {
+              "position": "B01",
+              "printed_label": "VCC",
+              "c1_logical_contact": "VDD",
+              "c1_net": "3V3_EXT",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "B02",
+              "printed_label": "ITB",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "B03",
+              "printed_label": "B0",
+              "c1_logical_contact": "GPB0",
+              "c1_net": "MCP_GPB0",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "B04",
+              "printed_label": "B1",
+              "c1_logical_contact": "GPB1",
+              "c1_net": "MCP_GPB1",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "B05",
+              "printed_label": "B2",
+              "c1_logical_contact": "GPB2",
+              "c1_net": "MCP_GPB2",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "B06",
+              "printed_label": "B3",
+              "c1_logical_contact": "GPB3",
+              "c1_net": "MCP_GPB3",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "B07",
+              "printed_label": "B4",
+              "c1_logical_contact": "GPB4",
+              "c1_net": "MCP_GPB4",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "B08",
+              "printed_label": "B5",
+              "c1_logical_contact": "GPB5",
+              "c1_net": "MCP_GPB5",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "B09",
+              "printed_label": "B6",
+              "c1_logical_contact": "GPB6",
+              "c1_net": "MCP_GPB6",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "B10",
+              "printed_label": "B7",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            }
+          ]
+        },
+        {
+          "row": "C",
+          "pads": [
+            {
+              "position": "C01",
+              "printed_label": "A2",
+              "c1_logical_contact": "A2",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "C02",
+              "printed_label": "A1",
+              "c1_logical_contact": "A1",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "C03",
+              "printed_label": "A0",
+              "c1_logical_contact": "A0",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "C04",
+              "printed_label": "RESET",
+              "c1_logical_contact": "RESET",
+              "c1_net": "MCP_RESET_N",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "C05",
+              "printed_label": "NC/SO",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "C06",
+              "printed_label": "NC/CS",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "C07",
+              "printed_label": "SDA/SI",
+              "c1_logical_contact": "SDA",
+              "c1_net": "I2C_SDA",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "C08",
+              "printed_label": "SCL/SCK",
+              "c1_logical_contact": "SCL",
+              "c1_net": "I2C_SCL",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "C09",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            },
+            {
+              "position": "C10",
+              "printed_label": "VCC",
+              "c1_logical_contact": "VDD",
+              "c1_net": "3V3_EXT",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物双面照片与三排焊接记录"
+            }
+          ]
+        }
+      ],
+      "remaining_checks": [
+        "用排列为0/1/7栅距的2.54 mm样板试插，或逐对测三排中心距及沿列9间距（名义22.86 mm）。",
+        "断电确认重复VCC/GND在两列间导通，确认3.3V电源落点。"
+      ],
+      "notes": "右侧C列的A0/A1/A2是地址端；同字样位于A列时是GPA0/GPA1/GPA2。C05/06为I²C版NC，ITB/ITA及两GPIO7母板不外接。",
+      "footprint_manufacture_released": false,
+      "dimension_update": {
+        "assembly_layout_key": "MCP23017",
+        "anchor_on_chassis": [
+          92,
+          115.5
+        ],
+        "drawing_body": [
+          26,
+          21
+        ],
+        "envelope_margin_per_side": [
+          0,
+          0
+        ],
+        "documented_actual_body": [
+          26,
+          21
+        ],
+        "array_pitch": 2.54,
+        "row_gaps": [
+          2.54,
+          15.24
+        ],
+        "estimated_from_image": [
+          2.535,
+          15.335
+        ],
+        "rows_local": {
+          "A": [
+            11.43,
+            8.89,
+            -2.54,
+            0
+          ],
+          "B": [
+            11.43,
+            6.35,
+            -2.54,
+            0
+          ],
+          "C": [
+            11.43,
+            -8.89,
+            -2.54,
+            0
+          ]
+        },
+        "confidence": "同款 HW-839 正视商品图明确26×21且实物丝印匹配。图中30孔拟合与2.54/15.24标准栅格一致，间距未标公差。",
+        "placement": "从元件面、HW-839 在上、MCP23017 在下定 A/B/C。装到母板时 HW-839 端朝 +X，A和B靠 +Y 一侧。A、B、C 三排各10针。"
+      }
+    },
+    "M03": {
+      "id": "M03",
+      "name": "SPI Flash 原模块",
+      "product": "普中套装 SPI NOR 模块；博雅 BY25Q64ES，实读 JEDEC 684017",
+      "evidence": [
+        "M",
+        "I/flash_bench_stage_20261030",
+        "K",
+        "A",
+        "PCB"
+      ],
+      "reference_view": "器件面、排针在左、芯片在右，商品图CN3在左上。P01从VCC端沿列向DI。",
+      "existing_header": "正面已焊长针约9 mm",
+      "c1_assembly": "拟迁移到背面，元件面向上，六针单列直插。",
+      "outline_record": {
+        "id": "FLASH",
+        "name": "SPI FLASH",
+        "board_xy": [
+          23,
+          19
+        ],
+        "board_thickness": 2,
+        "reported_component_face_height": 9,
+        "header_face": "front",
+        "header_projection": 9,
+        "holes": false
+      },
+      "header_pitch_mm": {
+        "candidate": 2.54,
+        "confidence": "名义",
+        "measured_on_this_unit": false
+      },
+      "row_centres": {
+        "single_row": true,
+        "candidate_mm": null,
+        "verified_on_this_unit": false
+      },
+      "pin_order_confidence": "高，手头六针报序与商品图逐项一致",
+      "rows": [
+        {
+          "row": "P",
+          "pads": [
+            {
+              "position": "P01",
+              "printed_label": "VCC",
+              "c1_logical_contact": "VCC",
+              "c1_net": "3V3_EXT",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，手头六针报序与商品图逐项一致"
+            },
+            {
+              "position": "P02",
+              "printed_label": "CS",
+              "c1_logical_contact": "CS",
+              "c1_net": "PA15",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，手头六针报序与商品图逐项一致"
+            },
+            {
+              "position": "P03",
+              "printed_label": "DO",
+              "c1_logical_contact": "DO",
+              "c1_net": "PA6",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，手头六针报序与商品图逐项一致"
+            },
+            {
+              "position": "P04",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，手头六针报序与商品图逐项一致"
+            },
+            {
+              "position": "P05",
+              "printed_label": "CLK",
+              "c1_logical_contact": "CLK",
+              "c1_net": "PA5",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，手头六针报序与商品图逐项一致"
+            },
+            {
+              "position": "P06",
+              "printed_label": "DI",
+              "c1_logical_contact": "DI",
+              "c1_net": "PA7",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，手头六针报序与商品图逐项一致"
+            }
+          ]
+        }
+      ],
+      "remaining_checks": [
+        "实物验证5间距约12.70 mm和VCC所在端。若改针，先保护原账本模块，再逐针测通。"
+      ],
+      "notes": "六个物理端点中没有/WP或/HOLD。C1无对应外部焊位。",
+      "footprint_manufacture_released": false,
+      "archive_variant_comparison": "归档 W25Qxx 板为14.3002×15.44339，同六针功能。C1实物为23×19的BY25Q64ES模块，沿用实物包络及已核针序。"
+    },
+    "M04": {
+      "id": "M04",
+      "name": "TB6612 模块",
+      "product": "普中精灵套装②号蓝色 TB6612 电机驱动板，CN5/CN6",
+      "evidence": [
+        "M",
+        "K",
+        "A",
+        "PCB",
+        "TO"
+      ],
+      "reference_view": "器件面向上，商品图源左上方CN5，右上方CN6，黄色贴片电容在芯片上方。L/R各从上往下。",
+      "existing_header": "正面已焊针约9 mm；商品板图2×8",
+      "c1_assembly": "拟改针到背面、散热面向上，驱动侧有独立支撑；电源与电机外接均用额定接口。",
+      "outline_record": {
+        "id": "MOTOR",
+        "name": "TB6612 motor driver",
+        "board_xy": [
+          25,
+          25
+        ],
+        "board_thickness": 2,
+        "reported_component_face_height": 9,
+        "header_face": "front",
+        "header_projection": 9,
+        "holes": false
+      },
+      "header_pitch_mm": {
+        "candidate": 2.54,
+        "confidence": "名义",
+        "measured_on_this_unit": false
+      },
+      "row_centres": {
+        "candidate_mm": [
+          20.32
+        ],
+        "basis": "套装图两排跨度约8个沿列节距，20.32为基于2.54栅格的候选，未用实物校尺。",
+        "verified_on_this_unit": false
+      },
+      "pin_order_confidence": "用户实物照片确认两排全部16个针位",
+      "rows": [
+        {
+          "row": "L",
+          "pads": [
+            {
+              "position": "L01",
+              "printed_label": "VM",
+              "c1_logical_contact": "VM",
+              "c1_net": "5V_BUS",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "L02",
+              "printed_label": "VCC",
+              "c1_logical_contact": "VCC",
+              "c1_net": "3V3_EXT",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "L03",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "L04",
+              "printed_label": "AO1",
+              "c1_logical_contact": "AO1",
+              "c1_net": "MOTOR_A1",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "L05",
+              "printed_label": "AO2",
+              "c1_logical_contact": "AO2",
+              "c1_net": "MOTOR_A2",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "L06",
+              "printed_label": "BO2",
+              "c1_logical_contact": "BO2",
+              "c1_net": "MOTOR_B2",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "L07",
+              "printed_label": "BO1",
+              "c1_logical_contact": "BO1",
+              "c1_net": "MOTOR_B1",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "L08",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            }
+          ]
+        },
+        {
+          "row": "R",
+          "pads": [
+            {
+              "position": "R01",
+              "printed_label": "PWMA",
+              "c1_logical_contact": "PWMA",
+              "c1_net": "MOTOR_PWM_A",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "R02",
+              "printed_label": "AIN2",
+              "c1_logical_contact": "AIN2",
+              "c1_net": "MCP_GPA1",
+              "unverified_candidate_net": null,
+              "use": "需辨认后连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "R03",
+              "printed_label": "AIN1",
+              "c1_logical_contact": "AIN1",
+              "c1_net": "MCP_GPA0",
+              "unverified_candidate_net": null,
+              "use": "需辨认后连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "R04",
+              "printed_label": "STBY",
+              "c1_logical_contact": "STBY",
+              "c1_net": "STBY_OUT",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "R05",
+              "printed_label": "BIN1",
+              "c1_logical_contact": "BIN1",
+              "c1_net": "MCP_GPA2",
+              "unverified_candidate_net": null,
+              "use": "需辨认后连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "R06",
+              "printed_label": "BIN2",
+              "c1_logical_contact": "BIN2",
+              "c1_net": "MCP_GPA3",
+              "unverified_candidate_net": null,
+              "use": "需辨认后连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "R07",
+              "printed_label": "PWMB",
+              "c1_logical_contact": "PWMB",
+              "c1_net": "MOTOR_PWM_B",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            },
+            {
+              "position": "R08",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "用户实物正面照片，逐脚丝印"
+            }
+          ]
+        }
+      ],
+      "remaining_checks": [
+        "改向排针焊接前，断电使用实物试插两条独立母座，核对实配跨排距、壳体和焊尾。",
+        "确认动力母座单触点额定值、合计启动/堵转电流和 STBY 上电/急停状态。"
+      ],
+      "notes": "四个尾号仅供核查，c1_net保持空。东芝SSOP24芯片 AIN1=21、AIN2=22、BIN1=17、BIN2=16、STBY=19、VCC=20、VM1=24；芯片脚号不能直接当模块针号。",
+      "footprint_manufacture_released": false,
+      "archive_variant_comparison": "用户确认采用普中套装②号 CN5/CN6 蓝板，实物照片确认两排全部丝印。跨排按20.32 mm名义留调整余量，装配时以手头模块试插确认。",
+      "confirmed_hardware": {
+        "variant": "普中精灵套装②号蓝色 TB6612 电机驱动板，CN5/CN6",
+        "evidence": "2026-12-03 用户确认与套装商品参考图中②号蓝板一致，后续实物元件面照片确认全部16脚",
+        "kit_photo": "stm32-rfid-smart-bin/hardware/current-low-cost/reference-images/puzhong-sensor-module-kit.jpg",
+        "second_kit_photo": "微信图片_20260923153740_23_66.jpg（第⑧组第一排中央）",
+        "pin_photo": "复核/实物资料/M04_TB6612_元件面针序.jpg",
+        "ruler_photo": "复核/实物资料/M04_TB6612_同排尺照.jpg",
+        "row_center_distance_nominal_mm": 20.32,
+        "measured_on_this_unit": false,
+        "printed_rows": {
+          "L": [
+            "VM",
+            "VCC",
+            "GND",
+            "AO1",
+            "AO2",
+            "BO2",
+            "BO1",
+            "GND"
+          ],
+          "R": [
+            "PWMA",
+            "AIN2",
+            "AIN1",
+            "STBY",
+            "BIN1",
+            "BIN2",
+            "PWMB",
+            "GND"
+          ]
+        }
+      },
+      "dimension_update": {
+        "assembly_layout_key": "TB6612",
+        "anchor_on_chassis": [
+          142.5,
+          87.5
+        ],
+        "drawing_body": [
+          25,
+          25
+        ],
+        "envelope_margin_per_side": [
+          0,
+          0
+        ],
+        "array_pitch": 2.54,
+        "row_gaps": [
+          20.32
+        ],
+        "row_gap_estimates_from_kit_photos_mm": [
+          19.8,
+          20.0
+        ],
+        "possible_row_gaps": [
+          19.72,
+          20.92
+        ],
+        "rows_local": {
+          "L": [
+            -8.89,
+            -10.16,
+            2.54,
+            0
+          ],
+          "R": [
+            -8.89,
+            10.16,
+            2.54,
+            0
+          ]
+        },
+        "adjustable_row": "R",
+        "socket_slot_mm": [
+          1.1,
+          3.4
+        ],
+        "confidence": "两张用户实物照片确认全部16脚丝印，并支持同排2.54 mm栅格和约25 mm板边包络。尺子沿一排；跨排没有直接标尺，20.32 mm为摄影校核支持的装配名义值。possible_row_gaps 是候选槽形的适配校验区间。",
+        "placement": "元件面朝上，以板上字样正读、黄色电容朝上为针序视角。装到母板后电容端朝 −X，L/CN5 动力排靠 −Y，R/CN6 逻辑排靠 +Y。两只独立母座；动力排圆孔固定，逻辑排横向镀通槽微调。"
+      }
+    },
+    "M05": {
+      "id": "M05",
+      "name": "3.3 V 外设稳压",
+      "product": "1117-3.3V 三针弯针稳压板",
+      "evidence": [
+        "M",
+        "Rback",
+        "Rface",
+        "I/peripheral_bench_power",
+        "PCB"
+      ],
+      "reference_view": "对照Rface，功率芯片面朝观察者、三根排针伸向画面上方，P01从左至右；在Rback针名面同样针尖朝上时，次序相反。",
+      "existing_header": "原针在背面、弯向侧边，外伸约6 mm",
+      "c1_assembly": "三针水平母座，明确接口的对接面、引脚弯折朝向和插入高度。",
+      "outline_record": {
+        "id": "REG3",
+        "name": "3.3V regulator",
+        "board_xy": [
+          13,
+          9
+        ],
+        "board_thickness": 2,
+        "front_component_height": 1,
+        "back_components_and_header_total_height": 5,
+        "header_face": "back",
+        "bent_header_exit_edge": "right",
+        "bent_header_xy_projection": 6,
+        "holes": false
+      },
+      "header_pitch_mm": {
+        "candidate": 2.54,
+        "confidence": "名义",
+        "measured_on_this_unit": false
+      },
+      "row_centres": {
+        "single_row": true,
+        "candidate_mm": null,
+        "verified_on_this_unit": false
+      },
+      "pin_order_confidence": "高，实物针名面照片与芯片面照片配对",
+      "rows": [
+        {
+          "row": "P",
+          "pads": [
+            {
+              "position": "P01",
+              "printed_label": "VIN",
+              "c1_logical_contact": "IN",
+              "c1_net": "5V_BUS",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物针名面照片与芯片面照片配对"
+            },
+            {
+              "position": "P02",
+              "printed_label": "OUT",
+              "c1_logical_contact": "OUT",
+              "c1_net": "3V3_EXT",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物针名面照片与芯片面照片配对"
+            },
+            {
+              "position": "P03",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物针名面照片与芯片面照片配对"
+            }
+          ]
+        }
+      ],
+      "remaining_checks": [
+        "核2间距约5.08 mm。选定卧式母座后，以VIN端做记号验证插入方向，核针中心高度与板下间隙。"
+      ],
+      "notes": "",
+      "footprint_manufacture_released": false
+    },
+    "M06": {
+      "id": "M06",
+      "name": "DFPlayer Mini",
+      "product": "卖家 MP3-TF-16P V3.0；DFRobot DFR0299 作为同系列参照",
+      "evidence": [
+        "M",
+        "I/dfplayer_bench_stage_20261101",
+        "A",
+        "DF",
+        "PCB"
+      ],
+      "reference_view": "TF金属面向上、卡口朝下，两列从图片上方向卡口数。L从VCC端、R从BUSY端开始。",
+      "existing_header": "背针，长针约8 mm",
+      "c1_assembly": "背针直插，TF卡口朝车尾。",
+      "outline_record": {
+        "id": "DFP",
+        "name": "DFPlayer Mini",
+        "board_xy": [
+          20,
+          20
+        ],
+        "board_thickness": 2,
+        "reported_component_face_height": 3,
+        "header_face": "back",
+        "header_projection": 8,
+        "tf_card_edge": "bottom",
+        "holes": false,
+        "drawing_board_xy": [
+          21,
+          20
+        ],
+        "proposed_clearance_xy": [
+          21.5,
+          20.5
+        ]
+      },
+      "header_pitch_mm": {
+        "candidate": 2.54,
+        "confidence": "参考原厂图或常用系列名义",
+        "measured_on_this_unit": false
+      },
+      "row_centres": {
+        "candidate_mm": [
+          18.03
+        ],
+        "basis": "DFRobot DFR0299尺寸图横向两排中心距18.03，沿排2.54；手头模块厂牌及PCB版本未证明相同。",
+        "verified_on_this_unit": false
+      },
+      "pin_order_confidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图",
+      "rows": [
+        {
+          "row": "L",
+          "pads": [
+            {
+              "position": "L01",
+              "printed_label": "VCC",
+              "c1_logical_contact": "VCC",
+              "c1_net": "5V_BUS",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "L02",
+              "printed_label": "RX",
+              "c1_logical_contact": "RX",
+              "c1_net": "DF_RX",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "L03",
+              "printed_label": "TX",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "L04",
+              "printed_label": "DAC_R",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "L05",
+              "printed_label": "DAC_L",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "L06",
+              "printed_label": "SPK1",
+              "c1_logical_contact": "SPK_L6",
+              "c1_net": "SPK_L6",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "台架已验证物理L6、L8成对驱动，来源中的SPK1/2名称互换，按排位编号"
+            },
+            {
+              "position": "L07",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "L08",
+              "printed_label": "SPK2",
+              "c1_logical_contact": "SPK_L8",
+              "c1_net": "SPK_L8",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "台架已验证物理L6、L8成对驱动，来源中的SPK1/2名称互换，按排位编号"
+            }
+          ]
+        },
+        {
+          "row": "R",
+          "pads": [
+            {
+              "position": "R01",
+              "printed_label": "BUSY",
+              "c1_logical_contact": "BUSY",
+              "c1_net": "DF_BUSY_RAW",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "R02",
+              "printed_label": "USB-",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "R03",
+              "printed_label": "USB+",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "R04",
+              "printed_label": "ADKEY2",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "R05",
+              "printed_label": "ADKEY1",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "R06",
+              "printed_label": "IO2",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "R07",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            },
+            {
+              "position": "R08",
+              "printed_label": "IO1",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "中高，实机供电、RX、BUSY和喇叭已按此接通；其余来自对应卖家图"
+            }
+          ]
+        }
+      ],
+      "remaining_checks": [
+        "实物重点量双排中心距与卡口定位；量沿列7间距应约17.78 mm。",
+        "以原模块和接线记录核SPK两端；两端作为一对差分输出，均不能接GND。"
+      ],
+      "notes": "厂家不同图纸对喇叭端1、2命名不统一，此处采用本机卖家图和历史接线表。",
+      "footprint_manufacture_released": false,
+      "dimension_update": {
+        "assembly_layout_key": "DFPlayer",
+        "anchor_on_chassis": [
+          40.75,
+          117.25
+        ],
+        "drawing_body": [
+          21,
+          20
+        ],
+        "envelope_margin_per_side": [
+          0.25,
+          0.25
+        ],
+        "documented_actual_body": [
+          20,
+          20
+        ],
+        "array_pitch": 2.54,
+        "row_gaps": [
+          17.905
+        ],
+        "possible_row_gaps": [
+          17.78,
+          18.03
+        ],
+        "estimated_from_image": [
+          17.76,
+          18.29
+        ],
+        "rows_local": {
+          "L": [
+            8.89,
+            8.89,
+            -2.54,
+            0
+          ],
+          "R": [
+            8.89,
+            -9.015,
+            -2.54,
+            0
+          ]
+        },
+        "adjustable_row": "R",
+        "socket_slot_mm": [
+          1.1,
+          2.4
+        ],
+        "confidence": "同款 MP3-TF-16P V3.0 的板体规格 21×20。斜图只支持跨排约18，使用17.905作为两候选的设计中值，不能替代试插。",
+        "placement": "从 TF 卡面朝上、卡口向下分 L/R。装到母板时 TF 卡口朝 −X，L 位于 +Y，R 位于 −Y。两只独立 1×8 母座定位，R 侧用横向镀通槽候选。"
+      }
+    },
+    "M07": {
+      "id": "M07",
+      "name": "HC-05",
+      "product": "HC-05 带载板，丝印 POWER 3.6–6 V / LEVEL 3.3 V",
+      "evidence": [
+        "M",
+        "I/bluetooth_bench_stage_20261101",
+        "A",
+        "PCB"
+      ],
+      "reference_view": "单排从实物STATE标记端向EN标记端；用户曾按物理顺序报出六个脚名；记录未将STATE端锚定到指定观察面的左或右。",
+      "existing_header": "六针弯针在正面，背离天线端侧向伸出约6 mm",
+      "c1_assembly": "卧式6P专座，天线伸到主板边沿外侧。",
+      "outline_record": {
+        "id": "BT",
+        "name": "HC-05 with carrier",
+        "board_xy_native_orientation": [
+          16,
+          39
+        ],
+        "two_boards_total_thickness": 2,
+        "reported_total_height_including_boards_and_components": 3,
+        "antenna_edge": "top",
+        "bent_header_face": "front",
+        "bent_header_exit_edge": "bottom",
+        "bent_header_xy_projection": 6,
+        "holes": false,
+        "drawing_board_xy": [
+          17,
+          37
+        ],
+        "proposed_clearance_xy": [
+          18,
+          40
+        ]
+      },
+      "header_pitch_mm": {
+        "candidate": 2.54,
+        "confidence": "名义",
+        "measured_on_this_unit": false
+      },
+      "row_centres": {
+        "single_row": true,
+        "candidate_mm": null,
+        "verified_on_this_unit": false
+      },
+      "pin_order_confidence": "高，用户报序与串口实测；母板侧插左右方向待对照",
+      "rows": [
+        {
+          "row": "P",
+          "pads": [
+            {
+              "position": "P01",
+              "printed_label": "STATE",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，用户报序与串口实测；母板侧插左右方向待对照"
+            },
+            {
+              "position": "P02",
+              "printed_label": "RXD",
+              "c1_logical_contact": "RXD",
+              "c1_net": "PA2",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，用户报序与串口实测；母板侧插左右方向待对照"
+            },
+            {
+              "position": "P03",
+              "printed_label": "TXD",
+              "c1_logical_contact": "TXD",
+              "c1_net": "PA3",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，用户报序与串口实测；母板侧插左右方向待对照"
+            },
+            {
+              "position": "P04",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，用户报序与串口实测；母板侧插左右方向待对照"
+            },
+            {
+              "position": "P05",
+              "printed_label": "VCC",
+              "c1_logical_contact": "VCC",
+              "c1_net": "5V_BUS",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，用户报序与串口实测；母板侧插左右方向待对照"
+            },
+            {
+              "position": "P06",
+              "printed_label": "EN",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，用户报序与串口实测；母板侧插左右方向待对照"
+            }
+          ]
+        }
+      ],
+      "remaining_checks": [
+        "一张天线、STATE和EN同框的照片可定卧式座镜向；5间距约12.70 mm。",
+        "核插接高度、天线与铜皮/金属件的净空。"
+      ],
+      "notes": "",
+      "footprint_manufacture_released": false
+    },
+    "M08": {
+      "id": "M08",
+      "name": "MPU6050",
+      "product": "普中套装 MPU6050 模块，非任意 GY-521 载板",
+      "evidence": [
+        "M",
+        "I/mpu_photo_identification",
+        "I/mpu_bench_connection",
+        "K",
+        "A",
+        "PCB"
+      ],
+      "reference_view": "器件面朝上、排针在左，商品图CN字在左下。由VCC端向INT端编号；与用户原照片记录INT→VCC方向相反，两端已相互对应。",
+      "existing_header": "正面8针约9 mm",
+      "c1_assembly": "排针拟移到背面，芯片面向上、刚性限位；在板上标车头并核X/Y。",
+      "outline_record": {
+        "id": "IMU",
+        "name": "MPU6050",
+        "board_xy": [
+          25,
+          25
+        ],
+        "board_thickness": 2,
+        "reported_component_face_height": 2,
+        "header_face": "front",
+        "header_projection": 9,
+        "axis_y": "up",
+        "axis_x": "right",
+        "holes": false,
+        "mount_requirement": "Rigid edge support and hard height stops, with no soft foam under the IMU."
+      },
+      "header_pitch_mm": {
+        "candidate": 2.54,
+        "confidence": "名义",
+        "measured_on_this_unit": false
+      },
+      "row_centres": {
+        "single_row": true,
+        "candidate_mm": null,
+        "verified_on_this_unit": false
+      },
+      "pin_order_confidence": "高，实物照片逐脚识别记录和商品图相符",
+      "rows": [
+        {
+          "row": "P",
+          "pads": [
+            {
+              "position": "P01",
+              "printed_label": "VCC",
+              "c1_logical_contact": "VCC",
+              "c1_net": "3V3_EXT",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片逐脚识别记录和商品图相符"
+            },
+            {
+              "position": "P02",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片逐脚识别记录和商品图相符"
+            },
+            {
+              "position": "P03",
+              "printed_label": "SCL",
+              "c1_logical_contact": "SCL",
+              "c1_net": "I2C_SCL",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片逐脚识别记录和商品图相符"
+            },
+            {
+              "position": "P04",
+              "printed_label": "SDA",
+              "c1_logical_contact": "SDA",
+              "c1_net": "I2C_SDA",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片逐脚识别记录和商品图相符"
+            },
+            {
+              "position": "P05",
+              "printed_label": "XDA",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物照片逐脚识别记录和商品图相符"
+            },
+            {
+              "position": "P06",
+              "printed_label": "XCL",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物照片逐脚识别记录和商品图相符"
+            },
+            {
+              "position": "P07",
+              "printed_label": "AD0",
+              "c1_logical_contact": "AD0",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物照片逐脚识别记录和商品图相符"
+            },
+            {
+              "position": "P08",
+              "printed_label": "INT",
+              "c1_logical_contact": null,
+              "c1_net": null,
+              "unverified_candidate_net": null,
+              "use": "母板此位置无外接网络",
+              "pin_order_evidence": "高，实物照片逐脚识别记录和商品图相符"
+            }
+          ]
+        }
+      ],
+      "remaining_checks": [
+        "沿列7间距约17.78 mm，复核实际针中心至板边、芯片轴标和车头。"
+      ],
+      "notes": "使用手头模块已验证的3.3V供电及AD0接地；INT/XCL/XDA不接。",
+      "footprint_manufacture_released": false,
+      "archive_variant_comparison": "归档MPU V1为带孔的15.56012×20.26185版，实物记录25×25。保持实物包络、已验证3.3V接法与I²C上拉留空条件。"
+    },
+    "M09": {
+      "id": "M09",
+      "name": "有源蜂鸣器",
+      "product": "普中套装有源蜂鸣模块，3.3 V 高有效",
+      "evidence": [
+        "M",
+        "I/buzzer_bench_stage_20261101",
+        "K",
+        "A",
+        "PCB"
+      ],
+      "reference_view": "蜂鸣器声孔面正视，排针在左、CN23位于其下。P01从上向下。",
+      "existing_header": "正面3针约9 mm，声孔与排针同面",
+      "c1_assembly": "改针至背面，声孔朝上留空。",
+      "outline_record": {
+        "id": "BUZZ",
+        "name": "Buzzer module",
+        "board_xy": [
+          24,
+          15
+        ],
+        "board_thickness": 2,
+        "reported_component_face_height": 6,
+        "header_face": "front",
+        "header_projection": 9,
+        "sound_face": "front",
+        "holes": false
+      },
+      "header_pitch_mm": {
+        "candidate": 2.54,
+        "confidence": "名义",
+        "measured_on_this_unit": false
+      },
+      "row_centres": {
+        "single_row": true,
+        "candidate_mm": null,
+        "verified_on_this_unit": false
+      },
+      "pin_order_confidence": "高，实物三针报告与商品图相符，台架已响",
+      "rows": [
+        {
+          "row": "P",
+          "pads": [
+            {
+              "position": "P01",
+              "printed_label": "BP",
+              "c1_logical_contact": "BP",
+              "c1_net": "PB9",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物三针报告与商品图相符，台架已响"
+            },
+            {
+              "position": "P02",
+              "printed_label": "GND",
+              "c1_logical_contact": "GND",
+              "c1_net": "GND",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物三针报告与商品图相符，台架已响"
+            },
+            {
+              "position": "P03",
+              "printed_label": "VCC",
+              "c1_logical_contact": "VCC",
+              "c1_net": "3V3_EXT",
+              "unverified_candidate_net": null,
+              "use": "连接",
+              "pin_order_evidence": "高，实物三针报告与商品图相符，台架已响"
+            }
+          ]
+        }
+      ],
+      "remaining_checks": [
+        "沿列2间距约5.08 mm；核排母与固定边挡均避开声孔。"
+      ],
+      "notes": "",
+      "footprint_manufacture_released": false,
+      "archive_variant_comparison": "归档MH-FMD为低有效且物理针序不同。C1采用已响测试的高有效BP/GND/VCC实物。"
+    }
+  },
+  "minimum_evidence_to_close": [
+    "蓝色 TB6612 的16脚针序已确认。用实物试插转向后的两条母座，并验收动力接点的额定电流与实物启动电流。",
+    "按实际母座对 STM32、MCP 三排试插。DFPlayer 实物夹持两条独立母座评估跨排方案；校核实际短针截面、槽旋转方向及触点额定电流。",
+    "侧插母座须验证弯针的插入高度与接触面的左右镜向。核定 SWD、TF 抽取与侧插维护空间。"
+  ]
+}

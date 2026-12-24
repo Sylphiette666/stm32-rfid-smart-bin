@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Fit_21A",
+    "teeth": 21,
+    "groove_tip_diameters_mm": [
+      5.0,
+      4.52
+    ],
+    "spigot_OD_mm": 6.0,
+    "socket_mm": 3.0,
+    "floor_mm": 1.6,
+    "retaining_hole_mm": 2.4,
+    "ball_hole_mm": 3.4,
+    "web_mm": 3.2,
+    "ball_location_xy_mm": [
+      11.5,
+      0
+    ],
+    "pitch_radius_mm": 11.5,
+    "envelope_mm": [
+      21.0994,
+      9.999,
+      4.6
+    ],
+    "volume_mm3": 517.35,
+    "faces": 6840,
+    "one_closed_solid": true,
+    "CAD_valid": true,
+    "STL_profile_verified_at_z_mm": [
+      2.5,
+      4.1
+    ]
+  },
+  {
+    "name": "Fit_21B",
+    "teeth": 21,
+    "groove_tip_diameters_mm": [
+      5.12,
+      4.6
+    ],
+    "spigot_OD_mm": 6.0,
+    "socket_mm": 3.0,
+    "floor_mm": 1.6,
+    "retaining_hole_mm": 2.4,
+    "ball_hole_mm": 3.4,
+    "web_mm": 3.2,
+    "ball_location_xy_mm": [
+      11.5,
+      0
+    ],
+    "pitch_radius_mm": 11.5,
+    "envelope_mm": [
+      21.0994,
+      9.999,
+      4.6
+    ],
+    "volume_mm3": 509.76,
+    "faces": 7064,
+    "one_closed_solid": true,
+    "CAD_valid": true,
+    "STL_profile_verified_at_z_mm": [
+      2.5,
+      4.1
+    ]
+  },
+  {
+    "name": "Fit_21C",
+    "teeth": 21,
+    "groove_tip_diameters_mm": [
+      5.24,
+      4.68
+    ],
+    "spigot_OD_mm": 6.0,
+    "socket_mm": 3.0,
+    "floor_mm": 1.6,
+    "retaining_hole_mm": 2.4,
+    "ball_hole_mm": 3.4,
+    "web_mm": 3.2,
+    "ball_location_xy_mm": [
+      11.5,
+      0
+    ],
+    "pitch_radius_mm": 11.5,
+    "envelope_mm": [
+      21.0996,
+      9.999,
+      4.6
+    ],
+    "volume_mm3": 502.39,
+    "faces": 7392,
+    "one_closed_solid": true,
+    "CAD_valid": true,
+    "STL_profile_verified_at_z_mm": [
+      2.5,
+      4.1
+    ]
+  },
+  {
+    "name": "Arm_21A",
+    "teeth": 21,
+    "groove_tip_diameters_mm": [
+      5.0,
+      4.52
+    ],
+    "spigot_OD_mm": 6.0,
+    "socket_mm": 3.0,
+    "floor_mm": 1.6,
+    "retaining_hole_mm": 2.4,
+    "ball_hole_mm": 3.4,
+    "web_mm": 3.2,
+    "ball_location_xy_mm": [
+      23.48277590247187,
+      15.249892980420759
+    ],
+    "pitch_radius_mm": 28.0,
+    "envelope_mm": [
+      33.0823,
+      24.8494,
+      4.6
+    ],
+    "volume_mm3": 1113.16,
+    "faces": 6932,
+    "one_closed_solid": true,
+    "CAD_valid": true,
+    "STL_profile_verified_at_z_mm": [
+      2.5,
+      4.1
+    ]
+  },
+  {
+    "name": "Arm_21B",
+    "teeth": 21,
+    "groove_tip_diameters_mm": [
+      5.12,
+      4.6
+    ],
+    "spigot_OD_mm": 6.0,
+    "socket_mm": 3.0,
+    "floor_mm": 1.6,
+    "retaining_hole_mm": 2.4,
+    "ball_hole_mm": 3.4,
+    "web_mm": 3.2,
+    "ball_location_xy_mm": [
+      23.48277590247187,
+      15.249892980420759
+    ],
+    "pitch_radius_mm": 28.0,
+    "envelope_mm": [
+      33.0823,
+      24.8494,
+      4.6
+    ],
+    "volume_mm3": 1110.8,
+    "faces": 6764,
+    "one_closed_solid": true,
+    "CAD_valid": true,
+    "STL_profile_verified_at_z_mm": [
+      2.5,
+      4.1
+    ]
+  },
+  {
+    "name": "Arm_21C",
+    "teeth": 21,
+    "groove_tip_diameters_mm": [
+      5.24,
+      4.68
+    ],
+    "spigot_OD_mm": 6.0,
+    "socket_mm": 3.0,
+    "floor_mm": 1.6,
+    "retaining_hole_mm": 2.4,
+    "ball_hole_mm": 3.4,
+    "web_mm": 3.2,
+    "ball_location_xy_mm": [
+      23.48277590247187,
+      15.249892980420759
+    ],
+    "pitch_radius_mm": 28.0,
+    "envelope_mm": [
+      33.0823,
+      24.8494,
+      4.6
+    ],
+    "volume_mm3": 1108.39,
+    "faces": 6764,
+    "one_closed_solid": true,
+    "CAD_valid": true,
+    "STL_profile_verified_at_z_mm": [
+      2.5,
+      4.1
+    ]
+  }
+]

@@ -1,0 +1,4797 @@
+{
+  "status": "STATIC_CONNECTIVITY_PASS_NATIVE_GUI_DRC_PENDING",
+  "input": "D:\\Work\\嵌入式课设\\Hardware\\SmartBin_LCEDA_Pro\\delivery\\SmartBin_Puzhong_Cable_V2.epro2",
+  "output": "D:\\Work\\嵌入式课设\\Hardware\\SmartBin_LCEDA_Pro\\delivery\\SmartBin_Puzhong_Cable_V2_1_NETFIX.epro2",
+  "changes": {
+    "global_label_symbol_type": "19 NetPort -> 18 NetFlag",
+    "label_instances": 333,
+    "power_flag_name_replacements": 28,
+    "modified_native_records": 25
+  },
+  "unchanged": "PCB, footprints, physical component symbols, all component IDs, hierarchy and page graphics",
+  "pcb_document_sha256_before": "aeadc65a6e42696a15f81068722d63c96c5a5eaa9762cfdff49acd9f1d897727",
+  "pcb_document_sha256_after": "aeadc65a6e42696a15f81068722d63c96c5a5eaa9762cfdff49acd9f1d897727",
+  "output_file_sha256": "a97071da9609d80149bc84818eff3db9f660370cae51c63967de4c39aa6f0239",
+  "before": {
+    "physical_component_count": 112,
+    "logical_pin_count": 341,
+    "connected_pin_count": 329,
+    "no_connect_count": 12,
+    "no_connect_set_matches": true,
+    "expected_net_count": 80,
+    "hierarchical_port_instances": {
+      "SmartBin_Carrier": 74,
+      "SmartBin_Interfaces": 90,
+      "SmartBin_Inputs": 94,
+      "SmartBin_Outputs": 75
+    },
+    "split_nets": [
+      "GND",
+      "3V3_CORE",
+      "MOTOR_EN",
+      "US_ECHO",
+      "US_TRIG",
+      "TEMP_DQ",
+      "RFID_CS",
+      "SPI_SCK",
+      "SPI_MISO",
+      "SPI_MOSI",
+      "SERVO_PWM",
+      "UART_TX",
+      "UART_RX",
+      "ENC_A",
+      "ENC_B",
+      "ESTOP_N",
+      "RFID_RST",
+      "ADC_IN",
+      "MODE_N",
+      "PINCH_FAULT",
+      "DEPOSIT_N",
+      "MOTOR_PWMA",
+      "MOTOR_PWMB",
+      "ALARM_CMD",
+      "LID_CLOSED_N",
+      "I2C_SCL",
+      "I2C_SDA",
+      "MOTOR_AIN1",
+      "MOTOR_AIN2",
+      "MOTOR_BIN1",
+      "MOTOR_BIN2",
+      "5V_LOGIC",
+      "3V3_IO",
+      "FLASH_CS",
+      "ENC_SW"
+    ],
+    "shorted_name_groups": [
+      [
+        [
+          "30968987fbc1647d",
+          "5V_IN"
+        ],
+        [
+          "GLOBAL",
+          "SmartBin_Flag1"
+        ]
+      ],
+      [
+        [
+          "30968987fbc1647d",
+          "GND"
+        ],
+        [
+          "GLOBAL",
+          "SmartBin_Flag0"
+        ]
+      ],
+      [
+        [
+          "30968987fbc1647d",
+          "5V_LOGIC"
+        ],
+        [
+          "GLOBAL",
+          "SmartBin_Flag2"
+        ]
+      ],
+      [
+        [
+          "30968987fbc1647d",
+          "3V3_CORE"
+        ],
+        [
+          "GLOBAL",
+          "SmartBin_Flag3"
+        ]
+      ]
+    ],
+    "wire_name_mismatches": [
+      {
+        "wire_net": "SmartBin_Flag0",
+        "flag_names": [
+          [
+            "30968987fbc1647d",
+            "GND"
+          ],
+          [
+            "GLOBAL",
+            "SmartBin_Flag0"
+          ]
+        ]
+      },
+      {
+        "wire_net": "SmartBin_Flag1",
+        "flag_names": [
+          [
+            "30968987fbc1647d",
+            "5V_IN"
+          ],
+          [
+            "GLOBAL",
+            "SmartBin_Flag1"
+          ]
+        ]
+      },
+      {
+        "wire_net": "SmartBin_Flag2",
+        "flag_names": [
+          [
+            "30968987fbc1647d",
+            "5V_LOGIC"
+          ],
+          [
+            "GLOBAL",
+            "SmartBin_Flag2"
+          ]
+        ]
+      },
+      {
+        "wire_net": "SmartBin_Flag3",
+        "flag_names": [
+          [
+            "30968987fbc1647d",
+            "3V3_CORE"
+          ],
+          [
+            "GLOBAL",
+            "SmartBin_Flag3"
+          ]
+        ]
+      }
+    ],
+    "single_pin_named_groups": [
+      [
+        "J1.5"
+      ],
+      [
+        "J1.6"
+      ],
+      [
+        "J1.7"
+      ],
+      [
+        "J1.8"
+      ],
+      [
+        "J1.9"
+      ],
+      [
+        "J1.10"
+      ],
+      [
+        "J1.11"
+      ],
+      [
+        "J1.12"
+      ],
+      [
+        "J1.13"
+      ],
+      [
+        "J1.14"
+      ],
+      [
+        "J1.15"
+      ],
+      [
+        "J1.16"
+      ],
+      [
+        "J1.17"
+      ],
+      [
+        "J1.20"
+      ],
+      [
+        "J2.5"
+      ],
+      [
+        "J2.6"
+      ],
+      [
+        "J2.8"
+      ],
+      [
+        "J2.9"
+      ],
+      [
+        "J2.10"
+      ],
+      [
+        "J2.11"
+      ],
+      [
+        "J2.12"
+      ],
+      [
+        "J2.13"
+      ],
+      [
+        "J2.14"
+      ],
+      [
+        "J2.15"
+      ],
+      [
+        "J2.16"
+      ],
+      [
+        "J2.17"
+      ],
+      [
+        "J2.18"
+      ],
+      [
+        "J2.19"
+      ],
+      [
+        "J2.20"
+      ],
+      [
+        "J5.7"
+      ],
+      [
+        "R5.1"
+      ],
+      [
+        "R6.1"
+      ],
+      [
+        "J15.5"
+      ],
+      [
+        "U2.10"
+      ],
+      [
+        "U2.11"
+      ],
+      [
+        "U2.14"
+      ],
+      [
+        "U2.15"
+      ],
+      [
+        "U3.12"
+      ],
+      [
+        "U4.2"
+      ],
+      [
+        "J11.1"
+      ]
+    ],
+    "pass": false
+  },
+  "after": {
+    "physical_component_count": 112,
+    "logical_pin_count": 341,
+    "connected_pin_count": 329,
+    "no_connect_count": 12,
+    "no_connect_set_matches": true,
+    "expected_net_count": 80,
+    "hierarchical_port_instances": {},
+    "split_nets": [],
+    "shorted_name_groups": [],
+    "wire_name_mismatches": [],
+    "single_pin_named_groups": [],
+    "pin_errors": [],
+    "pin_checks": [
+      {
+        "ref": "J1",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "2",
+        "expected": "5V_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "3",
+        "expected": "3V3_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "4",
+        "expected": "NRST",
+        "actual": [
+          [
+            "GLOBAL",
+            "NRST"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "5",
+        "expected": "MOTOR_EN",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_EN"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "6",
+        "expected": "US_ECHO",
+        "actual": [
+          [
+            "GLOBAL",
+            "US_ECHO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "7",
+        "expected": "US_TRIG",
+        "actual": [
+          [
+            "GLOBAL",
+            "US_TRIG"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "8",
+        "expected": "TEMP_DQ",
+        "actual": [
+          [
+            "GLOBAL",
+            "TEMP_DQ"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "9",
+        "expected": "RFID_CS",
+        "actual": [
+          [
+            "GLOBAL",
+            "RFID_CS"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "10",
+        "expected": "SPI_SCK",
+        "actual": [
+          [
+            "GLOBAL",
+            "SPI_SCK"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "11",
+        "expected": "SPI_MISO",
+        "actual": [
+          [
+            "GLOBAL",
+            "SPI_MISO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "12",
+        "expected": "SPI_MOSI",
+        "actual": [
+          [
+            "GLOBAL",
+            "SPI_MOSI"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "13",
+        "expected": "SERVO_PWM",
+        "actual": [
+          [
+            "GLOBAL",
+            "SERVO_PWM"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "14",
+        "expected": "UART_TX",
+        "actual": [
+          [
+            "GLOBAL",
+            "UART_TX"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "15",
+        "expected": "UART_RX",
+        "actual": [
+          [
+            "GLOBAL",
+            "UART_RX"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "16",
+        "expected": "ENC_A",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_A"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "17",
+        "expected": "ENC_B",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_B"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "18",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "19",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "J1",
+        "pin": "20",
+        "expected": "ESTOP_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "ESTOP_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "2",
+        "expected": "3V3_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "3",
+        "expected": "VBAT_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "VBAT_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "4",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "5",
+        "expected": "RFID_RST",
+        "actual": [
+          [
+            "GLOBAL",
+            "RFID_RST"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "6",
+        "expected": "ADC_IN",
+        "actual": [
+          [
+            "GLOBAL",
+            "ADC_IN"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "7",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "8",
+        "expected": "MODE_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "MODE_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "9",
+        "expected": "PINCH_FAULT",
+        "actual": [
+          [
+            "GLOBAL",
+            "PINCH_FAULT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "10",
+        "expected": "DEPOSIT_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "DEPOSIT_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "11",
+        "expected": "MOTOR_PWMA",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_PWMA"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "12",
+        "expected": "MOTOR_PWMB",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_PWMB"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "13",
+        "expected": "ALARM_CMD",
+        "actual": [
+          [
+            "GLOBAL",
+            "ALARM_CMD"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "14",
+        "expected": "LID_CLOSED_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LID_CLOSED_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "15",
+        "expected": "I2C_SCL",
+        "actual": [
+          [
+            "GLOBAL",
+            "I2C_SCL"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "16",
+        "expected": "I2C_SDA",
+        "actual": [
+          [
+            "GLOBAL",
+            "I2C_SDA"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "17",
+        "expected": "MOTOR_AIN1",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_AIN1"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "18",
+        "expected": "MOTOR_AIN2",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_AIN2"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "19",
+        "expected": "MOTOR_BIN1",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_BIN1"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J2",
+        "pin": "20",
+        "expected": "MOTOR_BIN2",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_BIN2"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J3",
+        "pin": "1",
+        "expected": "5V_IN",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_IN"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J3",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "F1",
+        "pin": "1",
+        "expected": "5V_IN",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_IN"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "F1",
+        "pin": "2",
+        "expected": "5V_FUSED",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_FUSED"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "Q1",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "Q1",
+        "pin": "2",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "Q1",
+        "pin": "3",
+        "expected": "5V_FUSED",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_FUSED"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U1",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U1",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U1",
+        "pin": "3",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C1",
+        "pin": "1",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C1",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C2",
+        "pin": "1",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C2",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C3",
+        "pin": "1",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C3",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C4",
+        "pin": "1",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C4",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "JP1",
+        "pin": "1",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "JP1",
+        "pin": "2",
+        "expected": "5V_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J4",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J4",
+        "pin": "2",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J4",
+        "pin": "3",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J4",
+        "pin": "4",
+        "expected": "3V3_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R1",
+        "pin": "1",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R1",
+        "pin": "2",
+        "expected": "PWR_LED_A",
+        "actual": [
+          [
+            "GLOBAL",
+            "PWR_LED_A"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "D1",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "D1",
+        "pin": "2",
+        "expected": "PWR_LED_A",
+        "actual": [
+          [
+            "GLOBAL",
+            "PWR_LED_A"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J5",
+        "pin": "1",
+        "expected": "RFID_CS",
+        "actual": [
+          [
+            "GLOBAL",
+            "RFID_CS"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J5",
+        "pin": "2",
+        "expected": "SPI_SCK",
+        "actual": [
+          [
+            "GLOBAL",
+            "SPI_SCK"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J5",
+        "pin": "3",
+        "expected": "SPI_MOSI",
+        "actual": [
+          [
+            "GLOBAL",
+            "SPI_MOSI"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J5",
+        "pin": "4",
+        "expected": "SPI_MISO",
+        "actual": [
+          [
+            "GLOBAL",
+            "SPI_MISO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J5",
+        "pin": "5",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "J5",
+        "pin": "6",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J5",
+        "pin": "7",
+        "expected": "RFID_RST",
+        "actual": [
+          [
+            "GLOBAL",
+            "RFID_RST"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J5",
+        "pin": "8",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C5",
+        "pin": "1",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C5",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C6",
+        "pin": "1",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C6",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J6",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J6",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J6",
+        "pin": "3",
+        "expected": "I2C_SCL",
+        "actual": [
+          [
+            "GLOBAL",
+            "I2C_SCL"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J6",
+        "pin": "4",
+        "expected": "I2C_SDA",
+        "actual": [
+          [
+            "GLOBAL",
+            "I2C_SDA"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J7",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J7",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J7",
+        "pin": "3",
+        "expected": "I2C_SCL",
+        "actual": [
+          [
+            "GLOBAL",
+            "I2C_SCL"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J7",
+        "pin": "4",
+        "expected": "I2C_SDA",
+        "actual": [
+          [
+            "GLOBAL",
+            "I2C_SDA"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R2",
+        "pin": "1",
+        "expected": "I2C_SCL",
+        "actual": [
+          [
+            "GLOBAL",
+            "I2C_SCL"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R2",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R3",
+        "pin": "1",
+        "expected": "I2C_SDA",
+        "actual": [
+          [
+            "GLOBAL",
+            "I2C_SDA"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R3",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J8",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J8",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J8",
+        "pin": "3",
+        "expected": "SPI_SCK",
+        "actual": [
+          [
+            "GLOBAL",
+            "SPI_SCK"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J8",
+        "pin": "4",
+        "expected": "SPI_MISO",
+        "actual": [
+          [
+            "GLOBAL",
+            "SPI_MISO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J8",
+        "pin": "5",
+        "expected": "SPI_MOSI",
+        "actual": [
+          [
+            "GLOBAL",
+            "SPI_MOSI"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J8",
+        "pin": "6",
+        "expected": "FLASH_CS",
+        "actual": [
+          [
+            "GLOBAL",
+            "FLASH_CS"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R4",
+        "pin": "1",
+        "expected": "FLASH_CS",
+        "actual": [
+          [
+            "GLOBAL",
+            "FLASH_CS"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R4",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J9",
+        "pin": "1",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J9",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J9",
+        "pin": "3",
+        "expected": "BT_RX",
+        "actual": [
+          [
+            "GLOBAL",
+            "BT_RX"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J9",
+        "pin": "4",
+        "expected": "BT_TX",
+        "actual": [
+          [
+            "GLOBAL",
+            "BT_TX"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R5",
+        "pin": "1",
+        "expected": "UART_TX",
+        "actual": [
+          [
+            "GLOBAL",
+            "UART_TX"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R5",
+        "pin": "2",
+        "expected": "BT_RX",
+        "actual": [
+          [
+            "GLOBAL",
+            "BT_RX"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R6",
+        "pin": "1",
+        "expected": "UART_RX",
+        "actual": [
+          [
+            "GLOBAL",
+            "UART_RX"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R6",
+        "pin": "2",
+        "expected": "BT_TX",
+        "actual": [
+          [
+            "GLOBAL",
+            "BT_TX"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J10",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J10",
+        "pin": "2",
+        "expected": "SERVO_OUT",
+        "actual": [
+          [
+            "GLOBAL",
+            "SERVO_OUT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R7",
+        "pin": "1",
+        "expected": "SERVO_5V",
+        "actual": [
+          [
+            "GLOBAL",
+            "SERVO_5V"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R7",
+        "pin": "2",
+        "expected": "SERVO_OUT",
+        "actual": [
+          [
+            "GLOBAL",
+            "SERVO_OUT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U6",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U6",
+        "pin": "2",
+        "expected": "SERVO_PWM",
+        "actual": [
+          [
+            "GLOBAL",
+            "SERVO_PWM"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U6",
+        "pin": "3",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U6",
+        "pin": "4",
+        "expected": "SERVO_5V",
+        "actual": [
+          [
+            "GLOBAL",
+            "SERVO_5V"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U6",
+        "pin": "5",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C7",
+        "pin": "1",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C7",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R8",
+        "pin": "1",
+        "expected": "SERVO_PWM",
+        "actual": [
+          [
+            "GLOBAL",
+            "SERVO_PWM"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R8",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R9",
+        "pin": "1",
+        "expected": "SERVO_OUT",
+        "actual": [
+          [
+            "GLOBAL",
+            "SERVO_OUT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R9",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J11",
+        "pin": "1",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J11",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J11",
+        "pin": "3",
+        "expected": "MOTOR_PWMA",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_PWMA"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J11",
+        "pin": "4",
+        "expected": "MOTOR_AIN1",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_AIN1"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J11",
+        "pin": "5",
+        "expected": "MOTOR_AIN2",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_AIN2"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J11",
+        "pin": "6",
+        "expected": "MOTOR_PWMB",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_PWMB"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J11",
+        "pin": "7",
+        "expected": "MOTOR_BIN1",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_BIN1"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J11",
+        "pin": "8",
+        "expected": "MOTOR_BIN2",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_BIN2"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J11",
+        "pin": "9",
+        "expected": "MOTOR_EN",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_EN"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R10",
+        "pin": "1",
+        "expected": "MOTOR_EN",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_EN"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R10",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R11",
+        "pin": "1",
+        "expected": "MOTOR_PWMA",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_PWMA"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R11",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R12",
+        "pin": "1",
+        "expected": "MOTOR_AIN1",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_AIN1"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R12",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R13",
+        "pin": "1",
+        "expected": "MOTOR_AIN2",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_AIN2"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R13",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R14",
+        "pin": "1",
+        "expected": "MOTOR_PWMB",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_PWMB"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R14",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R15",
+        "pin": "1",
+        "expected": "MOTOR_BIN1",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_BIN1"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R15",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R16",
+        "pin": "1",
+        "expected": "MOTOR_BIN2",
+        "actual": [
+          [
+            "GLOBAL",
+            "MOTOR_BIN2"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R16",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J12",
+        "pin": "1",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J12",
+        "pin": "2",
+        "expected": "US_TRIG_5V",
+        "actual": [
+          [
+            "GLOBAL",
+            "US_TRIG_5V"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J12",
+        "pin": "3",
+        "expected": "US_ECHO_5V",
+        "actual": [
+          [
+            "GLOBAL",
+            "US_ECHO_5V"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J12",
+        "pin": "4",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R17",
+        "pin": "1",
+        "expected": "US_ECHO_5V",
+        "actual": [
+          [
+            "GLOBAL",
+            "US_ECHO_5V"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R17",
+        "pin": "2",
+        "expected": "US_ECHO",
+        "actual": [
+          [
+            "GLOBAL",
+            "US_ECHO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R18",
+        "pin": "1",
+        "expected": "US_ECHO",
+        "actual": [
+          [
+            "GLOBAL",
+            "US_ECHO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R18",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U5",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U5",
+        "pin": "2",
+        "expected": "US_TRIG",
+        "actual": [
+          [
+            "GLOBAL",
+            "US_TRIG"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U5",
+        "pin": "3",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U5",
+        "pin": "4",
+        "expected": "US_TRIG_5V",
+        "actual": [
+          [
+            "GLOBAL",
+            "US_TRIG_5V"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U5",
+        "pin": "5",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C8",
+        "pin": "1",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C8",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R19",
+        "pin": "1",
+        "expected": "US_TRIG",
+        "actual": [
+          [
+            "GLOBAL",
+            "US_TRIG"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R19",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J13",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J13",
+        "pin": "2",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J13",
+        "pin": "3",
+        "expected": "TEMP_DQ_5V",
+        "actual": [
+          [
+            "GLOBAL",
+            "TEMP_DQ_5V"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R20",
+        "pin": "1",
+        "expected": "TEMP_DQ",
+        "actual": [
+          [
+            "GLOBAL",
+            "TEMP_DQ"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R20",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "Q3",
+        "pin": "1",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "Q3",
+        "pin": "2",
+        "expected": "TEMP_DQ",
+        "actual": [
+          [
+            "GLOBAL",
+            "TEMP_DQ"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "Q3",
+        "pin": "3",
+        "expected": "TEMP_DQ_5V",
+        "actual": [
+          [
+            "GLOBAL",
+            "TEMP_DQ_5V"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R21",
+        "pin": "1",
+        "expected": "TEMP_DQ_5V",
+        "actual": [
+          [
+            "GLOBAL",
+            "TEMP_DQ_5V"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R21",
+        "pin": "2",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C9",
+        "pin": "1",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C9",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J14",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J14",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J14",
+        "pin": "3",
+        "expected": "ADC_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "ADC_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R22",
+        "pin": "1",
+        "expected": "ADC_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "ADC_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R22",
+        "pin": "2",
+        "expected": "ADC_IN",
+        "actual": [
+          [
+            "GLOBAL",
+            "ADC_IN"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C10",
+        "pin": "1",
+        "expected": "ADC_IN",
+        "actual": [
+          [
+            "GLOBAL",
+            "ADC_IN"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C10",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J15",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J15",
+        "pin": "2",
+        "expected": "3V3_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J15",
+        "pin": "3",
+        "expected": "ENC_A_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_A_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J15",
+        "pin": "4",
+        "expected": "ENC_B_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_B_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J15",
+        "pin": "5",
+        "expected": "ENC_SW",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_SW"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R23",
+        "pin": "1",
+        "expected": "ENC_A_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_A_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R23",
+        "pin": "2",
+        "expected": "ENC_A",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_A"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R24",
+        "pin": "1",
+        "expected": "ENC_B_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_B_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R24",
+        "pin": "2",
+        "expected": "ENC_B",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_B"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R25",
+        "pin": "1",
+        "expected": "ENC_A",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_A"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R25",
+        "pin": "2",
+        "expected": "3V3_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R26",
+        "pin": "1",
+        "expected": "ENC_B",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_B"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R26",
+        "pin": "2",
+        "expected": "3V3_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "3",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "4",
+        "expected": "LINE1_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE1_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "5",
+        "expected": "LINE2_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE2_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "6",
+        "expected": "LINE3_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE3_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "7",
+        "expected": "LINE4_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE4_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "8",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "9",
+        "expected": "LINE5_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE5_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "10",
+        "expected": "FLASH_CS",
+        "actual": [
+          [
+            "GLOBAL",
+            "FLASH_CS"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "11",
+        "expected": "ENC_SW",
+        "actual": [
+          [
+            "GLOBAL",
+            "ENC_SW"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "12",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "13",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "14",
+        "expected": "I2C_SCL",
+        "actual": [
+          [
+            "GLOBAL",
+            "I2C_SCL"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "15",
+        "expected": "I2C_SDA",
+        "actual": [
+          [
+            "GLOBAL",
+            "I2C_SDA"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U2",
+        "pin": "16",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C11",
+        "pin": "1",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C11",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J16",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J16",
+        "pin": "2",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J16",
+        "pin": "3",
+        "expected": "LINE1_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE1_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J16",
+        "pin": "4",
+        "expected": "LINE2_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE2_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J16",
+        "pin": "5",
+        "expected": "LINE3_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE3_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J16",
+        "pin": "6",
+        "expected": "LINE4_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE4_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J16",
+        "pin": "7",
+        "expected": "LINE5_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE5_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R27",
+        "pin": "1",
+        "expected": "LINE1_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE1_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R27",
+        "pin": "2",
+        "expected": "LINE1_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE1_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R28",
+        "pin": "1",
+        "expected": "LINE1_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE1_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R28",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R29",
+        "pin": "1",
+        "expected": "LINE1_BUF",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE1_BUF"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R29",
+        "pin": "2",
+        "expected": "LINE1_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE1_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R30",
+        "pin": "1",
+        "expected": "LINE2_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE2_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R30",
+        "pin": "2",
+        "expected": "LINE2_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE2_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R31",
+        "pin": "1",
+        "expected": "LINE2_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE2_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R31",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R32",
+        "pin": "1",
+        "expected": "LINE2_BUF",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE2_BUF"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R32",
+        "pin": "2",
+        "expected": "LINE2_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE2_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R33",
+        "pin": "1",
+        "expected": "LINE3_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE3_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R33",
+        "pin": "2",
+        "expected": "LINE3_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE3_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R34",
+        "pin": "1",
+        "expected": "LINE3_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE3_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R34",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R35",
+        "pin": "1",
+        "expected": "LINE3_BUF",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE3_BUF"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R35",
+        "pin": "2",
+        "expected": "LINE3_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE3_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R36",
+        "pin": "1",
+        "expected": "LINE4_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE4_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R36",
+        "pin": "2",
+        "expected": "LINE4_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE4_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R37",
+        "pin": "1",
+        "expected": "LINE4_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE4_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R37",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R38",
+        "pin": "1",
+        "expected": "LINE4_BUF",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE4_BUF"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R38",
+        "pin": "2",
+        "expected": "LINE4_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE4_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R39",
+        "pin": "1",
+        "expected": "LINE5_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE5_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R39",
+        "pin": "2",
+        "expected": "LINE5_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE5_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R40",
+        "pin": "1",
+        "expected": "LINE5_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE5_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R40",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R41",
+        "pin": "1",
+        "expected": "LINE5_BUF",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE5_BUF"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R41",
+        "pin": "2",
+        "expected": "LINE5_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE5_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R42",
+        "pin": "1",
+        "expected": "DEPOSIT_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "DEPOSIT_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R42",
+        "pin": "2",
+        "expected": "DEPOSIT_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "DEPOSIT_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R43",
+        "pin": "1",
+        "expected": "DEPOSIT_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "DEPOSIT_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R43",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "7",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "14",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "1",
+        "expected": "LINE1_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE1_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "2",
+        "expected": "LINE1_BUF",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE1_BUF"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "3",
+        "expected": "LINE2_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE2_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "4",
+        "expected": "LINE2_BUF",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE2_BUF"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "5",
+        "expected": "LINE3_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE3_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "6",
+        "expected": "LINE3_BUF",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE3_BUF"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "9",
+        "expected": "LINE4_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE4_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "8",
+        "expected": "LINE4_BUF",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE4_BUF"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "11",
+        "expected": "LINE5_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE5_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "10",
+        "expected": "LINE5_BUF",
+        "actual": [
+          [
+            "GLOBAL",
+            "LINE5_BUF"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "13",
+        "expected": "DEPOSIT_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "DEPOSIT_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U3",
+        "pin": "12",
+        "expected": "DEPOSIT_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "DEPOSIT_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C12",
+        "pin": "1",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C12",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "7",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "14",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "1",
+        "expected": "PINCH_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "PINCH_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "2",
+        "expected": "PINCH_FAULT",
+        "actual": [
+          [
+            "GLOBAL",
+            "PINCH_FAULT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "3",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "4",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "5",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "6",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "9",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "8",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "11",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "10",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "13",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "U4",
+        "pin": "12",
+        "expected": null,
+        "actual": [],
+        "nc": true,
+        "match": true
+      },
+      {
+        "ref": "C13",
+        "pin": "1",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C13",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J17",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J17",
+        "pin": "2",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J17",
+        "pin": "3",
+        "expected": "DEPOSIT_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "DEPOSIT_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J18",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J18",
+        "pin": "2",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J18",
+        "pin": "3",
+        "expected": "PINCH_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "PINCH_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R44",
+        "pin": "1",
+        "expected": "PINCH_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "PINCH_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R44",
+        "pin": "2",
+        "expected": "PINCH_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "PINCH_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R45",
+        "pin": "1",
+        "expected": "PINCH_FILTER",
+        "actual": [
+          [
+            "GLOBAL",
+            "PINCH_FILTER"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R45",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R46",
+        "pin": "1",
+        "expected": "ALARM_CMD",
+        "actual": [
+          [
+            "GLOBAL",
+            "ALARM_CMD"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R46",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J19",
+        "pin": "1",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J19",
+        "pin": "2",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J19",
+        "pin": "3",
+        "expected": "BUZZER_ACTIVE_LOW",
+        "actual": [
+          [
+            "GLOBAL",
+            "BUZZER_ACTIVE_LOW"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J19",
+        "pin": "4",
+        "expected": "BUZZER_3V3",
+        "actual": [
+          [
+            "GLOBAL",
+            "BUZZER_3V3"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "Q2",
+        "pin": "1",
+        "expected": "ALARM_CMD",
+        "actual": [
+          [
+            "GLOBAL",
+            "ALARM_CMD"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "Q2",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "Q2",
+        "pin": "3",
+        "expected": "BUZZER_ACTIVE_LOW",
+        "actual": [
+          [
+            "GLOBAL",
+            "BUZZER_ACTIVE_LOW"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R47",
+        "pin": "1",
+        "expected": "BUZZER_ACTIVE_LOW",
+        "actual": [
+          [
+            "GLOBAL",
+            "BUZZER_ACTIVE_LOW"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R47",
+        "pin": "2",
+        "expected": "5V_LOGIC",
+        "actual": [
+          [
+            "GLOBAL",
+            "5V_LOGIC"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R48",
+        "pin": "1",
+        "expected": "ALARM_CMD",
+        "actual": [
+          [
+            "GLOBAL",
+            "ALARM_CMD"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R48",
+        "pin": "2",
+        "expected": "BUZZER_3V3",
+        "actual": [
+          [
+            "GLOBAL",
+            "BUZZER_3V3"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J20",
+        "pin": "1",
+        "expected": "MODE_N_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "MODE_N_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J20",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R49",
+        "pin": "1",
+        "expected": "MODE_N_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "MODE_N_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R49",
+        "pin": "2",
+        "expected": "3V3_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R50",
+        "pin": "1",
+        "expected": "MODE_N_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "MODE_N_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R50",
+        "pin": "2",
+        "expected": "MODE_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "MODE_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C14",
+        "pin": "1",
+        "expected": "MODE_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "MODE_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C14",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J21",
+        "pin": "1",
+        "expected": "ESTOP_N_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "ESTOP_N_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J21",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R51",
+        "pin": "1",
+        "expected": "ESTOP_N_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "ESTOP_N_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R51",
+        "pin": "2",
+        "expected": "3V3_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R52",
+        "pin": "1",
+        "expected": "ESTOP_N_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "ESTOP_N_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R52",
+        "pin": "2",
+        "expected": "ESTOP_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "ESTOP_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C15",
+        "pin": "1",
+        "expected": "ESTOP_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "ESTOP_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C15",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J22",
+        "pin": "1",
+        "expected": "LID_CLOSED_N_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LID_CLOSED_N_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J22",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R53",
+        "pin": "1",
+        "expected": "LID_CLOSED_N_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LID_CLOSED_N_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R53",
+        "pin": "2",
+        "expected": "3V3_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R54",
+        "pin": "1",
+        "expected": "LID_CLOSED_N_EXT",
+        "actual": [
+          [
+            "GLOBAL",
+            "LID_CLOSED_N_EXT"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R54",
+        "pin": "2",
+        "expected": "LID_CLOSED_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LID_CLOSED_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C16",
+        "pin": "1",
+        "expected": "LID_CLOSED_N",
+        "actual": [
+          [
+            "GLOBAL",
+            "LID_CLOSED_N"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C16",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J23",
+        "pin": "1",
+        "expected": "NRST",
+        "actual": [
+          [
+            "GLOBAL",
+            "NRST"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "J23",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R55",
+        "pin": "1",
+        "expected": "VBAT_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "VBAT_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R55",
+        "pin": "2",
+        "expected": "3V3_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C17",
+        "pin": "1",
+        "expected": "VBAT_CORE",
+        "actual": [
+          [
+            "GLOBAL",
+            "VBAT_CORE"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "C17",
+        "pin": "2",
+        "expected": "GND",
+        "actual": [
+          [
+            "GLOBAL",
+            "GND"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R56",
+        "pin": "1",
+        "expected": "RFID_CS",
+        "actual": [
+          [
+            "GLOBAL",
+            "RFID_CS"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      },
+      {
+        "ref": "R56",
+        "pin": "2",
+        "expected": "3V3_IO",
+        "actual": [
+          [
+            "GLOBAL",
+            "3V3_IO"
+          ]
+        ],
+        "nc": false,
+        "match": true
+      }
+    ],
+    "component_ids": {
+      "J3": "bd3ee0abdb58119f",
+      "F1": "09f31a4987c8a883",
+      "Q1": "f76c01de5337d462",
+      "U1": "1bdc0ab44f99f92d",
+      "C1": "b4693cfd16d534cd",
+      "C2": "a2c5d49bc5dde298",
+      "C3": "cc82bf2c2e22e605",
+      "C4": "3a68d3ddabf48558",
+      "JP1": "4fe8deccf3ecd12b",
+      "J4": "7aadee231938cadd",
+      "R1": "353b166cc2dee846",
+      "D1": "6eb2f7ba7a12821c",
+      "J1": "51bfc0e5166a1c40",
+      "J2": "1fb9863844ab5169",
+      "J23": "7cd09277422cbba5",
+      "R55": "6a81be30a454b297",
+      "C17": "48700c84863a802e",
+      "H1": "42baa21c67f8a3af",
+      "H2": "b7e18a508253e952",
+      "H3": "0c3ab7284e9cbe73",
+      "H4": "a89bd88a2d6d819d",
+      "J5": "188f82074eb8ca32",
+      "C5": "ddba3c46cf8b8e66",
+      "C6": "ab4a8fe24fad9fe4",
+      "J6": "be1703a8306ee88a",
+      "J7": "adeb8d5268617f3b",
+      "R2": "6f63fc6711cfa315",
+      "R3": "fe89d0632cfce75f",
+      "J8": "5c2e899d33916bcd",
+      "R4": "fdc86a4b576d9e98",
+      "R56": "2aff7b51dc10ad2a",
+      "J9": "14b2f8436ec73be4",
+      "R5": "9cdd622c9eeecfe7",
+      "R6": "e06ccd13940482ac",
+      "J15": "7ae9161360c9262b",
+      "R23": "d92c635076b33213",
+      "R24": "f7952e9f9cd6773b",
+      "R25": "6f4c4beafd605d3e",
+      "R26": "09b823a69019dbbf",
+      "J12": "81192a87cd4e0892",
+      "R17": "6346d187b4e0bc9c",
+      "R18": "5f673669f0d56d8f",
+      "U5": "adf583383e4d69d4",
+      "C8": "80f3708378e3d903",
+      "R19": "a32210a39874d8f8",
+      "J13": "4fb97ddf9141d37a",
+      "R20": "13e77c54ede4b306",
+      "Q3": "200f6e823ef85d95",
+      "R21": "c77b08197b178948",
+      "C9": "7ddfd2f632a8b17d",
+      "J14": "d368ede5840df1df",
+      "R22": "fa394caafc8878d8",
+      "C10": "3e75135af30e0f04",
+      "U2": "48f0ae2437312dae",
+      "C11": "20764de07767b3a1",
+      "J16": "57d682bc7d247dbf",
+      "R27": "28145adf450505d9",
+      "R28": "d9f908b8ca857374",
+      "R29": "9e71ce6b7342da3b",
+      "R30": "8a972535593efa61",
+      "R31": "b304d0fb6138316f",
+      "R32": "94189e0415d5623f",
+      "R33": "e0ee0f05e2f0b4da",
+      "R34": "c7fcac2dc179deab",
+      "R35": "ed5ed49cac6cc905",
+      "R36": "ee084f684bde39fa",
+      "R37": "0e69257913149112",
+      "R38": "2eb3813281b987ab",
+      "R39": "61aee2c7162d13e5",
+      "R40": "5d7d37af6db8001c",
+      "R41": "e262797b4e338b99",
+      "R42": "3520350cb8a16ddf",
+      "R43": "1ad54b734ffff27e",
+      "U3": "66797bcd97f4f6c2",
+      "C12": "26a39bcafcc8ce7c",
+      "U4": "bac468049775df37",
+      "C13": "e7ba3aba9f9889c8",
+      "J17": "64422a45dc714b1d",
+      "J18": "0bccd427737678c4",
+      "R44": "3f1747bc7cd0165c",
+      "R45": "fe3640da4f52432f",
+      "J10": "19810ed2731c20b4",
+      "R7": "ba2c6d155e7fd301",
+      "U6": "124c013cfc851acc",
+      "C7": "48d2dd422533522c",
+      "R8": "86d447fa2a9c8586",
+      "R9": "1e1ffada38203b9e",
+      "J11": "d9503b6182e86bda",
+      "R10": "41bc0941336b1513",
+      "R11": "763cf8d5648cb4fd",
+      "R12": "15ac9218146e0f4b",
+      "R13": "ff4077a9ca69db92",
+      "R14": "8b54177fc4d64d35",
+      "R15": "feece054417b9159",
+      "R16": "3c543c7c58e1cc80",
+      "R46": "9e0eccf13a6f31a8",
+      "J19": "6bb2e55a884969fd",
+      "Q2": "4c27cd76e8dbac26",
+      "R47": "1887dacec97403d3",
+      "R48": "e174b74f1d9ac547",
+      "J20": "4e435d3b887424a3",
+      "R49": "086d1dd8ac2c5fca",
+      "R50": "a074999702fa02e6",
+      "C14": "00361082df9d4549",
+      "J21": "33547efe9fbccdac",
+      "R51": "f8fa280bb9d4afdb",
+      "R52": "780e728bcbe3c478",
+      "C15": "86bb77bda672094d",
+      "J22": "30bb3a6798ec4e97",
+      "R53": "21d05c86dd1c170d",
+      "R54": "bc27cb7a11a997be",
+      "C16": "c8e923f96b539988"
+    },
+    "pass": true
+  },
+  "limitation": "Reconstructed connectivity from native records using documented NetFlag semantics. This is not a run of LCEDA native DRC.",
+  "format_reference": "https://prodocs.lceda.cn/cn/format/schematic/component/",
+  "official_converter_roundtrip": {
+    "returned_success": true,
+    "connectivity_pass": true,
+    "warning": "Unsupported primitive type: ALL (drawing frame); roundtrip file is diagnostic only, not delivered.",
+    "native_gui_drc": "NOT_RUN"
+  }
+}

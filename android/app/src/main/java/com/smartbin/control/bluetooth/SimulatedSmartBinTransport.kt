@@ -88,14 +88,15 @@ class SimulatedSmartBinTransport : SmartBinTransport {
     private var obstacleActive = false
     private var beamBlocked = false
     private var nearActive = false
-    private var lineBits = 2 // center sensor on line
+    private var lineBits = 2 // center sensor on black tape (C1 LINE_ACTIVE_HIGH=1)
+    private var sensorOffMask = 0
 
     // Settings
     private var closeUs = 1400
     private var openUs = 1720
     private var fullMm = 65
     private var clearMm = 85
-    private var pwmMax = 25
+    private var pwmMax = 55
     private var lightOnThresh = 2700
     private var lightOffThresh = 2000
     private var adcScale = 1000
@@ -192,12 +193,15 @@ class SimulatedSmartBinTransport : SmartBinTransport {
             ((pendingExpiresAt - System.currentTimeMillis() + 999) / 1000).toInt()
         } else 0
 
+    private fun isSensorOn(bit: Int): Boolean = (sensorOffMask and (1 shl bit)) == 0
+
     private fun buildStatusLine(): String {
-        val fullStr = if (fullBin) "YES" else "NO"
+        val fullStr = if (!isSensorOn(0)) "NO" else if (fullBin) "YES" else "NO"
+        val shownRange = if (isSensorOn(0)) rangeMm else 0
         return "OK STATUS MODE=${mode.wireName} FAULT=%08X ARM=${if (armed) 1 else 0} "
             .format(faultMask) +
             "LID=${lid.code} VBAT=$vbatMv SEQ=$seq STORE=${StoreState.READY.code} " +
-            "MCP=1 MPU=1 RFID=1 NOR=684017 OLED=1 FULL=$fullStr RANGE=$rangeMm LOOP_MAX_MS=4"
+            "MCP=1 MPU=1 RFID=1 NOR=684017 OLED=1 FULL=$fullStr RANGE=$shownRange LOOP_MAX_MS=4"
     }
 
     private fun buildCfgLine(): String {
@@ -207,15 +211,16 @@ class SimulatedSmartBinTransport : SmartBinTransport {
             "LMODE=${lightMode.code} LIGHT=${if (lightOnNow) 1 else 0} ADMIN=${adminSecondsLeft()} " +
             "PEND=${pendingSecondsLeft()} PTYPE=${pendingType?.code ?: 0} " +
             "REG=${if (registerWaiting) 1 else 0} HOLD=${holdReason.code} DEPARM=$depositArmedUserId " +
-            "SERVO=$servoPulseUs ST=$stationsPassed/$targetStation SEL=$selectedUserId VER=C1-0.1.0-SPK-SIM"
+            "SERVO=$servoPulseUs ST=$stationsPassed/$targetStation SEL=$selectedUserId " +
+            "SOFF=%03X VER=C1-0.1.0-SPK-SIM".format(sensorOffMask)
     }
 
     private fun buildRawLine(): String {
         var pa = 0
-        if (!beamBlocked) pa = pa or (1 shl 12)
+        if (!beamBlocked || !isSensorOn(1)) pa = pa or (1 shl 12)
         var pb = 0
-        if (!obstacleActive) pb = pb or (1 shl 8)
-        if (collisionActive) pb = pb or (1 shl 12)
+        if (!obstacleActive || !isSensorOn(6)) pb = pb or (1 shl 8)
+        if (collisionActive && isSensorOn(5)) pb = pb or (1 shl 12)
         if (estopActive) pb = pb or (1 shl 13)
         if (lid != LidState.IDLE) pb = pb or (1 shl 14)
 
@@ -223,13 +228,18 @@ class SimulatedSmartBinTransport : SmartBinTransport {
         if (lightOnNow) mcpA = mcpA or (1 shl 5)
         if (moving) mcpA = mcpA or 0x05
 
-        var mcpB = 0x17 // idle active-low bits high
-        mcpB = (mcpB and 0xF8) or ((lineBits xor 7) and 7)
-        if (nearActive) mcpB = mcpB and (1 shl 3).inv()
+        var mcpB = 0x18 // idle active-low bits (GPB3 near, GPB4 enc) high; GPB0..2 C1 LINE_ACTIVE_HIGH=1
+        mcpB = (mcpB and 0xF8) or (if (isSensorOn(9)) (lineBits and 7) else 0)
+        if (nearActive && isSensorOn(4)) mcpB = mcpB and (1 shl 3).inv()
+
+        val lRaw = if (isSensorOn(3)) lightRaw else 0
+        val r10 = if (isSensorOn(7)) (roll10 - rollZero) else 0
+        val p10 = if (isSensorOn(7)) (pitch10 - pitchZero) else 0
+        val dhtFlag = if (isSensorOn(2)) 1 else 0
 
         return "RAW PA=%04X PB=%04X MCP_A=%02X MCP_B=%02X ".format(pa, pb, mcpA, mcpB) +
-            "LIGHT=$lightRaw ROLL10=${roll10 - rollZero} PITCH10=${pitch10 - pitchZero} " +
-            "DHT=1 TEMP10=$temp10 RH10=$humidity10 AUDIO_FAIL=0 RF_VER=92"
+            "LIGHT=$lRaw ROLL10=$r10 PITCH10=$p10 " +
+            "DHT=$dhtFlag TEMP10=$temp10 RH10=$humidity10 AUDIO_FAIL=0 RF_VER=92"
     }
 
     override suspend fun sendLine(line: String): Boolean {
@@ -246,8 +256,34 @@ class SimulatedSmartBinTransport : SmartBinTransport {
                 "HELP" -> emit(
                     "STATUS CFG RAW STOP CLEAR MODE MOVE LINE QUERY USERS EXPORT CANCEL ARM " +
                         "DISARM REGISTER LOST DELETE RESTORE REDEEM SELECT CONFIRM SET VOLUME " +
-                        "SERVO OPEN CLOSE LIGHT CARD_READ CARD_WRITE ADMIN_RECOVER ROLE BEEP"
+                        "SERVO OPEN CLOSE LIGHT SENSOR CARD_READ CARD_WRITE ADMIN_RECOVER ROLE BEEP"
                 )
+
+                "SENSOR" -> {
+                    val bit = tokens.getOrNull(1)?.toIntOrNull()
+                    val en = tokens.getOrNull(2)?.toIntOrNull()
+                    if (bit != null && bit in 0..9 && (en == 0 || en == 1)) {
+                        val mask = 1 shl bit
+                        if (en == 1) {
+                            sensorOffMask = sensorOffMask and mask.inv()
+                        } else {
+                            sensorOffMask = sensorOffMask or mask
+                            when (bit) {
+                                3 -> if (lightMode == LightMode.AUTO) lightOnNow = false
+                                5 -> faultMask = faultMask and (1L shl 1).inv()
+                                6 -> faultMask = faultMask and (1L shl 7).inv()
+                                7 -> faultMask = faultMask and ((1L shl 2) or (1L shl 6)).inv()
+                                9 -> if (mode == OperatingMode.LINE) {
+                                    moving = false
+                                    mode = OperatingMode.DEPOSIT
+                                }
+                            }
+                        }
+                        emit("OK")
+                    } else {
+                        emit("ERR ARG/AUTH/BUSY/INTERLOCK")
+                    }
+                }
 
                 "STOP" -> {
                     moving = false
@@ -334,8 +370,8 @@ class SimulatedSmartBinTransport : SmartBinTransport {
                 "LINE" -> {
                     val target = if (tokens.getOrNull(1) == "START") tokens.getOrNull(2)?.toIntOrNull() else null
                     val canMove = armed && calibrated && faultMask == 0L && lid == LidState.IDLE &&
-                        !estopActive && !collisionActive && !obstacleActive
-                    if (canMove && target in 1..2) {
+                        !estopActive && (!collisionActive || !isSensorOn(5)) && (!obstacleActive || !isSensorOn(6))
+                    if (isSensorOn(9) && canMove && target in 1..2) {
                         mode = OperatingMode.LINE
                         stationsPassed = 0
                         targetStation = target!!
@@ -733,7 +769,7 @@ class SimulatedSmartBinTransport : SmartBinTransport {
         "CLOSE", "OPEN" -> v in 900..2100
         "FULL" -> v in 20 until clearMm
         "CLEAR" -> v in (fullMm + 1)..1000
-        "PWM" -> v in 1..40
+        "PWM" -> v in 1..80
         "ADC_SCALE" -> v in 800..1200
         "LIGHT_ON", "LIGHT_OFF" -> v in 0..4095
         "ROLL_ZERO" -> v in -1800..1800

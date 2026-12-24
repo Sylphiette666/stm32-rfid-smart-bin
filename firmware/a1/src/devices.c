@@ -127,10 +127,12 @@ void sensor_edge_irq(uint8_t pin, bool high, uint16_t t) {
     }
 }
 static void dht_step(uint32_t now, bool moving) {
-    if (moving) {
+    if (moving || (dev.sensor_off & S_DHT)) {
         if (dht_state != D_IDLE)
             sensor_abort_irq();
         dht_state = D_IDLE;
+        if (dev.sensor_off & S_DHT)
+            dev.dht_valid = false;
         return;
     }
     if (dht_state == D_IDLE) {
@@ -180,6 +182,13 @@ static void dht_step(uint32_t now, bool moving) {
     }
 }
 static void range_step(uint32_t now, bool allow_full, bool maintenance) {
+    if (dev.sensor_off & S_RANGE) {
+        echo_state = 0;
+        range_n = range_index = full_hits = clear_hits = range_errors = full_samples = 0;
+        dev.range_valid = dev.full = dev.full_unknown = false;
+        dev.range_mm = 0;
+        return;
+    }
     /* Range remains live while moving or with the lid open. Only classify
        contents after settling, using five fresh samples from the closed lid. */
     if (!allow_full) {
@@ -772,6 +781,7 @@ void display_step(void) {
 }
 void devices_init(void) {
     memset(&dev, 0, sizeof(dev));
+    dev.sensor_off = SENSOR_OFF_DEFAULT;
     dev.full_unknown = true;
     uint8_t dirs[2];
     dev.mcp = reg_write(0x20, 5, 0) && reg_write(0x20, 0x0a, 0) && reg_write(0x20, 0x14, 0) &&
@@ -868,12 +878,13 @@ void devices_step(bool moving, bool lid_closed, bool idle, bool maintenance) {
     }
     /* Core USB can arrive before the separately regulated peripheral rail.
        Retry only this sensor; never reset MCP outputs or reformat storage. */
-    if (!moving && !dev.mpu && elapsed(now, mpu_retry_at, 1000)) {
+    if (dev.sensor_off & S_MPU) {
+        dev.roll10 = dev.pitch10 = 0;
+    } else if (!moving && !dev.mpu && elapsed(now, mpu_retry_at, 1000)) {
         mpu_retry_at = now;
         dev.mpu = mpu_start();
         return;
-    }
-    if (dev.mpu && elapsed(now, mpu_due, 20)) {
+    } else if (dev.mpu && elapsed(now, mpu_due, 20)) {
         mpu_due = now;
         uint8_t b[6];
         if (i2c_read_reg(MPU_ADDR, 0x3b, b, 6)) {
@@ -898,9 +909,15 @@ void devices_step(bool moving, bool lid_closed, bool idle, bool maintenance) {
         uint16_t b, l;
         dev.adc_valid = adc_read(1, &b);
         if (dev.adc_valid) {
-            dev.vbat_mv =
-                (uint16_t)((uint64_t)b * 3300 * 43 * settings.adc_scale / (4095u * 10u * 1000u));
+            /* Exact 32-bit reduction of (b * 3300 * 43 * adc_scale) / (4095 * 10 * 1000). */
+            dev.vbat_mv = (uint16_t)((uint32_t)b * 473u * settings.adc_scale / 136500u);
             dev.adc_at = now;
+        }
+        if (dev.sensor_off & S_LIGHT) {
+            dev.light_raw = 0;
+            if (dev.light_mode == LIGHT_AUTO && dev.light && dev.mcp && mcp_update(0x20, 0))
+                dev.light = false;
+            return;
         }
 #if LIGHT_DIGITAL
         l = (gpio_b() & 1) ? 4095 : 0;
